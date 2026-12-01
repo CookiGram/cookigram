@@ -13,16 +13,25 @@ techniques:
       appliance: thermomix
       tool: spatula
       object: bowl-walls
+      timing: after-mixing
+      hot_preparations: excluded
     title: "Racler les parois du bol"
     how_candidate: >-
-      Lorsque le mélangeur est arrêté, ramener délicatement vers le fond
-      du bol les ingrédients restés sur les parois à l'aide de la spatule
-      adaptée à l'appareil.
+      Attendre l'arrêt complet des couteaux et le déverrouillage du couvercle.
+      Avec la spatule d'origine de votre Thermomix, ramener délicatement les
+      ingrédients vers le fond du bol, sans toucher les lames. Retirer la
+      spatule avant de reprendre le mixage.
     reviewed_how: null
     review:
       culinary: pending
       appliance_safety: pending
-      sources: []
+      sources:
+        # Manuel TM6, section 5.3, pages 24-25.
+        - "https://www.vorwerk.com/language-master/fr/download/service/thermomix-manual/manuel-utilisation-TM6.pdf"
+        # Consignes spécifiques TM7 : raclage des parois.
+        - "https://support-france.vorwerk.com/hc/fr-fr/articles/19559652039068-Comment-utiliser-correctement-la-spatule-de-mon-TM7"
+        # Accessoires d'origine ou approuvés par le constructeur.
+        - "https://support-france.vorwerk.com/hc/fr-fr/articles/17380924297116-Accessoires-tiers-non-autoris%C3%A9s-et-r%C3%A9parations-inappropri%C3%A9es"
     source_of_truth: "instructions in each recipe .gram file"
     behavior:
       no_instruction_override: true
