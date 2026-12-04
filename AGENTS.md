@@ -38,3 +38,5 @@ Ne documentez pas `cookigram check`, `python -m generator...`, `npm`, `pytest` o
 ## Travail d’agent
 
 Pour un import Web, suivre [`import-recipe-gram`](.agents/skills/import-recipe-gram/SKILL.md), conserver l’URL et l’auteur de la source et signaler les incertitudes. Pour une simple correction locale, aucune recherche Web n’est requise.
+
+Avant publication d’une recette nouvelle ou fortement modifiée, un agent au contexte vierge applique [`culinary-review`](.agents/skills/culinary-review/SKILL.md) (verdict PASS / FIX / OWNER).
