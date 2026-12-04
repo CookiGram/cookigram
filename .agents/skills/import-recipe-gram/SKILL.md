@@ -100,8 +100,9 @@ Toute recette importée ou adaptée dans CookiGram doit se conformer aux décisi
    - Pour une plage de cuisson, annoter la durée minimale dans le minuteur (ex: `~{30 min}`) et préciser le critère sensoriel de fin de cuisson dans le texte.
 
 8. **Cohérence des modèles Thermomix (120°C vs TM31)** :
-   - Une recette prescrivant `^{120 C}` est physiquement incompatible avec le TM31 (qui plafonne à 100°C et Varoma). Déclarer `appliances.thermomix: [TM5, TM6, TM7]`.
-   - Si une compatibilité TM31 est revendiquée, utiliser `^{Varoma}` ou adapter la consigne thermique.
+   - Le TM31 atteint 120 °C via le réglage Varoma. Pour une recette TM31-compatible, présenter ce réglage comme `^{Varoma}`, pas comme un 120 °C programmable.
+   - `^{120 C}` n'exclut pas le TM31 : ne pas rejeter ni convertir automatiquement une recette ; adapter l'étape seulement si l'adaptation culinaire est appropriée.
+   - Ne jamais déclarer le TM31 sans source ou test humain du propriétaire.
 
 9. **Conservation et Batch Cooking (`conservation:`)** :
    - Déclarer les métadonnées de conservation lorsque pertinent :
