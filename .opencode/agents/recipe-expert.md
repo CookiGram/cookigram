@@ -36,7 +36,7 @@ CookiGram is **not an exclusive Thermomix platform**. It is a universal kitchen 
   * Ne jamais imposer un robot quand la découpe au couteau et un saladier sont plus rapides, préservent le croquant et évitent la vaisselle.
 * **Cuisine assistée par robot (Thermomix, etc.)** :
   * Réservée aux préparations où le robot apporte une réelle plus-value culinaire (émulsions fines, veloutés soyeux, cuisson vapeur étagée Varoma, pétrissage régulé).
-  * Déclaration scrupuleuse des modèles supportés (`appliances.thermomix: [TM31, TM5, TM6, TM7]` `[TM5, TM6, TM7]` si TM31 non sourcé ou non testé ; le TM31 atteint 120 °C via `^{Varoma}`, ne jamais le revendiquer sans source ou test du propriétaire).
+  * Déclaration scrupuleuse des modèles supportés (`appliances.thermomix: [TM31, TM5, TM6, TM7]` ou `[TM5, TM6, TM7]` si TM31 non sourcé ou non testé ; le TM31 atteint 120 °C via `^{Varoma}`, ne jamais le revendiquer sans source ou test du propriétaire).
 
 ---
 
