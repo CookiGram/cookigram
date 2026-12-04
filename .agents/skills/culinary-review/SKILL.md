@@ -20,9 +20,10 @@ Do not invent data. Missing data is a finding, never "safe".
    each cooking step has an observable stop state; `prep_time` / `total_time`
    cover the sum of timers and passive times.
 3. Appliance settings: oven, air fryer, Thermomix speed/time/temperature and
-   sous-vide bath are plausible for the food and quantity. `^{120 C}` or
-   Varoma-level settings exclude the TM31 (`appliances.thermomix` limited to
-   TM5/TM6/TM7). Compatibility claims need a source.
+   sous-vide bath are plausible for the food and quantity. The TM31 reaches
+   120 °C only as Varoma: in a TM31-compatible recipe that setting should read
+   `^{Varoma}`, not a programmable 120 °C (FIX, never auto-reject). Any TM31 or
+   other compatibility claim needs a source or an owner test (OWNER).
 4. Food safety (state what is verified and what is not):
    - Core temperature for poultry, minced meat, pork, fish, eggs; sous-vide
      bath temperature + time + thickness against the Baldwin tables in
