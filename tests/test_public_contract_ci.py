@@ -9,10 +9,10 @@ def test_ci_uses_the_immutable_public_contract() -> None:
 
     assert "safe_load" not in workflow
     assert "Contrôle YAML de secours" not in workflow
-    assert 'CONTRACT_VERSION: "1.0.0"' in workflow
+    assert "CONTRACT_VERSION: " not in workflow.split("qualified-pages-artifact")[0].split("steps:")[0]
+    assert "data['contract_source_sha']" in workflow
     assert "cookigram-contract.git@${CONTRACT_SHA}" in workflow
     assert "python -m cookigram_contract validate ." in workflow
-    assert "b567e88acdcee69302c926caa6f5222508b7a051" in workflow
 
 
 def test_public_contract_docs_describe_the_pinned_contract() -> None:
