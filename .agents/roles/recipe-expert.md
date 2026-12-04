@@ -56,7 +56,7 @@ CookiGram is **not an exclusive Thermomix platform**. It is a universal kitchen 
    * Never force an appliance or food processor when a chef's knife and bowl are faster, respect vegetable textures better, and avoid unnecessary cleanup.
 2. **Appliance-Assisted Cooking (Robot)** :
    * Leveraged when the appliance provides genuine culinary leverage: high-speed emulsification, ultra-fine blending (veloutés), controlled-temperature dough proving, or layered multi-level steaming (Varoma).
-   * Accurate model restrictions (`appliances.thermomix: [TM31, TM5, TM6, TM7]` or `[TM5, TM6, TM7]` when 120°C is required).
+   * Accurate model restrictions (`appliances.thermomix: [TM31, TM5, TM6, TM7]` or `[TM5, TM6, TM7]` when TM31 is not sourced or tested; TM31 reaches 120°C as `^{Varoma}`, never claim it without a source or owner test).
 
 ---
 

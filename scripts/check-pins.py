@@ -176,8 +176,12 @@ def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: lis
     ci_env = ci.get("jobs", {}).get("recipe-check", {}).get("env", {})
     qualified_env = ci.get("jobs", {}).get("qualified-pages-artifact", {}).get("env", {})
     qualified_version = qualified_env.get("CONTRACT_VERSION") if isinstance(qualified_env, dict) else None
-    version = ci_env.get("CONTRACT_VERSION")
-    contract_sha = ci_env.get("CONTRACT_SHA")
+    try:  # CI dérive ces valeurs de .builder.json (#659)
+        builder_cfg = json.loads((root / BUILDER_CONFIG).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        builder_cfg = {}
+    version = ci_env.get("CONTRACT_VERSION") or builder_cfg.get("contract_version")
+    contract_sha = ci_env.get("CONTRACT_SHA") or builder_cfg.get("contract_source_sha")
     if not isinstance(version, str) or not VERSION_RE.fullmatch(version):
         findings.append(Finding("invalid-contract-version", "error", "CI.CONTRACT_VERSION doit être une version semver simple."))
         version = None

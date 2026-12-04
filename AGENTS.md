@@ -16,7 +16,7 @@ La recette sourcée est la source de vérité : ne jamais inventer silencieuseme
 - Regroupez au plus deux ou trois ingrédients par ajout cohérent et indiquez les découpes dans l’annotation de l’ingrédient.
 - Ajoutez un état d’arrêt observable : coloration, texture, odeur ou température.
 - Chaque `@ingrédient{quantité}` doit être résolu par [`.gram/ingredients.yaml`](.gram/ingredients.yaml). Toute nouvelle valeur nutritionnelle ou physique doit être sourcée dans [`.gram/ingredient-provenance.yaml`](.gram/ingredient-provenance.yaml).
-- Une température `^{120 C}` exclut le TM31 ; dans ce cas, limitez `appliances.thermomix` à TM5, TM6 et TM7.
+- Le TM31 atteint 120 °C via Varoma : présentez ce réglage comme `^{Varoma}` dans une recette TM31-compatible. `^{120 C}` n'exclut pas le TM31 (pas de rejet automatique). Ne déclarez jamais TM31 sans source ou test humain du propriétaire.
 
 ## Images
 
@@ -38,3 +38,5 @@ Ne documentez pas `cookigram check`, `python -m generator...`, `npm`, `pytest` o
 ## Travail d’agent
 
 Pour un import Web, suivre [`import-recipe-gram`](.agents/skills/import-recipe-gram/SKILL.md), conserver l’URL et l’auteur de la source et signaler les incertitudes. Pour une simple correction locale, aucune recherche Web n’est requise.
+
+Avant publication d’une recette nouvelle ou fortement modifiée, un agent au contexte vierge applique [`culinary-review`](.agents/skills/culinary-review/SKILL.md) (verdict PASS / FIX / OWNER).
