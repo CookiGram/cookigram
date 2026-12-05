@@ -45,7 +45,7 @@ variants:
     replace:
       prepare-roast: '[season-and-bag | Assaisonner et mettre le rôti sous vide]
 
-        - Sortir le @rôti de porc{800 g} du réfrigérateur et l''éponger.
+        - Sortir le @rôti de porc{800 g} du réfrigérateur et l''éponger. Cette variante ne convient qu''à un rôti de 7 cm de diamètre au plus : au-delà, 4 h à 60 °C ne suffisent plus à le pasteuriser.
 
         - Le frotter avec les @gousses d''ail{2 pièces, écrasées}, les @herbes de
         Provence{1 c. à café}, le @thym{2 pincées}, le @sel{2 pincées} et le @poivre{2

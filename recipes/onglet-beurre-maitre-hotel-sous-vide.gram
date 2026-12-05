@@ -23,6 +23,7 @@ scaling: {enabled: true, min: 2, max: 4, step: 1}
 flavors: {pairing: [bœuf, beurre, citron, persil], notes: [grillé, beurré, acidulé], harmony: "Le beurre citronné apporte fraîcheur et onctuosité à l'onglet grillé."}
 ---
 [Préparer]
+- Utiliser une pièce entière intacte : ni attendrie mécaniquement (piquée, lardée), ni marinée par injection, ni reconstituée. Une cuisson saignante ne pasteurise pas le cœur ; elle n'est admise que pour une pièce intacte saisie sur toutes ses faces.
 - Assaisonner l'@onglet de boeuf{400 g} avec le @sel{1 c. à café} et le @poivre moulu{1/2 c. à café}; placer dans un #sac sous vide{}.
 [Cuire]
 - Régler le #thermoplongeur{} à ^{52 C}, immerger et cuire ~{2 h}.
@@ -32,6 +33,6 @@ flavors: {pairing: [bœuf, beurre, citron, persil], notes: [grillé, beurré, ac
 - Réserver au frais.
 [Saisir]
 - Éponger l'onglet.
-- Le saisir dans l'@huile végétale{1 c. à soupe} ~{1 min} par face.
+- Le saisir dans l'@huile végétale{1 c. à soupe} ~{1 min} par face, jusqu'à ce que toutes les faces, bords compris, aient changé de couleur.
 - Trancher contre les fibres.
 - Déposer le beurre sur la viande chaude.
