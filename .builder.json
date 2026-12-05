@@ -1,10 +1,10 @@
 {
-  "release": "core-9ed1500",
-  "artifact": "cookigram-builder-9ed1500.tar.gz",
-  "sha256": "78f07090c73f1018c4f08bedc6fbf3661fa2895cbf052abdbb0aca89e5dc0c6e",
-  "core_sha": "9ed15001c379b1777512fea35f436d784edcdf87",
+  "release": "core-c0f2c63",
+  "artifact": "cookigram-builder-c0f2c63.tar.gz",
+  "sha256": "685aa998adacb010effda8250f57b8f028f56d95f4884a65a8fd2d98969e8a0f",
+  "core_sha": "c0f2c639d730879f15503cdb6f225a26101962f5",
   "contract_version": "1.1.0",
   "contract_source_sha": "ad0a53107de370e8dc3118f780f85b6cbabc4425",
   "contract_artifact": "cookigram_contract-1.1.0-py3-none-any.whl",
-  "contract_sha256": "f1b94e98ecee5e5deaf3dce23ddb0914f39d3748db79e311a0992adc3aa27b0d"
+  "contract_sha256": "90d28dee9fab33b84ed13701f38d16319327fe168165d8565e164749a1bf1eaf"
 }
