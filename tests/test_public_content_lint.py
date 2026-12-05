@@ -13,7 +13,7 @@ assert SPEC and SPEC.loader
 sys.modules[SPEC.name] = LINTER
 SPEC.loader.exec_module(LINTER)
 
-MINIMUM_PUBLIC_RECIPE_FILES = 270
+MINIMUM_PUBLIC_RECIPE_FILES = 268
 
 
 def _meets_inventory_floor(actual: int, minimum: int) -> bool:

@@ -1,7 +1,7 @@
 ---
 title: Rôti de porc sauce échalote
 date_published: 2026-09-01
-date_modified: 2026-09-01
+date_modified: 2026-12-05
 description: "Rôti de porc moelleux cuit à la vapeur, servi avec une sauce onctueuse et nappante aux échalotes et vin blanc."
 nutrition_profile: balanced
 portions: 4
@@ -27,70 +27,6 @@ variants:
   name: Thermomix / Varoma
   description: La méthode vapeur d'origine, simple et entièrement réalisée au Thermomix.
   default: true
-- id: sous-vide-four
-  name: Sous-vide + finition au four
-  description: Une cuisson très régulière et juteuse, avec une finition colorée pendant
-    que le Thermomix réduit la sauce.
-  prep_time: 20 min
-  total_time: 4 h 35 min
-  appliances:
-    thermomix:
-    - TM31
-    - TM5
-    - TM6
-    - TM7
-    sous_vide: true
-    oven: true
-  steps:
-    replace:
-      prepare-roast: '[season-and-bag | Assaisonner et mettre le rôti sous vide]
-
-        - Sortir le @rôti de porc{800 g}, entièrement décongelé, du réfrigérateur (0 à 4 °C) au dernier moment et l''éponger. Cette variante ne convient qu''à un rôti de 7 cm de diamètre au plus, sans marinade acide dans le sac : sinon, 4 h à 60 °C ne suffisent plus à le pasteuriser.
-
-        - Le frotter avec les @gousses d''ail{2 pièces, écrasées}, les @herbes de
-        Provence{1 c. à café}, le @thym{2 pincées}, le @sel{2 pincées} et le @poivre{2
-        pincées}.
-
-        - Ajouter les @feuilles de laurier{2 feuilles}.
-        - Placer le tout dans un
-        #sac sous vide{} et faire le vide avec une #machine sous vide{}.
-
-        '
-      steam-cook: '[sous-vide-cook | Cuire le rôti sous vide]
-
-        - Préchauffer le #thermoplongeur{} à ^{60 C} dans un récipient couvert.
-
-        - Une fois l''eau à 60 °C, immerger complètement le sac, sans qu''il chevauche un autre sachet, et cuire ~{4 h} à ^{60 C}, comptées depuis l''immersion.
-
-        - Ouvrir le sac au-dessus d''un bol et récupérer soigneusement tout le jus
-        de cuisson.
-
-        - Sécher parfaitement le rôti avec du papier absorbant : une surface sèche
-        colorera mieux.
-
-        '
-      make-sauce: '[finish-in-parallel | Colorer le rôti et réduire la sauce en parallèle]
-
-        - Préchauffer le #four avec gril{} à ^{250 C} et placer le rôti séché dans
-        un plat légèrement enduit d''@huile d''olive{1 c. à soupe}.
-
-        - Lancer les deux opérations ci-dessous au même moment. Surveiller le rôti
-        dès 6 minutes.
-
-        || oven | Four : Colorer le rôti à ^{240–250 C} pendant ~{6 min} à ~{10 min},
-        jusqu''à obtenir une croûte bien dorée.
-
-        || thermomix | Thermomix : Hacher les @échalotes{4 pièces, épluchées} ~{5
-        s} à vitesse 5 dans le #bol Thermomix{}, racler, puis faire suer ~{3 min}
-        à ^{120 C} à vitesse cuillère. Ajouter tout le jus de cuisson récupéré, le @vin blanc{170 g} et la @maïzena{10 g}, puis réduire ~{8
-        min} à ^{Varoma} et vitesse 2 sans le #gobelet doseur{}.
-
-        - Sortir le rôti et le laisser reposer 8 à 10 minutes, couvert sans serrer.
-
-        - Pendant le repos, goûter la sauce, rectifier l''assaisonnement et prolonger
-        la réduction de 2 à 3 minutes si nécessaire.
-
-        '
 required_equipment:
   - Thermomix TM31, TM5, TM6 ou TM7
   - Varoma avec plateau vapeur
@@ -143,6 +79,7 @@ flavors:
 [steam-cook | Cuisson vapeur au Varoma]
 - Poser le couvercle du Varoma.
 - Cuire ~{45 min} à ^{Varoma} et vitesse 1.
+- Mesurer la température au cœur du rôti, dans sa partie la plus épaisse, avec un #thermomètre à sonde{} propre. Si elle est inférieure à ^{71 C à cœur}, poursuivre la cuisson vapeur et mesurer de nouveau jusqu'à atteindre cette température.
 - À la sonnerie, retirer délicatement le Varoma et réserver le rôti au chaud enveloppé dans du papier d'aluminium.
 - Transvaser le bouillon de cuisson dans un récipient et rincer brièvement le bol.
 
@@ -151,7 +88,7 @@ flavors:
 - Poser le couvercle avec le #gobelet doseur{}.
 - Hacher ~{5 s} à vitesse 5.
 - Racler les parois du bol avec la #spatule{}.
-- Faire suer ~{3 min} à ^{120 C} à vitesse cuillère sans le gobelet doseur.
+- Faire suer ~{3 min} à ^{Varoma} à vitesse cuillère sans le gobelet doseur.
 - Ajouter 300 g du bouillon de cuisson réservé, le @vin blanc{170 g} et la @maïzena{10 g}.
 - Replacer l'ensemble Varoma avec le rôti pour le maintenir bien chaud.
 - Cuire la sauce ~{15 min} à ^{Varoma} et vitesse 2.
