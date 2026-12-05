@@ -34,8 +34,8 @@ class IntermediateProductsTests(unittest.TestCase):
 
     def test_reuse_is_plain_prose_with_culinary_quantities(self):
         text = RECIPE.read_text(encoding="utf-8")
+        # The public recipe now keeps only the conventional Varoma method.
         self.assertIn("300 g du bouillon de cuisson réservé", text)
-        self.assertIn("tout le jus de cuisson récupéré", text)
 
     def test_entry_ingredients_stay_declared(self):
         text = RECIPE.read_text(encoding="utf-8")
