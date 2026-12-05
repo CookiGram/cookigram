@@ -2,7 +2,7 @@
 title: Hachis parmentier de porc confit
 portions: 6
 prep_time: 35 min
-total_time: 7 h 15 min
+total_time: 6 h 15 min
 spiciness: 0
 description: "Joues et gorge de porc confites au thym, jus réduit et oignons fondants sous une purée gratinée au parmesan."
 tags: [porc, confit, parmentier, cocotte, four, gratin, familial]
@@ -19,7 +19,7 @@ scaling:
   min_portions: 2
   max_portions: 12
   step: 1
-  note: "Durée totale nominale : 7 h 15 min, hors prolongations éventuelles. Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
+  note: "Durée totale nominale : 6 h 15 min, hors prolongations éventuelles. Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
 flavors:
   pairing: [porc, thym, pomme de terre, parmesan]
   notes: [fondant, onctueux, gratiné, réconfortant]
@@ -104,7 +104,7 @@ image_generation:
 - Après chaque prolongation, mesurer de nouveau à la sonde la température à cœur des morceaux les plus épais.
 - Après chaque prolongation, vérifier de nouveau que les joues se défont facilement à la fourchette.
 - Répéter prolongation et contrôles tant que la température minimale ou la tendreté n'est pas atteinte.
-- Compter environ 5 à 6 h de cuisson du porc au total, hors prolongations éventuelles.
+- Compter 5 h de confisage nominales (3 h + 2 h), environ 6 h si la tendreté nécessite une prolongation ; au-delà, poursuivre selon les contrôles de température et de tendreté.
 
 [Effilocher le porc]
 - Sortir la cocotte du four.
