@@ -542,7 +542,15 @@ class UILabelTests(unittest.TestCase):
 class ApplianceAssetTests(unittest.TestCase):
     def test_p0_appliance_assets_exist(self):
         utensils_dir = ROOT / "static" / "icons" / "utensils"
-        for slug in ("four", "air-fryer", "plaque-cuisson"):
+        slugs = (
+            "four", "air-fryer", "plaque-cuisson",
+            "four-a-pizza", "barbecue", "plancha", "cuiseur-riz",
+            "thermomix-tm31", "thermomix-tm5", "thermomix-tm6", "thermomix-tm7",
+            "autocuiseur-traditionnel", "instant-pot", "cookeo",
+            "thermoplongeur", "thermoplongeur-anova",
+            "barbecue-kettle-charbon", "barbecue-grill-gaz",
+        )
+        for slug in slugs:
             for ext in (".webp", ".png", "-128.png"):
                 path = utensils_dir / f"{slug}{ext}"
                 self.assertTrue(path.is_file(), f"Missing appliance asset: {path}")
