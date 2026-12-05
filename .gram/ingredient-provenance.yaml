@@ -540,8 +540,9 @@ ingredients:
     source: Fromage AOP ; valeurs nutritionnelles à documenter.
     status: incomplete
   sirop-d-erable:
-    source: Produit sucrant ; valeurs nutritionnelles à documenter.
     status: incomplete
+    source: Sirop d'érable pour servir indiqué par la source Cookidoo (r348143) ;
+      aucune donnée physique ou nutritionnelle ajoutée.
   gingembre-en-poudre:
     source: Épice ; valeurs nutritionnelles à documenter.
     status: incomplete
@@ -1308,10 +1309,6 @@ ingredients:
   huile-d-arachide:
     status: incomplete
     source: Huile d'arachide pour la cuisson indiquée par la source Cookidoo (r20400) ;
-      aucune donnée physique ou nutritionnelle ajoutée.
-  sirop-d-erable:
-    status: incomplete
-    source: Sirop d'érable pour servir indiqué par la source Cookidoo (r348143) ;
       aucune donnée physique ou nutritionnelle ajoutée.
 sources:
   ciqual:
