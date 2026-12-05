@@ -683,7 +683,7 @@ ingredients:
     name: Sirop d'érable
     aliases:
     - sirop d'érable
-    category: Condiments
+    category: Épicerie sucrée
   huile-de-friture:
     name: Huile de friture
     aliases:
@@ -1451,11 +1451,6 @@ ingredients:
     aliases:
     - roquefort
     category: Fromages
-  sirop-d-erable:
-    name: Sirop d'érable
-    aliases:
-    - sirop d'érable
-    category: Épicerie sucrée
   gingembre-en-poudre:
     name: Gingembre en poudre
     aliases:

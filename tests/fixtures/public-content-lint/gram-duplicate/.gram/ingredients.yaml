@@ -1,0 +1,11 @@
+ingredients:
+  sirop:
+    name: Sirop
+    category: Condiments
+  sel:
+    name: Sel
+    category: Condiments
+  # même clé que plus haut : PyYAML garderait la seconde
+  sirop:
+    name: Sirop
+    category: Épicerie sucrée
