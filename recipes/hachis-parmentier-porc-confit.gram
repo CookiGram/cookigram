@@ -19,7 +19,7 @@ scaling:
   min_portions: 2
   max_portions: 12
   step: 1
-  note: "Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
+  note: "Durée totale nominale : 7 h 15 min, hors prolongations éventuelles. Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
 flavors:
   pairing: [porc, thym, pomme de terre, parmesan]
   notes: [fondant, onctueux, gratiné, réconfortant]
@@ -28,7 +28,7 @@ flavors:
 conservation:
   fridge_days: 3
   freezable: true
-  reheat: "Répartir rapidement les restes en petites portions, réfrigérer dans les 2 h après cuisson. Réchauffer à 170 °C jusqu'à ce que le centre soit bien chaud (74 °C à cœur)."
+  reheat: "Refroidir rapidement les restes, les répartir en petites portions et les réfrigérer à 0–4 °C dans les 2 h après cuisson ; conserver jusqu'à 3 jours. Réchauffer à 170 °C jusqu'à ce que le centre atteigne 74 °C à cœur."
 image: images/hachis-parmentier-porc-confit.webp
 image_credit:
   author: CookiGram
@@ -70,19 +70,19 @@ image_generation:
 - Ajouter le @sel{5 g, à ajuster selon le bouillon}.
 - Ajouter le @poivre moulu{2 g}.
 - Remettre les deux viandes dans la cocotte.
-- Vérifier que le liquide atteint environ le tiers de la hauteur des viandes.
+- Ajuster au besoin avec l'@eau{100 ml, chaude et facultative} pour que le liquide atteigne environ le tiers de la hauteur des viandes.
 - Porter le liquide à frémissement.
 
 [Confire le porc]
 - Couvrir la cocotte.
 - Enfourner à ^{140 C} pendant ~{3 h}.
 - Vérifier le niveau de liquide.
-- Si nécessaire, ajouter de l'@eau{100 ml, chaude et facultative} pour éviter le dessèchement.
-- Poursuivre la cuisson à couvert à ^{140 C} pendant ~{2 h}, jusqu'à ce que les joues se défassent facilement à la fourchette.
-- Prolonger si nécessaire par périodes de ~{30 min} à couvert ; compter environ 5 à 6 h de cuisson au total.
+- Si nécessaire, ajouter le reste de l'eau chaude facultative prévue pour éviter le dessèchement.
+- Poursuivre le confisage à couvert à ^{140 C}.
+- Lancer un minuteur pour ~{2 h} de cuisson dans cette phase finale.
 
-[Préparer la purée]
-- En fin de cuisson du porc, éplucher les @pommes de terre{1200 g, Agria ou Bintje}.
+[Préparer la purée pendant la phase finale du confisage]
+- Pendant que le porc poursuit sa cuisson au four, éplucher les @pommes de terre{1200 g, Agria ou Bintje}.
 - Tailler les pommes de terre en morceaux réguliers.
 - Placer les morceaux dans une #casserole{}.
 - Couvrir avec l'@eau{2 l, quantité indicative pour couvrir les pommes de terre}.
@@ -96,6 +96,15 @@ image_generation:
 - Ajouter la @noix de muscade{3 pincées}.
 - Ajouter le @sel{3 g}.
 - Ajouter le @poivre moulu{1 g}.
+
+[Vérifier et terminer le confisage]
+- À la fin de la phase finale de cuisson, mesurer à la sonde la température à cœur des morceaux de porc les plus épais ; atteindre au moins ^{70 C}.
+- Vérifier que les joues se défont facilement à la fourchette.
+- Si un morceau n'a pas atteint ^{70 C} ou si la viande n'est pas tendre, prolonger la cuisson à couvert à ^{140 C} par périodes de ~{30 min}.
+- Après chaque prolongation, mesurer de nouveau à la sonde la température à cœur des morceaux les plus épais.
+- Après chaque prolongation, vérifier de nouveau que les joues se défont facilement à la fourchette.
+- Répéter prolongation et contrôles tant que la température minimale ou la tendreté n'est pas atteinte.
+- Compter environ 5 à 6 h de cuisson du porc au total, hors prolongations éventuelles.
 
 [Effilocher le porc]
 - Sortir la cocotte du four.
@@ -119,6 +128,6 @@ image_generation:
 - Répartir le @beurre doux{10 g, en petites noisettes}.
 
 [Gratiner]
-- Enfourner à ^{200 C} pendant ~{25 min}, jusqu'à ce que le centre soit bien chaud et le dessus doré.
+- Enfourner à ^{200 C} pendant ~{25 min}, jusqu'à ce que le centre atteigne au moins ^{74 C} à cœur, mesuré à la sonde, et que le dessus soit doré.
 - Si nécessaire, gratiner sous le gril pendant ~{3 min} en surveillant la coloration.
-- Laisser reposer ~{5 min} avant de servir.
+- Laisser reposer ~{5 min}.
