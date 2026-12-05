@@ -3,18 +3,18 @@
 ## Contrat utilisé par la CI
 
 La CI installe le paquet public [`cookigram-contract`](https://github.com/PierreCsn/cookigram-contract)
-directement depuis GitHub, à la référence immuable `v1.1.0`, lue dans
+directement depuis GitHub, à la référence immuable `v1.2.0`, lue dans
 `.builder.json` (`contract_version`, `contract_source_sha`) : la CI valide le
 corpus avec la version embarquée par le builder.
 
 ```text
-CONTRACT_VERSION=1.1.0
-CONTRACT_REF=v1.1.0
+CONTRACT_VERSION=1.2.0
+CONTRACT_REF=v1.2.0
 CONTRACT_SHA=ad0a53107de370e8dc3118f780f85b6cbabc4425
 CLI=python -m cookigram_contract validate .
 ```
 
-Le job vérifie d'abord que le tag annoté `v1.1.0` résout vers
+Le job vérifie d'abord que le tag annoté `v1.2.0` résout vers
 `ad0a53107de370e8dc3118f780f85b6cbabc4425`, puis installe cette référence et
 valide le corpus complet, y compris `recipes/`, `.gram/ingredients.yaml` et
 `.gram/ingredient-provenance.yaml`. Le parser et le schéma ne sont pas copiés
@@ -24,7 +24,7 @@ dans ce dépôt.
 
 | Contexte | Validation | Secret privé |
 | --- | --- | --- |
-| PR, y compris depuis un fork | `cookigram-contract` v1.1.0 et audit des illustrations | Non |
+| PR, y compris depuis un fork | `cookigram-contract` v1.2.0 et audit des illustrations | Non |
 | Push de confiance / exécution hors PR | `cookigram-core` épinglé par `.core-version`, `recipe_check` et build | Oui |
 
 Le workflow ne transmet donc jamais `CORE_SSH_KEY` à une exécution de PR.
@@ -36,14 +36,14 @@ sur les pushes/exécutions de confiance; elle ne peut donc pas faire échouer
 les forks. L'audit des illustrations reste public et bloquant pour toutes les
 PR.
 
-## Pipeline qualifié (Contract 1.1.0)
+## Pipeline qualifié (Contract 1.2.0)
 
 Le job `qualified-pages-artifact` (`ci.yml:70`) construit le site avec le
-builder public pinné par `.builder.json`, sous `CONTRACT_VERSION=1.1.0`.
+builder public pinné par `.builder.json`, sous `CONTRACT_VERSION=1.2.0`.
 
 `.builder.json` contient 8 clés : `release`, `artifact`, `sha256`, `core_sha`,
 `contract_version`, `contract_source_sha`, `contract_artifact`,
-`contract_sha256`. Le contrat embarqué est la version `1.1.0` à
+`contract_sha256`. Le contrat embarqué est la version `1.2.0` à
 `contract_source_sha=ad0a53107de370e8dc3118f780f85b6cbabc4425`.
 
 Le job écrit `_site/provenance.json` avec `contract_source_sha` (nommage

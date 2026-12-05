@@ -65,7 +65,7 @@ def test_contract_remote_sha_is_checked(tmp_path, monkeypatch) -> None:
     report = check_pins.check(root, runner=fake_runner)
 
     assert report.exit_code == 0
-    assert calls == [("git", "ls-remote", check_pins.CONTRACT_REPO, "refs/tags/v1.1.0^{}")]
+    assert calls == [("git", "ls-remote", check_pins.CONTRACT_REPO, "refs/tags/v1.2.0^{}")]
 
 
 def test_contract_remote_sha_mismatch_is_explicit(tmp_path, monkeypatch) -> None:
