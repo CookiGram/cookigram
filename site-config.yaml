@@ -2,9 +2,9 @@
 #
 # Canonical source for the instance identity consumed by the Core builder
 # (generator/instance.py, contract docs/INSTANCE_IDENTITY.md in
-# cookigram-core). Only identity fields live here: no navigation, no
-# business URLs beyond the canonical site URL, no content, no PWA
-# behavior, no functional settings.
+# cookigram-core). Only identity fields and the instance SEO categories
+# (#318) live here: no navigation, no business URLs beyond the canonical
+# site URL, no recipe content, no PWA behavior, no functional settings.
 #
 # Effective build behavior is unchanged: every value below reproduces what
 # the builder previously defaulted to, except illustrations.style which now
@@ -32,3 +32,44 @@ typography:
   sans: "system-sans"
   serif: "system-serif"
   mono: "system-mono"
+
+# Catégories SEO de l'instance (#318) : pages hub /recettes/<slug>/ générées
+# par Core pour les recettes portant l'un des tags (3 recettes au moins).
+# Contenu repris à l'identique de CATEGORY_PAGES (cookigram-core generator/seo.py).
+categories:
+- slug: thermomix
+  tags:
+  - thermomix
+  title: Recettes Thermomix guidées pas-à-pas · CookiGram
+  description: Toutes les recettes CookiGram compatibles Thermomix TM31, TM5 et TM6, guidées pas-à-pas avec durées et réglages vérifiés.
+  h1: Recettes Thermomix
+  intro: Plats mijotés, soupes, currys et desserts pensés pour le bol du Thermomix, avec variantes sans robot quand c'est pertinent.
+- slug: curry
+  tags:
+  - curry
+  title: Recettes de currys parfumés · CookiGram
+  description: 'Currys de poulet, de bœuf, dhals et currys végétariens : recettes parfumées guidées pas-à-pas, au Thermomix ou sans robot.'
+  h1: Currys parfumés
+  intro: 'Pâtes de curry, lait de coco, épices torréfiées : une sélection de currys testés pour un résultat crémeux et équilibré.'
+- slug: soupes
+  tags:
+  - soupe
+  - velouté
+  title: Soupes et veloutés maison · CookiGram
+  description: 'Veloutés de butternut, soupes de poireaux, bouillons réconfortants : des soupes maison mixées au Thermomix, pas-à-pas.'
+  h1: Soupes et veloutés
+  intro: Des soupes de saison mixées finement, avec garnitures croustillantes et conseils de conservation au frais.
+- slug: rapides
+  tags:
+  - rapide
+  title: Recettes rapides du quotidien · CookiGram
+  description: 'Des plats prêts en 30 minutes ou moins pour les soirs pressés : salades, pâtes, gratins express et cuissons guidées.'
+  h1: Recettes rapides
+  intro: Le meilleur du catalogue quand le temps manque, sans sacrifier l'assaisonnement ni la cuisson juste.
+- slug: vegetariennes
+  tags:
+  - végétarien
+  title: Recettes végétariennes gourmandes · CookiGram
+  description: 'Gratins, dhals, salades et plats végétariens complets : des recettes sans viande riches en légumes et légumineuses.'
+  h1: Recettes végétariennes
+  intro: Une sélection sans viande qui mise sur les légumes de saison, les épices et les cuissons au four ou au Thermomix.
