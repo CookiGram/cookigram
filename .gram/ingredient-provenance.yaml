@@ -23,6 +23,12 @@ ingredients:
   fromage-frais-philadelphia:
     source: Ingrédient de marque, valeurs nutritionnelles à documenter.
     status: incomplete
+  joue-de-porc:
+    source: Ingrédient générique demandé pour CookiGram/cookigram#668 ; valeurs nutritionnelles à compléter depuis CIQUAL.
+    status: incomplete
+  gorge-de-porc:
+    source: Ingrédient générique demandé pour CookiGram/cookigram#668 ; valeurs nutritionnelles à compléter depuis CIQUAL.
+    status: incomplete
   poire:
     source: ANSES-CIQUAL
     status: verified
@@ -316,6 +322,9 @@ ingredients:
   lait-demi-ecreme:
     source: ANSES-CIQUAL
     status: verified
+  lait-entier:
+    source: Ingrédient générique demandé pour CookiGram/cookigram#668 ; valeurs nutritionnelles à compléter depuis CIQUAL.
+    status: incomplete
   lardons:
     source: ANSES-CIQUAL
     status: verified
