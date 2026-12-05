@@ -65,6 +65,7 @@ variants:
 ---
 [prep-and-bag | Assaisonner et ensacher le bœuf sous vide]
 - Remplir un grand récipient d'eau et fixer le #thermoplongeur{}. Régler la température à ^{54 C} pour une cuisson saignante idéale (ou 57°C pour une viande à point).
+- Utiliser une pièce entière intacte : ni attendrie mécaniquement (piquée, lardée), ni marinée par injection, ni reconstituée. Une cuisson saignante ne pasteurise pas le cœur ; elle n'est admise que pour une pièce intacte saisie sur toutes ses faces.
 - Éponger le @faux-filet{2 pièces, env. 250 g chacune et 3 cm d'épaisseur} avec du #papier absorbant{} pour retirer l'excès d'humidité en surface.
 - Saler et poivrer les deux faces avec le @sel{1 c. à café} et le @poivre{0.5 c. à café, du moulin}.
 - Glisser chaque pièce de bœuf dans un #sac sous vide{} étanche. Ajouter dans le sac les @gousses d'ail{2 pièces, écrasées en chemise} et le @thym{2 brins, frais}.
@@ -72,7 +73,7 @@ variants:
 
 [sous-vide-waterbath | Cuisson régulée au thermoplongeur]
 - Lorsque le bain d'eau a atteint ^{54 C}, immerger complètement les sacs dans l'eau.
-- Laisser cuire au bain pendant ~{1 h 30} à ^{54 C}. Grâce à l'élasticité thermique du sous-vide (holding tolerance), la viande peut patienter jusqu'à 3 heures dans le bain sans aucune surcuisson ni dégradation de texture.
+- Laisser cuire au bain pendant ~{1 h 30} à ^{54 C}. Ne pas prolonger le maintien dans le bain : à cette température la viande n'est pas pasteurisée.
 
 [prep-sear | Égoutter et préparer la réaction de Maillard]
 - Sortir les sacs du bain d'eau avec une #pince de cuisine{}.
@@ -84,7 +85,7 @@ variants:
 - Chauffer une #poêle en fonte{} sur feu très vif avec l'@huile d'olive{1 c. à soupe} jusqu'à ce qu'un léger filet de fumée apparaisse.
 - Déposer les faux-filets dans la poêle fumante.
 - Saisir vigoureusement pendant ~{45 s} sans y toucher.
-- Retourner la viande avec la #pince de cuisine{}.
+- Retourner la viande avec la #pince de cuisine{} et saisir aussi les bords jusqu'à ce que toutes les faces aient changé de couleur.
 - Ajouter immédiatement le @beurre doux{40 g}, le reste du @thym{2 brins, frais} et la dernière @gousses d'ail{1 pièce, écrasée}.
 - Pencher légèrement la poêle et arroser généreusement les steaks avec le beurre chaud moussant aux arômes de noisette pendant ~{45 s}.
 - Retirer immédiatement du feu : la viande étant déjà parfaitement chaude et cuite à cœur, le temps en poêle doit rester strictement inférieur à 2 minutes pour ne pas créer de zone grise en périphérie.

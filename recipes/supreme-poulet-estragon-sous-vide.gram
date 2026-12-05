@@ -30,7 +30,7 @@ flavors:
   pairing: [tagliatelles fraîches, riz pilaf, carottes glacées, vin blanc de Bourgogne]
   notes: [herbacé, anisé, beurré, acidulé, juteux]
   harmony: "L'estragon frais infuse son arôme poivré et anisé au cœur de la chair de volaille tout au long de la cuisson douce à 64°C."
-  tips: "La température de 64°C est la frontière d'or pour le blanc de volaille : elle pasteurise totalement la viande selon les tables HACCP de Douglas Baldwin tout en préservant 100% du jus cellulaire."
+  tips: "Selon les tables de pasteurisation de Douglas Baldwin, 1 h 15 à 64°C pasteurise un suprême de 3 cm d'épaisseur au plus, sorti du réfrigérateur. Plus épais, il faut allonger la cuisson."
 image: images/supreme-poulet-estragon-sous-vide.jpg
 image_credit:
   author: CookiGram
@@ -65,7 +65,7 @@ variants:
 ---
 [prep-chicken | Assaisonner et conditionner la volaille]
 - Remplir un bac ou une grande casserole d'eau et fixer le #thermoplongeur{}. Régler la température à ^{64 C}.
-- Éponger les @suprêmes de poulet{4 pièces, fermiers de 160 g chacun} avec du papier absorbant.
+- Éponger les @suprêmes de poulet{4 pièces, fermiers de 160 g chacun} avec du papier absorbant. Vérifier qu'ils ne dépassent pas 3 cm d'épaisseur ; sinon, les ouvrir en portefeuille.
 - Frotter uniformément les morceaux avec le @sel{1.5 c. à café} et le @poivre{0.5 c. à café}.
 - Glisser deux suprêmes par #sac sous vide{} en veillant à les placer bien à plat côte à côte.
 - Ajouter dans chaque sac l'@huile d'olive{1 c. à soupe} répartie et la moitié de l'@estragon{2 brins, feuilles fraîches ciselées}.
