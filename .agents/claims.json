@@ -15,7 +15,8 @@
       "workspace": "/home/pierrecsn/Project/CookiGram/worktrees/cookigram-parmentier-20261205",
       "branch": "feat/hachis-parmentier-porc-confit-20261205",
       "claimed_at": "2026-12-05T12:59:30Z",
-      "status": "claimed",
+      "status": "pr_open",
+      "pr": 669,
       "scope": [
         "recipes/hachis-parmentier-porc-confit.gram",
         "static/images/hachis-parmentier-porc-confit.webp",
