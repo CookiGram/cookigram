@@ -45,7 +45,7 @@ variants:
     replace:
       prepare-roast: '[season-and-bag | Assaisonner et mettre le rôti sous vide]
 
-        - Sortir le @rôti de porc{800 g} du réfrigérateur et l''éponger. Cette variante ne convient qu''à un rôti de 7 cm de diamètre au plus : au-delà, 4 h à 60 °C ne suffisent plus à le pasteuriser.
+        - Sortir le @rôti de porc{800 g}, entièrement décongelé, du réfrigérateur (0 à 4 °C) au dernier moment et l''éponger. Cette variante ne convient qu''à un rôti de 7 cm de diamètre au plus, sans marinade acide dans le sac : sinon, 4 h à 60 °C ne suffisent plus à le pasteuriser.
 
         - Le frotter avec les @gousses d''ail{2 pièces, écrasées}, les @herbes de
         Provence{1 c. à café}, le @thym{2 pincées}, le @sel{2 pincées} et le @poivre{2
@@ -60,7 +60,7 @@ variants:
 
         - Préchauffer le #thermoplongeur{} à ^{60 C} dans un récipient couvert.
 
-        - Immerger le sac et cuire ~{4 h} à ^{60 C}.
+        - Une fois l''eau à 60 °C, immerger complètement le sac, sans qu''il chevauche un autre sachet, et cuire ~{4 h} à ^{60 C}, comptées depuis l''immersion.
 
         - Ouvrir le sac au-dessus d''un bol et récupérer soigneusement tout le jus
         de cuisson.
