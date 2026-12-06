@@ -40,3 +40,5 @@ def test_ci_keeps_public_validation_and_verified_builder_without_private_core() 
     assert "sha256sum --check" in workflow
     assert "--check-manifest" in workflow
     assert "python -m cookigram_contract validate ." in workflow
+    assert "qualified-pages-artifact:" in workflow
+    assert "qualified-pages-pr-check:" in workflow
