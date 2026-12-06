@@ -1,0 +1,68 @@
+---
+title: Bœuf bourguignon
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 4
+prep_time: 15 min
+total_time: 1 h 30 min
+spiciness: 0
+description: "Bœuf mijoté au vin rouge, carottes et champignons composent un plat profond, tendre et généreux, à partager."
+nutrition_profile: balanced
+tags: [boeuf, mijoté, vin-rouge, familial]
+source: https://instantpot.com/blogs/recipes/julia-child-s-boeuf-bourguignon
+author: Instant Pot Culinary Team
+required_equipment:
+  - Instant Pot de 5,7 l / 6 qt, avec manuel du modèle à portée de main
+scaling:
+  enabled: false
+  reason: "Quantités adaptées à 4 portions et à une cuve de 5,7 l / 6 qt; la charge et les durées de pression ne se multiplient pas."
+flavors:
+  pairing: [bœuf, vin rouge, carotte, champignons]
+  notes: [mijoté, profond, réconfortant]
+  harmony: "Le vin rouge et le bouillon portent les arômes du bœuf, des légumes et des herbes."
+image: images/boeuf-bourguignon.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration générée, corrigée pour retirer des oignons non présents dans la recette, puis convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/boeuf-bourguignon.md
+---
+[Préparer la cuve]
+- Verser l'@huile d'olive{10 ml} dans l'Instant Pot et sélectionner Sauté, niveau élevé.
+- Sécher le @viande de boeuf à mijoter{900 g, cubes de 5 cm} avec du papier absorbant.
+- Saler la viande avec le @sel{2 c. à café}.
+- Dorer la viande sur toutes ses faces en plusieurs fournées.
+- Réserver la viande.
+
+[Colorer la garniture]
+- Faire dorer les @lardons{4 tranches épaisses de bacon, taillées} dans la cuve ~{5 min}, jusqu'à coloration.
+- Ajouter l'@oignon{2/3 pièce, émincé}.
+- Cuire ~{5 min}, jusqu'à transparence.
+- Remettre le bœuf dans la cuve.
+- Ajouter la @carotte{2 pièces, en tronçons} et l'@ail{1 gousse, écrasée}.
+- Ajouter le @poivre moulu{1 1/3 c. à café} et le @concentré de tomate{10 ml}.
+- Mélanger pour répartir les aromates et la viande.
+
+[Cuire sous pression]
+- Verser le @vin rouge{475 ml} et ajouter le @thym{4 brins} et le @persil{4 brins}.
+- Ajouter le @laurier{1 feuille}.
+- Ajouter les @champignons de Paris{300 g, coupés en deux}.
+- Verser le @bouillon de boeuf{400 à 550 ml, jusqu'à couvrir les ingrédients}.
+- Vérifier que la charge reste sous la limite des 2/3 de la cuve.
+- Vérifier que le liquide fluide total dépasse le minimum indiqué dans le manuel du modèle.
+- Fermer l'appareil et cuire à haute pression ~{40 min}.
+- Laisser la pression redescendre naturellement ~{15 min}.
+- Libérer prudemment la pression restante selon le manuel de l'appareil.
+- Ouvrir la cuve lorsque l'indicateur confirme la décompression complète.
+- Retirer les feuilles de laurier et les tiges de thym et de persil.
+
+[Lier la sauce]
+- Prélever une louche de liquide de cuisson et délayer la @farine{20 g} jusqu'à obtenir une pâte lisse.
+- Remettre le mélange dans la cuve et sélectionner Sauté.
+- Remuer ~{5 min}, jusqu'à épaississement de la sauce.
+- Arrêter la chauffe et servir chaud.

@@ -1310,6 +1310,30 @@ ingredients:
     status: incomplete
     source: Huile d'arachide pour la cuisson indiquée par la source Cookidoo (r20400) ;
       aucune donnée physique ou nutritionnelle ajoutée.
+  spaghettoni:
+    source: "GialloZafferano, Traditional carbonara (ingredient name; no nutrition or physical values added): https://www.giallozafferano.com/recipes/Traditional-carbonara.html"
+    status: incomplete
+  guanciale:
+    source: "GialloZafferano, Traditional carbonara (ingredient name; no nutrition or physical values added): https://www.giallozafferano.com/recipes/Traditional-carbonara.html"
+    status: incomplete
+  grana-padano:
+    source: "GialloZafferano, Traditional carbonara (ingredient name; no nutrition or physical values added): https://www.giallozafferano.com/recipes/Traditional-carbonara.html"
+    status: incomplete
+  pecorino-romano:
+    source: "GialloZafferano, Traditional carbonara (ingredient name; no nutrition or physical values added): https://www.giallozafferano.com/recipes/Traditional-carbonara.html"
+    status: incomplete
+  rutabaga:
+    source: "Health Canada, Chickpea and vegetable couscous (ingredient name; no nutrition or physical values added): https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/couscous-vegetables.html"
+    status: incomplete
+  navet:
+    source: "SEB Pot-au-feu and RICARDO Chicken Tajine (ingredient name; no nutrition or physical values added): https://www.seb.fr/recette/Pot-au-feu/r/12066 ; https://www.ricardocuisine.com/en/recipes/412-chicken-tajine"
+    status: incomplete
+  citron-confit:
+    source: "RICARDO Chicken Tajine (ingredient name; no nutrition or physical values added): https://www.ricardocuisine.com/en/recipes/412-chicken-tajine"
+    status: incomplete
+  compote-de-pommes:
+    source: "Boulanger, La tarte aux pommes façon grand-mère (ingredient name; no nutrition or physical values added): https://www.boulanger.com/aide/recette/tarte-aux-pommes"
+    status: incomplete
 sources:
   ciqual:
     name: Table Ciqual de l'ANSES

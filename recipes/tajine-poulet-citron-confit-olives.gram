@@ -1,0 +1,54 @@
+---
+title: Tajine de poulet au citron confit et olives
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 6
+prep_time: 30 min
+total_time: 1 h 45 min
+spiciness: 0
+description: "Poulet mijoté avec citron confit, olives et épices dans une sauce dorée, tendre et intensément parfumée."
+nutrition_profile: balanced
+tags: [poulet, mijoté, marocain, olives]
+source: https://www.ricardocuisine.com/en/recipes/412-chicken-tajine
+author: RICARDO
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [poulet, citron confit, olives noires, safran]
+  notes: [parfumé, acidulé, mijoté]
+  harmony: "Le citron confit, les olives noires et le safran parfument le jus de cuisson du poulet."
+image: images/tajine-poulet-citron-confit-olives.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration générée pour CookiGram puis corrigée pour représenter des olives noires conformément à la recette; convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/tajine-poulet-citron-confit-olives.md
+---
+[Infuser le safran]
+- Verser l'@eau{375 ml, bouillante} sur le @safran{1 pincée}.
+- Laisser infuser.
+- Préchauffer le #four{} à ^{180 C}.
+
+[Dorer le poulet]
+- Faire dorer les @poulet{1,5 kg, morceaux avec os et sans peau} dans l'@huile d'olive{30 ml} dans une #cocotte allant au four{}.
+- Saler légèrement avec le @sel{selon le goût} et poivrer avec le @poivre moulu{selon le goût}.
+- Réserver le poulet en gardant l'huile dans la cocotte.
+
+[Cuire les légumes]
+- Faire légèrement dorer les @carottes{300 g, en tronçons de 2,5 cm}, les @navet{360 g, pelés et en bâtonnets} et l'@oignon{1 pièce, en quartiers} dans la cocotte.
+- Ajouter le @gingembre frais{15 ml, haché}, le @cumin{1 c. à café} et la @coriandre moulue{1 c. à café}.
+- Ajouter le @citron confit{1 pièce, en 8 quartiers} et le @citron{1/2 pièce, en quartiers}.
+- Ajouter les @olives noires{70 g, dénoyautées et égouttées} et les @raisins secs{35 g}.
+- Cuire ~{2 min}.
+- Verser l'infusion de safran et assaisonner légèrement.
+
+[Mijoter]
+- Poser le poulet sur les légumes et porter à ébullition.
+- Couvrir la cocotte et enfourner ~{1 h}, jusqu'à cuisson complète et viande qui se détache facilement de l'os.
+- Servir avec du @semoule de blé{quantité selon l’accompagnement voulu} et la @coriandre fraîche{au goût}.

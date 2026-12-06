@@ -1,0 +1,52 @@
+---
+title: Gratin dauphinois
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 6
+prep_time: 30 min
+total_time: 2 h 10 min
+spiciness: 0
+description: "Pommes de terre finement tranchées, cuites dans le lait et la crème, sous une surface dorée sans fromage."
+nutrition_profile: balanced
+tags: [accompagnement, pommes-de-terre, four, gratin]
+source: https://www.atelierdeschefs.fr/recettes/793/gratin-dauphinois/
+author: L’atelier des Chefs
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [pomme de terre, lait, crème, ail]
+  notes: [fondant, doré, crémeux]
+  harmony: "Les pommes de terre épaississent le lait et la crème, puis gratinent sans fromage."
+image: images/gratin-dauphinois.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/gratin-dauphinois.md
+---
+[Préparer le plat]
+- Préchauffer le #four{} à ^{180 C}.
+- Éplucher et laver les @pommes de terre{1,2 kg}.
+- Trancher les pommes de terre à 3 mm sans les rincer de nouveau.
+- Frotter le fond du #plat à gratin{} avec l'@ail{2 gousses, coupées}.
+
+[Précuire les pommes de terre]
+- Porter le @lait demi-écrémé{900 ml} à frémissement avec le @thym{1 branche} et le @laurier{1 feuille}.
+- Ajouter le @sel{6 pincées} et le @poivre moulu{6 tours}.
+- Ajouter les pommes de terre au lait chaud.
+- Cuire doucement ~{20 min}, jusqu'à ce que les tranches soient encore légèrement fermes.
+
+[Gratiner]
+- Disposer les pommes de terre dans le plat.
+- Retirer les aromates du lait.
+- Verser la @crème fraîche liquide{100 ml} sur les pommes de terre.
+- Compléter avec le lait de cuisson jusqu'à affleurer la dernière couche.
+- Enfourner ~{35 min}, jusqu'à pommes tendres et dessus bien doré.
+- Laisser reposer ~{45 min}.
+- Servir chaud.

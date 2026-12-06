@@ -1,0 +1,50 @@
+---
+title: Lentilles aux saucisses fumées
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 4
+prep_time: 15 min
+total_time: 55 min
+spiciness: 0
+description: "Lentilles vertes mijotées avec carottes, oignon et saucisses fumées pour un plat rustique riche en saveurs."
+nutrition_profile: balanced
+tags: [lentilles, saucisse, cocotte, familial]
+source: https://mesrecettes.leclerc/fr/node/958?source=monELeclerc
+author: E. Leclerc
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [lentilles vertes, saucisse fumée, carotte, thym]
+  notes: [rustique, mijoté, savoureux]
+  harmony: "Les lentilles cuisent dans le bouillon aromatique et absorbent le jus des saucisses dorées."
+image: images/lentilles-saucisses.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/lentilles-saucisses.md
+---
+[Préparer les ingrédients]
+- Éplucher et couper les @carottes{2 pièces} en rondelles.
+- Émincer l'@oignon{1 pièce} et hacher l'@ail{1 gousse}.
+
+[Dorer]
+- Faire revenir les @saucisses fumées{4 pièces} avec l'@huile d'olive{15 ml} dans une cocotte à feu moyen, en les retournant jusqu'à ce qu'elles soient dorées sur toutes les faces.
+- Réserver les saucisses.
+- Faire revenir l'oignon, l'ail et les carottes ~{5 min}, en remuant.
+
+[Cuire en cocotte]
+- Ajouter les @lentilles vertes{300 g}, le @thym{1 brin} et le @laurier{1 feuille}.
+- Ajouter le @cube de bouillon de volaille{1 pièce}.
+- Verser l'@eau{froide, jusqu'à couvrir les lentilles d'environ 2 cm}.
+- Porter à ébullition.
+- Réduire à feu doux et couvrir.
+- Cuire ~{25 min}.
+- Remettre les saucisses dans la cocotte et cuire ~{15 à 20 min}, jusqu'à ce que les lentilles soient tendres et le jus légèrement réduit.
+- Poivrer avec le @poivre moulu{selon le goût} et rectifier le @sel{en fin de cuisson}.

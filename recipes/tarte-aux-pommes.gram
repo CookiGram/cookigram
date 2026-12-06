@@ -1,0 +1,55 @@
+---
+title: Tarte aux pommes classique
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 8
+prep_time: 30 min
+total_time: 1 h 5 min
+spiciness: 0
+description: "Tarte classique en rosace, avec pommes fondantes, compote et pâte brisée aux bords bien dorés."
+nutrition_profile: balanced
+tags: [dessert, pommes, tarte, four]
+source: https://www.boulanger.com/aide/recette/tarte-aux-pommes
+author: Boulanger
+required_equipment:
+  - Robot pâtissier standard et feuille pour préparer la pâte brisée du catalogue
+  - Moule à tarte
+  - Four
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [pomme, compote, pâte brisée, cassonade]
+  notes: [fruité, doré, croustillant]
+  harmony: "La compote retient les lamelles de pomme tandis que le beurre et les sucres caramélisent au four."
+image: images/tarte-aux-pommes.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/tarte-aux-pommes.md
+---
+[Préparer le fond]
+- Préparer une portion de la recette pâte brisée du catalogue.
+- Préchauffer le #four{} à ^{200 C}.
+- Foncer un moule à tarte avec la @pâte brisée{1 fond}.
+- Piquer le fond à la fourchette.
+- Réserver au frais pendant la préparation des fruits.
+
+[Préparer les pommes]
+- Éplucher et épépiner les @pommes{6 à 7 pièces}.
+- Couper les autres pommes en fines lamelles régulières.
+
+[Garnir la tarte]
+- Répartir la @compote de pommes{environ 150 g} sur le fond.
+- Disposer les lamelles en rosace, en les serrant les unes contre les autres.
+- Répartir le @beurre doux{50 g, en petits morceaux} sur les pommes.
+- Saupoudrer le @sucre roux{3 c. à soupe} et le @sucre vanillé{1 sachet}.
+- Enfourner ~{35 min}, jusqu'à ce que les bords soient bien dorés et les pommes tendres sous la pointe d'un couteau.
+- Laisser tiédir.
+- Servir tiède.
