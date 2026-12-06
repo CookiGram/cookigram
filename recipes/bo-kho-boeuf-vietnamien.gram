@@ -82,9 +82,9 @@ variants:
       sear-beef: |
         [sear-cocotte | Rissolage des épices et de la viande]
         - Dans une #cocotte en fonte{} sur feu moyen, chauffer l'@huile de tournesol{15 g, ~1 c. à soupe}.
-        - Faire suer l'@ail{12 g}, le @gingembre{15 g}, la @citronnelle{3 pièces}, la @badiane{3 pièces} et le bâton de @cannelle{1 pièce} pendant ~{3 min}.
+        - Faire suer l'@ail{12 g}, le @gingembre{15 g}, la citronnelle, la @badiane{3 pièces} et le bâton de @cannelle{1 pièce} pendant ~{3 min}.
         - Ajouter le @concentré de tomates{30 g} et faire caraméliser ~{1 min}.
-        - Augmenter le feu, ajouter les cubes de @paleron de bœuf{1000 g, ~2.2 lbs} et les faire colorer sur toutes leurs faces pendant ~{8 min}.
+        - Augmenter le feu, ajouter les cubes de paleron et les faire colorer sur toutes leurs faces pendant ~{8 min}.
       pressure-cook: |
         [simmer-cocotte | Long mijotage à couvert]
         - Mouiller avec la @sauce nuoc-mâm{45 g}, la @sauce soja claire{15 g}, le @sucre de canne{15 g} et le @bouillon de bœuf{750 g, ~3 cups, volume majoré pour le mijotage ouvert}.
