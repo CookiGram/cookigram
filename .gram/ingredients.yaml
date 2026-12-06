@@ -703,7 +703,7 @@ ingredients:
     density: 1.03
     piece_weight: 20.0
     conversions:
-      pièce: 40.0
+      piece: 40.0
   la-vache-qui-rit:
     name: La Vache qui rit
     aliases:
