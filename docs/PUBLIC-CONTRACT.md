@@ -27,16 +27,10 @@ dans ce dépôt.
 | Contexte | Validation | Secret privé |
 | --- | --- | --- |
 | PR, y compris depuis un fork | `cookigram-contract` v1.2.0 et audit des illustrations | Non |
-| Push de confiance / exécution hors PR | `cookigram-core` épinglé par `.core-version`, `recipe_check` et build | Oui |
+| Push de confiance / exécution hors PR | builder public épinglé et vérifié par `.builder.json`, empreintes et manifest | Non |
 
-Le workflow ne transmet donc jamais `CORE_SSH_KEY` à une exécution de PR.
-L'intégration privée reste complémentaire : elle vérifie le build et les
-règles propres au moteur, mais ne remplace pas le contrat public.
-
-La validation privée reste conditionnelle à `CORE_SSH_KEY` et ne s'exécute que
-sur les pushes/exécutions de confiance; elle ne peut donc pas faire échouer
-les forks. L'audit des illustrations reste public et bloquant pour toutes les
-PR.
+La CI du catalogue ne dépend pas du dépôt privé Core ni d'un secret Core.
+L'audit des illustrations reste public et bloquant pour toutes les PR.
 
 ## Pipeline qualifié (Contract 1.2.0)
 
@@ -74,9 +68,10 @@ agent.
 `CONTENT_SHA` est comparé au commit checkouté. `CONTRACT_VERSION` et
 `CONTRACT_SHA` sont lus dans le job public de CI, puis le tag public est résolu
 avec `git ls-remote` sur les deux références exactes du tag. `.core-version` est
-comparé au checkout local de Core dans les jobs privés. Si `CORE_SSH_KEY` est
-absent, la vérification distante de Core est explicitement ignorée : ce cas est
-attendu pour une PR depuis un fork et ne désactive aucun contrôle public.
+comparé à `core_sha` dans `.builder.json`. `qualified-pages-artifact` vérifie
+la version et le SHA Contract, la release et l'artefact du builder, son
+SHA256, le manifeste interne du bundle et la provenance Pages. Cette
+qualification n'utilise aucun checkout privé Core.
 
 ## Frontière Catalogue / Contract / Core
 

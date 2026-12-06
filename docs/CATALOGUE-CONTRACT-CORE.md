@@ -44,7 +44,7 @@ Invariants :
 * un catalogue se déclare conforme **sans Core** ;
 * la qualification Pages et sa provenance ne sont jamais affaiblies.
 
-## Cartographie CI réelle (état audité 2026-09-21)
+## Cartographie CI réelle (état vérifié 2026-12-06)
 
 ### `cookigram-contract`
 
@@ -58,7 +58,6 @@ Invariants :
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `recipe-check` (`ci.yml`) | pin Contract (`CONTRACT_VERSION`/`CONTRACT_SHA`), `cookigram_contract validate .`, images/prompts, lint SEO, planner JS, tests unitaires | Catalogue | non | soi-même | complet | PR + push `main` + dispatch | oui | non — c'est la validation de référence |
 | `qualified-pages-artifact` (`ci.yml`) | build complet avec le **builder public pinné** (`.builder.json` + `.core-version`, SHA256 vérifié), `check-generated-surfaces`, `provenance.json`, upload `cookigram-pages-<sha>` | Publication | builder public pinné, sans secret | soi-même | complet | PR + push `main` + dispatch | oui (gate de qualification) | non — c'est la preuve de constructibilité |
-| `private-integration` (`ci.yml`) | `generator.recipe_check --root .` + build complet avec **checkout privé** de Core (`CORE_SSH_KEY`) | ambiguë (logique moteur hébergée côté catalogue) | oui, privé, secret | soi-même | complet | push de confiance uniquement (jamais les PR) | non | **oui** — voir écarts E1/E2 |
 | `build` (`pages.yml`) | déploie **exactement** l'artefact qualifié (vérification `provenance.json`, pas de rebuild) | Publication | non (artefact déjà qualifié) | soi-même | artefact | `workflow_run` CI `main` verte + dispatch manuel | n/a | non |
 | `sync` (`sync-core-pin.yml`) | converge `.core-version` + `.builder.json` vers le builder vérifié, rejoue la CI candidate puis `main`, puis Pages | Publication | release publique du builder | soi-même | complet (via CI rejouées) |toutes les 15 min + `repository_dispatch` + dispatch | n/a | amplification assumée (voir E5) |
 
@@ -74,16 +73,18 @@ Invariants :
 
 ## Écarts classés (selon #318)
 
-* **E1 — duplication évidente.** `private-integration` (`recipe_check` + build
-  complet, corpus officiel) refait ce que `qualified-pages-artifact` prouve
-  déjà avec le même Core pinné (via le builder public vérifié), en plus de la
-  validation Contract de `recipe-check`. Trois validations du corpus complet
-  sur chaque push `main`.
-* **E2 — responsabilité mal placée.** `private-integration` fait du dépôt
-  catalogue le porteur d'une logique moteur (`generator.recipe_check`) :
-  le catalogue ne doit devoir sa conformité qu'à Contract. Si Contract passe
-  mais Core échoue, l'invariant dit bug Core / lacune Contract — pas une
-  recette invalide.
+* **E1 — intégration privée retirée (#318).** Le job `private-integration` a
+  été supprimé : la conformité du catalogue relève de Contract et la
+  constructibilité est qualifiée par `qualified-pages-artifact` avec le
+  builder public épinglé, dont les empreintes et le manifest sont vérifiés.
+  La compatibilité source Core × catalogue reste au workflow dédié
+  `compat-catalog.yml` de Core; aucune validation moteur privée redondante ne
+  s'exécute dans la CI du catalogue.
+* **E2 — gate éditorial distinct.** `--strict-atomic` reste appliqué aux
+  recettes modifiées dans `qualified-pages-artifact` et
+  `qualified-pages-pr-check`. C'est une exigence éditoriale supplémentaire du
+  catalogue officiel, distincte de la conformité publique Contract; elle ne
+  remplace ni n'assouplit aucun contrôle.
 * **E3 — dépendance Core → catalogue officiel en CI normale.** Le job `e2e`
   de Core checkout le catalogue officiel à chaque PR Core. Les specs e2e
   n'utilisent pourtant que des contenus génériques ou des slugs présents dans
@@ -153,8 +154,8 @@ ne les recouvre pas.
 2. Core : créer `compat-catalog.yml` (`schedule` hebdo + `workflow_dispatch`
    + déclenchement post-release) : checkout catalogue officiel, validation
    Contract, build avec le Core ciblé, smoke E2E minimal.
-3. Catalogue : reconvertir ou supprimer `private-integration` une fois (2) en
-   place, sans affaiblir `qualified-pages-artifact` ni `pages.yml`.
+3. Catalogue : `private-integration` est supprimé; conserver la qualification
+   par builder public, Pages et provenance sans dépendance au secret Core.
 4. Coordonner la bascule `contract_version` 1.0.0 → 1.1.0 avec #298 (provenance
    du builder = version réellement embarquée).
 
@@ -176,10 +177,9 @@ Réutilise les issues existantes, sans doublon : #400, #404, #414, #391,
 * **D2 — preuve source × corpus hors push.** La preuve « tel Core source
   construit tel catalogue » est conservée mais sort du push catalogue :
   domicile `compat-catalog.yml` côté Core (suites 1–2 ci-dessus), fréquence
-  hebdo + post-release + changement de Contract ; `private-integration`
-  reconvertie ou supprimée une fois (2) en place (suite 3), sans affaiblir
-  `qualified-pages-artifact` ni `pages.yml`. Le robot `sync-core-pin` est
-  conservé (E5) ; en régime multi-agents, aucun second writer sur
+  hebdo + post-release + changement de Contract. `private-integration` est
+  supprimé; `qualified-pages-artifact` et `pages.yml` restent intacts. Le robot
+  `sync-core-pin` est conservé (E5) ; en régime multi-agents, aucun second writer sur
   `.core-version` / `.builder.json` / `automation/core-pin`.
 * **D3 — gate unique conservé, oracles partitionnés.** Le gate « corpus
   publiable » reste unique pour l'expérience contributeur ; l'oracle des

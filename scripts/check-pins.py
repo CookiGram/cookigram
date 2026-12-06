@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the immutable references shared by the public and private pipelines.
+"""Check immutable references used by public validation and publication.
 
 The checker intentionally validates provenance metadata only.  Recipe parsing
 belongs to ``cookigram-contract`` and the private Core, so this script does
@@ -194,7 +194,7 @@ def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: lis
             text = (root / relative).read_text(encoding="utf-8")
         except OSError:
             text = ""
-        core_job = workflow.get("jobs", {}).get("private-integration" if relative.name == "ci.yml" else "build", {})
+        core_job = workflow.get("jobs", {}).get("build", {})
 
         def _is_core_checkout(step: object) -> bool:
             if not isinstance(step, dict):
@@ -206,7 +206,46 @@ def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: lis
             return isinstance(with_cfg, dict) and with_cfg.get("repository") == "CookiGram/cookigram-core"
 
         checkout = next((step for step in core_job.get("steps", []) if _is_core_checkout(step)), None)
-        if relative.name == "pages.yml" and (root / BUILDER_CONFIG).is_file():
+        if relative.name == "ci.yml":
+            jobs = workflow.get("jobs", {})
+            if "private-integration" in jobs:
+                findings.append(Finding("private-integration-present", "error", "ci.yml ne doit pas réintroduire l'intégration Core privée."))
+            if "CORE_SSH_KEY" in text or "CookiGram/cookigram-core" in text:
+                findings.append(Finding("private-core-dependency-in-ci", "error", "ci.yml ne doit pas dépendre du dépôt ou secret Core privé."))
+            qualified = jobs.get("qualified-pages-artifact", {})
+            steps = qualified.get("steps", []) if isinstance(qualified, dict) else []
+            by_name = {step.get("name"): step for step in steps if isinstance(step, dict)}
+            builder_read = by_name.get("Read pinned public builder", {}).get("run", "")
+            builder_download = by_name.get("Download and verify pinned builder", {}).get("run", "")
+            bundle_verify = by_name.get("Extract and verify Core + Contract bundle", {}).get("run", "")
+            qualified_contract = qualified.get("env", {}).get("CONTRACT_VERSION") if isinstance(qualified, dict) else None
+            config = builder_cfg
+            builder_verified = (
+                isinstance(config, dict)
+                and isinstance(config.get("release"), str)
+                and isinstance(config.get("artifact"), str)
+                and isinstance(config.get("sha256"), str)
+                and re.fullmatch(r"[0-9a-f]{64}", config["sha256"]) is not None
+                and isinstance(config.get("core_sha"), str)
+                and config.get("core_sha") == core_pin
+                and isinstance(config.get("contract_source_sha"), str)
+                and isinstance(qualified_contract, str)
+                and qualified_contract == config.get("contract_version")
+                and ".builder.json" in builder_read
+                and ".core-version" in builder_read
+                and all(field in builder_read for field in ("release", "artifact", "sha256", "core_sha", "contract_version", "contract_source_sha"))
+                and "sha256sum --check" in builder_download
+                and '\"$BUILDER_SHA256\"' in builder_download
+                and by_name.get("Download and verify pinned builder", {}).get("env", {}).get("BUILDER_SHA256") == "${{ steps.builder.outputs.sha256 }}"
+                and "releases/download/${BUILDER_RELEASE}/${BUILDER_ARTIFACT}" in builder_download
+                and "sha256sum --check SHA256SUMS" in bundle_verify
+                and "--check-manifest" in bundle_verify
+                and "--core-sha" in bundle_verify
+                and "--contract-source-sha" in bundle_verify
+            )
+            if not builder_verified:
+                findings.append(Finding("public-builder-not-verified-in-ci", "error", "qualified-pages-artifact doit consommer le builder `.builder.json` cohérent avec .core-version et vérifier ses empreintes et son manifest."))
+        elif relative.name == "pages.yml" and (root / BUILDER_CONFIG).is_file():
             if isinstance(checkout, dict):
                 findings.append(Finding("private-core-checkout-in-pages", "error", "pages.yml checkout encore le Core privé."))
             qualified_artifact = "actions/download-artifact@" in text and "run-id:" in text and "cookigram-pages-" in text
