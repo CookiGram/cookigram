@@ -112,13 +112,15 @@ FUEL_REQUIREMENTS = {
 # - pressure_cooker: 0 -> 8
 # - #530 adds one barbecue: [charcoal_kettle] recipe
 # - #521 adds three barbecue recipes (two charcoal_kettle, one gas_grill) and one plancha
+# #661 withdraws unqualified sous-vide recipes (docs/sous-vide-safety-qualification-661.md):
+# sous_vide 6 -> 1 after the #666 temporary recipe withdrawals; souris d’agneau remains.
 EXPECTED_KEY_COUNTS = {
     "thermomix": 113,
     "four": 21,
     "pizza_oven": 20,
     "pressure_cooker": 8,
     "air_fryer": 15,
-    "sous_vide": 6,
+    "sous_vide": 1,
     "rice_cooker": 1,
     "stand_mixer": 7,
     "barbecue": 4,
