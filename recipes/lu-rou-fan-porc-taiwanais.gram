@@ -53,14 +53,14 @@ variants:
       sear-pork: |
         [sear-cookeo | Dorer la poitrine de porc]
         - Activer le mode **Dorer** sur le #cookeo{}.
-        - Déposer les petits dés de @poitrine de porc{800 g, ~1.75 lbs, en lardons de 1x2 cm} à sec dans la cuve.
+        - Déposer à sec dans la cuve les petits dés de poitrine de porc découpés en lardons de 1x2 cm.
         - Faire dorer ~{6 min} en remuant à la spatule silicone.
         - Jeter l'excédent de gras fondu si désiré.
         - Ajouter l'@ail{12 g, ~4 gousses hachées}, le @sucre de canne{30 g, ~2 c. à soupe}, le @cinq-épices{3 g, ~1 c. à café} et la @badiane{1 pièce}. Faire caraméliser ~{2 min}.
       pressure-cook: |
         [pressure-cookeo | Cuisson sous pression de la laque]
         - Mouiller avec la @sauce soja claire{60 g, ~1/4 cup}, la @sauce soja foncée{30 g, ~2 c. à soupe}, le @vin de shaoxing{60 g, ~1/4 cup} et l'@eau{350 g, ~1.5 cups}.
-        - Ajouter les @échalotes frites{50 g, ~1/2 cup} et déposer les @œufs{4 pièces, durs et écalés}.
+        - Ajouter les @échalotes frites{50 g, ~1/2 cup} et déposer les œufs durs écalés.
         - Lancer le mode **Cuisson sous pression** pendant ~{25 min}.
         - Laisser décompresser naturellement ~{8 min}. Réactiver le mode Dorer ~{3 min} pour épaissir la sauce si nécessaire.
 - id: cocotte-fonte
@@ -78,7 +78,7 @@ variants:
       pressure-cook: |
         [simmer-cocotte | Doux mijotage de la poitrine]
         - Dans la #cocotte en fonte{} contenant la viande dorée aux épices caramélisées, verser les sauces soja, le vin Shaoxing, les échalotes frites et l'@eau{500 g, volume adapté à l'évaporation}.
-        - Déposer les @œufs{4 pièces, cuits durs et écalés}.
+        - Déposer les œufs durs écalés.
         - Porter à ébullition, couvrir et baisser à feu très doux pour laisser compoter doucement pendant ~{1 h 45}.
 ---
 
@@ -91,7 +91,7 @@ variants:
 
 [sear-pork | Dorer la poitrine et caraméliser les aromates en mode Sauté]
 - Activer le mode **Sauté** (niveau Normal) sur l'#instant pot{}.
-- Déposer les dés de @poitrine de porc{800 g} directement dans la cuve chaude à sec (le porc contient suffisamment de gras).
+- Déposer les dés de poitrine de porc directement dans la cuve chaude à sec (le porc contient suffisamment de gras).
 - Faire revenir pendant ~{6 min} en remuant avec la #cuillère en bois{} pour faire fondre une partie du gras et dorer légèrement la viande. (Si le porc a rendu énormément de graisse, en prélever 2 ou 3 cuillères à soupe pour alléger).
 - Ajouter l'ail haché, le @sucre de canne{30 g, ~2 c. à soupe}, le @cinq-épices{3 g, ~1 c. à café} et l'étoile de @badiane{1 pièce}. Faire caraméliser ~{2 min} : le sucre enrobe la viande d'une laque brillante et parfumée.
 
