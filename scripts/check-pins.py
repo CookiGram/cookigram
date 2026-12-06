@@ -309,6 +309,45 @@ def _remote_sha(repo: str, ref: str, runner: Runner, findings: list[Finding], co
     return value
 
 
+def _remote_tag_sha(repo: str, version: str, runner: Runner, findings: list[Finding]) -> str | None:
+    direct_ref = f"refs/tags/v{version}"
+    peeled_ref = f"{direct_ref}^{{}}"
+    try:
+        result = runner("git", "ls-remote", repo, direct_ref, peeled_ref)
+    except (OSError, subprocess.SubprocessError) as exc:
+        findings.append(Finding("contract-remote-unavailable", "error", f"Impossible d'interroger le tag Contract : {exc}"))
+        return None
+    if result.returncode:
+        findings.append(Finding("contract-remote-unavailable", "error", result.stderr.strip() or "Référence distante Contract introuvable."))
+        return None
+
+    refs: dict[str, str] = {}
+    allowed_refs = {direct_ref, peeled_ref}
+    lines = result.stdout.splitlines()
+    if not lines:
+        findings.append(Finding("contract-tag-missing", "error", f"Le tag Contract v{version} est absent."))
+        return None
+    for line in lines:
+        fields = line.split("\t")
+        if len(fields) != 2 or not SHA_RE.fullmatch(fields[0]) or fields[1] not in allowed_refs:
+            findings.append(Finding("contract-tag-malformed", "error", "Réponse ls-remote malformée pour le tag Contract."))
+            return None
+        sha, ref = fields
+        if ref in refs:
+            findings.append(Finding("contract-tag-ambiguous", "error", f"Référence Contract répétée : {ref}."))
+            return None
+        refs[ref] = sha
+
+    if peeled_ref in refs and direct_ref not in refs:
+        findings.append(Finding("contract-tag-malformed", "error", "La référence peeled Contract existe sans la référence directe."))
+        return None
+
+    actual = refs.get(peeled_ref, refs.get(direct_ref))
+    if actual is None:
+        findings.append(Finding("contract-tag-missing", "error", f"Le tag Contract v{version} est absent."))
+    return actual
+
+
 def check(root: Path, *, runner: Runner = _run, remote: bool = True) -> Report:
     findings: list[Finding] = []
     core_sha = _read_pin(root, "CORE_SHA", findings)
@@ -333,7 +372,7 @@ def check(root: Path, *, runner: Runner = _run, remote: bool = True) -> Report:
         findings.append(Finding("core-remote-skipped", "info", "Core privé non vérifié : CORE_SSH_KEY absent (fork/PR publique)."))
 
     if remote and contract_version and contract_sha:
-        actual_contract = _remote_sha(CONTRACT_REPO, f"refs/tags/v{contract_version}^{{}}", runner, findings, "contract-remote-unavailable")
+        actual_contract = _remote_tag_sha(CONTRACT_REPO, contract_version, runner, findings)
         if actual_contract and actual_contract != contract_sha:
             findings.append(Finding("contract-sha-mismatch", "error", "Le tag du contrat public ne correspond pas à CONTRACT_SHA.", {"expected": contract_sha, "actual": actual_contract}))
 

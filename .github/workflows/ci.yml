@@ -45,8 +45,34 @@ jobs:
 
       - name: Vérifier la provenance du contrat public
         run: |
-          actual="$(git ls-remote https://github.com/CookiGram/cookigram-contract.git "refs/tags/v${CONTRACT_VERSION}^{}" | cut -f1)"
-          test "${actual}" = "${CONTRACT_SHA}"
+          set -euo pipefail
+          refs="$(git ls-remote https://github.com/CookiGram/cookigram-contract.git \
+            "refs/tags/v${CONTRACT_VERSION}" "refs/tags/v${CONTRACT_VERSION}^{}")"
+          python - "${refs}" "${CONTRACT_VERSION}" "${CONTRACT_SHA}" <<'PY'
+          import re
+          import sys
+
+          output, version, expected = sys.argv[1:]
+          if not re.fullmatch(r"[0-9a-f]{40}", expected):
+              raise SystemExit("CONTRACT_SHA must be a 40-character lowercase Git SHA")
+          direct = f"refs/tags/v{version}"
+          peeled = f"{direct}^{{}}"
+          found = {}
+          for line in output.splitlines():
+              fields = line.split("\t")
+              if len(fields) != 2 or not re.fullmatch(r"[0-9a-f]{40}", fields[0]) or fields[1] not in {direct, peeled}:
+                  raise SystemExit("malformed or unexpected Contract tag reference")
+              if fields[1] in found:
+                  raise SystemExit("ambiguous duplicate Contract tag reference")
+              found[fields[1]] = fields[0]
+          if peeled in found and direct not in found:
+              raise SystemExit("peeled Contract tag reference has no direct tag reference")
+          actual = found.get(peeled, found.get(direct))
+          if actual is None:
+              raise SystemExit(f"Contract tag v{version} is missing")
+          if actual != expected:
+              raise SystemExit(f"Contract tag v{version} SHA mismatch")
+          PY
 
       - name: Installer les dépendances de validation publiques
         run: |

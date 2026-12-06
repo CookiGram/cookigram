@@ -57,15 +57,16 @@ def test_contract_remote_sha_is_checked(tmp_path, monkeypatch) -> None:
     monkeypatch.delenv("CORE_SSH_KEY", raising=False)
     monkeypatch.delenv("CONTENT_SHA", raising=False)
     calls = []
+    expected = "bf7e88cf9347df94cea114ec7c7111f100849b47"
 
     def fake_runner(*args, **kwargs):
         calls.append(args)
-        return subprocess.CompletedProcess(args, 0, "ad0a53107de370e8dc3118f780f85b6cbabc4425\tref\n", "")
+        return subprocess.CompletedProcess(args, 0, f"{expected}\trefs/tags/v1.2.0\n", "")
 
     report = check_pins.check(root, runner=fake_runner)
 
     assert report.exit_code == 0
-    assert calls == [("git", "ls-remote", check_pins.CONTRACT_REPO, "refs/tags/v1.2.0^{}")]
+    assert calls == [("git", "ls-remote", check_pins.CONTRACT_REPO, "refs/tags/v1.2.0", "refs/tags/v1.2.0^{}")]
 
 
 def test_contract_remote_sha_mismatch_is_explicit(tmp_path, monkeypatch) -> None:
@@ -74,12 +75,65 @@ def test_contract_remote_sha_mismatch_is_explicit(tmp_path, monkeypatch) -> None
     monkeypatch.delenv("CONTENT_SHA", raising=False)
 
     def fake_runner(*args, **kwargs):
-        return subprocess.CompletedProcess(args, 0, "0" * 40 + "\tref\n", "")
+        return subprocess.CompletedProcess(args, 0, "0" * 40 + "\trefs/tags/v1.2.0\n", "")
 
     report = check_pins.check(root, runner=fake_runner)
 
     assert report.exit_code == 1
     assert any(item.code == "contract-sha-mismatch" for item in report.findings)
+
+
+def test_annotated_contract_tag_prefers_exact_peeled_commit() -> None:
+    expected = "bf7e88cf9347df94cea114ec7c7111f100849b47"
+    args = ("git", "ls-remote", check_pins.CONTRACT_REPO, "refs/tags/v1.2.0", "refs/tags/v1.2.0^{}")
+
+    def fake_runner(*actual, **kwargs):
+        assert actual == args
+        return subprocess.CompletedProcess(actual, 0, f"{'1' * 40}\trefs/tags/v1.2.0\n{expected}\trefs/tags/v1.2.0^{{}}\n", "")
+
+    findings = []
+    assert check_pins._remote_tag_sha(check_pins.CONTRACT_REPO, "1.2.0", fake_runner, findings) == expected
+    assert findings == []
+
+
+def test_peeled_mismatch_fails_even_when_direct_matches(tmp_path, monkeypatch) -> None:
+    root = _repo(tmp_path)
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    expected = "bf7e88cf9347df94cea114ec7c7111f100849b47"
+
+    def fake_runner(*args, **kwargs):
+        return subprocess.CompletedProcess(args, 0, f"{expected}\trefs/tags/v1.2.0\n{'2' * 40}\trefs/tags/v1.2.0^{{}}\n", "")
+
+    report = check_pins.check(root, runner=fake_runner)
+    assert report.exit_code == 1
+    assert any(item.code == "contract-sha-mismatch" and item.details["actual"] == "2" * 40 for item in report.findings)
+
+
+def test_contract_tag_remote_failures_are_closed() -> None:
+    cases = (
+        (subprocess.CompletedProcess([], 0, "", ""), "contract-tag-missing"),
+        (subprocess.CompletedProcess([], 1, "", "network down"), "contract-remote-unavailable"),
+        (subprocess.CompletedProcess([], 0, f"{'x' * 40}\trefs/tags/v1.2.0\n", ""), "contract-tag-malformed"),
+        (subprocess.CompletedProcess([], 0, f"{'1' * 40}\trefs/tags/v1.2.0^{{}}\n", ""), "contract-tag-malformed"),
+        (subprocess.CompletedProcess([], 0, f"{'1' * 40}\trefs/tags/v1.2.0\n{'2' * 40}\trefs/tags/v1.2.0\n", ""), "contract-tag-ambiguous"),
+        (subprocess.CompletedProcess([], 0, f"{'1' * 40}\trefs/tags/v9.9.9\n", ""), "contract-tag-malformed"),
+    )
+    for result, expected_code in cases:
+        def fake_runner(*args, _result=result, **kwargs):
+            return subprocess.CompletedProcess(args, _result.returncode, _result.stdout, _result.stderr)
+
+        findings = []
+        assert check_pins._remote_tag_sha(check_pins.CONTRACT_REPO, "1.2.0", fake_runner, findings) is None
+        assert any(item.code == expected_code and item.status == "error" for item in findings)
+
+    findings = []
+
+    def network_error(*args, **kwargs):
+        raise OSError("network unavailable")
+
+    assert check_pins._remote_tag_sha(check_pins.CONTRACT_REPO, "1.2.0", network_error, findings) is None
+    assert any(item.code == "contract-remote-unavailable" and item.status == "error" for item in findings)
 
 
 def test_invalid_core_pin_fails_before_remote_lookup(tmp_path) -> None:

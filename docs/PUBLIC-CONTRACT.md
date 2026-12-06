@@ -10,12 +10,14 @@ corpus avec la version embarquée par le builder.
 ```text
 CONTRACT_VERSION=1.2.0
 CONTRACT_REF=v1.2.0
-CONTRACT_SHA=ad0a53107de370e8dc3118f780f85b6cbabc4425
+CONTRACT_SHA=bf7e88cf9347df94cea114ec7c7111f100849b47
 CLI=python -m cookigram_contract validate .
 ```
 
-Le job vérifie d'abord que le tag annoté `v1.2.0` résout vers
-`ad0a53107de370e8dc3118f780f85b6cbabc4425`, puis installe cette référence et
+Le job interroge les références directe et peeled du tag `v1.2.0` : il préfère
+le commit peeled d'un tag annoté, et utilise la référence directe du tag léger
+publié pour 1.2.0. Il vérifie qu'elle résout vers
+`bf7e88cf9347df94cea114ec7c7111f100849b47`, puis installe cette référence et
 valide le corpus complet, y compris `recipes/`, `.gram/ingredients.yaml` et
 `.gram/ingredient-provenance.yaml`. Le parser et le schéma ne sont pas copiés
 dans ce dépôt.
@@ -44,7 +46,7 @@ builder public pinné par `.builder.json`, sous `CONTRACT_VERSION=1.2.0`.
 `.builder.json` contient 8 clés : `release`, `artifact`, `sha256`, `core_sha`,
 `contract_version`, `contract_source_sha`, `contract_artifact`,
 `contract_sha256`. Le contrat embarqué est la version `1.2.0` à
-`contract_source_sha=ad0a53107de370e8dc3118f780f85b6cbabc4425`.
+`contract_source_sha=bf7e88cf9347df94cea114ec7c7111f100849b47`.
 
 Le job écrit `_site/provenance.json` avec `contract_source_sha` (nommage
 canonique, D1) et les autres pins. `pages.yml` vérifie `provenance.json`
@@ -71,10 +73,10 @@ agent.
 
 `CONTENT_SHA` est comparé au commit checkouté. `CONTRACT_VERSION` et
 `CONTRACT_SHA` sont lus dans le job public de CI, puis le tag public est résolu
-avec `git ls-remote`. `.core-version` est comparé au checkout local de Core
-dans les jobs privés. Si `CORE_SSH_KEY` est absent, la vérification distante de
-Core est explicitement ignorée : ce cas est attendu pour une PR depuis un fork
-et ne désactive aucun contrôle public.
+avec `git ls-remote` sur les deux références exactes du tag. `.core-version` est
+comparé au checkout local de Core dans les jobs privés. Si `CORE_SSH_KEY` est
+absent, la vérification distante de Core est explicitement ignorée : ce cas est
+attendu pour une PR depuis un fork et ne désactive aucun contrôle public.
 
 ## Frontière Catalogue / Contract / Core
 
