@@ -22,7 +22,7 @@ cd VOTRE-CUISINE
 
 `site-config.yaml` est la seule source de l'identité de l'instance. Le guide
 public sur [l'identité d'instance](INSTANCE-IDENTITY.md) précise son rôle et
-ses limites. Le fixture public [`examples/minimal-content`](https://github.com/PierreCsn/cookigram-contract/tree/bf7e88cf9347df94cea114ec7c7111f100849b47/examples/minimal-content)
+ses limites. Le fixture public [`examples/minimal-content`](https://github.com/CookiGram/cookigram-contract/tree/bf7e88cf9347df94cea114ec7c7111f100849b47/examples/minimal-content)
 du Contract épinglé montre son plus petit catalogue de contenu.
 
 ## 2. Exécuter le smoke et le build vérifié
@@ -115,7 +115,7 @@ PY
 # The source Contract and builder Contract are installed into separate fresh venvs.
 python3.14 -m venv "$RUN_DIR/venv-contract-source"
 "$RUN_DIR/venv-contract-source/bin/python" -m pip install \
-  'git+https://github.com/PierreCsn/cookigram-contract.git@bf7e88cf9347df94cea114ec7c7111f100849b47'
+  'git+https://github.com/CookiGram/cookigram-contract.git@bf7e88cf9347df94cea114ec7c7111f100849b47'
 "$RUN_DIR/venv-contract-source/bin/python" -c \
   "import importlib.metadata as m; assert m.version('cookigram-contract') == '$CONTRACT_VERSION'"
 
