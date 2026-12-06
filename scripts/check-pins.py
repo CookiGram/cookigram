@@ -223,6 +223,15 @@ def _verified_builder_job_finding(
     job_env = job.get("env")
     if not isinstance(job_env, dict):
         return fail()
+    expected_job_if = (
+        "${{ github.event_name != 'pull_request' }}"
+        if job_name == "qualified-pages-artifact"
+        else "${{ github.event_name == 'pull_request' }}"
+    )
+    if job.get("if") != expected_job_if or (
+        "continue-on-error" in job and job["continue-on-error"] is not False
+    ):
+        return fail()
     steps = job.get("steps")
     if not isinstance(steps, list):
         return fail()
@@ -248,16 +257,21 @@ def _verified_builder_job_finding(
         return fail()
     if [indexed[name][0] for name in names] != sorted(indexed[name][0] for name in names):
         return fail()
+    for _, step in indexed.values():
+        if "if" in step or (
+            "continue-on-error" in step and step["continue-on-error"] is not False
+        ):
+            return fail()
 
     reader = indexed[names[0]][1]
-    if reader.get("id") != "builder" or sum(
+    if reader.get("shell") != "bash" or reader.get("id") != "builder" or sum(
         1 for step in steps if isinstance(step, dict) and step.get("id") == "builder"
     ) != 1:
         return fail()
     read_run = reader.get("run", "")
     if not isinstance(read_run, str):
         return fail()
-    python_blocks = re.findall(r"python - <<'PY' >> \"\$GITHUB_OUTPUT\"\n(.*?)\nPY", read_run, re.S)
+    python_blocks = list(re.finditer(r"python - <<'PY' >> \"\$GITHUB_OUTPUT\"\n(.*?)\nPY(?=\n|$)", read_run, re.S))
     if len(python_blocks) != 1:
         return fail()
     required_fields = (
@@ -275,17 +289,22 @@ for key in {fields_literal}:
     print(f"{{key}}={{value}}")
 '''
     try:
-        actual_ast = ast.dump(ast.parse(python_blocks[0]), include_attributes=False)
+        actual_ast = ast.dump(ast.parse(python_blocks[0].group(1)), include_attributes=False)
         expected_ast = ast.dump(ast.parse(expected_reader), include_attributes=False)
     except SyntaxError:
         return fail()
     if actual_ast != expected_ast:
         return fail()
-    reader_before, reader_after = read_run.split("\nPY", 1)
-    active_reader_lines = active_lines(reader_before.split("\n", 1)[0])
-    active_reader_lines += active_lines(reader_after)
+    reader_block = python_blocks[0]
+    active_reader_preamble = active_lines(read_run[:reader_block.start()])
+    active_reader_opener = read_run[reader_block.start():].splitlines()[0]
+    active_reader_suffix = active_lines(read_run[reader_block.end():])
     core_pin_check = 'test "$(tr -d \'[:space:]\' < .core-version)" = "$(python -c \'import json; print(json.load(open(".builder.json"))["core_sha"])\')"'
-    if active_reader_lines != ["set -euo pipefail", core_pin_check]:
+    if (
+        active_reader_preamble != ["set -euo pipefail"]
+        or active_reader_opener != "python - <<'PY' >> \"$GITHUB_OUTPUT\""
+        or active_reader_suffix != [core_pin_check]
+    ):
         return fail()
 
     builder_version = config.get("contract_version")

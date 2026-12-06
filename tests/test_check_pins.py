@@ -425,6 +425,15 @@ _BUILDER_FAILURES = (
     "wheel-install-removed", "wheel-install-unverified-source",
     "build-contract-sha-wrong", "provenance-contract-sha-wrong",
 )
+_PROTECTED_BUILDER_STEPS = (
+    "Read pinned public builder",
+    "Verify pins",
+    "Download and verify pinned builder",
+    "Extract and verify Core + Contract bundle",
+    "Install pinned builder",
+    "Build qualified static site once",
+    "Verify generated site and write qualification provenance",
+)
 
 
 def _named_step(job: dict, name: str) -> dict:
@@ -485,6 +494,38 @@ def _break_builder_job(workflow: dict, job_name: str, failure: str) -> None:
         raise AssertionError(f"unknown failure: {failure}")
 
 
+def _break_builder_gate(workflow: dict, job_name: str, failure: str) -> None:
+    job = workflow["jobs"][job_name]
+    if failure == "job-condition-wrong":
+        job["if"] = "${{ always() }}"
+    elif failure == "job-condition-dynamic":
+        job["if"] = "${{ github.event_name != 'workflow_dispatch' }}"
+    elif failure == "job-continue-on-error":
+        job["continue-on-error"] = True
+    elif failure == "job-continue-on-error-dynamic":
+        job["continue-on-error"] = "${{ inputs.allow_failure }}"
+    elif failure.startswith("step-condition:"):
+        _named_step(job, failure.split(":", 1)[1])["if"] = "${{ always() }}"
+    elif failure.startswith("step-continue-on-error:"):
+        _named_step(job, failure.split(":", 1)[1])["continue-on-error"] = True
+    elif failure.startswith("step-continue-on-error-dynamic:"):
+        _named_step(job, failure.split(":", 1)[1])["continue-on-error"] = "${{ inputs.allow_failure }}"
+    elif failure == "reader-extra-preamble":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("set -euo pipefail\n", "set -euo pipefail\necho before-reader\n", 1)
+    elif failure == "reader-exit-preamble":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("set -euo pipefail\n", "set -euo pipefail\nexit 0\n", 1)
+    elif failure == "reader-masked-pin-check":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("test \"$(tr -d", "true || test \"$(tr -d", 1)
+    elif failure == "reader-extra-suffix":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] += "\necho after-reader\n"
+    else:
+        raise AssertionError(f"unknown gate failure: {failure}")
+
+
 @pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
 def test_each_qualified_job_builder_check_passes_independently(tmp_path, monkeypatch, job_name) -> None:
     monkeypatch.delenv("CORE_SSH_KEY", raising=False)
@@ -503,6 +544,33 @@ def test_each_qualified_job_rejects_one_isolated_builder_failure(tmp_path, monke
     _break_builder_job(workflow, job_name, failure)
     report = _ci_report_for_workflow(tmp_path, workflow)
     assert report.exit_code == 1
+    rejected_jobs = [item.details.get("job") for item in report.findings if item.code == "public-builder-not-verified-in-ci"]
+    assert rejected_jobs == [job_name]
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+@pytest.mark.parametrize(
+    "failure",
+    (
+        "job-condition-wrong",
+        "job-condition-dynamic",
+        "job-continue-on-error",
+        "job-continue-on-error-dynamic",
+        "reader-extra-preamble",
+        "reader-exit-preamble",
+        "reader-masked-pin-check",
+        "reader-extra-suffix",
+        *(f"step-condition:{name}" for name in _PROTECTED_BUILDER_STEPS),
+        *(f"step-continue-on-error:{name}" for name in _PROTECTED_BUILDER_STEPS),
+        *(f"step-continue-on-error-dynamic:{name}" for name in _PROTECTED_BUILDER_STEPS),
+    ),
+)
+def test_each_qualified_job_rejects_skippable_or_nonblocking_builder_gates(tmp_path, monkeypatch, job_name, failure) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    _break_builder_gate(workflow, job_name, failure)
+    report = _ci_report_for_workflow(tmp_path, workflow)
     rejected_jobs = [item.details.get("job") for item in report.findings if item.code == "public-builder-not-verified-in-ci"]
     assert rejected_jobs == [job_name]
 

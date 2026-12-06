@@ -70,7 +70,7 @@ Invariants :
 | `fast-checks` | `pre_pr_check --fast` (lint, types, JS) | Core | soi-même | non | fixtures | PR + push `main` + dispatch | oui | non |
 | `engine-tests` | `pytest` (couverture 80 %) + `generator.build` (contenu Core local) | Core | soi-même | non | local | PR + push `main` + dispatch | oui | non |
 | `e2e` (Playwright) | PWA complète construite sur les fixtures Core (`tests/fixtures/recipes`) | Core | soi-même | non | fixtures | PR + push `main` + dispatch | oui | non — le catalogue officiel passe par compat-catalog |
-| `publish` (`publish-builder.yml`) | exige la CI Core verte pour le SHA exact, publie le wheel immuable `core-<sha7>` + `builder-provenance.json` vers les releases publiques, déclenche `core-builder-published` | Release Core | soi-même | transitivement (via `e2e`) | n/a | CI `main` verte + dispatch | n/a | non |
+| `publish` (`publish-builder.yml`) | exige la CI Core verte pour le SHA exact, publie le wheel immuable et le builder public qualifié `core-<sha7>` + `builder-provenance.json` vers les releases publiques, déclenche `core-builder-published` | Release Core | soi-même | non — E2E utilise les fixtures; compat-catalog teste le catalogue officiel séparément | n/a | CI `main` verte + dispatch | n/a | non |
 | `compat` (`compat-catalog.yml`) | valide Contract, construit Core et exécute Playwright sur le catalogue officiel; résume les SHA Core, catalogue et Contract | Compatibilité | source Core testé | oui | officiel complet | hebdomadaire, après publication réussie du builder, ou dispatch manuel | n/a | preuve dédiée hors CI normale |
 
 ## Écarts classés (selon #318)
