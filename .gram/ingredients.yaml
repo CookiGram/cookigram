@@ -524,6 +524,17 @@ ingredients:
     aliases:
     - fromage frais
     category: Produits laitiers et matières grasses
+  joue-de-porc:
+    name: Joue de porc
+    aliases:
+    - joue de porc
+    - joues de porc
+    category: Boucherie et volailles
+  gorge-de-porc:
+    name: Gorge de porc
+    aliases:
+    - gorge de porc
+    category: Boucherie et volailles
   blancs-d-oeufs:
     name: Blancs d'œufs
     aliases:
@@ -757,6 +768,11 @@ ingredients:
       fat: 1.6
       protein: 3.3
     density: 1.03
+  lait-entier:
+    name: Lait entier
+    aliases:
+    - lait entier
+    category: Produits laitiers et matières grasses
   lardons:
     name: Lardons
     aliases:

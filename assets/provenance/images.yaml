@@ -377,6 +377,30 @@ static/images/hachis-parmentier.webp:
   sha256: 910500b47ef115b54302a0c60ba1bdbb5823b00754f60a86382f3ba4a4df5179
   attribution: CookiGram
 
+static/images/hachis-parmentier-porc-confit.webp:
+  subject:
+    type: recipe
+    recipe: hachis-parmentier-porc-confit
+  origin: generated
+  generated_at: '2026-12-05'
+  prompt: >-
+    Use case: culinary illustration for a recipe. Asset type: original CookiGram recipe image, horizontal 16:9 composition. Primary request: an original illustration of French hachis parmentier made with confit pork cheeks and pork jowl. Show a rustic oval gratin dish with ridged mashed potatoes browned golden with parmesan; one serving has been removed, revealing shredded pork, soft cooked onions, and reduced juices underneath. Scene: on a wooden table with a striped linen cloth. Warm natural light. Style: semi-realistic culinary manga watercolor, delicate outlines and soft shading. Composition: wide horizontal 16:9 framing, appetizing and faithful to the dish. Avoid characters, text, letters, logos, watermarks, and unrelated garnishes.
+  sha256: e6175de6ca0994b1473df6eeb84a5132b94cabdda5e83d4073759c5821afd12e
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    batch: issue-668-owner-approved-replacement-20261205
+    provider: OpenAI
+    model: unknown
+    source_sha256: 65d1005380bf7451f08de7b665d932029ddd3790391ea14c6ccc61bd7cacadf2
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 85
+    output_bytes: 243758
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
 static/images/quiche-lorraine.webp:
   recipe: quiche-lorraine
   origin: generated

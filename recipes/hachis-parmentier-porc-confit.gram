@@ -1,0 +1,133 @@
+---
+title: Hachis parmentier de porc confit
+portions: 6
+prep_time: 35 min
+total_time: 6 h 15 min
+spiciness: 0
+description: "Joues et gorge de porc confites au thym, jus réduit et oignons fondants sous une purée gratinée au parmesan."
+tags: [porc, confit, parmentier, cocotte, four, gratin, familial]
+source: https://github.com/CookiGram/cookigram/issues/668
+author: CookiGram (création originale proposée, non testée)
+required_equipment:
+  - Cocotte avec couvercle compatible four
+  - Four
+  - Casserole
+  - Presse-purée
+  - Plat à gratin
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 12
+  step: 1
+  note: "Durée totale nominale : 6 h 15 min, hors prolongations éventuelles. Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
+flavors:
+  pairing: [porc, thym, pomme de terre, parmesan]
+  notes: [fondant, onctueux, gratiné, réconfortant]
+  harmony: "Le jus dégraissé et réduit apporte la profondeur du porc confit ; la purée douce équilibre sa richesse."
+  tips: "Ne pas réincorporer toute la graisse rendue : utiliser le jus dégraissé pour assouplir la viande."
+conservation:
+  fridge_days: 3
+  freezable: true
+  reheat: "Refroidir rapidement les restes, les répartir en petites portions et les réfrigérer à 0–4 °C dans les 2 h après cuisson ; conserver jusqu'à 3 jours. Réchauffer à 170 °C jusqu'à ce que le centre atteigne 74 °C à cœur."
+image: images/hachis-parmentier-porc-confit.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration générée via OpenAI, redimensionnée et encodée en WebP 1280 × 720 ; remplacement approuvé par le Product Owner.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: '2026-12-05'
+  prompt_file: image-prompts/hachis-parmentier-porc-confit.md
+---
+
+[Préparer la viande et les aromates]
+- Préchauffer le #four{} à ^{140 C} en chaleur traditionnelle.
+- Tailler la @gorge de porc{300 g, sans couenne} en morceaux d'environ 4 cm.
+- Parer les @joues de porc{700 g} sans les découper.
+- Émincer les @oignon{300 g}.
+- Écraser l'@ail{25 g, environ 5 gousses}.
+
+[Colorer la viande]
+- Chauffer une #cocotte{} à feu moyen.
+- Faire dorer la gorge sans matière grasse ajoutée pendant ~{8 min}, jusqu'à ce qu'elle rende du gras.
+- Réserver la gorge.
+- Saisir les joues dans le gras rendu pendant ~{8 min}, jusqu'à coloration des faces ; procéder par fournées si nécessaire.
+- Réserver les joues.
+- Retirer l'excédent de graisse de la cocotte, en gardant un film au fond.
+
+[Préparer le jus de cuisson]
+- Faire revenir les oignons dans la cocotte pendant ~{8 min}, jusqu'à légère coloration.
+- Ajouter l'ail préparé.
+- Ajouter le @thym{2 brins}.
+- Ajouter le @laurier{2 feuilles}.
+- Déglacer avec le @vin blanc sec{150 ml} en décollant les sucs.
+- Réduire pendant ~{3 min} à frémissement.
+- Verser le @bouillon de volaille{200 ml}.
+- Incorporer la @moutarde de Dijon{15 g}.
+- Ajouter le @sel{5 g, à ajuster selon le bouillon}.
+- Ajouter le @poivre moulu{2 g}.
+- Remettre les deux viandes dans la cocotte.
+- Ajuster au besoin avec l'@eau{100 ml, chaude et facultative} pour que le liquide atteigne environ le tiers de la hauteur des viandes.
+- Porter le liquide à frémissement.
+
+[Confire le porc]
+- Couvrir la cocotte.
+- Enfourner à ^{140 C} pendant ~{3 h}.
+- Vérifier le niveau de liquide.
+- Si nécessaire, ajouter le reste de l'eau chaude facultative prévue pour éviter le dessèchement.
+- Poursuivre le confisage à couvert à ^{140 C}.
+- Lancer un minuteur pour ~{2 h} de cuisson dans cette phase finale.
+
+[Préparer la purée pendant la phase finale du confisage]
+- Pendant que le porc poursuit sa cuisson au four, éplucher les @pommes de terre{1200 g, Agria ou Bintje}.
+- Tailler les pommes de terre en morceaux réguliers.
+- Placer les morceaux dans une #casserole{}.
+- Couvrir avec l'@eau{2 l, quantité indicative pour couvrir les pommes de terre}.
+- Cuire à frémissement pendant ~{25 min}, jusqu'à ce qu'une lame traverse les morceaux sans résistance.
+- Égoutter les pommes de terre.
+- Écraser les pommes de terre chaudes au #presse-purée{}.
+- Incorporer le @beurre doux{80 g}.
+- Chauffer le @lait entier{200 ml} dans une casserole.
+- Incorporer progressivement le lait chaud à la purée, jusqu'à une texture souple mais non liquide.
+- Ajouter le @parmesan{50 g, râpé}.
+- Ajouter la @noix de muscade{3 pincées}.
+- Ajouter le @sel{3 g}.
+- Ajouter le @poivre moulu{1 g}.
+
+[Vérifier et terminer le confisage]
+- À la fin de la phase finale de cuisson, mesurer à la sonde la température à cœur des morceaux de porc les plus épais ; atteindre au moins ^{70 C}.
+- Vérifier que les joues se défont facilement à la fourchette.
+- Si un morceau n'a pas atteint ^{70 C} ou si la viande n'est pas tendre, prolonger la cuisson à couvert à ^{140 C} par périodes de ~{30 min}.
+- Après chaque prolongation, mesurer de nouveau à la sonde la température à cœur des morceaux les plus épais.
+- Après chaque prolongation, vérifier de nouveau que les joues se défont facilement à la fourchette.
+- Répéter prolongation et contrôles tant que la température minimale ou la tendreté n'est pas atteinte.
+- Compter 5 h de confisage nominales (3 h + 2 h), environ 6 h si la tendreté nécessite une prolongation ; au-delà, poursuivre selon les contrôles de température et de tendreté.
+
+[Effilocher le porc]
+- Sortir la cocotte du four.
+- Prélever les joues et les morceaux de gorge.
+- Retirer le thym et le laurier du jus.
+- Effilocher les joues à la fourchette.
+- Écraser la gorge fondante avec les joues.
+- Écarter les morceaux de gras qui ne se mélangent pas agréablement.
+
+[Concentrer le jus]
+- Écumer la graisse à la surface du jus de cuisson.
+- Réduire le jus et les oignons à découvert à feu moyen pendant ~{10 min}, jusqu'à ce que le jus nappe légèrement la cuillère.
+- Mélanger progressivement le jus réduit à la viande effilochée jusqu'à obtenir une garniture moelleuse, sans liquide libre.
+
+[Monter le parmentier]
+- Régler le #four{} à ^{200 C} en chaleur traditionnelle.
+- Répartir le porc effiloché dans un #plat à gratin{}.
+- Recouvrir de purée en couche régulière.
+- Strier la surface à la fourchette.
+- Parsemer de @parmesan{10 g, râpé}.
+- Répartir le @beurre doux{10 g, en petites noisettes}.
+
+[Gratiner]
+- Enfourner à ^{200 C} pendant ~{25 min}, jusqu'à ce que le centre atteigne au moins ^{74 C} à cœur, mesuré à la sonde, et que le dessus soit doré.
+- Si nécessaire, gratiner sous le gril pendant ~{3 min} en surveillant la coloration.
+- Laisser reposer ~{5 min}.
