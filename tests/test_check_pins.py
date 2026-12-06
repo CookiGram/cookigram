@@ -5,6 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
 import yaml
 
 
@@ -353,59 +354,278 @@ def test_ci_soudure_nominale() -> None:
     assert _ci_soudure_wired(text)
 
 
-def _private_contract_preinstalled(workflow_text: str) -> bool:
-    try:
-        workflow = yaml.safe_load(workflow_text)
-    except yaml.YAMLError:
-        return False
-    if not isinstance(workflow, dict):
-        return False
-    steps = workflow.get("jobs", {}).get("private-integration", {}).get("steps", [])
-    validation = next(
-        (
-            step
-            for step in steps
-            if isinstance(step, dict) and step.get("name") == "Validation avec CookiGram Core"
-        ),
-        None,
-    )
-    if validation is None:
-        return False
-    run = validation.get("run", "")
-    marker = "pip install -e ./core"
-    if marker not in run:
-        return False
-    head = run.split(marker)[0]
-    if "cookigram-contract" not in head:
-        return False
-    if re.search(r"git\+https://\S+@[0-9a-f]{40}", head) is not None:
-        return True
-    if "steps.contract-ref.outputs.sha" not in head:
-        return False
-    contract_ref = next(
-        (step for step in steps if isinstance(step, dict) and step.get("id") == "contract-ref"),
-        None,
-    )
-    if contract_ref is None:
-        return False
-    source = contract_ref.get("run", "")
-    return ".builder.json" in source and "contract_source_sha" in source
+def _ci_report_for_workflow(tmp_path: Path, workflow: dict) -> check_pins.Report:
+    root = _repo(tmp_path)
+    ci_path = root / ".github/workflows/ci.yml"
+    ci_path.write_text(yaml.safe_dump(workflow), encoding="utf-8")
+    return check_pins.check(root, remote=False)
 
 
-def test_private_contract_preinstall_nominal() -> None:
-    text = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
-
-    assert _private_contract_preinstalled(text)
+def _ci_workflow() -> dict:
+    return yaml.safe_load((ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8"))
 
 
-def test_private_contract_preinstall_absent_invalide() -> None:
-    text = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
-    workflow = yaml.safe_load(text)
-    steps = workflow["jobs"]["private-integration"]["steps"]
-    validation = next(step for step in steps if step.get("name") == "Validation avec CookiGram Core")
-    validation["run"] = "python -m pip install --upgrade pip\npip install -e ./core"
+def test_public_builder_verification_is_required_and_core_dependency_absent(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    report = _ci_report_for_workflow(tmp_path, _ci_workflow())
+    assert report.exit_code == 0
+    assert not any(item.code in {"private-integration-present", "private-core-dependency-in-ci"} for item in report.findings)
 
-    assert not _private_contract_preinstalled(yaml.safe_dump(workflow))
+
+def test_public_builder_missing_is_rejected(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    workflow["jobs"].pop("qualified-pages-artifact")
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    assert report.exit_code == 1
+    assert any(item.code == "public-builder-not-verified-in-ci" for item in report.findings)
+
+
+def test_public_builder_pin_missing_or_core_pin_divergent_is_rejected(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    root = _repo(tmp_path)
+    builder_path = root / ".builder.json"
+    config = json.loads(builder_path.read_text(encoding="utf-8"))
+    config.pop("sha256")
+    builder_path.write_text(json.dumps(config), encoding="utf-8")
+    missing_pin_report = check_pins.check(root, remote=False)
+    assert missing_pin_report.exit_code == 1
+    assert any(item.code == "public-builder-not-verified-in-ci" for item in missing_pin_report.findings)
+
+    config["sha256"] = _pinned_builder()["sha256"]
+    config["core_sha"] = "0" * 40
+    builder_path.write_text(json.dumps(config), encoding="utf-8")
+    divergent_report = check_pins.check(root, remote=False)
+    assert divergent_report.exit_code == 1
+    assert any(item.code == "public-builder-not-verified-in-ci" for item in divergent_report.findings)
+
+
+def test_public_builder_divergent_or_unverified_is_rejected(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    steps = workflow["jobs"]["qualified-pages-artifact"]["steps"]
+    download = next(step for step in steps if step.get("name") == "Download and verify pinned builder")
+    download["run"] = download["run"].replace('\"$BUILDER_SHA256\" \"$builder_path\"', '\"$UNTRUSTED_SHA256\" \"$builder_path\"')
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    assert report.exit_code == 1
+    assert any(item.code == "public-builder-not-verified-in-ci" for item in report.findings)
+
+
+_QUALIFIED_BUILDER_JOBS = ("qualified-pages-artifact", "qualified-pages-pr-check")
+_BUILDER_FAILURES = (
+    "job-missing", "reader-id-missing", "reader-id-wrong", "reader-id-ambiguous",
+    "builder-field-missing", "core-pin-binding-wrong", "contract-version-wrong",
+    "contract-version-missing", "download-sha-output-wrong", "download-sha-output-missing",
+    "external-checksum-removed", "external-checksum-untrusted", "external-checksum-dead",
+    "sha256sums-removed", "manifest-removed", "manifest-core-sha-wrong",
+    "wheel-install-removed", "wheel-install-unverified-source",
+    "build-contract-sha-wrong", "provenance-contract-sha-wrong",
+)
+_PROTECTED_BUILDER_STEPS = (
+    "Read pinned public builder",
+    "Verify pins",
+    "Download and verify pinned builder",
+    "Extract and verify Core + Contract bundle",
+    "Install pinned builder",
+    "Build qualified static site once",
+    "Verify generated site and write qualification provenance",
+)
+
+
+def _named_step(job: dict, name: str) -> dict:
+    return next(step for step in job["steps"] if step.get("name") == name)
+
+
+def _break_builder_job(workflow: dict, job_name: str, failure: str) -> None:
+    job = workflow["jobs"].get(job_name)
+    if failure == "job-missing":
+        workflow["jobs"].pop(job_name)
+        return
+    assert job is not None
+    reader = _named_step(job, "Read pinned public builder")
+    download = _named_step(job, "Download and verify pinned builder")
+    bundle = _named_step(job, "Extract and verify Core + Contract bundle")
+    install = _named_step(job, "Install pinned builder")
+    build = _named_step(job, "Build qualified static site once")
+    provenance = _named_step(job, "Verify generated site and write qualification provenance")
+    if failure == "reader-id-missing":
+        reader.pop("id")
+    elif failure == "reader-id-wrong":
+        reader["id"] = "other"
+    elif failure == "reader-id-ambiguous":
+        _named_step(job, "Verify pins")["id"] = "builder"
+    elif failure == "builder-field-missing":
+        reader["run"] = reader["run"].replace('"sha256", ', "", 1)
+    elif failure == "core-pin-binding-wrong":
+        reader["run"] = reader["run"].replace('["core_sha"]', '["contract_source_sha"]', 1)
+    elif failure == "contract-version-wrong":
+        job["env"]["CONTRACT_VERSION"] = "9.9.9"
+    elif failure == "contract-version-missing":
+        job["env"].pop("CONTRACT_VERSION")
+    elif failure == "download-sha-output-wrong":
+        download["env"]["BUILDER_SHA256"] = "${{ steps.builder.outputs.artifact }}"
+    elif failure == "download-sha-output-missing":
+        download["env"].pop("BUILDER_SHA256")
+    elif failure == "external-checksum-removed":
+        download["run"] = "\n".join(line for line in download["run"].splitlines() if "sha256sum --check --status" not in line)
+    elif failure == "external-checksum-untrusted":
+        download["run"] = download["run"].replace('"$BUILDER_SHA256" "$builder_path"', '"$OTHER_SHA256" "$builder_path"')
+    elif failure == "external-checksum-dead":
+        download["run"] = download["run"].replace('printf \'%s  %s\\n\'', 'exit 0\nprintf \'%s  %s\\n\'', 1)
+    elif failure == "sha256sums-removed":
+        bundle["run"] = bundle["run"].replace('(cd "$RUNNER_TEMP/builder" && sha256sum --check SHA256SUMS)', "echo SHA256SUMS")
+    elif failure == "manifest-removed":
+        bundle["run"] = bundle["run"].replace("--check-manifest ", "")
+    elif failure == "manifest-core-sha-wrong":
+        bundle["run"] = bundle["run"].replace("steps.builder.outputs.core_sha", "steps.builder.outputs.contract_source_sha")
+    elif failure == "wheel-install-removed":
+        install["run"] = install["run"].replace('pip install --no-index --no-deps "$RUNNER_TEMP/builder"/cookigram_core-*.whl "$RUNNER_TEMP/builder"/cookigram_contract-*.whl', "echo install wheels")
+    elif failure == "wheel-install-unverified-source":
+        install["run"] = install["run"].replace("--no-index ", "")
+    elif failure == "build-contract-sha-wrong":
+        build["env"]["COOKIGRAM_CONTRACT_SHA"] = "${{ steps.builder.outputs.core_sha }}"
+    elif failure == "provenance-contract-sha-wrong":
+        provenance["env"]["COOKIGRAM_CONTRACT_SHA"] = "${{ steps.builder.outputs.core_sha }}"
+    else:
+        raise AssertionError(f"unknown failure: {failure}")
+
+
+def _break_builder_gate(workflow: dict, job_name: str, failure: str) -> None:
+    job = workflow["jobs"][job_name]
+    if failure == "job-condition-wrong":
+        job["if"] = "${{ always() }}"
+    elif failure == "job-condition-dynamic":
+        job["if"] = "${{ github.event_name != 'workflow_dispatch' }}"
+    elif failure == "job-continue-on-error":
+        job["continue-on-error"] = True
+    elif failure == "job-continue-on-error-dynamic":
+        job["continue-on-error"] = "${{ inputs.allow_failure }}"
+    elif failure.startswith("step-condition:"):
+        _named_step(job, failure.split(":", 1)[1])["if"] = "${{ always() }}"
+    elif failure.startswith("step-continue-on-error:"):
+        _named_step(job, failure.split(":", 1)[1])["continue-on-error"] = True
+    elif failure.startswith("step-continue-on-error-dynamic:"):
+        _named_step(job, failure.split(":", 1)[1])["continue-on-error"] = "${{ inputs.allow_failure }}"
+    elif failure == "reader-extra-preamble":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("set -euo pipefail\n", "set -euo pipefail\necho before-reader\n", 1)
+    elif failure == "reader-exit-preamble":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("set -euo pipefail\n", "set -euo pipefail\nexit 0\n", 1)
+    elif failure == "reader-masked-pin-check":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] = reader["run"].replace("test \"$(tr -d", "true || test \"$(tr -d", 1)
+    elif failure == "reader-extra-suffix":
+        reader = _named_step(job, "Read pinned public builder")
+        reader["run"] += "\necho after-reader\n"
+    else:
+        raise AssertionError(f"unknown gate failure: {failure}")
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+def test_each_qualified_job_builder_check_passes_independently(tmp_path, monkeypatch, job_name) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    report = _ci_report_for_workflow(tmp_path, _ci_workflow())
+    assert report.exit_code == 0
+    assert not any(item.code == "public-builder-not-verified-in-ci" and item.details.get("job") == job_name for item in report.findings)
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+@pytest.mark.parametrize("failure", _BUILDER_FAILURES)
+def test_each_qualified_job_rejects_one_isolated_builder_failure(tmp_path, monkeypatch, job_name, failure) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    _break_builder_job(workflow, job_name, failure)
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    assert report.exit_code == 1
+    rejected_jobs = [item.details.get("job") for item in report.findings if item.code == "public-builder-not-verified-in-ci"]
+    assert rejected_jobs == [job_name]
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+@pytest.mark.parametrize(
+    "failure",
+    (
+        "job-condition-wrong",
+        "job-condition-dynamic",
+        "job-continue-on-error",
+        "job-continue-on-error-dynamic",
+        "reader-extra-preamble",
+        "reader-exit-preamble",
+        "reader-masked-pin-check",
+        "reader-extra-suffix",
+        *(f"step-condition:{name}" for name in _PROTECTED_BUILDER_STEPS),
+        *(f"step-continue-on-error:{name}" for name in _PROTECTED_BUILDER_STEPS),
+        *(f"step-continue-on-error-dynamic:{name}" for name in _PROTECTED_BUILDER_STEPS),
+    ),
+)
+def test_each_qualified_job_rejects_skippable_or_nonblocking_builder_gates(tmp_path, monkeypatch, job_name, failure) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    _break_builder_gate(workflow, job_name, failure)
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    rejected_jobs = [item.details.get("job") for item in report.findings if item.code == "public-builder-not-verified-in-ci"]
+    assert rejected_jobs == [job_name]
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+@pytest.mark.parametrize("field", ("release", "artifact", "sha256", "core_sha", "contract_source_sha"))
+def test_each_qualified_job_rejects_a_missing_builder_pin(tmp_path, monkeypatch, job_name, field) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    root = _repo(tmp_path)
+    builder_path = root / ".builder.json"
+    config = json.loads(builder_path.read_text(encoding="utf-8"))
+    config.pop(field)
+    builder_path.write_text(json.dumps(config), encoding="utf-8")
+    report = check_pins.check(root, remote=False)
+    assert report.exit_code == 1
+    assert job_name in [item.details.get("job") for item in report.findings if item.code == "public-builder-not-verified-in-ci"]
+
+
+@pytest.mark.parametrize("job_name", _QUALIFIED_BUILDER_JOBS)
+def test_each_qualified_job_rejects_an_ambiguous_yaml_output_binding(tmp_path, monkeypatch, job_name) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    root = _repo(tmp_path)
+    ci_path = root / ".github/workflows/ci.yml"
+    text = ci_path.read_text(encoding="utf-8")
+    start = text.index(f"  {job_name}:\n")
+    section = text[start:]
+    needle = "          BUILDER_SHA256: ${{ steps.builder.outputs.sha256 }}\n"
+    position = section.index(needle)
+    section = section[:position] + needle + needle + section[position + len(needle):]
+    ci_path.write_text(text[:start] + section, encoding="utf-8")
+    report = check_pins.check(root, remote=False)
+    assert report.exit_code == 1
+    assert any(item.code == "invalid-workflow" for item in report.findings)
+
+
+def test_private_core_dependency_reintroduction_is_rejected(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    workflow["jobs"]["private-integration"] = {"steps": []}
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    assert report.exit_code == 1
+    assert any(item.code == "private-integration-present" for item in report.findings)
+
+
+def test_private_core_secret_or_checkout_reintroduction_is_rejected(tmp_path, monkeypatch) -> None:
+    monkeypatch.delenv("CORE_SSH_KEY", raising=False)
+    monkeypatch.delenv("CONTENT_SHA", raising=False)
+    workflow = _ci_workflow()
+    workflow["jobs"]["recipe-check"]["env"]["CORE_SSH_KEY"] = "${{ secrets.CORE_SSH_KEY }}"
+    report = _ci_report_for_workflow(tmp_path, workflow)
+    assert report.exit_code == 1
+    assert any(item.code == "private-core-dependency-in-ci" for item in report.findings)
 
 
 def test_ci_soudure_absente_invalide() -> None:

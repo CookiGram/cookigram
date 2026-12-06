@@ -27,5 +27,18 @@ def test_public_contract_docs_describe_the_pinned_contract() -> None:
     assert "`v1.2.0`" in docs
     assert "bf7e88cf9347df94cea114ec7c7111f100849b47" in docs
     assert "références directe et peeled" in docs
-    assert "CORE_SSH_KEY" in docs
+    assert "CORE_SSH_KEY" not in docs
     assert "cookigram_contract validate" in docs
+
+
+def test_ci_keeps_public_validation_and_verified_builder_without_private_core() -> None:
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+
+    assert "private-integration:" not in workflow
+    assert "CORE_SSH_KEY" not in workflow
+    assert "CookiGram/cookigram-core" not in workflow
+    assert "sha256sum --check" in workflow
+    assert "--check-manifest" in workflow
+    assert "python -m cookigram_contract validate ." in workflow
+    assert "qualified-pages-artifact:" in workflow
+    assert "qualified-pages-pr-check:" in workflow

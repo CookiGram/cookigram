@@ -31,7 +31,7 @@ python -c "import yaml, glob; [yaml.safe_load(open(f, encoding='utf-8')) for f i
 python scripts/audit-recipe-images.py --check
 ```
 
-Le second contrôle détecte les images manquantes, les prompts manquants et les images restées sur le placeholder. La CI exécute ces contrôles pour les PR sans secret Core. Avec le secret, elle récupère le commit de `cookigram-core` indiqué par [`.core-version`](.core-version), lance `python -m generator.recipe_check --root .` et construit le site. Le workflow Pages utilise la même dépendance privée après une CI réussie.
+Le second contrôle détecte les images manquantes, les prompts manquants et les images restées sur le placeholder. La CI valide le corpus avec Contract public et qualifie le build avec le builder public épinglé dans [`.builder.json`](.builder.json); elle ne nécessite pas de secret ni de checkout privé Core. Le workflow Pages publie l’artefact qualifié et vérifie sa provenance.
 
 Ne documentez pas `cookigram check`, `python -m generator...`, `npm`, `pytest` ou `ruff` comme outils disponibles localement dans ce dépôt de contenu.
 
