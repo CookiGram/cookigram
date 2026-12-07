@@ -2604,14 +2604,18 @@ static/images/lentilles-saucisses.webp:
     Prompt de correction appliqué le 2026-12-07 (texte exact)
 
     > Edit this original CookiGram lentils and smoked sausages illustration. Keep the lentils, browned smoked sausages, carrot rounds, onion, rustic casserole, lighting, composition and watercolor manga style unchanged. Remove only the scattered fresh parsley/herb leaf garnish from the cooked dish; the recipe uses thyme and bay leaf, with no parsley garnish. Add nothing. Horizontal 16:9.
-  sha256: 3164f545b647e2627b18ac75e7b53b866f904e2d5da9cb9273859368d67fd206
+
+    Prompt de retouche finale appliqué le 2026-12-07 (entrée: WebP précédent, SHA-256 `3164f545b647e2627b18ac75e7b53b866f904e2d5da9cb9273859368d67fd206`; texte exact)
+
+    > Make one extremely narrow edit to this existing CookiGram lentils and smoked sausages illustration. Remove any small green parsley or herb leaves resting on or mixed into the food in the bowl, especially on the sausages. Preserve the food, number and positions of sausages, lentils, carrots, onions, casserole, shadows, composition, colors, lighting, background, and manga watercolor style exactly. Do not remove the green plant in the background. Add nothing and change no other detail. Landscape 16:9.
+  sha256: 2db5b4e8c7ecaff617ef0917fb13111609b8abe104f1d73d4ece343c7b28bd58
   attribution: CookiGram
   generation:
     tool: image_gen
     provider: OpenAI
     model: unknown
     batch: 01a24c20-0299-7180-ab84-8dd6e5b1b34e
-    output: exec-76f446bf-2722-4f12-a4e0-cfc5ba749b4e
+    output: exec-639f1049-01c3-47d7-8b12-0b6e62300c89
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
