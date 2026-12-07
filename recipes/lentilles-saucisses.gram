@@ -1,15 +1,15 @@
 ---
 title: Lentilles aux saucisses fumées
 date_published: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 portions: 4
 prep_time: 15 min
-total_time: 55 min
+total_time: 1 h 5 min
 spiciness: 0
-description: "Lentilles vertes mijotées avec carottes, oignon et saucisses fumées pour un plat rustique riche en saveurs."
+description: "Lentilles vertes mijotées aux saucisses fumées, carotte et oignon; durée indicative hors dorage initial non chronométré."
 nutrition_profile: balanced
 tags: [lentilles, saucisse, cocotte, familial]
-source: https://mesrecettes.leclerc/fr/node/958?source=monELeclerc
+source: https://mesrecettes.leclerc/fr/lentilles-aux-saucisses?source=monELeclerc
 author: E. Leclerc
 scaling:
   enabled: false
@@ -24,10 +24,10 @@ image_credit:
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use/
-  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+  modifications: Illustration générée, retouchée pour retirer le persil non prévu, puis convertie en WebP.
 image_generation:
   provider: OpenAI
-  generated_at: "2026-12-06"
+  generated_at: "2026-12-07"
   prompt_file: image-prompts/lentilles-saucisses.md
 ---
 [Préparer les ingrédients]
