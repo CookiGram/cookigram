@@ -1,7 +1,7 @@
 ---
 title: Spaghetti carbonara
 date_published: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 portions: 4
 prep_time: 20 min
 total_time: 40 min
@@ -18,6 +18,7 @@ flavors:
   pairing: [spaghetti, guanciale, pecorino, poivre]
   notes: [salé, poivré, onctueux]
   harmony: "L'eau des pâtes lie les jaunes et les fromages autour du guanciale doré."
+  tips: "Utiliser uniquement les jaunes de 4 œufs pasteurisés du commerce, dont l'étiquette autorise une préparation insuffisamment cuite; conserver au froid, respecter DLC, hygiène et délai après ouverture. Les 65 °C de la source culinaire sont un repère de texture, pas un barème de pasteurisation. FDA : https://www.fda.gov/food/buy-store-serve-safe-food/what-you-need-to-know-about-egg-safety ; source culinaire : https://www.giallozafferano.com/recipes/Traditional-carbonara.html"
 image: images/spaghetti-carbonara.webp
 image_credit:
   author: CookiGram
@@ -42,14 +43,19 @@ image_generation:
 - Réserver le guanciale avec son gras.
 
 [Préparer la crème d'œufs]
-- Utiliser des jaunes d’œufs vendus pasteurisés; ne pas assimiler le chauffage doux à une pasteurisation.
+- Employer uniquement des œufs pasteurisés du commerce, identifiés comme tels sur l'étiquette; ne pas les remplacer par des œufs ordinaires.
+- Vérifier que l'étiquette ou la notice autorise l'usage des jaunes dans une préparation insuffisamment cuite.
+- Garder les œufs réfrigérés jusqu'à utilisation et respecter la DLC ainsi que le délai après ouverture indiqué par le fabricant.
+- Laver les mains, ustensiles, bol et plan de travail avant et après la manipulation des œufs.
 - Râper le @Grana Padano{30 g} et le @pecorino Romano{40 g} dans un bol en acier.
 - Ajouter les @jaunes d'oeufs{4} et le @poivre moulu{20 g}.
 - Fouetter en ajoutant un peu d'eau de cuisson des pâtes jusqu'à mélange homogène.
 - Poser le bol au-dessus de la casserole d'eau chaude, en laissant une ouverture pour la vapeur.
 - Fouetter continuellement.
 - Verser une louche de gras du guanciale.
-- Fouetter jusqu'à ce que la crème soit chaude, lisse et nappe le fouet; ne pas laisser coaguler.
+- Fouetter continuellement au bain-marie.
+- Mesurer la crème au thermomètre jusqu'à ^{65 C}; cette cible culinaire sourcée ne constitue pas un barème de pasteurisation.
+- Arrêter la cuisson lorsque la crème nappe le fouet sans coaguler.
 
 [Lier et servir]
 - Égoutter les pâtes directement dans le bol d'œufs.

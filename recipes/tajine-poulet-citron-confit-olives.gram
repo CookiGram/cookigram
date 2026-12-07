@@ -1,7 +1,7 @@
 ---
 title: Tajine de poulet au citron confit et olives
 date_published: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 portions: 6
 prep_time: 30 min
 total_time: 1 h 45 min
@@ -18,6 +18,7 @@ flavors:
   pairing: [poulet, citron confit, olives noires, safran]
   notes: [parfumé, acidulé, mijoté]
   harmony: "Le citron confit, les olives noires et le safran parfument le jus de cuisson du poulet."
+  tips: "Vérifier chaque morceau au thermomètre dans sa partie la plus épaisse, sans toucher l'os; ne pas servir avant au moins 74 °C à cœur. La tendreté seule ne confirme pas ce seuil. Santé Canada : https://www.canada.ca/fr/sante-canada/services/conseils-generaux-salubrite/temperatures-securitaires-cuisson-interne.html"
 image: images/tajine-poulet-citron-confit-olives.webp
 image_credit:
   author: CookiGram
@@ -51,4 +52,10 @@ image_generation:
 [Mijoter]
 - Poser le poulet sur les légumes et porter à ébullition.
 - Couvrir la cocotte et enfourner ~{1 h}, jusqu'à cuisson complète et viande qui se détache facilement de l'os.
+
+[Vérifier la cuisson sanitaire]
+- Mesurer au thermomètre numérique le centre de la partie la plus épaisse de chaque morceau, sans toucher l'os; tous doivent atteindre au moins ^{74 C à cœur}.
+- Poursuivre la cuisson au four si une mesure est inférieure à 74 °C.
+- Vérifier de nouveau chaque morceau au thermomètre avant le service.
+- Ne pas servir tant que chaque morceau n'a pas atteint au moins 74 °C.
 - Servir avec du @semoule de blé{quantité selon l’accompagnement voulu} et la @coriandre fraîche{au goût}.

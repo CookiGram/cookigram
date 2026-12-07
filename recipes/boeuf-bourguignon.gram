@@ -1,7 +1,7 @@
 ---
 title: Bœuf bourguignon
 date_published: 2026-12-06
-date_modified: 2026-12-06
+date_modified: 2026-12-07
 portions: 4
 prep_time: 15 min
 total_time: 1 h 30 min
@@ -15,11 +15,12 @@ required_equipment:
   - Instant Pot de 5,7 l / 6 qt, avec manuel du modèle à portée de main
 scaling:
   enabled: false
-  reason: "Quantités adaptées à 4 portions et à une cuve de 5,7 l / 6 qt; la charge et les durées de pression ne se multiplient pas."
+  reason: "Quantités fixées pour 4 portions; la charge dans une cuve de 5,7 l / 6 qt n'est pas testée. Vérifier PC MAX et le manuel exact avant chaque cycle; aucune multiplication automatique."
 flavors:
   pairing: [bœuf, vin rouge, carotte, champignons]
   notes: [mijoté, profond, réconfortant]
   harmony: "Le vin rouge et le bouillon portent les arômes du bœuf, des légumes et des herbes."
+  tips: "Avant pression, déglacer entièrement la cuve et vérifier le liquide fluide ainsi que la limite de remplissage; respecter le manuel du modèle exact. Pour 6 Qt, la FAQ Instant Pot indique 375 ml de liquide aqueux fluide au minimum; la quantité prévue de bouillon est de 400 à 550 ml. Pour une sauce épaisse, la FAQ demande une tasse supplémentaire de liquide fluide; le manuel exact et PC MAX priment. La décompression doit être naturelle et complète; les 15 min sont un repère minimal et le délai additionnel varie. Instant Pot : https://instantpot.com/pages/frequently-asked-questions"
 image: images/boeuf-bourguignon.webp
 image_credit:
   author: CookiGram
@@ -49,16 +50,17 @@ image_generation:
 - Mélanger pour répartir les aromates et la viande.
 
 [Cuire sous pression]
-- Verser le @vin rouge{475 ml} et ajouter le @thym{4 brins} et le @persil{4 brins}.
-- Ajouter le @laurier{1 feuille}.
+- Verser le @vin rouge{475 ml} dans la cuve.
+- Déglacer entièrement le fond à la spatule jusqu'à ce que tous les sucs soient décollés avant la mise sous pression.
+- Ajouter le @thym{4 brins}, le @persil{4 brins} et le @laurier{1 feuille}.
 - Ajouter les @champignons de Paris{300 g, coupés en deux}.
-- Verser le @bouillon de boeuf{400 à 550 ml, jusqu'à couvrir les ingrédients}.
-- Vérifier que la charge reste sous la limite des 2/3 de la cuve.
-- Vérifier que le liquide fluide total dépasse le minimum indiqué dans le manuel du modèle.
+- Verser le @bouillon de boeuf{400 à 550 ml, fluide, jusqu'à couvrir les ingrédients}.
+- Vérifier qu'au moins 400 ml de bouillon fluide sont réellement dans la cuve; ce volume dépasse le repère général Instant Pot de 375 ml pour 6 Qt. Respecter tout minimum supérieur indiqué dans le manuel du modèle exact; ne pas lancer si le minimum n'est pas atteint ou si le liquide est épais sans complément fluide conforme au manuel.
+- Vérifier que le niveau de charge reste sous PC MAX (2/3) et toute limite inférieure indiquée dans le manuel du modèle exact; ne pas lancer si la limite est dépassée.
 - Fermer l'appareil et cuire à haute pression ~{40 min}.
-- Laisser la pression redescendre naturellement ~{15 min}.
-- Libérer prudemment la pression restante selon le manuel de l'appareil.
-- Ouvrir la cuve lorsque l'indicateur confirme la décompression complète.
+- Maintenir la décompression naturelle pendant au moins ~{15 min}; le délai additionnel jusqu'à la chute complète de pression varie avec le modèle et la charge.
+- Ne pas actionner la décompression rapide ni forcer l'ouverture de l'appareil.
+- Ouvrir la cuve conformément au manuel seulement lorsque l'indicateur est abaissé et la soupape redescendue.
 - Retirer les feuilles de laurier et les tiges de thym et de persil.
 
 [Lier la sauce]
