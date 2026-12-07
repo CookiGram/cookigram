@@ -25,12 +25,14 @@ public sur [l'identité d'instance](INSTANCE-IDENTITY.md) précise son rôle et
 ses limites. Le fixture public [`examples/minimal-content`](https://github.com/CookiGram/cookigram-contract/tree/bf7e88cf9347df94cea114ec7c7111f100849b47/examples/minimal-content)
 du Contract épinglé montre son plus petit catalogue de contenu.
 
-## 2. Exécuter le smoke et le build vérifié
+## 2. Enregistrer et exécuter le script vérifié
 
-Exécutez le bloc complet ci-dessous depuis Bash, à la racine du dépôt
-indépendant, après avoir remplacé l'URL exemple par l'URL canonique réelle. Le
-bloc lance directement `bash -s` avec le script complet; ne lancez pas ses
-lignes séparément. Le script applique `set -euo pipefail`, s'arrête à la
+Exécutez le bloc complet ci-dessous depuis une session Bash, à la racine du
+dépôt indépendant, après avoir remplacé l'URL exemple par l'URL canonique
+réelle. Si votre terminal est dans Zsh, entrez d'abord dans Bash puis collez le
+bloc complet. Il enregistre le script hors du dépôt (par défaut
+`$HOME/.cache/cookigram-instance-smoke.sh`) puis le lance en mode `demo`. Le
+bootstrap et le script appliquent `set -euo pipefail`; le script s'arrête à la
 première erreur et utilise un répertoire `mktemp -d` neuf sous
 `COOKIGRAM_TMPDIR` (par défaut le répertoire runtime utilisateur Linux, puis
 `XDG_CACHE_HOME` ou `$HOME/.cache`) pour l'archive, le
@@ -38,10 +40,23 @@ bundle, les deux environnements Python et le site compilé. Aucun résultat d'un
 exécution précédente n'est réutilisé.
 
 ```bash
-COOKIGRAM_TMPDIR="${COOKIGRAM_TMPDIR:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}}" \
-SITE_URL=https://VOTRE-COMPTE.github.io/VOTRE-CUISINE bash -s <<'BASH'
 #!/usr/bin/env bash
 set -euo pipefail
+SCRIPT_PATH="${COOKIGRAM_SCRIPT_PATH:-${XDG_CACHE_HOME:-$HOME/.cache}/cookigram-instance-smoke.sh}"
+mkdir -p "$(dirname "$SCRIPT_PATH")"
+if [[ -e "$SCRIPT_PATH" ]]; then
+  printf 'Le script existe déjà, arrêt sans écrasement : %s\n' "$SCRIPT_PATH" >&2
+  exit 1
+fi
+cat > "$SCRIPT_PATH" <<'INSTANCE_SCRIPT'
+#!/usr/bin/env bash
+set -euo pipefail
+
+MODE="${COOKIGRAM_MODE:-demo}"
+case "$MODE" in
+  demo|build) ;;
+  *) printf 'Mode inconnu : %s (attendu : demo ou build)\n' "$MODE" >&2; exit 2 ;;
+esac
 
 : "${SITE_URL:?Lancez avec SITE_URL=https://COMPTE.github.io/DEPOT}"
 if [[ ! "$SITE_URL" =~ ^https?:// ]] || [[ "$SITE_URL" == *$'\n'* ]] || [[ "$SITE_URL" == *'"'* ]]; then
@@ -143,7 +158,35 @@ for package, expected in (('cookigram-core', '0.1.0'), ('cookigram-contract', '1
 print('Builder packages come from the fresh bundle venv: PASS')
 PY
 
-# Refuse to overwrite any existing user files in the independent repository.
+# Build mode reads the caller's sources and fingerprints them before validation.
+source_fingerprint() {
+  SOURCE_ROOT="$ROOT" python3.14 - <<'PY'
+import hashlib, os
+from pathlib import Path
+root = Path(os.environ['SOURCE_ROOT'])
+h = hashlib.sha256()
+for path in sorted(root.rglob('*')):
+    rel = path.relative_to(root)
+    if '.git' in rel.parts or not path.is_file():
+        continue
+    h.update(rel.as_posix().encode())
+    h.update(b'\0')
+    h.update(path.read_bytes())
+print(h.hexdigest())
+PY
+}
+if [[ "$MODE" == build ]]; then
+  for path in site-config.yaml .gram/ingredients.yaml .gram/ingredient-provenance.yaml recipes; do
+    if [[ ! -e "$path" ]]; then
+      printf 'Source personnalisée requise en mode build : %s\n' "$path" >&2
+      exit 1
+    fi
+  done
+  SOURCE_FINGERPRINT_BEFORE="$(source_fingerprint)"
+fi
+
+# Demo mode alone creates the fixture, and refuses every overwrite.
+if [[ "$MODE" == demo ]]; then
 for path in site-config.yaml .gram/ingredients.yaml .gram/ingredient-provenance.yaml \
   recipes/fiche-demo.gram static/icons/icon.svg static/images/fiche-demo.webp; do
   if [[ -e "$path" ]]; then
@@ -204,6 +247,7 @@ EOF_ICON
 from PIL import Image
 Image.new('RGB', (1, 1), 'white').save('static/images/fiche-demo.webp', 'WEBP')
 PY
+fi
 
 # Validate identical content separately with Contract from source and bundle.
 "$RUN_DIR/venv-contract-source/bin/python" -m cookigram_contract validate .
@@ -211,6 +255,7 @@ PY
 
 # Build outside the checkout with the exact pins checked against the manifest.
 SITE_OUTPUT="$RUN_DIR/site-output"
+[[ ! -e "$SITE_OUTPUT" ]]
 COOKIGRAM_CORE_SHA="$CORE_SHA" \
 COOKIGRAM_CONTRACT_SHA="$CONTRACT_SHA" \
 COOKIGRAM_CONTRACT_ARTIFACT="$CONTRACT_ARTIFACT" \
@@ -224,7 +269,7 @@ EXPECTED_CORE_SHA="$CORE_SHA" \
 EXPECTED_CONTRACT_SHA="$CONTRACT_SHA" \
 EXPECTED_CONTRACT_ARTIFACT="$CONTRACT_ARTIFACT" \
 EXPECTED_CONTRACT_WHEEL_SHA256="$CONTRACT_WHEEL_SHA256" \
-EXPECTED_SITE_NAME='Cuisine Démo' \
+VERIFY_MODE="$MODE" \
 python3.14 - <<'PY'
 import json, os, re
 from pathlib import Path
@@ -237,18 +282,36 @@ assert p['contract_version'] == '1.2.0'
 assert p['contract_source_sha'] == os.environ['EXPECTED_CONTRACT_SHA']
 assert p['contract_artifact'] == os.environ['EXPECTED_CONTRACT_ARTIFACT']
 assert p['contract_sha256'] == os.environ['EXPECTED_CONTRACT_WHEEL_SHA256']
-for relative in (
-    'index.html', 'recipes/fiche-demo/index.html', 'assets/app.js', 'sw.js',
-    'assets/icons/icon.svg', 'assets/images/fiche-demo.webp',
-):
+for relative in ('index.html', 'assets/app.js', 'sw.js', 'provenance.json'):
     assert (site / relative).is_file(), relative
-assert os.environ['EXPECTED_SITE_NAME'] in (site / 'index.html').read_text(encoding='utf-8')
-assert 'Fiche de démonstration' in (site / 'recipes/fiche-demo/index.html').read_text(encoding='utf-8')
+recipe_pages = list((site / 'recipes').glob('*/index.html'))
+assert recipe_pages, 'aucune page de recette générée'
+assert any(item.is_file() for item in (site / 'assets').rglob('*'))
+if os.environ['VERIFY_MODE'] == 'demo':
+    for relative in (
+        'recipes/fiche-demo/index.html',
+        'assets/icons/icon.svg',
+        'assets/images/fiche-demo.webp',
+    ):
+        assert (site / relative).is_file(), relative
+    assert 'Cuisine Démo' in (site / 'index.html').read_text(encoding='utf-8')
+    assert 'Fiche de démonstration' in (site / 'recipes/fiche-demo/index.html').read_text(encoding='utf-8')
 print(json.dumps(p, indent=2, ensure_ascii=False))
-print('Generated HTML, original demo assets, and pinned D1 provenance: PASS')
+print('Generated generic surfaces and pinned D1 provenance: PASS')
 PY
-printf 'Smoke réussi. Site temporaire vérifié : %s\n' "$SITE_OUTPUT"
-BASH
+if [[ "$MODE" == build ]]; then
+  SOURCE_FINGERPRINT_AFTER="$(source_fingerprint)"
+  [[ "$SOURCE_FINGERPRINT_BEFORE" == "$SOURCE_FINGERPRINT_AFTER" ]]
+  printf 'Sources inchangées : %s\n' "$SOURCE_FINGERPRINT_AFTER"
+fi
+printf 'Build vérifié. Site temporaire neuf : %s\n' "$SITE_OUTPUT"
+INSTANCE_SCRIPT
+chmod 700 "$SCRIPT_PATH"
+COOKIGRAM_TMPDIR="${COOKIGRAM_TMPDIR:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}}" \
+TMPDIR="${COOKIGRAM_TMPDIR:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}}" \
+TMPPREFIX="${COOKIGRAM_TMPDIR:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}}/zsh-heredoc." \
+COOKIGRAM_MODE=demo SITE_URL=https://VOTRE-COMPTE.github.io/VOTRE-CUISINE \
+  bash "$SCRIPT_PATH"
 ```
 
 Le script vérifie l'archive avant extraction, puis `SHA256SUMS`, chaque wheel et
@@ -258,10 +321,15 @@ installation ou compilation du bundle ne suit un échec d'empreinte. Les deux
 validations utilisent des environnements neufs distincts : l'un installe
 Contract depuis le SHA source public, l'autre prouve l'absence de Contract
 préinstallé puis installe uniquement les wheels vérifiés avec `--no-index`.
-L'image et l'icône SVG de démonstration sont originales et créées localement;
-le script refuse d'écraser les fichiers homonymes. La fiche est structurelle,
-sans recette ni conseil culinaire : remplacez-la et ses métadonnées par du
-contenu vérifié avant publication.
+
+En mode `demo`, le script refuse d'écraser les chemins de la fiche structurelle
+et de ses assets originaux, puis vérifie explicitement son nom, son slug et ses
+assets. En mode `build`, il ne crée ni ne modifie de source : il exige les
+fichiers personnalisés existants, exécute les deux validations et vérifie que
+l'empreinte de tout le contenu reste identique avant et après le build. Les
+assertions de sortie sont génériques (page d'accueil, JavaScript, service
+worker, au moins une page recette et provenance D1 épinglée), sans imposer le
+nom, le slug ou les assets de la démo.
 
 Le builder enrichit `provenance.json` avec les champs D1 Contract. Le script
 vérifie ces pins effectifs et les surfaces générées contre le manifeste. Le
@@ -286,12 +354,29 @@ snapshot plus récent, qualifiez ensemble sa release, archive, SHA, manifeste et
 source Contract, puis mettez à jour explicitement tous les pins. Ne changez pas
 les pins du catalogue officiel.
 
-## 4. Activer séparément GitHub Pages
+## 4. Reconstruire après personnalisation; publication séparée
 
-Le smoke construit et vérifie un site temporaire; il ne déploie rien. Après
-avoir remplacé la fiche démo par du contenu prêt à publier, reconstruisez et
-vérifiez le site. Le script affiche le chemin absolu `site-output` vérifié;
-copiez ce chemin comme `SITE_OUTPUT`, puis exécutez depuis la racine du dépôt :
+Après avoir remplacé la fiche démo par votre identité, vos recettes, ingrédients
+et assets validés, exécutez le même script en mode `build` depuis la racine du
+dépôt indépendant. Cette commande n'initialise aucun fichier source et ne
+déploie rien :
+
+```bash
+SCRIPT_PATH="${COOKIGRAM_SCRIPT_PATH:-${XDG_CACHE_HOME:-$HOME/.cache}/cookigram-instance-smoke.sh}"
+COOKIGRAM_TMPDIR="${COOKIGRAM_TMPDIR:-${XDG_RUNTIME_DIR:-/run/user/$(id -u)}}"
+TMPDIR="$COOKIGRAM_TMPDIR" TMPPREFIX="$COOKIGRAM_TMPDIR/zsh-heredoc." \
+COOKIGRAM_TMPDIR="$COOKIGRAM_TMPDIR" \
+COOKIGRAM_MODE=build SITE_URL=https://VOTRE-COMPTE.github.io/VOTRE-CUISINE \
+  bash "$SCRIPT_PATH"
+```
+
+Le script affiche le chemin absolu du site temporaire vérifié dans un
+répertoire neuf. Inspectez cet artefact et sa provenance avant d'activer
+séparément une publication statique. La publication réelle n'est pas couverte
+par ce smoke.
+
+Pour publier ultérieurement, copiez le chemin exact affiché comme
+`SITE_OUTPUT`, puis exécutez depuis la racine du dépôt :
 
 ```bash
 SITE_OUTPUT=/chemin/absolu/affiche/par/le/script/site-output
