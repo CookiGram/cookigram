@@ -44,7 +44,7 @@ Invariants :
 * un catalogue se déclare conforme **sans Core** ;
 * la qualification Pages et sa provenance ne sont jamais affaiblies.
 
-## Cartographie CI réelle (état audité 2026-09-21)
+## Cartographie CI réelle (état vérifié 2026-12-06)
 
 ### `cookigram-contract`
 
@@ -57,8 +57,8 @@ Invariants :
 | Job | Valide | Propriétaire | Dépend de Core | Dépend du catalogue officiel | Corpus | Déclenchement | Bloque les PR | Duplication |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `recipe-check` (`ci.yml`) | pin Contract (`CONTRACT_VERSION`/`CONTRACT_SHA`), `cookigram_contract validate .`, images/prompts, lint SEO, planner JS, tests unitaires | Catalogue | non | soi-même | complet | PR + push `main` + dispatch | oui | non — c'est la validation de référence |
-| `qualified-pages-artifact` (`ci.yml`) | build complet avec le **builder public pinné** (`.builder.json` + `.core-version`, SHA256 vérifié), `check-generated-surfaces`, `provenance.json`, upload `cookigram-pages-<sha>` | Publication | builder public pinné, sans secret | soi-même | complet | PR + push `main` + dispatch | oui (gate de qualification) | non — c'est la preuve de constructibilité |
-| `private-integration` (`ci.yml`) | `generator.recipe_check --root .` + build complet avec **checkout privé** de Core (`CORE_SSH_KEY`) | ambiguë (logique moteur hébergée côté catalogue) | oui, privé, secret | soi-même | complet | push de confiance uniquement (jamais les PR) | non | **oui** — voir écarts E1/E2 |
+| `qualified-pages-artifact` (`ci.yml`) | build complet avec le **builder public pinné** (`.builder.json` + `.core-version`, SHA256 vérifié), `check-generated-surfaces`, `provenance.json`, upload `cookigram-pages-<sha>` | Publication | builder public pinné, sans secret | soi-même | complet | push `main` + dispatch | gate de qualification sur push | non — c'est la preuve de constructibilité |
+| `qualified-pages-pr-check` (`ci.yml`) | même build qualifié et provenance, sans publication | Publication | builder public pinné, sans secret | soi-même | complet | PR, y compris forks | oui | non — qualification PR sans artefact publiable |
 | `build` (`pages.yml`) | déploie **exactement** l'artefact qualifié (vérification `provenance.json`, pas de rebuild) | Publication | non (artefact déjà qualifié) | soi-même | artefact | `workflow_run` CI `main` verte + dispatch manuel | n/a | non |
 | `sync` (`sync-core-pin.yml`) | converge `.core-version` + `.builder.json` vers le builder vérifié, rejoue la CI candidate puis `main`, puis Pages | Publication | release publique du builder | soi-même | complet (via CI rejouées) |toutes les 15 min + `repository_dispatch` + dispatch | n/a | amplification assumée (voir E5) |
 
@@ -69,36 +69,35 @@ Invariants :
 | `recipe-check` | `generator.recipe_check tests/fixtures/recipes` (7 fixtures) | Core | soi-même | non | fixtures | PR + push `main` + dispatch | oui | non — conforme à la cible |
 | `fast-checks` | `pre_pr_check --fast` (lint, types, JS) | Core | soi-même | non | fixtures | PR + push `main` + dispatch | oui | non |
 | `engine-tests` | `pytest` (couverture 80 %) + `generator.build` (contenu Core local) | Core | soi-même | non | local | PR + push `main` + dispatch | oui | non |
-| `e2e` (Playwright) | PWA complète construite depuis `CookiGram/cookigram@b5faade` (`CONTENT_DIR=cookigram-content`) | Core | soi-même | **oui — checkout pinné du catalogue officiel à chaque run** | officiel complet | PR + push `main` + dispatch | oui | voir écart E3 |
-| `publish` (`publish-builder.yml`) | exige la CI Core verte pour le SHA exact, publie le wheel immuable `core-<sha7>` + `builder-provenance.json` vers les releases publiques, déclenche `core-builder-published` | Release Core | soi-même | transitivement (via `e2e`) | n/a | CI `main` verte + dispatch | n/a | non |
+| `e2e` (Playwright) | PWA complète construite sur les fixtures Core (`tests/fixtures/recipes`) | Core | soi-même | non | fixtures | PR + push `main` + dispatch | oui | non — le catalogue officiel passe par compat-catalog |
+| `publish` (`publish-builder.yml`) | exige la CI Core verte pour le SHA exact, publie le wheel immuable et le builder public qualifié `core-<sha7>` + `builder-provenance.json` vers les releases publiques, déclenche `core-builder-published` | Release Core | soi-même | non — E2E utilise les fixtures; compat-catalog teste le catalogue officiel séparément | n/a | CI `main` verte + dispatch | n/a | non |
+| `compat` (`compat-catalog.yml`) | valide Contract, construit Core et exécute Playwright sur le catalogue officiel; résume les SHA Core, catalogue et Contract | Compatibilité | source Core testé | oui | officiel complet | hebdomadaire, après publication réussie du builder, ou dispatch manuel | n/a | preuve dédiée hors CI normale |
 
 ## Écarts classés (selon #318)
 
-* **E1 — duplication évidente.** `private-integration` (`recipe_check` + build
-  complet, corpus officiel) refait ce que `qualified-pages-artifact` prouve
-  déjà avec le même Core pinné (via le builder public vérifié), en plus de la
-  validation Contract de `recipe-check`. Trois validations du corpus complet
-  sur chaque push `main`.
-* **E2 — responsabilité mal placée.** `private-integration` fait du dépôt
-  catalogue le porteur d'une logique moteur (`generator.recipe_check`) :
-  le catalogue ne doit devoir sa conformité qu'à Contract. Si Contract passe
-  mais Core échoue, l'invariant dit bug Core / lacune Contract — pas une
-  recette invalide.
-* **E3 — dépendance Core → catalogue officiel en CI normale.** Le job `e2e`
-  de Core checkout le catalogue officiel à chaque PR Core. Les specs e2e
-  n'utilisent pourtant que des contenus génériques ou des slugs présents dans
-  les fixtures (`butter-chicken`, `curry-poulet-noix-coco`, comptes `> 0`) ;
-  `playwright.config.js` bascule déjà sur
-  `--recipes-dir tests/fixtures/recipes` quand `CONTENT_DIR` est absent.
-  Cible : e2e de PR sur fixtures ; catalogue officiel réservé au workflow de
-  compatibilité.
-* **E4 — intégration légitime mais trop fréquente (à conserver au bon
-  niveau).** La preuve « tel Core construit tel catalogue » reste utile, mais
-  elle n'a pas sa place dans chaque PR Core ni dans chaque push catalogue :
-  workflow dédié `compat-catalog.yml` côté Core — `workflow_dispatch`,
-  hebdomadaire, après release Core / changement de Contract — avec
-  validation Contract du catalogue, build avec le Core ciblé, smoke E2E
-  minimal, résultat visible. Aucun équivalent n'existe aujourd'hui.
+* **E1 — intégration privée retirée (#318).** Le job `private-integration` a
+  été supprimé : la conformité du catalogue relève de Contract et la
+  constructibilité est qualifiée par `qualified-pages-artifact` avec le
+  builder public épinglé, dont les empreintes et le manifest sont vérifiés.
+  La compatibilité source Core × catalogue reste au workflow dédié
+  `compat-catalog.yml` de Core; aucune validation moteur privée redondante ne
+  s'exécute dans la CI du catalogue.
+* **E2 — gate éditorial distinct.** `--strict-atomic` reste appliqué aux
+  recettes modifiées dans `qualified-pages-artifact` et
+  `qualified-pages-pr-check`. C'est une exigence éditoriale supplémentaire du
+  catalogue officiel, distincte de la conformité publique Contract; elle ne
+  remplace ni n'assouplit aucun contrôle.
+* **E3 — CI Core sur fixtures (acquis).** Le job `e2e` de Core ne checkout
+  pas le catalogue officiel. Sans `CONTENT_DIR`,
+  `playwright.config.js` passe `--recipes-dir tests/fixtures/recipes`; le
+  workflow `compat-catalog.yml` réserve les parcours du catalogue officiel à
+  la qualification dédiée.
+* **E4 — compatibilité source × catalogue hors CI normale (acquis).** Le
+  workflow Core [`compat-catalog.yml`](https://github.com/CookiGram/cookigram-core/blob/main/.github/workflows/compat-catalog.yml)
+  existe et s'exécute chaque semaine, après une publication réussie du builder
+  ou sur dispatch manuel. Il valide Contract, construit et teste avec le Core
+  source sélectionné, puis publie les trois SHA qualifiés. Le run
+  `47639421357` est la preuve historique de qualification de cette chaîne.
 * **E5 — amplification assumée, conforme.** `sync-core-pin` rejoue la CI
   (candidate puis `main`) puis Pages : chaque run qualifie un commit distinct
   avec provenance vérifiée. Ce n'est pas une duplication de logique, c'est la
@@ -108,34 +107,55 @@ Invariants :
   catalogue officiel ; CI Contract sur exemples ; déploiement Pages sans
   rebuild avec vérification de provenance.
 
-## Dérive de version connue (non corrigée ici)
+## Qualification acquise — Contract 1.2.0
 
-Le contrat est publié en **1.1.0** (opt-in Meal Composition, rétrocompatible)
-et Core exige la lib `cookigram-contract` **1.1.0**
-(`generator/meal_composition.py`), mais la chaîne de qualification affiche
-partout `contract_version: 1.0.0` (CI catalogue, `builder-provenance.json`,
-garde `sync-core-pin`). Fonctionnel aujourd'hui, mais l'étiquette de
-provenance ne reflète plus le contrat réellement embarqué. La bascule
-coordonnée 1.0.0 → 1.1.0 (3 dépôts + releases) recoupe le builder hermétique
-(`cookigram-core#298`) : traitée comme suite, pas dans ce slice.
+La bascule coordonnée est terminée : Contract PR [#6](https://github.com/CookiGram/cookigram-contract/pull/6)
+a publié `v1.2.0`, Core PR [#454](https://github.com/CookiGram/cookigram-core/pull/454)
+a intégré le contrat et le builder hermétique, puis catalogue PR
+[#671](https://github.com/CookiGram/cookigram/pull/671) a aligné les pins et
+la documentation. Le merge catalogue est `88bc85a799ffd644646d0fc1cf6b351772322629`.
 
-Note : `scripts/check-pins.py` résout le tag Contract via l'URL historique
-`PierreCsn/cookigram-contract.git` alors que les workflows et la documentation
-utilisent `CookiGram/cookigram-contract.git`. Les deux résolvent aujourd'hui
-vers le même SHA (`b567e88…`), donc simple note d'hygiène, sans changement.
+Les valeurs qualifiées actuelles sont Contract `1.2.0`, source
+`bf7e88cf9347df94cea114ec7c7111f100849b47`, Core
+`724df691abc318edc31ed6470862253c3b487dd7`, builder release `core-724df69`,
+artefact `cookigram-builder-724df69.tar.gz`, SHA256
+`81437ace50aec13f0ca81c21ff90c925079b3e80db3591fad0aae5ba55c99862`.
+La version reste informative; `contract_source_sha` et le manifeste prouvent
+l'identité du contrat embarqué.
 
-## Self-hosting tiers : chemin explicite
+Qualification initiale historique : Contract `47535254065`, CI Core
+`47639088390`, instance tierce `47639088398`, compatibilité catalogue
+`47639421357`, publication builder `47639389642`, CI catalogue `47643643017`
+et Pages `47643728641`. Ces runs qualifient les SHAs de leur exécution, dont
+le merge #671; ils ne remplacent pas la CI d'un commit ultérieur.
+
+## Self-hosting tiers : chemin explicite et qualifié
 
 Pour construire sa propre Cuisine sans secret ni dépendance privée :
 
 ```bash
-# 1. Valider son catalogue avec le contrat public (aucun Core requis)
-pip install "git+https://github.com/CookiGram/cookigram-contract.git@v1.0.0"
+# 1. Valider le catalogue avec le Contract public pinné (aucun secret Core)
+CONTRACT_SHA=bf7e88cf9347df94cea114ec7c7111f100849b47
+pip install "git+https://github.com/CookiGram/cookigram-contract.git@${CONTRACT_SHA}"
 python -m cookigram_contract validate .
 
-# 2. Construire avec un builder Core versionné et vérifié (SHA256)
-#    voir releases "core-*" de CookiGram/cookigram : wheel + builder-provenance.json
-pip install "<builder-wheel-vérifié>"
+# 2. Télécharger le bundle public correspondant aux pins actuels
+BUILDER_RELEASE=core-724df69
+BUILDER_ARTIFACT=cookigram-builder-724df69.tar.gz
+BUILDER_SHA256=81437ace50aec13f0ca81c21ff90c925079b3e80db3591fad0aae5ba55c99862
+curl -fL "https://github.com/CookiGram/cookigram/releases/download/${BUILDER_RELEASE}/${BUILDER_ARTIFACT}" -o "/tmp/${BUILDER_ARTIFACT}"
+printf '%s  %s\n' "$BUILDER_SHA256" "/tmp/${BUILDER_ARTIFACT}" | sha256sum --check
+mkdir -p /tmp/cookigram-builder
+tar -xzf "/tmp/${BUILDER_ARTIFACT}" -C /tmp/cookigram-builder
+(cd /tmp/cookigram-builder && sha256sum --check SHA256SUMS)
+CORE_SHA="$(tr -d '[:space:]' < .core-version)"
+python scripts/check-pins.py --check-manifest /tmp/cookigram-builder/manifest.json \
+  --core-sha "$CORE_SHA" --contract-source-sha "$CONTRACT_SHA"
+python -m pip install "Jinja2==3.1.6" "PyYAML==6.0.2" "Pillow==11.3.0"
+python -m pip install --no-index --no-deps \
+  /tmp/cookigram-builder/cookigram_core-*.whl \
+  /tmp/cookigram-builder/cookigram_contract-*.whl
+# Le site statique doit toujours être construit avec ce builder vérifié.
 python -m generator.build --content-dir . --output _site
 ```
 
@@ -145,18 +165,17 @@ L'identité déclarative / white-label relève de `cookigram-core#324` et la
 frontière visuelle Core / instance de `CookiGram/cookigram#391` : ce document
 ne les recouvre pas.
 
-## Suites proposées (hors slice, à décider)
+## Suites acquises
 
-1. Core : faire passer `e2e` de la CI normale sur fixtures (retirer le
-   checkout `cookigram-content` de `ci.yml`) — après vérification locale que
-   les 18 specs passent sur les 7 fixtures.
-2. Core : créer `compat-catalog.yml` (`schedule` hebdo + `workflow_dispatch`
-   + déclenchement post-release) : checkout catalogue officiel, validation
-   Contract, build avec le Core ciblé, smoke E2E minimal.
-3. Catalogue : reconvertir ou supprimer `private-integration` une fois (2) en
-   place, sans affaiblir `qualified-pages-artifact` ni `pages.yml`.
-4. Coordonner la bascule `contract_version` 1.0.0 → 1.1.0 avec #298 (provenance
-   du builder = version réellement embarquée).
+1. Core CI utilise les fixtures pour E2E; le catalogue officiel est testé
+   séparément par `compat-catalog.yml`.
+2. Core `compat-catalog.yml` est planifié chaque semaine, après publication
+   réussie du builder et sur dispatch manuel.
+3. La CI catalogue n'a plus `private-integration`; elle garde Contract,
+   builder public qualifié, Pages, provenance et les deux gates
+   `strict-atomic`.
+4. Les PR Contract #6, Core #454 et Catalogue #671 ont coordonné Contract
+   1.2.0, le bundle hermétique et les pins de publication réels.
 
 ## Décisions arrêtées (revue de maintenabilité, 2026-09-22)
 
@@ -171,15 +190,14 @@ Réutilise les issues existantes, sans doublon : #400, #404, #414, #391,
   comme preuve. Soudure exigée : `CONTRACT_SHA == manifest.contract.source_sha`
   dans `ci.yml` et `sync-core-pin.yml`. Nommage canonique :
   `contract_source_sha` (pas de second champ `contract_sha`) ; #404 se
-  résout en constatant cette couverture. Séquencement : après le bundle
-  Core #298/#359 puis rebase de #400.
+  résout en constatant cette couverture. Le bundle hermétique et la
+  qualification Contract 1.2.0 sont acquis par Core #454 et Catalogue #671.
 * **D2 — preuve source × corpus hors push.** La preuve « tel Core source
   construit tel catalogue » est conservée mais sort du push catalogue :
   domicile `compat-catalog.yml` côté Core (suites 1–2 ci-dessus), fréquence
-  hebdo + post-release + changement de Contract ; `private-integration`
-  reconvertie ou supprimée une fois (2) en place (suite 3), sans affaiblir
-  `qualified-pages-artifact` ni `pages.yml`. Le robot `sync-core-pin` est
-  conservé (E5) ; en régime multi-agents, aucun second writer sur
+  hebdomadaire et après publication réussie du builder. `private-integration` est
+  supprimé; `qualified-pages-artifact` et `pages.yml` restent intacts. Le robot
+  `sync-core-pin` est conservé (E5) ; en régime multi-agents, aucun second writer sur
   `.core-version` / `.builder.json` / `automation/core-pin`.
 * **D3 — gate unique conservé, oracles partitionnés.** Le gate « corpus
   publiable » reste unique pour l'expérience contributeur ; l'oracle des
@@ -187,6 +205,6 @@ Réutilise les issues existantes, sans doublon : #400, #404, #414, #391,
   frontière : le contenu n'oracle pas le rendu moteur (relève #391/#318),
   dureté des tests suivie en #414, visuels d'instance en #393/#396. Aucune
   nouvelle issue : chaque versant a déjà son porteur.
-* **Non-décisions assumées.** URL remote historique (hygiène, résout
-  identique aujourd'hui) ; snapshots et `prototype/` sandbox (couverts par
-  #414) ; bascule d'étiquette 1.0.0 → 1.1.0 coordonnée avec #298 (suite 4).
+* **Non-décisions assumées.** snapshots et `prototype/` sandbox (couverts par
+  #414) ; l'étiquette de version reste informative, le SHA Contract source
+  reste l'identité probante.

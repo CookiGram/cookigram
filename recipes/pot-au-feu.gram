@@ -1,0 +1,55 @@
+---
+title: Pot-au-feu traditionnel
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 4
+prep_time: 30 min
+total_time: 1 h 30 min
+spiciness: 0
+description: "Bœuf doucement cuit au bouillon avec poireaux, carottes, navets et pommes de terre, servi avec son bouillon clair."
+nutrition_profile: balanced
+tags: [boeuf, mijoté, cocotte-minute, légumes]
+source: https://www.seb.fr/recette/Pot-au-feu/r/12066
+author: SEB
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [paleron, poireau, carotte, bouillon]
+  notes: [bouilli, clair, réconfortant]
+  harmony: "La cuisson sous pression parfume les légumes et attendrit le paleron dans un bouillon clair."
+image: images/pot-au-feu.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/pot-au-feu.md
+---
+[Démarrer le bouillon]
+- Vérifier l’état des soupapes conformément au manuel de la cocotte-minute.
+- Piquer le @paleron de boeuf{600 g} à plusieurs endroits.
+- Placer la viande dans une #cocotte-minute{} avec l'@eau{2 l}.
+- Porter à ébullition à feu moyen.
+- Écumer soigneusement pour éviter que la mousse n'obstrue les soupapes.
+
+[Cuire la viande et les légumes]
+- Couper les @poireaux{2 pièces}, les @carottes{4 pièces} et les @navet{2 pièces} en gros tronçons.
+- Couper le @céleri{1 branche} en gros tronçons.
+- Ajouter les légumes, l'@oignon{1 pièce, piqué de 2 clous de girofle} et le @bouquet garni{1} dans la cocotte.
+- Ajouter le @sel{selon le goût} et le @poivre moulu{selon le goût}.
+- Fermer la cocotte.
+- Dès que la vapeur s'échappe, réduire la source de chauffe et cuire ~{50 min}.
+
+[Ajouter les pommes de terre]
+- Éplucher et couper les @pommes de terre{600 g} en deux pendant la première cuisson.
+- Libérer la vapeur selon les consignes du fabricant avant ouverture.
+- Ajouter les pommes de terre dans la cocotte.
+- Refermer et cuire sous pression ~{10 min}.
+- Libérer la vapeur selon les consignes du fabricant avant ouverture.
+- Vérifier la tendreté de la viande et des légumes.
+- Servir avec le bouillon.

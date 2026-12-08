@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check the immutable references shared by the public and private pipelines.
+"""Check immutable references used by public validation and publication.
 
 The checker intentionally validates provenance metadata only.  Recipe parsing
 belongs to ``cookigram-contract`` and the private Core, so this script does
@@ -9,6 +9,7 @@ not duplicate either parser.
 from __future__ import annotations
 
 import argparse
+import ast
 import json
 import os
 import re
@@ -75,8 +76,31 @@ def _workflow_data(root: Path, findings: list[Finding]) -> dict[Path, dict[str, 
     for relative in WORKFLOWS:
         path = root / relative
         try:
-            loaded = yaml.safe_load(path.read_text(encoding="utf-8"))
-        except (OSError, yaml.YAMLError) as exc:
+            text = path.read_text(encoding="utf-8")
+            document = yaml.compose(text)
+            visited: set[int] = set()
+
+            def reject_duplicate_keys(node: Any) -> None:
+                if id(node) in visited:
+                    return
+                visited.add(id(node))
+                if isinstance(node, yaml.MappingNode):
+                    keys: set[tuple[str, str]] = set()
+                    for key_node, value_node in node.value:
+                        identity = (key_node.tag, key_node.value) if isinstance(key_node, yaml.ScalarNode) else (key_node.tag, repr(key_node))
+                        if identity in keys:
+                            raise ValueError(f"clé YAML dupliquée: {identity[1]}")
+                        keys.add(identity)
+                        reject_duplicate_keys(key_node)
+                        reject_duplicate_keys(value_node)
+                elif isinstance(node, yaml.SequenceNode):
+                    for child in node.value:
+                        reject_duplicate_keys(child)
+
+            if document is not None:
+                reject_duplicate_keys(document)
+            loaded = yaml.safe_load(text)
+        except (OSError, yaml.YAMLError, ValueError) as exc:
             findings.append(Finding("invalid-workflow", "error", f"{relative}: {exc}"))
             continue
         if not isinstance(loaded, dict):
@@ -157,13 +181,247 @@ def _check_reproducibility(root: Path, data: dict[Path, dict[str, Any]], finding
                 )
             )
         if writes_provenance and ("write-provenance.py" not in text or "SOURCE_DATE_EPOCH" not in text):
-                findings.append(
-                    Finding(
-                        "provenance-epoch-missing",
-                        "error",
-                        f"{relative} : provenance.json doit passer par scripts/write-provenance.py avec SOURCE_DATE_EPOCH (#434).",
-                    )
+            findings.append(
+                Finding(
+                    "provenance-epoch-missing",
+                    "error",
+                    f"{relative} : provenance.json doit passer par scripts/write-provenance.py avec SOURCE_DATE_EPOCH (#434).",
                 )
+            )
+
+
+def _verified_builder_job_finding(
+    job_name: str,
+    job: object,
+    config: object,
+    core_pin: str | None,
+) -> Finding | None:
+    """Require the bounded, pinned-builder sequence used by both CI gates.
+
+    This deliberately recognizes the repository's named steps and exact data
+    links instead of attempting to interpret arbitrary shell code.
+    """
+    code = "public-builder-not-verified-in-ci"
+    details = {"job": job_name}
+
+    def fail() -> Finding:
+        return Finding(code, "error", f"{job_name} ne vérifie pas entièrement le builder public épinglé.", details)
+
+    def active_lines(run: object, *, allow_conditionals: bool = False) -> list[str] | None:
+        if not isinstance(run, str):
+            return None
+        lines = [line.strip() for line in run.splitlines() if line.strip() and not line.lstrip().startswith("#")]
+        forbidden = ("exit ", "return ", "false ")
+        if any(line.startswith(forbidden) or "|| true" in line for line in lines):
+            return None
+        if not allow_conditionals and any(line.startswith(("if ", "then", "fi")) for line in lines):
+            return None
+        return lines
+
+    if not isinstance(job, dict) or not isinstance(config, dict):
+        return fail()
+    job_env = job.get("env")
+    if not isinstance(job_env, dict):
+        return fail()
+    expected_job_if = (
+        "${{ github.event_name != 'pull_request' }}"
+        if job_name == "qualified-pages-artifact"
+        else "${{ github.event_name == 'pull_request' }}"
+    )
+    if job.get("if") != expected_job_if or (
+        "continue-on-error" in job and job["continue-on-error"] is not False
+    ):
+        return fail()
+    steps = job.get("steps")
+    if not isinstance(steps, list):
+        return fail()
+    names = (
+        "Read pinned public builder",
+        "Verify pins",
+        "Download and verify pinned builder",
+        "Extract and verify Core + Contract bundle",
+        "Install pinned builder",
+        "Build qualified static site once",
+        "Verify generated site and write qualification provenance",
+    )
+    indexed: dict[str, tuple[int, dict[str, Any]]] = {}
+    for index, step in enumerate(steps):
+        if not isinstance(step, dict):
+            continue
+        name = step.get("name")
+        if name in names:
+            if name in indexed:
+                return fail()
+            indexed[name] = (index, step)
+    if any(name not in indexed for name in names):
+        return fail()
+    if [indexed[name][0] for name in names] != sorted(indexed[name][0] for name in names):
+        return fail()
+    for _, step in indexed.values():
+        if "if" in step or (
+            "continue-on-error" in step and step["continue-on-error"] is not False
+        ):
+            return fail()
+
+    reader = indexed[names[0]][1]
+    if reader.get("shell") != "bash" or reader.get("id") != "builder" or sum(
+        1 for step in steps if isinstance(step, dict) and step.get("id") == "builder"
+    ) != 1:
+        return fail()
+    read_run = reader.get("run", "")
+    if not isinstance(read_run, str):
+        return fail()
+    python_blocks = list(re.finditer(r"python - <<'PY' >> \"\$GITHUB_OUTPUT\"\n(.*?)\nPY(?=\n|$)", read_run, re.S))
+    if len(python_blocks) != 1:
+        return fail()
+    required_fields = (
+        "release", "artifact", "sha256", "core_sha", "contract_version",
+        "contract_source_sha", "contract_artifact", "contract_sha256",
+    )
+    fields_literal = "(" + ", ".join(f'"{field}"' for field in required_fields) + ")"
+    expected_reader = f'''import json
+from pathlib import Path
+data = json.loads(Path(".builder.json").read_text(encoding="utf-8"))
+for key in {fields_literal}:
+    value = data.get(key)
+    if not isinstance(value, str) or not value.strip():
+        raise SystemExit(f"Invalid .builder.json field: {{key}}")
+    print(f"{{key}}={{value}}")
+'''
+    try:
+        actual_ast = ast.dump(ast.parse(python_blocks[0].group(1)), include_attributes=False)
+        expected_ast = ast.dump(ast.parse(expected_reader), include_attributes=False)
+    except SyntaxError:
+        return fail()
+    if actual_ast != expected_ast:
+        return fail()
+    reader_block = python_blocks[0]
+    active_reader_preamble = active_lines(read_run[:reader_block.start()])
+    active_reader_opener = read_run[reader_block.start():].splitlines()[0]
+    active_reader_suffix = active_lines(read_run[reader_block.end():])
+    core_pin_check = 'test "$(tr -d \'[:space:]\' < .core-version)" = "$(python -c \'import json; print(json.load(open(".builder.json"))["core_sha"])\')"'
+    if (
+        active_reader_preamble != ["set -euo pipefail"]
+        or active_reader_opener != "python - <<'PY' >> \"$GITHUB_OUTPUT\""
+        or active_reader_suffix != [core_pin_check]
+    ):
+        return fail()
+
+    builder_version = config.get("contract_version")
+    if (
+        not isinstance(config.get("release"), str)
+        or not config.get("release")
+        or not isinstance(config.get("artifact"), str)
+        or not config.get("artifact")
+        or not isinstance(config.get("sha256"), str)
+        or re.fullmatch(r"[0-9a-f]{64}", config["sha256"]) is None
+        or not isinstance(core_pin, str)
+        or config.get("core_sha") != core_pin
+        or not isinstance(config.get("contract_source_sha"), str)
+        or SHA_RE.fullmatch(config["contract_source_sha"]) is None
+        or not isinstance(config.get("contract_artifact"), str)
+        or not config.get("contract_artifact")
+        or not isinstance(config.get("contract_sha256"), str)
+        or re.fullmatch(r"[0-9a-f]{64}", config["contract_sha256"]) is None
+        or not isinstance(builder_version, str)
+        or not VERSION_RE.fullmatch(builder_version)
+        or job_env.get("CONTRACT_VERSION") != builder_version
+        or job_env.get("CONTENT_SHA") != "${{ github.sha }}"
+    ):
+        return fail()
+
+    verify_pins = indexed["Verify pins"][1]
+    if verify_pins.get("run") != "python scripts/check-pins.py --json":
+        return fail()
+
+    download = indexed["Download and verify pinned builder"][1]
+    outputs = {
+        "BUILDER_RELEASE": "${{ steps.builder.outputs.release }}",
+        "BUILDER_ARTIFACT": "${{ steps.builder.outputs.artifact }}",
+        "BUILDER_SHA256": "${{ steps.builder.outputs.sha256 }}",
+    }
+    if download.get("env") != outputs:
+        return fail()
+    active_download = active_lines(download.get("run"))
+    required_download_lines = [
+        "set -euo pipefail",
+        'builder_path="$RUNNER_TEMP/$BUILDER_ARTIFACT"',
+        'builder_url="https://github.com/${GITHUB_REPOSITORY}/releases/download/${BUILDER_RELEASE}/${BUILDER_ARTIFACT}"',
+        'echo "Builder source: $builder_url"',
+        'echo "Expected SHA256: $BUILDER_SHA256"',
+        'curl --fail --location --retry 3 --output "$builder_path" "$builder_url"',
+        'printf \'%s  %s\\n\' "$BUILDER_SHA256" "$builder_path" | sha256sum --check --status',
+        'echo "SHA256 verification: PASS"',
+    ]
+    if active_download != required_download_lines:
+        return fail()
+
+    bundle = indexed["Extract and verify Core + Contract bundle"][1]
+    if bundle.get("env") != {"BUILDER_ARTIFACT": "${{ steps.builder.outputs.artifact }}"}:
+        return fail()
+    active_bundle = active_lines(bundle.get("run"))
+    required_bundle_lines = [
+        "set -euo pipefail",
+        'mkdir -p "$RUNNER_TEMP/builder"',
+        'tar -xzf "$RUNNER_TEMP/$BUILDER_ARTIFACT" -C "$RUNNER_TEMP/builder"',
+        '(cd "$RUNNER_TEMP/builder" && sha256sum --check SHA256SUMS)',
+        'python scripts/check-pins.py --check-manifest "$RUNNER_TEMP/builder/manifest.json" --core-sha "${{ steps.builder.outputs.core_sha }}" --contract-source-sha "${{ steps.builder.outputs.contract_source_sha }}"',
+    ]
+    if active_bundle != required_bundle_lines:
+        return fail()
+
+    install = indexed["Install pinned builder"][1]
+    if install.get("env") != {"BUILDER_ARTIFACT": "${{ steps.builder.outputs.artifact }}"}:
+        return fail()
+    active_install = active_lines(install.get("run"))
+    install_deps = 'pip install "Jinja2==3.1.6" "PyYAML==6.0.2" "Pillow==11.3.0"'
+    wheel_install = 'pip install --no-index --no-deps "$RUNNER_TEMP/builder"/cookigram_core-*.whl "$RUNNER_TEMP/builder"/cookigram_contract-*.whl'
+    if active_install != ['python -m pip install --upgrade "pip==25.3"', install_deps, wheel_install]:
+        return fail()
+
+    build = indexed["Build qualified static site once"][1]
+    expected_build_env = {
+        "COOKIGRAM_CORE_SHA": "${{ steps.builder.outputs.core_sha }}",
+        "COOKIGRAM_CONTRACT_SHA": "${{ steps.builder.outputs.contract_source_sha }}",
+        "COOKIGRAM_CONTRACT_ARTIFACT": "${{ steps.builder.outputs.contract_artifact }}",
+        "COOKIGRAM_CONTRACT_SHA256": "${{ steps.builder.outputs.contract_sha256 }}",
+    }
+    build_env = build.get("env", {})
+    if not isinstance(build_env, dict) or any(build_env.get(key) != value for key, value in expected_build_env.items()) or build.get("run") != "python -m generator.build --content-dir . --output _site":
+        return fail()
+    provenance = indexed["Verify generated site and write qualification provenance"][1]
+    provenance_env = provenance.get("env", {})
+    if (
+        not isinstance(provenance_env, dict)
+        or provenance_env.get("BUILDER_RELEASE") != "${{ steps.builder.outputs.release }}"
+        or provenance_env.get("BUILDER_ARTIFACT") != "${{ steps.builder.outputs.artifact }}"
+        or provenance_env.get("BUILDER_SHA256") != "${{ steps.builder.outputs.sha256 }}"
+        or provenance_env.get("BUILDER_CORE_SHA") != "${{ steps.builder.outputs.core_sha }}"
+        or provenance_env.get("COOKIGRAM_CONTRACT_SHA") != "${{ steps.builder.outputs.contract_source_sha }}"
+        or provenance_env.get("COOKIGRAM_CONTRACT_ARTIFACT") != "${{ steps.builder.outputs.contract_artifact }}"
+        or provenance_env.get("COOKIGRAM_CONTRACT_SHA256") != "${{ steps.builder.outputs.contract_sha256 }}"
+        or provenance_env.get("PAGES_ARTIFACT") != "cookigram-pages-${{ github.sha }}"
+        or provenance_env.get("QUALIFYING_RUN_ID") != "${{ github.run_id }}"
+    ):
+        return fail()
+    provenance_lines = active_lines(provenance.get("run"), allow_conditionals=True)
+    expected_date_guard = [
+        'if [[ -z "${SOURCE_DATE_EPOCH:-}" ]]; then',
+        'SOURCE_DATE_EPOCH="$(git log -1 --format=%ct "$CONTENT_SHA")"',
+        "export SOURCE_DATE_EPOCH",
+        "fi",
+    ]
+    if provenance_lines != [
+        "set -euo pipefail",
+        "python scripts/check-generated-surfaces.py --site-dir _site",
+        *expected_date_guard,
+        "python scripts/write-provenance.py --site-dir _site",
+    ]:
+        return fail()
+    conditional_lines = [line for line in (provenance_lines or []) if line.startswith(("if ", "elif ", "else", "then", "fi"))]
+    if conditional_lines != [expected_date_guard[0], expected_date_guard[3]]:
+        return fail()
+    return None
 
 
 def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: list[Finding]) -> tuple[str | None, str | None]:
@@ -194,7 +452,7 @@ def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: lis
             text = (root / relative).read_text(encoding="utf-8")
         except OSError:
             text = ""
-        core_job = workflow.get("jobs", {}).get("private-integration" if relative.name == "ci.yml" else "build", {})
+        core_job = workflow.get("jobs", {}).get("build", {})
 
         def _is_core_checkout(step: object) -> bool:
             if not isinstance(step, dict):
@@ -206,7 +464,17 @@ def _check_workflows(root: Path, data: dict[Path, dict[str, Any]], findings: lis
             return isinstance(with_cfg, dict) and with_cfg.get("repository") == "CookiGram/cookigram-core"
 
         checkout = next((step for step in core_job.get("steps", []) if _is_core_checkout(step)), None)
-        if relative.name == "pages.yml" and (root / BUILDER_CONFIG).is_file():
+        if relative.name == "ci.yml":
+            jobs = workflow.get("jobs", {})
+            if "private-integration" in jobs:
+                findings.append(Finding("private-integration-present", "error", "ci.yml ne doit pas réintroduire l'intégration Core privée."))
+            if "CORE_SSH_KEY" in text or "CookiGram/cookigram-core" in text:
+                findings.append(Finding("private-core-dependency-in-ci", "error", "ci.yml ne doit pas dépendre du dépôt ou secret Core privé."))
+            for job_name in ("qualified-pages-artifact", "qualified-pages-pr-check"):
+                finding = _verified_builder_job_finding(job_name, jobs.get(job_name), builder_cfg, core_pin)
+                if finding is not None:
+                    findings.append(finding)
+        elif relative.name == "pages.yml" and (root / BUILDER_CONFIG).is_file():
             if isinstance(checkout, dict):
                 findings.append(Finding("private-core-checkout-in-pages", "error", "pages.yml checkout encore le Core privé."))
             qualified_artifact = "actions/download-artifact@" in text and "run-id:" in text and "cookigram-pages-" in text
@@ -309,6 +577,45 @@ def _remote_sha(repo: str, ref: str, runner: Runner, findings: list[Finding], co
     return value
 
 
+def _remote_tag_sha(repo: str, version: str, runner: Runner, findings: list[Finding]) -> str | None:
+    direct_ref = f"refs/tags/v{version}"
+    peeled_ref = f"{direct_ref}^{{}}"
+    try:
+        result = runner("git", "ls-remote", repo, direct_ref, peeled_ref)
+    except (OSError, subprocess.SubprocessError) as exc:
+        findings.append(Finding("contract-remote-unavailable", "error", f"Impossible d'interroger le tag Contract : {exc}"))
+        return None
+    if result.returncode:
+        findings.append(Finding("contract-remote-unavailable", "error", result.stderr.strip() or "Référence distante Contract introuvable."))
+        return None
+
+    refs: dict[str, str] = {}
+    allowed_refs = {direct_ref, peeled_ref}
+    lines = result.stdout.splitlines()
+    if not lines:
+        findings.append(Finding("contract-tag-missing", "error", f"Le tag Contract v{version} est absent."))
+        return None
+    for line in lines:
+        fields = line.split("\t")
+        if len(fields) != 2 or not SHA_RE.fullmatch(fields[0]) or fields[1] not in allowed_refs:
+            findings.append(Finding("contract-tag-malformed", "error", "Réponse ls-remote malformée pour le tag Contract."))
+            return None
+        sha, ref = fields
+        if ref in refs:
+            findings.append(Finding("contract-tag-ambiguous", "error", f"Référence Contract répétée : {ref}."))
+            return None
+        refs[ref] = sha
+
+    if peeled_ref in refs and direct_ref not in refs:
+        findings.append(Finding("contract-tag-malformed", "error", "La référence peeled Contract existe sans la référence directe."))
+        return None
+
+    actual = refs.get(peeled_ref, refs.get(direct_ref))
+    if actual is None:
+        findings.append(Finding("contract-tag-missing", "error", f"Le tag Contract v{version} est absent."))
+    return actual
+
+
 def check(root: Path, *, runner: Runner = _run, remote: bool = True) -> Report:
     findings: list[Finding] = []
     core_sha = _read_pin(root, "CORE_SHA", findings)
@@ -333,7 +640,7 @@ def check(root: Path, *, runner: Runner = _run, remote: bool = True) -> Report:
         findings.append(Finding("core-remote-skipped", "info", "Core privé non vérifié : CORE_SSH_KEY absent (fork/PR publique)."))
 
     if remote and contract_version and contract_sha:
-        actual_contract = _remote_sha(CONTRACT_REPO, f"refs/tags/v{contract_version}^{{}}", runner, findings, "contract-remote-unavailable")
+        actual_contract = _remote_tag_sha(CONTRACT_REPO, contract_version, runner, findings)
         if actual_contract and actual_contract != contract_sha:
             findings.append(Finding("contract-sha-mismatch", "error", "Le tag du contrat public ne correspond pas à CONTRACT_SHA.", {"expected": contract_sha, "actual": actual_contract}))
 

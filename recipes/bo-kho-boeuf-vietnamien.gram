@@ -54,16 +54,16 @@ variants:
         [sear-cookeo | Dorer la garniture aromatique et le bœuf]
         - Sélectionner le mode **Dorer** sur le #cookeo{}.
         - Verser l'@huile de tournesol{15 g, ~1 c. à soupe}.
-        - Ajouter l'@ail{12 g, ~4 gousses hachées}, le @gingembre{15 g, ~1 c. à soupe râpé}, la @citronnelle{3 pièces, tiges écrasées et coupées en 3}, la @badiane{3 pièces, étoiles} et la @cannelle{1 pièce, bâton}.
+        - Ajouter l'@ail{12 g, ~4 gousses hachées}, le gingembre râpé, la citronnelle écrasée et tronçonnée, la @badiane{3 pièces, étoiles} et la @cannelle{1 pièce, bâton}.
         - Faire suer ~{2 min} pour exhaler les parfums.
         - Ajouter le @concentré de tomates{30 g, ~2 c. à soupe} et remuer ~{1 min}.
-        - Ajouter les morceaux de @paleron de bœuf{1000 g, ~2.2 lbs, en cubes de 4 cm}.
+        - Ajouter les cubes de paleron de bœuf de 4 cm.
         - Les saisir ~{6 min} en remuant à la spatule silicone.
       pressure-cook: |
         [pressure-cookeo | Cuisson sous pression parfumée]
         - Verser la @sauce nuoc-mâm{45 g, ~3 c. à soupe}, la @sauce soja claire{15 g, ~1 c. à soupe}, le @sucre de canne{15 g, ~1 c. à soupe} et le @bouillon de bœuf{500 g, ~2 cups}.
         - Bien décoller les sucs au fond de la cuve avec la spatule.
-        - Ajouter les @carottes{400 g, ~4 pièces, en rondelles biseautées de 2 cm}.
+        - Ajouter les carottes taillées en rondelles biseautées de 2 cm.
         - Fermer le couvercle et lancer le mode **Cuisson sous pression** pendant ~{35 min}.
         - Laisser décompresser naturellement pendant ~{10 min}.
         - Ouvrir le couvercle.
@@ -82,16 +82,16 @@ variants:
       sear-beef: |
         [sear-cocotte | Rissolage des épices et de la viande]
         - Dans une #cocotte en fonte{} sur feu moyen, chauffer l'@huile de tournesol{15 g, ~1 c. à soupe}.
-        - Faire suer l'@ail{12 g}, le @gingembre{15 g}, la @citronnelle{3 pièces}, la @badiane{3 pièces} et le bâton de @cannelle{1 pièce} pendant ~{3 min}.
+        - Faire suer l'@ail{12 g}, le gingembre râpé et la citronnelle préparée, la @badiane{3 pièces} et le bâton de @cannelle{1 pièce} pendant ~{3 min}.
         - Ajouter le @concentré de tomates{30 g} et faire caraméliser ~{1 min}.
-        - Augmenter le feu, ajouter les cubes de @paleron de bœuf{1000 g, ~2.2 lbs} et les faire colorer sur toutes leurs faces pendant ~{8 min}.
+        - Augmenter le feu, ajouter les cubes de paleron et les faire colorer sur toutes leurs faces pendant ~{8 min}.
       pressure-cook: |
         [simmer-cocotte | Long mijotage à couvert]
         - Mouiller avec la @sauce nuoc-mâm{45 g}, la @sauce soja claire{15 g}, le @sucre de canne{15 g} et le @bouillon de bœuf{750 g, ~3 cups, volume majoré pour le mijotage ouvert}.
         - Gratter consciencieusement les sucs au fond de la cocotte à la #cuillère en bois{}.
         - Porter à frémissement.
         - Couvrir hermétiquement et baisser le feu au minimum pour laisser mijoter doucement pendant ~{2 h 00}.
-        - Ajouter les @carottes{400 g}.
+        - Ajouter les carottes taillées en gros biseaux de 2 cm.
         - Poursuivre le mijotage à couvert pendant ~{45 min} jusqu'à ce que la viande et les carottes soient fondantes.
 ---
 
@@ -108,13 +108,13 @@ variants:
 - Faire revenir ~{2 min} jusqu'à ce que les arômes embaument la cuisine.
 - Incorporer le @concentré de tomates{30 g, ~2 c. à soupe}.
 - Le faire rissoler ~{1 min} pour atténuer son acidité et enrichir la couleur du fond.
-- Ajouter les cubes de @paleron de bœuf{1000 g}.
+- Ajouter les cubes de paleron de bœuf.
 - Les faire dorer ~{6 min} en remuant avec la #cuillère en bois{}.
 
 [pressure-cook | Cuisson sous haute pression aromatique]
 - Déglacer la cuve avec la @sauce nuoc-mâm{45 g, ~3 c. à soupe}, la @sauce soja claire{15 g, ~1 c. à soupe}, le @sucre de canne{15 g, ~1 c. à soupe} et verser le @bouillon de bœuf{500 g, ~2 cups}.
 - **Geste anti-burn :** Bien racler le fond de la cuve en inox avec la #cuillère en bois{} pour s'assurer qu'aucun résidu de tomate ou de viande ne reste collé.
-- Disposer les morceaux de @carottes{400 g} sur le dessus de la viande sans remuer jusqu'au fond.
+- Disposer les carottes sur le dessus de la viande sans remuer jusqu'au fond.
 - Fermer le couvercle de l'#instant pot{}, positionner la valve sur **Sealing** et programmer en mode **Pressure Cook** (High Pressure) pendant ~{40 min}.
 - À la sonnerie, laisser descendre la pression naturellement pendant ~{10 min}.
 - Libérer le restant de vapeur manuellement.

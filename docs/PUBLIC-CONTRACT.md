@@ -3,19 +3,21 @@
 ## Contrat utilisé par la CI
 
 La CI installe le paquet public [`cookigram-contract`](https://github.com/PierreCsn/cookigram-contract)
-directement depuis GitHub, à la référence immuable `v1.1.0`, lue dans
+directement depuis GitHub, à la référence immuable `v1.2.0`, lue dans
 `.builder.json` (`contract_version`, `contract_source_sha`) : la CI valide le
 corpus avec la version embarquée par le builder.
 
 ```text
-CONTRACT_VERSION=1.1.0
-CONTRACT_REF=v1.1.0
-CONTRACT_SHA=ad0a53107de370e8dc3118f780f85b6cbabc4425
+CONTRACT_VERSION=1.2.0
+CONTRACT_REF=v1.2.0
+CONTRACT_SHA=bf7e88cf9347df94cea114ec7c7111f100849b47
 CLI=python -m cookigram_contract validate .
 ```
 
-Le job vérifie d'abord que le tag annoté `v1.1.0` résout vers
-`ad0a53107de370e8dc3118f780f85b6cbabc4425`, puis installe cette référence et
+Le job interroge les références directe et peeled du tag `v1.2.0` : il préfère
+le commit peeled d'un tag annoté, et utilise la référence directe du tag léger
+publié pour 1.2.0. Il vérifie qu'elle résout vers
+`bf7e88cf9347df94cea114ec7c7111f100849b47`, puis installe cette référence et
 valide le corpus complet, y compris `recipes/`, `.gram/ingredients.yaml` et
 `.gram/ingredient-provenance.yaml`. Le parser et le schéma ne sont pas copiés
 dans ce dépôt.
@@ -24,34 +26,31 @@ dans ce dépôt.
 
 | Contexte | Validation | Secret privé |
 | --- | --- | --- |
-| PR, y compris depuis un fork | `cookigram-contract` v1.1.0 et audit des illustrations | Non |
-| Push de confiance / exécution hors PR | `cookigram-core` épinglé par `.core-version`, `recipe_check` et build | Oui |
+| PR, y compris depuis un fork | `recipe-check` valide avec Contract v1.2.0; `qualified-pages-pr-check` construit avec le builder public vérifié | Non |
+| Push `main` / dispatch | `recipe-check` valide avec Contract v1.2.0; `qualified-pages-artifact` construit et publie l'artefact qualifié | Non |
 
-Le workflow ne transmet donc jamais `CORE_SSH_KEY` à une exécution de PR.
-L'intégration privée reste complémentaire : elle vérifie le build et les
-règles propres au moteur, mais ne remplace pas le contrat public.
+La CI du catalogue ne dépend pas du dépôt privé Core ni d'un secret Core.
+L'audit des illustrations reste public et bloquant pour toutes les PR.
 
-La validation privée reste conditionnelle à `CORE_SSH_KEY` et ne s'exécute que
-sur les pushes/exécutions de confiance; elle ne peut donc pas faire échouer
-les forks. L'audit des illustrations reste public et bloquant pour toutes les
-PR.
+## Pipeline qualifié (Contract 1.2.0)
 
-## Pipeline qualifié (Contract 1.1.0)
-
-Le job `qualified-pages-artifact` (`ci.yml:70`) construit le site avec le
-builder public pinné par `.builder.json`, sous `CONTRACT_VERSION=1.1.0`.
+Les jobs `qualified-pages-pr-check` et `qualified-pages-artifact` construisent
+le site avec le même builder public pinné par `.builder.json`, sous
+`CONTRACT_VERSION=1.2.0`; seul le job de push publie l'artefact.
 
 `.builder.json` contient 8 clés : `release`, `artifact`, `sha256`, `core_sha`,
 `contract_version`, `contract_source_sha`, `contract_artifact`,
-`contract_sha256`. Le contrat embarqué est la version `1.1.0` à
-`contract_source_sha=ad0a53107de370e8dc3118f780f85b6cbabc4425`.
+`contract_sha256`. Le contrat embarqué est la version `1.2.0` à
+`contract_source_sha=bf7e88cf9347df94cea114ec7c7111f100849b47`.
 
 Le job écrit `_site/provenance.json` avec `contract_source_sha` (nommage
 canonique, D1) et les autres pins. `pages.yml` vérifie `provenance.json`
 avant déploiement, sans rebuild.
 
-La bascule de `recipe-check` vers 1.1.0 est faite (#659). Historique dans
-[`CATALOGUE-CONTRACT-CORE.md`](CATALOGUE-CONTRACT-CORE.md) (D1, suite 4).
+`recipe-check` est passé à Contract 1.1.0 dans #659, puis les pins et le
+builder ont été coordonnés en 1.2.0 par Contract #6, Core #454 et Catalogue
+#671. L'historique et les SHA qualifiés figurent dans
+[`CATALOGUE-CONTRACT-CORE.md`](CATALOGUE-CONTRACT-CORE.md).
 
 ## Contrôle déterministe des pins
 
@@ -71,10 +70,11 @@ agent.
 
 `CONTENT_SHA` est comparé au commit checkouté. `CONTRACT_VERSION` et
 `CONTRACT_SHA` sont lus dans le job public de CI, puis le tag public est résolu
-avec `git ls-remote`. `.core-version` est comparé au checkout local de Core
-dans les jobs privés. Si `CORE_SSH_KEY` est absent, la vérification distante de
-Core est explicitement ignorée : ce cas est attendu pour une PR depuis un fork
-et ne désactive aucun contrôle public.
+avec `git ls-remote` sur les deux références exactes du tag. `.core-version` est
+comparé à `core_sha` dans `.builder.json`. Les deux jobs qualifiés vérifient
+la version et le SHA Contract, la release et l'artefact du builder, son
+SHA256, le manifeste interne du bundle et la provenance Pages. Cette
+qualification n'utilise aucun checkout privé Core.
 
 ## Frontière Catalogue / Contract / Core
 

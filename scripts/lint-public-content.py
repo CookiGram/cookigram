@@ -191,6 +191,14 @@ def run(root: Path, *, warn_only: bool = False, require_editorial_dates: bool = 
             require_editorial_dates=require_editorial_dates,
         )
     ]
+    # Bases .gram/*.yaml : PyYAML garderait silencieusement la dernière clé dupliquée, Gram la refuse.
+    for path in sorted(root.glob(".gram/*.yaml")):
+        try:
+            yaml.load(path.read_text(encoding="utf-8"), Loader=NoDuplicateLoader)
+        except DuplicateKeyError as exc:
+            findings.append(_finding(path, root, exc.line, "duplicate-yaml-key", "error", str(exc)))
+        except (OSError, yaml.YAMLError) as exc:
+            findings.append(_finding(path, root, 1, "yaml", "error", str(exc)))
     errors = sum(finding.level == "error" for finding in findings)
     warnings = sum(finding.level == "warning" for finding in findings)
     return {"version": "1", "tool": "cookigram-public-content-lint", "files": len(files), "summary": {"errors": errors, "warnings": warnings, "status": "fail" if errors else "pass"}, "findings": [asdict(finding) for finding in findings]}

@@ -108,11 +108,11 @@ nécessiter une modification, un rebuild ou une qualification complète du moteu
 Un rebuild du site statique peut rester nécessaire ; un rebuild de Core ne doit
 pas l'être.
 
-Dans l'état actuel, [`.core-version`](.core-version) épingle encore le commit
-du moteur utilisé par l'intégration continue et le déploiement. Le chantier de
-découplage vise à rendre cette relation suffisamment stable pour qu'un catalogue
-conforme puisse évoluer et, à terme, être self-hosté indépendamment du
-développement de Core.
+Dans l'état actuel, [`.core-version`](.core-version) identifie le moteur public
+qualifié utilisé pour construire le catalogue officiel. La CI valide d'abord
+le contenu avec le contrat public, puis qualifie le build avec le bundle Core
+public épinglé. Le parcours d'une cuisine indépendante est décrit dans le
+[guide de personnalisation d'instance](docs/INSTANCE-CUSTOMIZATION.md).
 
 Le README public décrit volontairement l'expérience et le contenu. Les choix
 d'architecture du moteur, la méthodologie MCP et un éventuel axe professionnel
@@ -121,11 +121,11 @@ de services relèvent de Core et ne changent pas la promesse d'usage public :
 
 ## Validation disponible
 
-La CI adapte son niveau de contrôle à l’accès au moteur :
-
-- avec le secret Core, elle installe le commit épinglé, exécute `recipe_check` sur le corpus et construit le site ;
-- pour une PR publique ou un fork sans secret, elle valide la syntaxe YAML de [`.gram/`](.gram/) et contrôle les couples image/prompt avec [`scripts/audit-recipe-images.py`](scripts/audit-recipe-images.py) ;
-- le déploiement GitHub Pages utilise le moteur privé et ne s’exécute qu’après une CI réussie.
+La CI du catalogue ne requiert aucun secret Core : elle valide le corpus avec
+Contract 1.2.0 et qualifie le site avec le bundle public Core épinglé. Les PR,
+y compris celles venant de forks, suivent ces contrôles. GitHub Pages publie
+l'artefact qualifié par la CI après son succès ; le déploiement ne récupère pas
+de moteur privé.
 
 Les contrôles publics peuvent être lancés depuis la racine du dépôt :
 
@@ -141,7 +141,11 @@ illustrations vérifie le lien recette/asset, le prompt versionné et le SHA-256
 du fichier final ; il rejette aussi tout nouveau crédit `Illustration
 temporaire`.
 
-Le validateur complet `python -m generator.recipe_check`, le build et les tests Python/JavaScript ne sont pas disponibles dans ce dépôt ; ils nécessitent une installation de `cookigram-core` autorisée. Ne pas documenter de couverture ou de commande `npm`, `pytest`, `ruff` ou `generator` comme prérequis local ici.
+Les sources du moteur, son validateur complet et le build ne sont pas dans ce
+dépôt de contenu. Un bundle public qualifié permet de les installer hors du
+checkout ; le guide d'instance décrit ce parcours. Ne pas présenter `npm`,
+`pytest`, `ruff` ou `generator` comme des commandes disponibles depuis ce
+dépôt seul.
 
 ## Format d’une recette
 

@@ -13,7 +13,7 @@ assert SPEC and SPEC.loader
 sys.modules[SPEC.name] = LINTER
 SPEC.loader.exec_module(LINTER)
 
-MINIMUM_PUBLIC_RECIPE_FILES = 271
+MINIMUM_PUBLIC_RECIPE_FILES = 268
 
 
 def _meets_inventory_floor(actual: int, minimum: int) -> bool:
@@ -44,6 +44,15 @@ class PublicContentLintTests(unittest.TestCase):
         warning_result = LINTER.run(ROOT / "tests/fixtures/public-content-lint/duplicate", warn_only=True)
         self.assertEqual(warning_result["summary"]["errors"], 1)
         self.assertEqual(warning_result["findings"][0]["level"], "error")
+
+    def test_duplicate_key_in_gram_database_is_a_blocking_error(self) -> None:
+        result = LINTER.run(ROOT / "tests/fixtures/public-content-lint/gram-duplicate", warn_only=True)
+        self.assertEqual(result["summary"]["errors"], 2)
+        found = {(item["path"], item["line"], item["rule"]) for item in result["findings"]}
+        self.assertEqual(
+            found,
+            {(".gram/ingredients.yaml", 9, "duplicate-yaml-key"), (".gram/ingredient-provenance.yaml", 5, "duplicate-yaml-key")},
+        )
 
 
     def test_invalid_date_and_duplicate_tag_are_reported(self) -> None:

@@ -694,7 +694,7 @@ ingredients:
     name: Sirop d'érable
     aliases:
     - sirop d'érable
-    category: Condiments
+    category: Épicerie sucrée
   huile-de-friture:
     name: Huile de friture
     aliases:
@@ -800,7 +800,7 @@ ingredients:
       protein: 7.6
     conversions:
       feuille: 1.0
-      piece: 1.0
+      pièce: 1.0
     piece_weight: 1.0
   lentilles-corail:
     name: Lentilles corail
@@ -907,7 +907,7 @@ ingredients:
       fat: 13.0
       protein: 1.0
     conversions:
-      piece: 4.0
+      pièce: 4.0
   os:
     name: Os à fond
     aliases:
@@ -1467,11 +1467,6 @@ ingredients:
     aliases:
     - roquefort
     category: Fromages
-  sirop-d-erable:
-    name: Sirop d'érable
-    aliases:
-    - sirop d'érable
-    category: Épicerie sucrée
   gingembre-en-poudre:
     name: Gingembre en poudre
     aliases:
@@ -1795,7 +1790,7 @@ ingredients:
       carbs: 3.8
       fat: 15.3
     conversions:
-      piece: 4.0
+      pièce: 4.0
   origan:
     name: Origan
     aliases:
@@ -2064,7 +2059,7 @@ ingredients:
       carbs: 45.0
       fat: 2.2
     conversions:
-      piece: 10.0
+      pièce: 10.0
   chorizo:
     name: Chorizo
     aliases:
@@ -2190,7 +2185,7 @@ ingredients:
       carbs: 55.0
       fat: 22.0
     conversions:
-      piece: 15.0
+      pièce: 15.0
   galettes-de-riz:
     name: Galettes de riz
     aliases:
@@ -2438,7 +2433,7 @@ ingredients:
       carbs: 30.0
       fat: 8.0
     conversions:
-      piece: 7.0
+      pièce: 7.0
   viande-hachee:
     name: Viande hachée
     aliases:
@@ -3569,3 +3564,48 @@ ingredients:
     aliases:
     - safran
     category: Herbes et épices
+  spaghettoni:
+    name: Spaghettoni
+    aliases:
+    - spaghettoni
+    category: Féculents et céréales
+  guanciale:
+    name: Guanciale
+    aliases:
+    - guanciale
+    category: Charcuterie
+  grana-padano:
+    name: Grana Padano
+    aliases:
+    - grana padano
+    - Grana Padano
+    category: Fromages
+  pecorino-romano:
+    name: Pecorino Romano
+    aliases:
+    - pecorino romano
+    - Pecorino Romano
+    category: Fromages
+  rutabaga:
+    name: Rutabaga
+    aliases:
+    - rutabaga
+    - rutabagas
+    category: Légumes et aromates
+  navet:
+    name: Navet
+    aliases:
+    - navet
+    - navets
+    category: Légumes et aromates
+  citron-confit:
+    name: Citron confit
+    aliases:
+    - citron confit
+    - citrons confits
+    category: Conserves et bocaux
+  compote-de-pommes:
+    name: Compote de pommes
+    aliases:
+    - compote de pommes
+    category: Fruits et légumes

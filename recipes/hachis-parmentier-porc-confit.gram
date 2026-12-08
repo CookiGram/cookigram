@@ -2,7 +2,7 @@
 title: Hachis parmentier de porc confit
 portions: 6
 prep_time: 35 min
-total_time: 6 h 15 min
+total_time: 7 h 15 min
 spiciness: 0
 description: "Joues et gorge de porc confites au thym, jus réduit et oignons fondants sous une purée gratinée au parmesan."
 tags: [porc, confit, parmentier, cocotte, four, gratin, familial]
@@ -14,12 +14,13 @@ required_equipment:
   - Casserole
   - Presse-purée
   - Plat à gratin
+  - Sonde thermométrique
 scaling:
   enabled: true
   min_portions: 2
   max_portions: 12
   step: 1
-  note: "Durée totale nominale : 6 h 15 min, hors prolongations éventuelles. Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
+  note: "Durée totale nominale : 7 h 15 min, hors prolongations éventuelles ; confisage nominal : 5 h (3 h + 2 h). Quantités proportionnelles. Garder les morceaux de même taille et le jus au tiers de leur hauteur environ ; adapter le volume d'eau et la taille de la cocotte et du plat. Au-delà de la capacité, répartir entre deux cocottes ou plats. Arrondir les aromates à l'usage. Ne pas multiplier températures ni durées ; prolonger selon la tendreté et la coloration. Portions hors base non testées."
 flavors:
   pairing: [porc, thym, pomme de terre, parmesan]
   notes: [fondant, onctueux, gratiné, réconfortant]
@@ -96,6 +97,7 @@ image_generation:
 - Ajouter la @noix de muscade{3 pincées}.
 - Ajouter le @sel{3 g}.
 - Ajouter le @poivre moulu{1 g}.
+- Si le porc nécessite une prolongation, couvrir la casserole et maintenir la purée à au moins ^{63 C} jusqu'à la fin du confisage, en vérifiant la température à la sonde ; réchauffer doucement si nécessaire.
 
 [Vérifier et terminer le confisage]
 - À la fin de la phase finale de cuisson, mesurer à la sonde la température à cœur des morceaux de porc les plus épais ; atteindre au moins ^{70 C}.
@@ -104,7 +106,7 @@ image_generation:
 - Après chaque prolongation, mesurer de nouveau à la sonde la température à cœur des morceaux les plus épais.
 - Après chaque prolongation, vérifier de nouveau que les joues se défont facilement à la fourchette.
 - Répéter prolongation et contrôles tant que la température minimale ou la tendreté n'est pas atteinte.
-- Compter 5 h de confisage nominales (3 h + 2 h), environ 6 h si la tendreté nécessite une prolongation ; au-delà, poursuivre selon les contrôles de température et de tendreté.
+- Compter 5 h de confisage nominales (3 h + 2 h), environ 6 h si des prolongations sont nécessaires selon la tendreté ; poursuivre au-delà tant que les seuils de température et de tendreté ne sont pas atteints.
 
 [Effilocher le porc]
 - Sortir la cocotte du four.
@@ -128,6 +130,8 @@ image_generation:
 - Répartir le @beurre doux{10 g, en petites noisettes}.
 
 [Gratiner]
-- Enfourner à ^{200 C} pendant ~{25 min}, jusqu'à ce que le centre atteigne au moins ^{74 C} à cœur, mesuré à la sonde, et que le dessus soit doré.
+- Enfourner à ^{200 C} pendant ~{25 min}, jusqu'à ce que le dessus soit doré.
+- Mesurer à la sonde la température au centre du gratin ; atteindre au moins ^{74 C} à cœur.
+- Si le centre est sous ^{74 C}, prolonger la cuisson au four jusqu'à ce seuil ; protéger lâchement d'une feuille d'aluminium le dessus déjà doré pendant cette prolongation.
 - Si nécessaire, gratiner sous le gril pendant ~{3 min} en surveillant la coloration.
 - Laisser reposer ~{5 min}.
