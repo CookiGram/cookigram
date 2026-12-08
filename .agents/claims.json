@@ -6,6 +6,26 @@
     "require_approved_label": "potential-dev-work"
   },
   "active_claims": {
+    "668": {
+      "issue": 668,
+      "title": "Recette — hachis parmentier de porc confit (scaling 2–12)",
+      "agent": "Codex",
+      "mission": "parmentier-668",
+      "mission_start_receipt": "cookigram-parmentier-668-20261205-v1",
+      "workspace": "/home/pierrecsn/Project/CookiGram/worktrees/cookigram-parmentier-20261205",
+      "branch": "feat/hachis-parmentier-porc-confit-20261205",
+      "claimed_at": "2026-12-05T12:59:30Z",
+      "status": "pr_open",
+      "pr": 669,
+      "scope": [
+        "recipes/hachis-parmentier-porc-confit.gram",
+        "static/images/hachis-parmentier-porc-confit.webp",
+        "image-prompts/hachis-parmentier-porc-confit.md",
+        ".gram/ingredients.yaml#joue-de-porc,gorge-de-porc,lait-entier",
+        ".gram/ingredient-provenance.yaml#joue-de-porc,gorge-de-porc,lait-entier",
+        "assets/provenance/images.yaml#static/images/hachis-parmentier-porc-confit.webp"
+      ]
+    },
     "541": {
       "issue": 541,
       "title": "Étudier et piloter l'enrichissement IA des étapes de recettes (Comment / Pourquoi)",
