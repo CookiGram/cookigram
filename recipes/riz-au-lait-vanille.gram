@@ -1,0 +1,58 @@
+---
+title: Riz au lait à la vanille
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 8
+prep_time: 5 min
+total_time: 55 min
+spiciness: 0
+description: "Riz rond fondant cuit dans le lait et parfumé à la vanille, à servir tiède ou froid après refroidissement."
+nutrition_profile: pleasure
+conservation:
+  fridge_days: 1
+  reheat: "Réchauffer une seule fois jusqu’à ce que le dessert soit fumant à cœur."
+tags: [dessert, riz, Thermomix, vanille]
+source: https://www.cookomix.com/recettes/riz-au-lait-thermomix/
+author: Minou
+scaling:
+  enabled: false
+  reason: "Volume calibré pour les capacités du bol Thermomix TM31, TM5, TM6 et TM7 selon la source."
+appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+source_appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment:
+  - Thermomix TM31, TM5, TM6 ou TM7
+flavors:
+  pairing: [riz rond, lait, vanille, cannelle]
+  notes: [lacté, fondant, doux]
+  harmony: "Le riz absorbe le lait progressivement et épaissit le dessert en refroidissant."
+image: images/riz-au-lait-vanille.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée pour CookiGram, convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-06"
+  prompt_file: image-prompts/riz-au-lait-vanille.md
+---
+[Chauffer le lait]
+- Verser le @lait demi-écrémé{1 l} dans le bol Thermomix.
+- Chauffer ~{6 min} à ^{90 C}, vitesse 1, sans gobelet doseur.
+- Vérifier que le lait atteint 90 °C; prolonger la chauffe si nécessaire.
+
+[Cuire le riz]
+- Ajouter le @riz rond{160 g} et la @cannelle{1 pincée, facultative}.
+- Cuire ~{38 min} à ^{90 C}, sens inverse, vitesse 2.
+- Poser le panier cuisson sur le couvercle à la place du gobelet doseur pour éviter les projections.
+
+[Sucrer et refroidir]
+- Ajouter le @sucre vanillé{20 g} et le @sucre{80 g}.
+- Cuire ~{2 min} à ^{90 C}, vitesse 2.
+- Transvaser dans des ramequins.
+- Laisser épaissir en refroidissant; répartir en portions peu profondes pour accélérer le refroidissement.
+- Réfrigérer dans l’heure et conserver au froid au plus 24 h.
+- Servir froid, ou réchauffer une seule fois jusqu’à ce que le dessert soit fumant à cœur.

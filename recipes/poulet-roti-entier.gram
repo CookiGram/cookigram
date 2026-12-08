@@ -1,0 +1,47 @@
+---
+title: Poulet rôti entier au citron
+date_published: 2026-12-06
+date_modified: 2026-12-06
+portions: 4
+prep_time: 20 min
+total_time: 1 h 45 min
+spiciness: 0
+description: "Poulet entier rôti au four, peau bien dorée, chair juteuse et notes franches de citron dans le jus de cuisson."
+nutrition_profile: balanced
+tags: [poulet, four, rôti, familial]
+source: https://www.ricardocuisine.com/en/recipes/8196-spiced-roast-chicken
+author: RICARDO
+scaling:
+  enabled: false
+  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+flavors:
+  pairing: [poulet, citron, beurre, cannelle]
+  notes: [rôti, citronné, doré]
+  harmony: "Le citron parfume la cavité tandis que le beurre épicé dore la peau du poulet."
+image: images/poulet-roti-entier.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration générée, retouchée pour retirer les rondelles de citron non servies, puis convertie en WebP.
+image_generation:
+  provider: OpenAI
+  generated_at: "2026-12-07"
+  prompt_file: image-prompts/poulet-roti-entier.md
+---
+[Préparer le four]
+- Préchauffer le #four{} à ^{200 C}.
+- Déposer le @poulet{1,8 kg} dans un plat, poitrine vers le haut.
+- Saler le poulet avec le @sel{1 c. à café}.
+- Frotter la peau et la cavité avec les faces coupées du @citron{1 pièce, coupé en deux}.
+
+[Assaisonner]
+- Mélanger le @beurre doux{30 g, fondu}, la @cannelle{1 g} et la @noix de muscade{1 g}.
+- Badigeonner uniformément le poulet avec le beurre épicé.
+
+[Rôtir]
+- Enfourner ~{1 h 15 min} à 200 °C.
+- Vérifier la température au point le plus épais de la cuisse sans toucher l'os; poursuivre jusqu'à 82 °C à cœur selon la source.
+- Laisser reposer ~{10 min}.
+- Découper et servir.
