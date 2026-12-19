@@ -22,7 +22,8 @@ image_generation:
   generated_at: "2026-12-19"
   prompt_file: image-prompts/poulet-lentilles-moutarde.md
 required_equipment:
-  - Sauteuse profonde ou cocotte large
+  - Cocotte large
+  - Poêle distincte
   - Sonde thermométrique
 scaling:
   enabled: true
@@ -38,7 +39,8 @@ scaling:
 - Éplucher et couper les @carottes{2 pièces, facultatives} en petits dés.
 
 [Mijoter les lentilles à découvert]
-- Faire revenir les oignons et les carottes environ ~{5 min}, jusqu'à ce que l'oignon soit translucide.
+- Répartir un seul filet d'@huile d'olive{un filet} entre la cocotte et une poêle distincte, en gardant la part de la poêle pour le poulet.
+- Faire revenir les oignons et les carottes dans la #cocotte{} environ ~{5 min}, jusqu'à ce que l'oignon soit translucide.
 - Ajouter les lentilles rincées.
 - Verser l'@eau{1,2 l, quantité indicative} et émietter le @cube de bouillon de volaille{1 pièce}.
 - Porter à frémissement.
@@ -46,7 +48,7 @@ scaling:
 - Si les lentilles restent fermes et que le liquide manque, ajouter un peu d'eau chaude ; ne pas attendre une absorption complète.
 
 [Dorer le poulet]
-- Chauffer un filet d'@huile d'olive{un filet} dans une #cocotte{} à feu moyen-vif.
+- Vers la fin du mijotage des lentilles, chauffer à feu moyen-vif la poêle huilée réservée au poulet.
 - Faire dorer les @filets de poulet{5 pièces, environ 160 g chacun} environ ~{2 min} sur la première face.
 - Retourner les filets et dorer l'autre face environ ~{2 min}. Procéder par fournées si nécessaire.
 - Réserver les filets sur une assiette réservée au poulet cru ou partiellement cuit. Après contact avec le poulet cru, se laver les mains et ne pas réutiliser cette assiette ni les ustensiles pour le poulet cuit.
