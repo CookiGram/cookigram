@@ -8,6 +8,7 @@ total_time: 1 h 5 min
 spiciness: 0
 description: "Filets de poulet dorés, lentilles vertes mijotées à découvert et sauce crémeuse à la moutarde. Le bouillon lie la sauce sans devoir s'évaporer complètement."
 author: CookiGram
+source: Recette originale CookiGram
 tags: [poulet, lentilles, moutarde, cocotte, familial]
 required_equipment:
   - Sauteuse profonde ou cocotte large
@@ -29,13 +30,14 @@ scaling:
 - Chauffer un filet d'@huile d'olive{un filet} dans une #cocotte{} à feu moyen-vif.
 - Faire dorer les @filets de poulet{5 pièces} environ ~{2 min} sur la première face.
 - Retourner les filets et dorer l'autre face environ ~{2 min}. Procéder par fournées si nécessaire.
-- Réserver les filets sur une assiette sans interrompre la préparation : ils finiront de cuire dans les lentilles.
+- Réserver les filets sur une assiette, le temps de préparer les lentilles.
 
 [Mijoter les lentilles à découvert]
 - Faire revenir les oignons et les carottes environ ~{5 min}, jusqu'à ce que l'oignon soit translucide.
 - Ajouter les lentilles rincées.
 - Verser l'@eau{1,2 l, quantité indicative} et émietter le @cube de bouillon de volaille{1 pièce}.
-- Porter à frémissement, puis cuire à découvert ~{20 à 25 min}, jusqu'à ce que les lentilles soient presque tendres.
+- Porter à frémissement.
+- Cuire à découvert ~{20 à 25 min}, jusqu'à ce que les lentilles soient presque tendres.
 - Si les lentilles restent fermes et que le liquide manque, ajouter un peu d'eau chaude ; ne pas attendre une absorption complète.
 
 [Terminer la cuisson]
@@ -45,5 +47,6 @@ scaling:
 
 [Lier la sauce et servir]
 - Couper le feu et incorporer la @moutarde{2 c. à soupe} et la @crème{4 à 5 c. à soupe}.
-- Goûter, puis rectifier avec le @poivre moulu{selon le goût} et le @sel{selon le goût}.
+- Goûter la sauce.
+- Rectifier avec le @poivre moulu{selon le goût} et le @sel{selon le goût}.
 - Servir les filets sur les lentilles, avec juste assez de sauce pour les napper.
