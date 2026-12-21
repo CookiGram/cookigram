@@ -2771,3 +2771,27 @@ static/images/riz-au-lait-vanille.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/poulet-lentilles-moutarde.webp:
+  subject:
+    type: recipe
+    recipe: poulet-lentilles-moutarde
+  origin: generated
+  generated_at: '2026-12-19'
+  prompt: >-
+    Original CookiGram landscape 16:9 recipe hero for Poulet doré aux lentilles et à la moutarde. Warm contemporary manga culinary illustration, fine ink contours, hand-painted watercolor and soft cel shading, realistic food textures without photorealism. At a 45 degree angle, centered simple pale ceramic plate: two unbreaded, boneless skinless golden pan-seared chicken breast filets (no grill lines), atop a generous mound of cooked green-brown lentils, flecks of softened diced carrot and translucent onion, lightly bound in a creamy pale mustard sauce, never soupy. No herbs, sprouts, seeds, garnish or accompaniment. Warm softly lit light tabletop, quiet background, generous safe cropping margins. No people, hands, labels, text, watermarks, branding, no package. Highly appetizing but modest everyday home cooking.
+  sha256: d96b3923e7b76e6152325f13a26c04724cac9f9c0e3524668dd8b93e673e8d56
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: poulet-lentilles-moutarde-2026-12-19
+    source_sha256: 35f9d954928c4874170829ada1e615a5bc192e39b08278304b8480df6b4b07cf
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 167012
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
