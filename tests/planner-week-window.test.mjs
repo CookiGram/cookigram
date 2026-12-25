@@ -113,3 +113,40 @@ test("planner opens on a sliding today window even on a Sunday with a stale stor
     delete globalThis.fetch;
   }
 });
+
+test("planner shows the empty state only while Ma sélection is empty", async () => {
+  const selectionKey = "cookigram:recipe-selection";
+  const storage = createStorage();
+  useMockDate(SUNDAY);
+  const { elements, handlerMap } = setupDom(storage);
+  try {
+    await import("../static/meal-planner/planner-app.js?empty-state-test");
+    await new Promise(resolve => setImmediate(resolve));
+    assert.equal(elements.get("#planner-empty").hidden, false);
+    assert.equal(elements.get("#planner-content").hidden, true);
+
+    // Re-render as after returning from the catalogue with a selected recipe.
+    const selection = JSON.stringify([{ slug: "fixture-recipe", title: "Recette témoin" }]);
+    storage.setItem(selectionKey, selection);
+    const clickToday = handlerMap.get("[data-week-today]");
+    clickToday();
+    assert.equal(elements.get("#planner-empty").hidden, true);
+    assert.equal(elements.get("#planner-content").hidden, false);
+    assert.match(elements.get("#planner-selection").innerHTML, /Recette témoin/);
+    assert.equal(storage.getItem(selectionKey), selection);
+
+    // Re-render again with no selected recipes. The empty path is available.
+    storage.setItem(selectionKey, "[]");
+    clickToday();
+    assert.equal(elements.get("#planner-empty").hidden, false);
+    assert.equal(elements.get("#planner-content").hidden, true);
+    assert.equal(storage.getItem(selectionKey), "[]");
+  } finally {
+    restoreDate();
+    delete globalThis.window;
+    delete globalThis.document;
+    delete globalThis.localStorage;
+    delete globalThis.CSS;
+    delete globalThis.fetch;
+  }
+});
