@@ -1,0 +1,624 @@
+{
+  "appliances_source": {
+    "barbecue": [
+      "charcoal_kettle"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "e43e475232c1c41eeee2deea003cc4d9e3a9b5093d363c9b7d54f0612346ca37",
+  "context_fields_preserved_by_original_ref": [
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "a605f73aa976bd8b42224e13da0ab17a350c3b9682240acca34cc7c8bcd26005",
+  "fuel_requirements": {
+    "charcoal": [
+      "briquettes"
+    ],
+    "smoking_wood": [
+      "oak"
+    ]
+  },
+  "help_receipt": null,
+  "ignored_prelude_receipts": [],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "fuel_requirements",
+    "image",
+    "image_credit",
+    "image_generation",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "barbecue": [
+          "charcoal_kettle"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Meathead",
+        "cookigram_recipe_id": "pulled-pork-fume-au-chene",
+        "cookigram_source_blob": "6ed2a61b089e0bbf1d31345d14b67e681a92a700",
+        "cookigram_variant_id": "default",
+        "description": "Épaule de porc fumée au chêne, croûte épicée et chair fondante effilochée après une longue cuisson au kettle.",
+        "language": "fr",
+        "portions": 8,
+        "prep_time": "20 min",
+        "source": "https://amazingribs.com/tested-recipes/pork-recipes/perfect-pulled-pork-recipe/",
+        "tags": [
+          "barbecue",
+          "porc",
+          "fumé",
+          "pulled-pork",
+          "kettle"
+        ],
+        "title": "Pulled pork fumé au chêne",
+        "total_time": "22 h 20 min"
+      },
+      "native_bytes": 3253,
+      "native_file": "native/pulled-pork-fume-au-chene.gram",
+      "native_lines": 74,
+      "native_sha256": "3010ffb9d591881cae12da43cbb6f334cd189afd3e09c1fb9bdaf9610183db91",
+      "prep_time": "20 min",
+      "section_mapping": [
+        {
+          "action": "Préparer l’épaule",
+          "origin": {
+            "line": 46,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 0,
+          "step_id": "preparer-lepaule",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "épaule de porc",
+                  "quantity": "2,2 kg, avec os"
+                }
+              ],
+              "kind": "substep",
+              "line": 47,
+              "native_unit_sha256": "61ac26a6f4445429d83311d2ebb0a43a92435f0be8ba05b61aa0ca703f641b7e",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "72b526414b2c3ea4931b364a68c92acebacf5de1a18c55f617ad568f54ebb94c",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "2,5 c. à café, gros sel casher selon la source"
+                }
+              ],
+              "kind": "substep",
+              "line": 48,
+              "native_unit_sha256": "b2c3249f44711fc44245e3a3f077f0fcf60bfe569b2da725c47f31445e470cfe",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "9eca5566a5be9d90c290c63311901a4893ced0706676df2d6cbc37542acd067f",
+              "temperature": [],
+              "timers": [
+                "12 h"
+              ],
+              "transformation_count": 1
+            }
+          ]
+        },
+        {
+          "action": "Préparer le mélange d’épices",
+          "origin": {
+            "line": 50,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 1,
+          "step_id": "preparer-le-melange-depices",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sucre roux",
+                  "quantity": "1 c. à soupe + 1 3/4 c. à café"
+                },
+                {
+                  "name": "sucre",
+                  "quantity": "1 c. à soupe + 1 3/4 c. à café"
+                },
+                {
+                  "name": "paprika",
+                  "quantity": "1 c. à soupe"
+                },
+                {
+                  "name": "ail en poudre",
+                  "quantity": "1 1/2 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 51,
+              "native_unit_sha256": "3bbd02f4e1e1e1d33c91a4dfa4be352b4c9f903aa45a1e8751afc3a763e7ca47",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "3bbd02f4e1e1e1d33c91a4dfa4be352b4c9f903aa45a1e8751afc3a763e7ca47",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "poivre moulu",
+                  "quantity": "3/4 c. à café"
+                },
+                {
+                  "name": "gingembre en poudre",
+                  "quantity": "3/4 c. à café"
+                },
+                {
+                  "name": "oignon en poudre",
+                  "quantity": "3/4 c. à café"
+                },
+                {
+                  "name": "romarin",
+                  "quantity": "1/2 c. à café, séché et moulu"
+                }
+              ],
+              "kind": "substep",
+              "line": 52,
+              "native_unit_sha256": "abd8fe346da74612515dc202e23e00fae77cfefba958d4cd0a32f5503b9e1c27",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "7600365e2c0c491cde9439f31125cded67d0ce5a02898a325a1d0507f682252f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 53,
+              "native_unit_sha256": "c7582f02369d10ba8e5102467803affaf6f648ae3a94ff5f8d12fcc7a8030d3f",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "c7582f02369d10ba8e5102467803affaf6f648ae3a94ff5f8d12fcc7a8030d3f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Former le serpent",
+          "origin": {
+            "line": 55,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 2,
+          "step_id": "former-le-serpent",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 56,
+              "native_unit_sha256": "3457af5d7f7ba10f69cff764a86d8053b1846d0f62d918c5be7c0753cf59cd8b",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "3457af5d7f7ba10f69cff764a86d8053b1846d0f62d918c5be7c0753cf59cd8b",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "diffuseur thermique"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 57,
+              "native_unit_sha256": "fec0f02fd26fac1411531337d39d9cf7a3f398b41e05a0f3340c5508b9fc6c88",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "fec0f02fd26fac1411531337d39d9cf7a3f398b41e05a0f3340c5508b9fc6c88",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "cheminée d’allumage"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 58,
+              "native_unit_sha256": "57dc6411b89006df93f43e979a8577428f3a2727e843b17ce84be546a931bd7b",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "57dc6411b89006df93f43e979a8577428f3a2727e843b17ce84be546a931bd7b",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 59,
+              "native_unit_sha256": "27e40680da4e293806e2aa46fd244fdd48a80e7f2d3b4a627c4ba45c7a2d2ea8",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 3,
+              "section_index": 2,
+              "source_unit_sha256": "27e40680da4e293806e2aa46fd244fdd48a80e7f2d3b4a627c4ba45c7a2d2ea8",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Stabiliser la cuisson",
+          "origin": {
+            "line": 61,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 3,
+          "step_id": "stabiliser-la-cuisson",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 62,
+              "native_unit_sha256": "6d6e8c96abc0bec389e5b393eea8acdce0ec735c13a6ac42fd8201fda3639fcb",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 3,
+              "source_unit_sha256": "6d6e8c96abc0bec389e5b393eea8acdce0ec735c13a6ac42fd8201fda3639fcb",
+              "temperature": [
+                "107 C",
+                "121 C"
+              ],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 63,
+              "native_unit_sha256": "519a86db8de085596cd1d464d974683d62e0df48ce3caa56f1d372342bce1b5c",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 3,
+              "source_unit_sha256": "519a86db8de085596cd1d464d974683d62e0df48ce3caa56f1d372342bce1b5c",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 64,
+              "native_unit_sha256": "90c3989c9a4d8486a79ba137e8459b7b22fcb0c4a17bc09775f97279c3e2de87",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 2,
+              "section_index": 3,
+              "source_unit_sha256": "90c3989c9a4d8486a79ba137e8459b7b22fcb0c4a17bc09775f97279c3e2de87",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Fumer l’épaule",
+          "origin": {
+            "line": 66,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 4,
+          "step_id": "fumer-lepaule",
+          "units": [
+            {
+              "equipment": [
+                "sonde alimentaire"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 67,
+              "native_unit_sha256": "de8f56f4de624ae9cf12b434df4faa82c5e62795ed4e591827d27c6dc9c31dbf",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 4,
+              "source_unit_sha256": "de8f56f4de624ae9cf12b434df4faa82c5e62795ed4e591827d27c6dc9c31dbf",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 68,
+              "native_unit_sha256": "e7c7317af9308946914ab917e578629c20599ba40e17b94627b0d47ee6d9e97f",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 4,
+              "source_unit_sha256": "e7c7317af9308946914ab917e578629c20599ba40e17b94627b0d47ee6d9e97f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 69,
+              "native_unit_sha256": "a8061dc71361b0df650d05f602b1fb0466100433d2165185b00a168f36dd7981",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 2,
+              "section_index": 4,
+              "source_unit_sha256": "a8061dc71361b0df650d05f602b1fb0466100433d2165185b00a168f36dd7981",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 70,
+              "native_unit_sha256": "62429b949114462ca63941c7237540b63e3ce2ed271c87bce48dafa525800490",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 3,
+              "section_index": 4,
+              "source_unit_sha256": "62429b949114462ca63941c7237540b63e3ce2ed271c87bce48dafa525800490",
+              "temperature": [
+                "65 C"
+              ],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Envelopper et attendrir",
+          "origin": {
+            "line": 72,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 5,
+          "step_id": "envelopper-et-attendrir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 73,
+              "native_unit_sha256": "fc87c8087334d36e17ed8d5ee928e73b82103094eeece1d358df86d8837a9b33",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 5,
+              "source_unit_sha256": "fc87c8087334d36e17ed8d5ee928e73b82103094eeece1d358df86d8837a9b33",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 74,
+              "native_unit_sha256": "48075b53e944a01e2efc5af2671a4920272d28eb19b48287e586893a978dcd02",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 5,
+              "source_unit_sha256": "48075b53e944a01e2efc5af2671a4920272d28eb19b48287e586893a978dcd02",
+              "temperature": [
+                "95 C"
+              ],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Reposer et effilocher",
+          "origin": {
+            "line": 76,
+            "origin": "recipes/pulled-pork-fume-au-chene.gram"
+          },
+          "section_index": 6,
+          "step_id": "reposer-et-effilocher",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 77,
+              "native_unit_sha256": "5683af306429b666a73035f62851d6c0498d93499f2b9c789a5ec2f64003b306",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 0,
+              "section_index": 6,
+              "source_unit_sha256": "5683af306429b666a73035f62851d6c0498d93499f2b9c789a5ec2f64003b306",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 78,
+              "native_unit_sha256": "e9bac43dcc6445ba0272a5eaef001a1c73768329e648950d23b1d68af209ac7f",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 1,
+              "section_index": 6,
+              "source_unit_sha256": "e9bac43dcc6445ba0272a5eaef001a1c73768329e648950d23b1d68af209ac7f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 79,
+              "native_unit_sha256": "bf1106289284885912652a6d5e46b2ee3655c5fe24fdae421f59e3ff58942c60",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 2,
+              "section_index": 6,
+              "source_unit_sha256": "bf1106289284885912652a6d5e46b2ee3655c5fe24fdae421f59e3ff58942c60",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 80,
+              "native_unit_sha256": "ccd61936ae5af2ebced4920f68b6efa40a29a75130646f92438953bfcb42b2d2",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 3,
+              "section_index": 6,
+              "source_unit_sha256": "ccd61936ae5af2ebced4920f68b6efa40a29a75130646f92438953bfcb42b2d2",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 81,
+              "native_unit_sha256": "3bc3b722241e873516666d0b15764880813d9aa469424c8df47251474ec1b9d3",
+              "origin": "recipes/pulled-pork-fume-au-chene.gram",
+              "paragraph_index": 4,
+              "section_index": 6,
+              "source_unit_sha256": "3bc3b722241e873516666d0b15764880813d9aa469424c8df47251474ec1b9d3",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "22 h 20 min",
+      "transforms": [
+        {
+          "after": "@épaule de porc{2,2 kg}(avec os)",
+          "amount_after": "2,2 kg",
+          "amount_before": "2,2 kg",
+          "before": "@épaule de porc{2,2 kg, avec os}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 47,
+          "note": "avec os",
+          "origin": "recipes/pulled-pork-fume-au-chene.gram",
+          "paragraph_index": 0,
+          "step_id": "preparer-lepaule"
+        },
+        {
+          "after": "@sel{2,5 c. à café}(gros sel casher selon la source)",
+          "amount_after": "2,5 c. à café",
+          "amount_before": "2,5 c. à café",
+          "before": "@sel{2,5 c. à café, gros sel casher selon la source}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 48,
+          "note": "gros sel casher selon la source",
+          "origin": "recipes/pulled-pork-fume-au-chene.gram",
+          "paragraph_index": 1,
+          "step_id": "preparer-lepaule"
+        },
+        {
+          "after": "@romarin{1/2 c. à café}(séché et moulu)",
+          "amount_after": "1/2 c. à café",
+          "amount_before": "1/2 c. à café",
+          "before": "@romarin{1/2 c. à café, séché et moulu}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 52,
+          "note": "séché et moulu",
+          "origin": "recipes/pulled-pork-fume-au-chene.gram",
+          "paragraph_index": 1,
+          "step_id": "preparer-le-melange-depices"
+        }
+      ],
+      "variant_context_as_recorded": null,
+      "variant_equipment_overlay": null,
+      "variant_id": "default",
+      "variant_ingredients_overlay": null,
+      "variant_name": null,
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 4678,
+  "recipe_id": "pulled-pork-fume-au-chene",
+  "required_equipment": [
+    "Kettle à charbon avec couvercle, anneau à charbon et diffuseur thermique",
+    "Cheminée d’allumage",
+    "Bac récupérateur résistant à la chaleur",
+    "Thermomètre de grille",
+    "Sonde alimentaire"
+  ],
+  "sample_reason": "BBQ, fuel metadata, two exact mixed-unit sums and no invented duration",
+  "scaling_source": {
+    "enabled": false,
+    "reason": "La masse et la géométrie de l'épaule ainsi que la durée de combustion du serpent de briquettes ne se multiplient pas linéairement."
+  },
+  "source_appliances": null,
+  "source_as_recorded": "https://amazingribs.com/tested-recipes/pork-recipes/perfect-pulled-pork-recipe/",
+  "source_author": "Meathead",
+  "source_blob": "6ed2a61b089e0bbf1d31345d14b67e681a92a700",
+  "source_path": "recipes/pulled-pork-fume-au-chene.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "da974eb4bd31e1f930a771d2dee6c64c8a977ab536de74281cdccf9242798c6d"
+}

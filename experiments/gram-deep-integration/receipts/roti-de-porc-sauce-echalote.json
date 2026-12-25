@@ -1,0 +1,587 @@
+{
+  "appliances_source": {
+    "thermomix": [
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "959e0f7ffa6ea787e59e0345c12c00ff96d3dfc1c1796c5f26bb047e014c3370",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "843d9c18bd4eeab47471f8e9f3d51d7356a3168bafadd9b98a74b4309bb47244",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time",
+    "variants"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "native-file-per-method-not-canonical-variant-selector"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Noka88",
+        "cookigram_method": "Thermomix / Varoma",
+        "cookigram_method_context": "La méthode vapeur d'origine, simple et entièrement réalisée au Thermomix.",
+        "cookigram_recipe_id": "roti-de-porc-sauce-echalote",
+        "cookigram_source_blob": "aacd062f016d3f27c4d3e29270251b64628361a8",
+        "cookigram_variant_id": "thermomix-varoma",
+        "description": "Rôti de porc moelleux cuit à la vapeur, servi avec une sauce onctueuse et nappante aux échalotes et vin blanc.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "10 min",
+        "source": "https://www.cookomix.com/recettes/roti-de-porc-sauce-echalote-thermomix/",
+        "tags": [
+          "viande",
+          "porc",
+          "mijoté",
+          "thermomix",
+          "traditionnel",
+          "réconfort",
+          "échalotes"
+        ],
+        "title": "Rôti de porc sauce échalote",
+        "total_time": "1 h 15 min"
+      },
+      "native_bytes": 2540,
+      "native_file": "native/roti-de-porc-sauce-echalote--thermomix-varoma.gram",
+      "native_lines": 66,
+      "native_sha256": "ad4c42cd9d6347bebb40193f573e74091ff8030886fff623d5ffe6049e94400b",
+      "prep_time": "10 min",
+      "section_mapping": [
+        {
+          "action": "Préparer le rôti et lancer le bouillon vapeur",
+          "origin": {
+            "line": 71,
+            "origin": "recipes/roti-de-porc-sauce-echalote.gram"
+          },
+          "section_index": 0,
+          "step_id": "prepare-roast",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "rôti de porc",
+                  "quantity": "800 g"
+                },
+                {
+                  "name": "gousses d'ail",
+                  "quantity": "2 pièces, coupées en éclats"
+                }
+              ],
+              "kind": "substep",
+              "line": 72,
+              "native_unit_sha256": "4ebeed5ef064983d8c76f6e46b65c97d708c34f032d2ac6746c4951e84918590",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "af6bd02ce67af21c592a8cf596900f1390dbad5ba11ab9c1c52fb9b856825442",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [
+                "bol Thermomix"
+              ],
+              "ingredients": [
+                {
+                  "name": "eau",
+                  "quantity": "1000 g"
+                },
+                {
+                  "name": "bouillon de légumes",
+                  "quantity": "1 dose"
+                },
+                {
+                  "name": "herbes de Provence",
+                  "quantity": "1 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 73,
+              "native_unit_sha256": "2fc36e37f46a8462581e17a9be9382a79dd937acaf6632f021a6306ed2899110",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "2fc36e37f46a8462581e17a9be9382a79dd937acaf6632f021a6306ed2899110",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "Varoma"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 74,
+              "native_unit_sha256": "48693484f64010aca255c8347bdbb033a8b491fa6871415f1a0642214a90822e",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "48693484f64010aca255c8347bdbb033a8b491fa6871415f1a0642214a90822e",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 75,
+              "native_unit_sha256": "8373a50e12a398fcadc03624aa3d3a9fdfaf5cd5de1d018bd420d6db5d1db30d",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 3,
+              "section_index": 0,
+              "source_unit_sha256": "8373a50e12a398fcadc03624aa3d3a9fdfaf5cd5de1d018bd420d6db5d1db30d",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "2 pincées"
+                },
+                {
+                  "name": "poivre",
+                  "quantity": "2 pincées"
+                },
+                {
+                  "name": "thym",
+                  "quantity": "2 pincées"
+                }
+              ],
+              "kind": "substep",
+              "line": 76,
+              "native_unit_sha256": "7b7da9a80be69cc521c50eb88f46dcbca514aba123f5778e25fde309c531245f",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 4,
+              "section_index": 0,
+              "source_unit_sha256": "7b7da9a80be69cc521c50eb88f46dcbca514aba123f5778e25fde309c531245f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "feuilles de laurier",
+                  "quantity": "3 feuilles"
+                }
+              ],
+              "kind": "substep",
+              "line": 77,
+              "native_unit_sha256": "e09e934f73e302c53fc878ac13d52431a5fc6d48b8f9d08e6576779a48167181",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 5,
+              "section_index": 0,
+              "source_unit_sha256": "e09e934f73e302c53fc878ac13d52431a5fc6d48b8f9d08e6576779a48167181",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Cuisson vapeur au Varoma",
+          "origin": {
+            "line": 79,
+            "origin": "recipes/roti-de-porc-sauce-echalote.gram"
+          },
+          "section_index": 1,
+          "step_id": "steam-cook",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 80,
+              "native_unit_sha256": "01ca5432238b81c2ff855ff4e4e282e49a3d5803ee6e69bf681335c3ce9be2af",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "01ca5432238b81c2ff855ff4e4e282e49a3d5803ee6e69bf681335c3ce9be2af",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 81,
+              "native_unit_sha256": "28e7fd33aa4bc1ffa4003d8c376697d963fcf1b601b73e449904109e4ca1038f",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "28e7fd33aa4bc1ffa4003d8c376697d963fcf1b601b73e449904109e4ca1038f",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "45 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "thermomètre à sonde"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 82,
+              "native_unit_sha256": "6e6ca652dcbde076b7a5bd10b17f244ac1cb1bb5e63bbebd9d9686f79c98229b",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "d6ae0425e32224b9af11bc3634deaff75de53b5976d7ec22711bf974462fa602",
+              "temperature": [
+                "71 C à cœur"
+              ],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 83,
+              "native_unit_sha256": "0c77b0d9a219ac4fffaf8281d78bdc455d20b3ea4a4d0ac058929e1356dcd8f0",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 3,
+              "section_index": 1,
+              "source_unit_sha256": "0c77b0d9a219ac4fffaf8281d78bdc455d20b3ea4a4d0ac058929e1356dcd8f0",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 84,
+              "native_unit_sha256": "32ba70e54a098eb8f7c82e08b9bafd173d3bc046fc8486fd3757243661d188c4",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 4,
+              "section_index": 1,
+              "source_unit_sha256": "32ba70e54a098eb8f7c82e08b9bafd173d3bc046fc8486fd3757243661d188c4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Rissoler les échalotes et lier la sauce",
+          "origin": {
+            "line": 86,
+            "origin": "recipes/roti-de-porc-sauce-echalote.gram"
+          },
+          "section_index": 2,
+          "step_id": "make-sauce",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "échalotes",
+                  "quantity": "4 pièces, épluchées"
+                }
+              ],
+              "kind": "substep",
+              "line": 87,
+              "native_unit_sha256": "928d54ff404fdcd80c32163bba39bbb018685abe68770deda3968f98b0ca2944",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "f52a3c6726edf6ce983fc8ec4b125295a9f977b48eb98659bf278aa3d82c8528",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [
+                "gobelet doseur"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 88,
+              "native_unit_sha256": "d265b812c45cfbcee85bbbc40e161f9ceb433f18293c208acc8495df01138dd8",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "d265b812c45cfbcee85bbbc40e161f9ceb433f18293c208acc8495df01138dd8",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 89,
+              "native_unit_sha256": "02185d307bfed0c918a9cf9e447a07738d7dc55baa785a2322850bea40c6f27a",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "02185d307bfed0c918a9cf9e447a07738d7dc55baa785a2322850bea40c6f27a",
+              "temperature": [],
+              "timers": [
+                "5 s"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "spatule"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 90,
+              "native_unit_sha256": "8cfa19b124a0164dbf7e3ada54725d9c5ab9587986dec8284e4e7ec6737c0d5f",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 3,
+              "section_index": 2,
+              "source_unit_sha256": "8cfa19b124a0164dbf7e3ada54725d9c5ab9587986dec8284e4e7ec6737c0d5f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 91,
+              "native_unit_sha256": "d373ba861ff7a2f5c75901bc3925730ae63a4c3133df0a679dc46506ae164cb9",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 4,
+              "section_index": 2,
+              "source_unit_sha256": "d373ba861ff7a2f5c75901bc3925730ae63a4c3133df0a679dc46506ae164cb9",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "3 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vin blanc",
+                  "quantity": "170 g"
+                },
+                {
+                  "name": "maïzena",
+                  "quantity": "10 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 92,
+              "native_unit_sha256": "8e0aa83a90958771dde903d8937fc5532ac6313418d393d365c96fb29bb2e64a",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 5,
+              "section_index": 2,
+              "source_unit_sha256": "8e0aa83a90958771dde903d8937fc5532ac6313418d393d365c96fb29bb2e64a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 93,
+              "native_unit_sha256": "3dbf71947c1e04ef162da6da81ad6ed4ce90d119b43f8e2882edd84d1af77295",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 6,
+              "section_index": 2,
+              "source_unit_sha256": "3dbf71947c1e04ef162da6da81ad6ed4ce90d119b43f8e2882edd84d1af77295",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 94,
+              "native_unit_sha256": "61745bf816b2d266b6eeca03d22ea369d028231a56d0f259928aa2e134ee76ec",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 7,
+              "section_index": 2,
+              "source_unit_sha256": "61745bf816b2d266b6eeca03d22ea369d028231a56d0f259928aa2e134ee76ec",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "15 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Tranchage et service",
+          "origin": {
+            "line": 96,
+            "origin": "recipes/roti-de-porc-sauce-echalote.gram"
+          },
+          "section_index": 3,
+          "step_id": "serve",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 97,
+              "native_unit_sha256": "1c4e29539945b189d477550eac125f73572517165a640618a76831d9f77a0eb9",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 0,
+              "section_index": 3,
+              "source_unit_sha256": "1c4e29539945b189d477550eac125f73572517165a640618a76831d9f77a0eb9",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 98,
+              "native_unit_sha256": "8c4dd38797653ae585179f8bc02fe4c5b0dc888319a2ba048af73df583418ec8",
+              "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+              "paragraph_index": 1,
+              "section_index": 3,
+              "source_unit_sha256": "8c4dd38797653ae585179f8bc02fe4c5b0dc888319a2ba048af73df583418ec8",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "1 h 15 min",
+      "transforms": [
+        {
+          "after": "@gousses d'ail{2 pièces}(coupées en éclats)",
+          "amount_after": "2 pièces",
+          "amount_before": "2 pièces",
+          "before": "@gousses d'ail{2 pièces, coupées en éclats}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 72,
+          "note": "coupées en éclats",
+          "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+          "paragraph_index": 0,
+          "step_id": "prepare-roast"
+        },
+        {
+          "after": "^{71 C}(à cœur)",
+          "before": "^{71 C à cœur}",
+          "kind": "explicit-temperature-qualifier",
+          "line": 82,
+          "note": "qualifier retained visibly; no temperature or appliance setting changed",
+          "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+          "paragraph_index": 2,
+          "step_id": "steam-cook"
+        },
+        {
+          "after": "@échalotes{4 pièces}(épluchées)",
+          "amount_after": "4 pièces",
+          "amount_before": "4 pièces",
+          "before": "@échalotes{4 pièces, épluchées}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 87,
+          "note": "épluchées",
+          "origin": "recipes/roti-de-porc-sauce-echalote.gram",
+          "paragraph_index": 0,
+          "step_id": "make-sauce"
+        }
+      ],
+      "variant_context_as_recorded": "La méthode vapeur d'origine, simple et entièrement réalisée au Thermomix.",
+      "variant_equipment_overlay": null,
+      "variant_id": "thermomix-varoma",
+      "variant_ingredients_overlay": null,
+      "variant_name": "Thermomix / Varoma",
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 3758,
+  "recipe_id": "roti-de-porc-sauce-echalote",
+  "required_equipment": [
+    "Thermomix TM31, TM5, TM6 ou TM7",
+    "Varoma avec plateau vapeur",
+    "Saladier",
+    "Spatule",
+    "Couteau de chef",
+    "Planche à découper",
+    "Plat de service"
+  ],
+  "sample_reason": "single declared Thermomix method, stable IDs, Varoma and core-temperature qualifier",
+  "scaling_source": {
+    "enabled": false,
+    "reason": "Cuisson vapeur d'une pièce entière au Varoma."
+  },
+  "source_appliances": null,
+  "source_as_recorded": "https://www.cookomix.com/recettes/roti-de-porc-sauce-echalote-thermomix/",
+  "source_author": "Noka88",
+  "source_blob": "aacd062f016d3f27c4d3e29270251b64628361a8",
+  "source_path": "recipes/roti-de-porc-sauce-echalote.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "f833a98e3bf9f7c52409a59e66d480b18184171679988341302ecc2d5f2f7699"
+}

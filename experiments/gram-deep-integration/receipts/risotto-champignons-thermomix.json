@@ -1,0 +1,799 @@
+{
+  "appliances_source": {
+    "thermomix": [
+      "TM31",
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "3a6bbadd245fc7cba51c2b86bee4158c991287c8b86ea2c1bc637814c267b92b",
+  "context_fields_preserved_by_original_ref": [
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "9c1eb046b7a28024f82db8bccd03776bc10a9c98c01530afb7aad85f4b24d2cf",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [
+    {
+      "kind": "heading-or-prelude",
+      "line": 43,
+      "origin": "recipes/risotto-champignons-thermomix.gram",
+      "source_line_sha256": "ef0de8290c6b73db4ce201b3e64f0fa212aafd977718382df970f26c469f97c3"
+    }
+  ],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "source_appliances",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Lyse / Yummix",
+        "cookigram_recipe_id": "risotto-champignons-thermomix",
+        "cookigram_source_blob": "411c5a02f426dbd76205fd8fa7b3d3985531232b",
+        "cookigram_variant_id": "default",
+        "description": "Riz crémeux aux champignons de Paris, relevé de vin blanc et de parmesan, préparé maison au Thermomix.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "15 min",
+        "source": "https://yummix.fr/risotto-champignons-thermomix/",
+        "tags": [
+          "risotto",
+          "champignons",
+          "thermomix",
+          "italien"
+        ],
+        "title": "Risotto aux champignons au Thermomix",
+        "total_time": "41 min"
+      },
+      "native_bytes": 2413,
+      "native_file": "native/risotto-champignons-thermomix.gram",
+      "native_lines": 84,
+      "native_sha256": "e706cf81a39c3395e4fac39de6cafc6dd387f4facb703c4c28ee25dd6debc46e",
+      "prep_time": "15 min",
+      "section_mapping": [
+        {
+          "action": "Parfumer le riz",
+          "origin": {
+            "line": 45,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 0,
+          "step_id": "parfumer-le-riz",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "gousse d'ail",
+                  "quantity": "1"
+                },
+                {
+                  "name": "cèpes séchés",
+                  "quantity": "5 g, facultatifs"
+                }
+              ],
+              "kind": "substep",
+              "line": 46,
+              "native_unit_sha256": "dca3eca0203c665afdcffe18e725f85aff604f15e740d964e399600a0faf805c",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "d54118c2f847b0201c704c345a3812f3fb7fd399571bc0f04dec8180c35baf94",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 47,
+              "native_unit_sha256": "6bd44f18c8e913a1149cf570affb5228cb43d9431d25d65c2342dfaff501ebe3",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "6bd44f18c8e913a1149cf570affb5228cb43d9431d25d65c2342dfaff501ebe3",
+              "temperature": [],
+              "timers": [
+                "5 s"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Préparer l'échalote",
+          "origin": {
+            "line": 49,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 1,
+          "step_id": "preparer-l-echalote",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "échalotes",
+                  "quantity": "100 g, épluchées et coupées en deux"
+                }
+              ],
+              "kind": "substep",
+              "line": 50,
+              "native_unit_sha256": "77fb8aee78f4f9cb359378107570ed0e69372c1c44c3b94c74f5b4100f0ad38e",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "c751eaee4b40d015c31b6cb57f2e065cf682e18f636d6246f259f161fe3885ff",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 51,
+              "native_unit_sha256": "02185d307bfed0c918a9cf9e447a07738d7dc55baa785a2322850bea40c6f27a",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "02185d307bfed0c918a9cf9e447a07738d7dc55baa785a2322850bea40c6f27a",
+              "temperature": [],
+              "timers": [
+                "5 s"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "spatule"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 52,
+              "native_unit_sha256": "8cfa19b124a0164dbf7e3ada54725d9c5ab9587986dec8284e4e7ec6737c0d5f",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "8cfa19b124a0164dbf7e3ada54725d9c5ab9587986dec8284e4e7ec6737c0d5f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Faire blondir l'échalote",
+          "origin": {
+            "line": 54,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 2,
+          "step_id": "faire-blondir-l-echalote",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile d'olive",
+                  "quantity": "20 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 55,
+              "native_unit_sha256": "ee94f3a80ce6c235c446fafbb89cae4f75e144f0f8788f8d44ce43bd8b343810",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "ee94f3a80ce6c235c446fafbb89cae4f75e144f0f8788f8d44ce43bd8b343810",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 56,
+              "native_unit_sha256": "d5e2a856603db73f816d3e83478d48c70e7552e633bc715f1019fbebe7eddb70",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "d5e2a856603db73f816d3e83478d48c70e7552e633bc715f1019fbebe7eddb70",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "3 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Préparer les champignons",
+          "origin": {
+            "line": 58,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 3,
+          "step_id": "preparer-les-champignons",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "champignons de Paris",
+                  "quantity": "300 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 59,
+              "native_unit_sha256": "bf0c8625bec7d68b91435fdaf196858282106b5924ae54e6cbf28efb743d500d",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 3,
+              "source_unit_sha256": "bf0c8625bec7d68b91435fdaf196858282106b5924ae54e6cbf28efb743d500d",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 60,
+              "native_unit_sha256": "1a0b5df6e260a13566ff8a4f1b99096a0645a87082277114323eb4c81cc8123d",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 3,
+              "source_unit_sha256": "1a0b5df6e260a13566ff8a4f1b99096a0645a87082277114323eb4c81cc8123d",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 61,
+              "native_unit_sha256": "1176a641ea02aff49ef55bceb0771087780e72b8e7e6458031c2c66cebb36f3c",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 2,
+              "section_index": 3,
+              "source_unit_sha256": "1176a641ea02aff49ef55bceb0771087780e72b8e7e6458031c2c66cebb36f3c",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Ajouter le riz aux champignons",
+          "origin": {
+            "line": 63,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 4,
+          "step_id": "ajouter-le-riz-aux-champignons",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 64,
+              "native_unit_sha256": "64bd923d8bc0ae1f56bdffd80ecc7ab56d1676b6c7c67c87aafd036615e5189a",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 4,
+              "source_unit_sha256": "64bd923d8bc0ae1f56bdffd80ecc7ab56d1676b6c7c67c87aafd036615e5189a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "riz à risotto",
+                  "quantity": "320 g, Carnaroli ou Arborio"
+                }
+              ],
+              "kind": "substep",
+              "line": 65,
+              "native_unit_sha256": "55c65b10eb7699dab4365e35429d283af542dd52ef374252f9d929e391e92aac",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 4,
+              "source_unit_sha256": "33e210a0c8c2160fc97429249befaa2cbf60cf59a11c7b3863b968234e8b71b5",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vin blanc",
+                  "quantity": "120 g, sec"
+                }
+              ],
+              "kind": "substep",
+              "line": 66,
+              "native_unit_sha256": "e0c1d359a3654b6c166f8230a9f76c53a59eb56043adc70bf77530d4d5e5efcf",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 2,
+              "section_index": 4,
+              "source_unit_sha256": "acfcc66ba115f3332e056544a365a7e0c48299f6aad6007de40261886588cfe4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 67,
+              "native_unit_sha256": "e91ac5d2ad0aea394f7429e0097ec791ca92dbf6c9329c047e52e0b108524e4f",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 3,
+              "section_index": 4,
+              "source_unit_sha256": "e91ac5d2ad0aea394f7429e0097ec791ca92dbf6c9329c047e52e0b108524e4f",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "6 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Cuire dans le bouillon",
+          "origin": {
+            "line": 69,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 5,
+          "step_id": "cuire-dans-le-bouillon",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "eau",
+                  "quantity": "750 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 70,
+              "native_unit_sha256": "f5fec9e809b486d00ca956a05ef0bfb280e0bcdf6f1879a5b5e0a631e6def5ea",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 5,
+              "source_unit_sha256": "f5fec9e809b486d00ca956a05ef0bfb280e0bcdf6f1879a5b5e0a631e6def5ea",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "cube de bouillon",
+                  "quantity": "1, de légumes ou de volaille"
+                }
+              ],
+              "kind": "substep",
+              "line": 71,
+              "native_unit_sha256": "0d902aff92ce799fc95d7057534e4fe1c0f2845f99c72613f3190c3078bf44ba",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 5,
+              "source_unit_sha256": "da46757d7d2f4f19ab1e5834063875df996e04e122134c20beeebcd810fb33a7",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "0,5 c. à café rase"
+                }
+              ],
+              "kind": "substep",
+              "line": 72,
+              "native_unit_sha256": "170808669c177b3fc8b8c3a92140f177f7aa9b92eb54822c46cc476a438a5b45",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 2,
+              "section_index": 5,
+              "source_unit_sha256": "170808669c177b3fc8b8c3a92140f177f7aa9b92eb54822c46cc476a438a5b45",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 73,
+              "native_unit_sha256": "7f9275a9b55d4d41e0f3794c30e6c066ae6d5896aeea48715ef3afb0d87f7362",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 3,
+              "section_index": 5,
+              "source_unit_sha256": "7f9275a9b55d4d41e0f3794c30e6c066ae6d5896aeea48715ef3afb0d87f7362",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 74,
+              "native_unit_sha256": "60dc4e6f11c91a19a1faf73e9dcd5a8a15113ab45bd3c4fba55184d2259d72e5",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 4,
+              "section_index": 5,
+              "source_unit_sha256": "60dc4e6f11c91a19a1faf73e9dcd5a8a15113ab45bd3c4fba55184d2259d72e5",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 75,
+              "native_unit_sha256": "6f94eac8344018c70ce35a303ff57876408b7b581c5f2d9b2a4bf20026fe9714",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 5,
+              "section_index": 5,
+              "source_unit_sha256": "6f94eac8344018c70ce35a303ff57876408b7b581c5f2d9b2a4bf20026fe9714",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 76,
+              "native_unit_sha256": "101f61e331a569a9c53a5cc291c68f07bb564356e5e33b244b98c8f0fcaea1c8",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 6,
+              "section_index": 5,
+              "source_unit_sha256": "101f61e331a569a9c53a5cc291c68f07bb564356e5e33b244b98c8f0fcaea1c8",
+              "temperature": [
+                "100 C"
+              ],
+              "timers": [
+                "17 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 77,
+              "native_unit_sha256": "3f99316a59a902a44d0135c2ad62d685d470fee687df1857204799cca4a7e328",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 7,
+              "section_index": 5,
+              "source_unit_sha256": "3f99316a59a902a44d0135c2ad62d685d470fee687df1857204799cca4a7e328",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 78,
+              "native_unit_sha256": "a0051d4ee7406760d62a4615e4524dc437b603f188028ad00b54903f7cd68329",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 8,
+              "section_index": 5,
+              "source_unit_sha256": "a0051d4ee7406760d62a4615e4524dc437b603f188028ad00b54903f7cd68329",
+              "temperature": [],
+              "timers": [
+                "3 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Finir et servir",
+          "origin": {
+            "line": 80,
+            "origin": "recipes/risotto-champignons-thermomix.gram"
+          },
+          "section_index": 6,
+          "step_id": "finir-et-servir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "beurre doux",
+                  "quantity": "40 g, en morceaux ou substitut végétal"
+                }
+              ],
+              "kind": "substep",
+              "line": 81,
+              "native_unit_sha256": "83cebdd84367df258b9f3d076fa608be814ec536d61a6d266fa170a4e31bd451",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 0,
+              "section_index": 6,
+              "source_unit_sha256": "6ce2b74529d24a5dc1f792ff7195cc1377df6279ee4e8980abfac742fdc9eae9",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "parmesan",
+                  "quantity": "50 g, râpé ou parmesan végétal"
+                }
+              ],
+              "kind": "substep",
+              "line": 82,
+              "native_unit_sha256": "4f155c7b21b1ac4911b2ebe35ea1d823f2d0e46e20b92728a3b8a3296f81a10c",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 1,
+              "section_index": 6,
+              "source_unit_sha256": "e4401c72c9d27239be5a09137f83ec0f6e4a93922849b5447b2a8842079b3b94",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "poivre moulu",
+                  "quantity": "au goût"
+                }
+              ],
+              "kind": "substep",
+              "line": 83,
+              "native_unit_sha256": "9103e8a5dc3d1ecf2e472b0b183ad9705ae670fadf9ed50798e70cd05a7433c6",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 2,
+              "section_index": 6,
+              "source_unit_sha256": "9103e8a5dc3d1ecf2e472b0b183ad9705ae670fadf9ed50798e70cd05a7433c6",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 84,
+              "native_unit_sha256": "c44811fdfe8b98c3cdd0d7730fac4f106af1d08ef9eddd4885ae46222a2d5b66",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 3,
+              "section_index": 6,
+              "source_unit_sha256": "c44811fdfe8b98c3cdd0d7730fac4f106af1d08ef9eddd4885ae46222a2d5b66",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "persil frais",
+                  "quantity": "3 brins, ciselés et facultatifs"
+                }
+              ],
+              "kind": "substep",
+              "line": 85,
+              "native_unit_sha256": "702ee70c61ceda7a4fe21721baa3849c256915b7c5f95a33e464cf7e92e0b4fa",
+              "origin": "recipes/risotto-champignons-thermomix.gram",
+              "paragraph_index": 4,
+              "section_index": 6,
+              "source_unit_sha256": "3ea522d9f6af0e5520189b4dc1b69e9c828f4151e2b906477cff3b7c246e58f3",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            }
+          ]
+        }
+      ],
+      "total_time": "41 min",
+      "transforms": [
+        {
+          "after": "@?cèpes séchés{5 g}(facultatifs)",
+          "amount_after": "5 g",
+          "amount_before": "5 g",
+          "before": "@cèpes séchés{5 g, facultatifs}",
+          "explicit_optional": true,
+          "kind": "ingredient-note/range",
+          "line": 46,
+          "note": "facultatifs",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 0,
+          "step_id": "parfumer-le-riz"
+        },
+        {
+          "after": "@échalotes{100 g}(épluchées et coupées en deux)",
+          "amount_after": "100 g",
+          "amount_before": "100 g",
+          "before": "@échalotes{100 g, épluchées et coupées en deux}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 50,
+          "note": "épluchées et coupées en deux",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 0,
+          "step_id": "preparer-l-echalote"
+        },
+        {
+          "after": "@riz à risotto{320 g}(Carnaroli ou Arborio)",
+          "amount_after": "320 g",
+          "amount_before": "320 g",
+          "before": "@riz à risotto{320 g, Carnaroli ou Arborio}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 65,
+          "note": "Carnaroli ou Arborio",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 1,
+          "step_id": "ajouter-le-riz-aux-champignons"
+        },
+        {
+          "after": "@vin blanc{120 g}(sec)",
+          "amount_after": "120 g",
+          "amount_before": "120 g",
+          "before": "@vin blanc{120 g, sec}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 66,
+          "note": "sec",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 2,
+          "step_id": "ajouter-le-riz-aux-champignons"
+        },
+        {
+          "after": "@cube de bouillon{1}(de légumes ou de volaille)",
+          "amount_after": "1",
+          "amount_before": "1",
+          "before": "@cube de bouillon{1, de légumes ou de volaille}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 71,
+          "note": "de légumes ou de volaille",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 1,
+          "step_id": "cuire-dans-le-bouillon"
+        },
+        {
+          "after": "@beurre doux{40 g}(en morceaux ou substitut végétal)",
+          "amount_after": "40 g",
+          "amount_before": "40 g",
+          "before": "@beurre doux{40 g, en morceaux ou substitut végétal}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 81,
+          "note": "en morceaux ou substitut végétal",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 0,
+          "step_id": "finir-et-servir"
+        },
+        {
+          "after": "@parmesan{50 g}(râpé ou parmesan végétal)",
+          "amount_after": "50 g",
+          "amount_before": "50 g",
+          "before": "@parmesan{50 g, râpé ou parmesan végétal}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 82,
+          "note": "râpé ou parmesan végétal",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 1,
+          "step_id": "finir-et-servir"
+        },
+        {
+          "after": "@?persil frais{3 brins}(ciselés et facultatifs)",
+          "amount_after": "3 brins",
+          "amount_before": "3 brins",
+          "before": "@persil frais{3 brins, ciselés et facultatifs}",
+          "explicit_optional": true,
+          "kind": "ingredient-note/range",
+          "line": 85,
+          "note": "ciselés et facultatifs",
+          "origin": "recipes/risotto-champignons-thermomix.gram",
+          "paragraph_index": 4,
+          "step_id": "finir-et-servir"
+        }
+      ],
+      "variant_context_as_recorded": null,
+      "variant_equipment_overlay": null,
+      "variant_id": "default",
+      "variant_ingredients_overlay": null,
+      "variant_name": null,
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 3602,
+  "recipe_id": "risotto-champignons-thermomix",
+  "required_equipment": [
+    "Thermomix TM31, TM5, TM6 ou TM7",
+    "Panier cuisson (TM31, TM5 et TM6)",
+    "Spatule"
+  ],
+  "sample_reason": "TM31/Varoma vs other models, alternatives, explicitly disabled scaling",
+  "scaling_source": {
+    "enabled": false,
+    "reason": "Quantités et volume de liquide calibrés pour quatre portions et la capacité du bol Thermomix ; une autre échelle n'est pas validée."
+  },
+  "source_appliances": {
+    "thermomix": [
+      "TM31",
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "source_as_recorded": "https://yummix.fr/risotto-champignons-thermomix/",
+  "source_author": "Lyse / Yummix",
+  "source_blob": "411c5a02f426dbd76205fd8fa7b3d3985531232b",
+  "source_path": "recipes/risotto-champignons-thermomix.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "b7f96d626cebf24b552913ed430f0f750df496b0c50778087c1b6a27780bb859"
+}

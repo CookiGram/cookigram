@@ -1,0 +1,799 @@
+{
+  "appliances_source": {
+    "thermomix": [
+      "TM31",
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "a964b0d4f0000d7a27261844dbe40fcc067c73f77faf2753db2b04c1f0df4f5a",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "meal",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "2c49bbc43fb6e74db03b3fcc5fce76ac04d475bc8861e05bfb5f9097797f7dc7",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [
+    {
+      "kind": "heading-or-prelude",
+      "line": 69,
+      "origin": "recipes/poulet-basquaise.gram",
+      "source_line_sha256": "a6d5d79a59f2e9c82bd61d09e79cf5976c645bb05ab2aaa49ac4d8b876258529"
+    }
+  ],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "meal",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time",
+    "variants"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "native-file-per-method-not-canonical-variant-selector"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Pierre Cousin",
+        "cookigram_method": "Thermomix (Mijotage sens inverse)",
+        "cookigram_method_context": "Cuisson étagée et mijotée douce en sens inverse.",
+        "cookigram_recipe_id": "poulet-basquaise",
+        "cookigram_source_blob": "3648420c35a8ca58bd830fdd0ccf6f0a34b039c6",
+        "cookigram_variant_id": "thermomix",
+        "description": "Cuisses de poulet mijotées dans une piperade parfumée de poivrons doux, tomates mûres, jambon cru et piment d'Espelette.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "20 min",
+        "source": "https://cookidoo.fr",
+        "tags": [
+          "poulet",
+          "basque",
+          "mijoté",
+          "thermomix",
+          "poivrons",
+          "terroir"
+        ],
+        "title": "Poulet basquaise aux trois poivrons et piment d’Espelette",
+        "total_time": "55 min"
+      },
+      "native_bytes": 2069,
+      "native_file": "native/poulet-basquaise--thermomix.gram",
+      "native_lines": 44,
+      "native_sha256": "fb075d11464317fc74b5a42b549ef78f571e37d3d0ef4a33b7be6e1f15b0a4fb",
+      "prep_time": "20 min",
+      "section_mapping": [
+        {
+          "action": "Hacher et suer la base de piperade",
+          "origin": {
+            "line": 71,
+            "origin": "recipes/poulet-basquaise.gram"
+          },
+          "section_index": 0,
+          "step_id": "chop-piperade",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "oignon",
+                  "quantity": "1 pièce, coupé en deux"
+                },
+                {
+                  "name": "gousses d'ail",
+                  "quantity": "2 pièces"
+                },
+                {
+                  "name": "jambon cru",
+                  "quantity": "100 g, en morceaux"
+                }
+              ],
+              "kind": "substep",
+              "line": 72,
+              "native_unit_sha256": "280f3ba34dfdd997e2be34e439c3c7ce6af5b7c32c49791415798c9cdc2a135c",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "44a88915496d6fe4714bd951f30ac962633d3647ac98644e4be1b38ca5eae6d6",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 2
+            },
+            {
+              "equipment": [
+                "spatule"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 73,
+              "native_unit_sha256": "212b87ffa723e87661a2d6d3a59adc4894b13d1cec91025bd47dc09d0aeb914e",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "212b87ffa723e87661a2d6d3a59adc4894b13d1cec91025bd47dc09d0aeb914e",
+              "temperature": [],
+              "timers": [
+                "5 s"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile d'olive",
+                  "quantity": "30 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 74,
+              "native_unit_sha256": "8cdf0649f91b4666e010003f21b6d467d48a8db8604015bc3adf2c108c32f74a",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "8cdf0649f91b4666e010003f21b6d467d48a8db8604015bc3adf2c108c32f74a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 75,
+              "native_unit_sha256": "cbfb5722c72fde78bf15ebc76328dd6b4d55558a72f5392642cc4b597cab3e52",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 3,
+              "section_index": 0,
+              "source_unit_sha256": "cbfb5722c72fde78bf15ebc76328dd6b4d55558a72f5392642cc4b597cab3e52",
+              "temperature": [
+                "120 C"
+              ],
+              "timers": [
+                "4 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Ajouter les poivrons et déglacer au vin blanc",
+          "origin": {
+            "line": 77,
+            "origin": "recipes/poulet-basquaise.gram"
+          },
+          "section_index": 1,
+          "step_id": "brown-poulet",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "poivrons rouges",
+                  "quantity": "200 g, coupés en lanières"
+                },
+                {
+                  "name": "poivrons verts",
+                  "quantity": "200 g, coupés en lanières"
+                }
+              ],
+              "kind": "substep",
+              "line": 78,
+              "native_unit_sha256": "b1d912bd6e249fa28de4c8c0ffb94e9526d89a23285e43904f32c83c8c64e28f",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "d82d862efcd7bfc644849a586fae3762c0520f2b985195a06f0578b036001698",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 2
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 79,
+              "native_unit_sha256": "87b6bc921a181784e569a485fe68eac8594def5b62629ce16e0f0be73c7be347",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "87b6bc921a181784e569a485fe68eac8594def5b62629ce16e0f0be73c7be347",
+              "temperature": [
+                "120 C"
+              ],
+              "timers": [
+                "6 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vin blanc sec",
+                  "quantity": "80 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 80,
+              "native_unit_sha256": "cf029b98545ba879384b303fb26c707f6a609478fd3393bacfd1788814061f5c",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "cf029b98545ba879384b303fb26c707f6a609478fd3393bacfd1788814061f5c",
+              "temperature": [
+                "Varoma"
+              ],
+              "timers": [
+                "2 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Mijoter les morceaux de poulet en sauce parfumée",
+          "origin": {
+            "line": 82,
+            "origin": "recipes/poulet-basquaise.gram"
+          },
+          "section_index": 2,
+          "step_id": "simmer-basquaise",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "tomates concassées",
+                  "quantity": "400 g"
+                },
+                {
+                  "name": "piment d'Espelette",
+                  "quantity": "1 c. à café"
+                },
+                {
+                  "name": "thym",
+                  "quantity": "2 brins"
+                },
+                {
+                  "name": "laurier",
+                  "quantity": "1 feuille"
+                },
+                {
+                  "name": "sel",
+                  "quantity": "1 c. à café"
+                },
+                {
+                  "name": "poivre",
+                  "quantity": "2 pincées"
+                }
+              ],
+              "kind": "substep",
+              "line": 83,
+              "native_unit_sha256": "6544cfe8bc0ba64317b4fe2b4348f2f306347d4ba4eea75f6d88b143fdecd7c9",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "6544cfe8bc0ba64317b4fe2b4348f2f306347d4ba4eea75f6d88b143fdecd7c9",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "cuisses de poulet",
+                  "quantity": "4 pièces, 800 g, coupées en hauts de cuisse et pilons"
+                }
+              ],
+              "kind": "substep",
+              "line": 84,
+              "native_unit_sha256": "6e5fc5fd4b452630f8fc75f3fbfeb30c275b9ee5f61e8131a1a991f9042045ea",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "6e5fc5fd4b452630f8fc75f3fbfeb30c275b9ee5f61e8131a1a991f9042045ea",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 85,
+              "native_unit_sha256": "29fd97766c6197c31d430f98f7dcca0bf200c044659ed5dfc69b44147592d4a0",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "29fd97766c6197c31d430f98f7dcca0bf200c044659ed5dfc69b44147592d4a0",
+              "temperature": [
+                "100 C"
+              ],
+              "timers": [
+                "35 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 86,
+              "native_unit_sha256": "c028124389eaa54352cd2f2bf04513eb502de46943d34cfaa978a8ead3bf8aa2",
+              "origin": "recipes/poulet-basquaise.gram",
+              "paragraph_index": 3,
+              "section_index": 2,
+              "source_unit_sha256": "c028124389eaa54352cd2f2bf04513eb502de46943d34cfaa978a8ead3bf8aa2",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "55 min",
+      "transforms": [
+        {
+          "after": "@oignon{1 pièce}(coupé en deux)",
+          "amount_after": "1 pièce",
+          "amount_before": "1 pièce",
+          "before": "@oignon{1 pièce, coupé en deux}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 72,
+          "note": "coupé en deux",
+          "origin": "recipes/poulet-basquaise.gram",
+          "paragraph_index": 0,
+          "step_id": "chop-piperade"
+        },
+        {
+          "after": "@jambon cru{100 g}(en morceaux)",
+          "amount_after": "100 g",
+          "amount_before": "100 g",
+          "before": "@jambon cru{100 g, en morceaux}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 72,
+          "note": "en morceaux",
+          "origin": "recipes/poulet-basquaise.gram",
+          "paragraph_index": 0,
+          "step_id": "chop-piperade"
+        },
+        {
+          "after": "@poivrons rouges{200 g}(coupés en lanières)",
+          "amount_after": "200 g",
+          "amount_before": "200 g",
+          "before": "@poivrons rouges{200 g, coupés en lanières}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 78,
+          "note": "coupés en lanières",
+          "origin": "recipes/poulet-basquaise.gram",
+          "paragraph_index": 0,
+          "step_id": "brown-poulet"
+        },
+        {
+          "after": "@poivrons verts{200 g}(coupés en lanières)",
+          "amount_after": "200 g",
+          "amount_before": "200 g",
+          "before": "@poivrons verts{200 g, coupés en lanières}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 78,
+          "note": "coupés en lanières",
+          "origin": "recipes/poulet-basquaise.gram",
+          "paragraph_index": 0,
+          "step_id": "brown-poulet"
+        }
+      ],
+      "variant_context_as_recorded": "Cuisson étagée et mijotée douce en sens inverse.",
+      "variant_equipment_overlay": null,
+      "variant_id": "thermomix",
+      "variant_ingredients_overlay": null,
+      "variant_name": "Thermomix (Mijotage sens inverse)",
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "native-file-per-method-not-canonical-variant-selector"
+      ],
+      "default": false,
+      "metadata_flat": {
+        "author": "Pierre Cousin",
+        "cookigram_method": "Cocotte en fonte traditionnelle (Sans robot)",
+        "cookigram_method_context": "Saisie vive du poulet en cocotte puis mijotage doux de la piperade 45 minutes.",
+        "cookigram_recipe_id": "poulet-basquaise",
+        "cookigram_source_blob": "3648420c35a8ca58bd830fdd0ccf6f0a34b039c6",
+        "cookigram_variant_id": "cocotte-fonte",
+        "description": "Cuisses de poulet mijotées dans une piperade parfumée de poivrons doux, tomates mûres, jambon cru et piment d'Espelette.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "20 min",
+        "source": "https://cookidoo.fr",
+        "tags": [
+          "poulet",
+          "basque",
+          "mijoté",
+          "thermomix",
+          "poivrons",
+          "terroir"
+        ],
+        "title": "Poulet basquaise aux trois poivrons et piment d’Espelette",
+        "total_time": "1 h 05 min"
+      },
+      "native_bytes": 1910,
+      "native_file": "native/poulet-basquaise--cocotte-fonte.gram",
+      "native_lines": 46,
+      "native_sha256": "eb9c708312acd7e22cdd079792c075b01aab6a78312b2533ef88ee0ff8ee508b",
+      "prep_time": "20 min",
+      "section_mapping": [
+        {
+          "action": "Émincer la piperade au couteau",
+          "origin": {
+            "line": 1,
+            "origin": "variants.cocotte-fonte.steps.replace.chop-piperade[0]"
+          },
+          "section_index": 0,
+          "step_id": "chop-piperade",
+          "units": [
+            {
+              "equipment": [
+                "planche à découper"
+              ],
+              "ingredients": [
+                {
+                  "name": "oignon",
+                  "quantity": "1 pièce"
+                },
+                {
+                  "name": "poivrons rouges",
+                  "quantity": "200 g"
+                },
+                {
+                  "name": "poivrons verts",
+                  "quantity": "200 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "eeb23798b414648428ade66cbc3495db3ba697da419ad1a556994be6c30f4966",
+              "origin": "variants.cocotte-fonte.steps.replace.chop-piperade[0]",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "eeb23798b414648428ade66cbc3495db3ba697da419ad1a556994be6c30f4966",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "gousses d'ail",
+                  "quantity": "2 gousses"
+                },
+                {
+                  "name": "jambon cru",
+                  "quantity": "100 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "f569cb14fe07b8f8e2cd88cd0e5a2af99612806a3fcfd43b3042efcb426d1846",
+              "origin": "variants.cocotte-fonte.steps.replace.chop-piperade[0]",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "f569cb14fe07b8f8e2cd88cd0e5a2af99612806a3fcfd43b3042efcb426d1846",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Saisir le poulet et la piperade en cocotte",
+          "origin": {
+            "line": 1,
+            "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]"
+          },
+          "section_index": 1,
+          "step_id": "brown-poulet",
+          "units": [
+            {
+              "equipment": [
+                "cocotte en fonte"
+              ],
+              "ingredients": [
+                {
+                  "name": "huile d'olive",
+                  "quantity": "30 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "642c91fdccdf65d42345c2b47a3696c17fd137cf732236efddf642ebe6156c65",
+              "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "642c91fdccdf65d42345c2b47a3696c17fd137cf732236efddf642ebe6156c65",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "cuisses de poulet",
+                  "quantity": "4 pièces, 800 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "09fcd42a1351ccda809eccf0d5a25eb6a5dce31cffb17cfde84231ca46e80c17",
+              "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "09fcd42a1351ccda809eccf0d5a25eb6a5dce31cffb17cfde84231ca46e80c17",
+              "temperature": [],
+              "timers": [
+                "8 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 4,
+              "native_unit_sha256": "43b80b9c7d5f0ad8caa1eb99e58091cb51ab4fccd8299d2cc0622ee21c81a236",
+              "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "43b80b9c7d5f0ad8caa1eb99e58091cb51ab4fccd8299d2cc0622ee21c81a236",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 5,
+              "native_unit_sha256": "81f811d58adaa7284e54a945dea1da9436d4274bed7346dee14fedf74f74c193",
+              "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]",
+              "paragraph_index": 3,
+              "section_index": 1,
+              "source_unit_sha256": "81f811d58adaa7284e54a945dea1da9436d4274bed7346dee14fedf74f74c193",
+              "temperature": [],
+              "timers": [
+                "5 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 6,
+              "native_unit_sha256": "760171629372cab852668bac32271200955d2a1f0386392d55bfa1c44c598727",
+              "origin": "variants.cocotte-fonte.steps.replace.brown-poulet[0]",
+              "paragraph_index": 4,
+              "section_index": 1,
+              "source_unit_sha256": "760171629372cab852668bac32271200955d2a1f0386392d55bfa1c44c598727",
+              "temperature": [],
+              "timers": [
+                "8 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Mijoter à couvert en cocotte",
+          "origin": {
+            "line": 1,
+            "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]"
+          },
+          "section_index": 2,
+          "step_id": "simmer-basquaise",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vin blanc sec",
+                  "quantity": "80 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "46ae5f1164063c6a1acee698fc98c3bbb9aa6f0ee3bf1da1e8ebe68770406b65",
+              "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "46ae5f1164063c6a1acee698fc98c3bbb9aa6f0ee3bf1da1e8ebe68770406b65",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "tomates concassées",
+                  "quantity": "400 g"
+                },
+                {
+                  "name": "piment d'Espelette",
+                  "quantity": "1 c. à café"
+                },
+                {
+                  "name": "thym",
+                  "quantity": "2 brins"
+                },
+                {
+                  "name": "laurier",
+                  "quantity": "1 feuille"
+                },
+                {
+                  "name": "sel",
+                  "quantity": "1 c. à café"
+                },
+                {
+                  "name": "poivre",
+                  "quantity": "2 pincées"
+                }
+              ],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "6544cfe8bc0ba64317b4fe2b4348f2f306347d4ba4eea75f6d88b143fdecd7c9",
+              "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "6544cfe8bc0ba64317b4fe2b4348f2f306347d4ba4eea75f6d88b143fdecd7c9",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 4,
+              "native_unit_sha256": "562198af16322fdeb061e7901103da87929daab1f01672c602b5a0a6ce293f29",
+              "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "562198af16322fdeb061e7901103da87929daab1f01672c602b5a0a6ce293f29",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 5,
+              "native_unit_sha256": "52d7e0a7c1e19a1eef15f8f29820fa343288238b922042152f0713902bd82877",
+              "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]",
+              "paragraph_index": 3,
+              "section_index": 2,
+              "source_unit_sha256": "52d7e0a7c1e19a1eef15f8f29820fa343288238b922042152f0713902bd82877",
+              "temperature": [],
+              "timers": [
+                "35 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 6,
+              "native_unit_sha256": "c5cd629ff1641e4d583b71caa84d41ff7392e55e032f42499e5b1bd56998a8f6",
+              "origin": "variants.cocotte-fonte.steps.replace.simmer-basquaise[0]",
+              "paragraph_index": 4,
+              "section_index": 2,
+              "source_unit_sha256": "c5cd629ff1641e4d583b71caa84d41ff7392e55e032f42499e5b1bd56998a8f6",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "1 h 05 min",
+      "transforms": [],
+      "variant_context_as_recorded": "Saisie vive du poulet en cocotte puis mijotage doux de la piperade 45 minutes.",
+      "variant_equipment_overlay": null,
+      "variant_id": "cocotte-fonte",
+      "variant_ingredients_overlay": null,
+      "variant_name": "Cocotte en fonte traditionnelle (Sans robot)",
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "c191dafc3587fbff0a124262abc9538ccfab6b48ec35b91aca7efcb893502187"
+    }
+  ],
+  "original_bytes": 5051,
+  "recipe_id": "poulet-basquaise",
+  "required_equipment": [
+    "Thermomix TM31, TM5, TM6 ou TM7",
+    "Spatule",
+    "Couteau de chef",
+    "Planche à découper"
+  ],
+  "sample_reason": "Thermomix/cocotte replacements, fixed steps, meal role, quantity with count and weight",
+  "scaling_source": {
+    "enabled": true,
+    "max_portions": 6,
+    "min_portions": 2,
+    "note": "Choisir des cuisses fermières coupées en deux (haut de cuisse et pilon).",
+    "step": 2
+  },
+  "source_appliances": null,
+  "source_as_recorded": "https://cookidoo.fr",
+  "source_author": "Pierre Cousin",
+  "source_blob": "3648420c35a8ca58bd830fdd0ccf6f0a34b039c6",
+  "source_path": "recipes/poulet-basquaise.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "62d6dc93c256116038219369f91bf12d114fe82d2a522a1f7e675fde1189b17b"
+}
