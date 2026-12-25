@@ -1,0 +1,90 @@
+---
+title: Frittata aux courgettes, chèvre et herbes
+date_published: 2026-12-25
+date_modified: 2026-12-25
+portions: 4
+prep_time: 15 min
+total_time: 50 min
+spiciness: 0
+description: Courgettes fondantes, œufs moelleux bien pris, chèvre légèrement doré et herbes fraîches dans une frittata au four.
+tags: [œuf, courgette, chèvre, italien, four, familial]
+source: https://github.com/CookiGram/cookigram/issues/686
+author: CookiGram (création originale proposée, non testée)
+image: images/frittata-courgettes-chevre-herbes.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée et proposée par un agent, cadrage centré, redimensionnement 1280 × 720 et encodage WebP ; sélection humaine en attente.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/frittata-courgettes-chevre-herbes.md
+required_equipment:
+  - Four
+  - Poêle
+  - Plat à four rond peu profond de 24 cm environ pour 4 portions
+  - Saladier
+  - Fouet
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 2
+  note: Employer un plat plus petit pour deux portions. Pour six, faire un plat de quatre et un de deux ; pour huit, deux plats de quatre. Répartir proportionnellement tous les ingrédients, garder une épaisseur comparable et surveiller la prise des œufs. Si le four ne contient pas les deux plats, cuire en deux fournées sans multiplier le temps individuel. Le temps total augmente si les fournées sont successives. Portions hors base non testées.
+flavors:
+  pairing: [courgette, œuf, chèvre, ciboulette]
+  notes: [moelleux, lacté, herbacé]
+  harmony: Le chèvre apporte une note acidulée et les herbes réveillent le mélange doux de courgettes et d'œufs.
+  tips: Faire évaporer l'excès d'eau des courgettes à la poêle pour garder une frittata moelleuse mais non détrempée. Un féculent à part peut compléter le repas, selon l'envie ; il n'est pas inclus dans les quantités.
+---
+
+## Frittata aux courgettes, chèvre et herbes
+
+[dimensionner | Choisir le plat et préchauffer]
+- Choisir un #plat à four{} rond peu profond de 24 cm environ pour quatre portions, ou de 17 à 18 cm environ pour deux.
+- Pour six portions, prévoir un plat de quatre portions et un de deux.
+- Pour huit portions, prévoir deux plats de quatre portions.
+- Préchauffer le #four{} à ^{180 C} en chaleur traditionnelle.
+
+[prepare-courgettes | Préparer les légumes]
+- Rincer les @courgettes{500 g}.
+- Couper les courgettes en demi-rondelles de 5 mm environ.
+
+[cuire-courgettes | Attendrir les courgettes]
+- Si les quantités dépassent la capacité de la poêle, répartir les courgettes et l'huile entre plusieurs fournées.
+- Chauffer l'@huile d'olive{15 ml} dans une #poêle{} à feu moyen, en utilisant seulement la part du lot en cours.
+- Ajouter les courgettes.
+- Faire revenir à découvert ~{10 min}, en remuant de temps en temps, jusqu'à ce que les courgettes soient tendres et que l'eau rendue se soit évaporée.
+- Réserver les courgettes cuites.
+- Répéter cette étape pour les autres lots de courgettes et d'huile, si nécessaire.
+
+[prepare-appareil | Préparer les œufs aux herbes]
+- Rincer le @persil frais{10 g} et la @ciboulette{8 g}.
+- Sécher les herbes.
+- Ciseler les herbes.
+- Battre les @œufs{8 pièces} dans un #saladier{}.
+- Incorporer les herbes ciselées, le @sel{2 g} et le @poivre moulu{1 g}.
+- Se laver les mains au savon après manipulation des œufs crus.
+- Laver les ustensiles ayant touché les œufs crus.
+
+[monter | Garnir le plat]
+- En cas de deux plats, partager proportionnellement les ingrédients entre les plats selon leur nombre de portions.
+- Graisser chaque plat avec sa part de l'@huile d'olive{5 ml}.
+- Répartir les courgettes cuites entre les plats dans la proportion retenue.
+- Verser dans chaque plat la part correspondante d'œufs aux herbes.
+- Émietter le @crottin de chèvre{120 g, au lait pasteurisé} sur chaque préparation en respectant la proportion retenue.
+
+[cuire | Cuire et servir chaque frittata]
+- Enfourner le ou les plats qui tiennent dans le four en laissant circuler la chaleur.
+- Si un second plat attend, le garder au réfrigérateur, couvert, jusqu'à sa cuisson.
+- Cuire à ^{180 C} pendant ~{20 min}, jusqu'à ce que les bords soient dorés et le centre de chaque plat entièrement pris.
+- Si disponible, vérifier avec une #sonde thermométrique{} au moins ^{72 C} à cœur dans chaque plat.
+- Prolonger doucement si nécessaire ou si un doute subsiste.
+- Sortir chaque frittata cuite du four dès que sa cuisson est terminée.
+- Laisser reposer ~{5 min} chaque plat.
+- Couper en parts sur un plat propre.
+- Servir encore chaud, au fur et à mesure des fournées.
+- Si un plat attend au réfrigérateur, répéter cette phase pour ce plat, en vérifiant sa cuisson individuellement.

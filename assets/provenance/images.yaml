@@ -2795,3 +2795,115 @@ static/images/poulet-lentilles-moutarde.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/tortilla-pommes-de-terre-oignons.webp:
+  subject:
+    type: recipe
+    recipe: tortilla-pommes-de-terre-oignons
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: 'Use case: original culinary illustration for CookiGram. Asset type: landscape 16:9 horizontal
+    hero for responsive recipe cards. Primary request: create an entirely original illustration of Spanish
+    tortilla de patatas with onions, based exclusively on written culinary facts, not an existing photo.
+    Show a thick round, golden amber potato-and-egg tortilla on a simple unbranded ceramic plate; a single
+    wedge has been removed and sits beside it, revealing layers of thin tender pale-yellow potato slices
+    and translucent softened onions bound with fully set pale yellow egg. The center is moist but fully
+    set, no liquid or runny yolk. No herbs, salad, cheese, meat or garnish. A quiet warm wooden kitchen
+    table and simple linen cloth. Polished semi-realistic contemporary manga culinary food illustration,
+    delicate fine ink outlines, hand-painted watercolor and soft cel shading, subtle warm natural light,
+    appetizing and believable food. Three-quarter view around 45 degrees, the dish centered with generous
+    crop margins, horizontal 16:9 framing, uninterrupted composition. Golden yellows, soft potato cream
+    and amber browned surface, restrained warm background. No text, logo, watermark, people, hands, branded
+    utensils, packaging, panels or third-party image imitation. No photorealism.'
+  sha256: e25f72fe91c790ccd6614433034881bd547fdb2ee291c17b57998241bdc3e62c
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: tortilla-pommes-de-terre-oignons-2026-12-25-private-preview
+    source_sha256: 82c348b0b2e60629cf62c2777fb7b099fdf7e438b2bfa129fc92c13153b4ddec
+    source_format: PNG
+    source_dimensions: 1672x941
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 84
+    method: 6
+    output_bytes: 205682
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+static/images/frittata-courgettes-chevre-herbes.webp:
+  subject:
+    type: recipe
+    recipe: frittata-courgettes-chevre-herbes
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: 'Use case: original culinary illustration for CookiGram. Asset type: landscape 16:9 horizontal
+    hero for responsive recipe cards. Primary request: create an entirely original culinary illustration
+    of baked zucchini, goat cheese and fresh herb frittata, from the written dish description only. A
+    shallow round, unbranded matte ceramic baking dish containing an oven-set golden egg frittata. A cut
+    wedge gently reveals thin green-skinned zucchini half-moons with tender pale interiors, small ivory
+    irregular crumbles of goat cheese lightly golden, fine chopped parsley and chives actually folded
+    into the egg; center completely set yet moist, no runny egg. No tomatoes, crust, meat, other vegetables
+    or separate garnish. A quiet, warm home kitchen tabletop, simple cloth. Semi-realistic contemporary
+    manga culinary illustration with elegant fine ink contours, hand-painted watercolor and soft cel shading;
+    appetizing believable food, original composition, never imitating any named artist. Three-quarter
+    view around 45 degrees, centered with generous safe mobile crops, horizontal 16:9. Warm cream, golden
+    yellows, fresh greens, quiet beige background. No labels, text, brands, logos, watermarks, characters,
+    hands, packaging, panels or imitation of existing images. No photorealism.'
+  sha256: b227a44b814d73656a39e4e15a8587ff58858706c8a73021957ebed3fd417769
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: frittata-courgettes-chevre-herbes-2026-12-25-private-preview
+    source_sha256: dc0aef304e6438d0cbef1aed9d3c43c082fac7f0843271d4b2397480d84a9b72
+    source_format: PNG
+    source_dimensions: 1672x941
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 84
+    method: 6
+    output_bytes: 214132
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+static/images/omelette-champignons-epinards.webp:
+  subject:
+    type: recipe
+    recipe: omelette-champignons-epinards
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: 'Use case: original culinary illustration for CookiGram. Asset type: landscape 16:9 horizontal
+    hero for responsive recipe cards. Primary request: create an entirely original illustration of a family-style
+    folded mushroom and spinach omelette using only written culinary facts. One golden folded omelette
+    for two portions on a plain ceramic plate; one end is neatly cut to reveal sautéed sliced brown Paris
+    mushrooms and dark green wilted spinach wrapped in fully set tender eggs. Gently golden exterior,
+    moist but completely set egg interior, no runny yolk, no cheese, tomatoes, bread, meat, extra herb
+    garnish or salad. Calm uncluttered warm wooden home-kitchen tabletop and neutral linen cloth. Semi-realistic
+    contemporary manga culinary food illustration, delicate elegant ink contours, hand-painted watercolor
+    textures and soft cel shading, warm natural light, recognizable believable food rather than photography
+    or cartoons. Three-quarter 45-degree view, centered dish with generous safe crop margins, wide horizontal
+    16:9. Soft golden yellow egg, earthy browns and deep greens, subtle neutral background. No text, letters,
+    logo, watermark, packaging, people, hands, brands, panels or imitation of existing photography. No
+    photorealism.'
+  sha256: 3d8f338ab3c59243c0eae201d4950b33e6d7490bfed468bc949e475da90b5bd1
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: omelette-champignons-epinards-2026-12-25-private-preview
+    source_sha256: c26516003cdcfd79d477cbbcf114e6ccc7aece35ed5b538eabb4b2b3fb93bee4
+    source_format: PNG
+    source_dimensions: 1672x941
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 84
+    method: 6
+    output_bytes: 186362
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
