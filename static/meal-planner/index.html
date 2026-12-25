@@ -1,11 +1,34 @@
 <link rel="stylesheet" href="./direct-planner.css">
 <main class="planner-main">
   <h1 class="sr-only">Planifier ma semaine</h1>
-  <section id="planner-empty" class="planner-empty-state" aria-labelledby="planner-empty-title" hidden>
-    <h2 id="planner-empty-title">Aucune recette à planifier</h2>
-    <p>Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.</p>
-    <a class="btn planner-empty-cta" href="../">Choisir des recettes</a>
-    <img src="../assets/illustrations/empty-fridge.webp" alt="" loading="lazy">
+  <section id="planner-empty" class="planner-empty-state" aria-labelledby="planner-empty-title" aria-describedby="planner-empty-description" hidden>
+    <h2 id="planner-empty-title" class="sr-only">Aucune recette à planifier</h2>
+    <p id="planner-empty-description" class="sr-only">Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.</p>
+    <div class="planner-empty-visual">
+      <div class="planner-empty-guide">
+        <svg class="planner-empty-arrow" viewBox="0 0 92 64" aria-hidden="true" focusable="false">
+          <path d="M6 57C30 56 33 27 58 27H83M71 15l12 12-12 12" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <a class="btn planner-empty-cta" href="../" aria-label="Choisir des recettes">
+          <svg class="planner-empty-book" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g transform="translate(12 12) scale(1.38 1.28) translate(-12 -12)"><rect x="3.5" y="3" width="16.5" height="18" rx="3" fill="var(--green)" stroke="var(--ink)" stroke-width="1.1"/><path d="M7 3v18" fill="none" stroke="var(--cream)" stroke-width="1.2" opacity=".9"/><path d="M12.5 3h4.1v6.2l-2.05-1.35L12.5 9.2z" fill="var(--orange)" stroke="var(--ink)" stroke-width=".7" stroke-linejoin="round"/><path d="M10.1 13.2v-1c-.9-.2-1.5-.9-1.5-1.8 0-1 .8-1.8 1.8-1.8.3-1 1.2-1.7 2.3-1.7 1.1 0 2 .7 2.3 1.7 1 0 1.8.8 1.8 1.8 0 .9-.6 1.6-1.5 1.8v1z" fill="var(--cream)" stroke="var(--cream)" stroke-width=".65" stroke-linejoin="round"/><rect x="10" y="13" width="5.4" height="1.3" rx=".5" fill="var(--cream)"/></g></svg>
+        </a>
+      </div>
+      <svg class="planner-empty-calendar" viewBox="0 0 480 340" aria-hidden="true" focusable="false">
+        <!-- An original, empty desk calendar: no dates, labels or simulated events. -->
+        <path d="M38 278C11 237 29 167 72 117 117 64 203 35 277 42 356 49 434 103 452 178 468 244 443 301 395 311H92C71 309 51 295 38 278Z" fill="var(--cream)"/>
+        <ellipse cx="240" cy="296" rx="178" ry="15" fill="var(--ink)" opacity=".10"/>
+        <path d="M91 96h268l55 193H66z" fill="var(--green)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M91 96h268l22 167H84z" fill="var(--cream)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+        <rect x="64" y="58" width="342" height="216" rx="17" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
+        <path d="M64 104V75a17 17 0 0 1 17-17h308a17 17 0 0 1 17 17v29Z" fill="var(--green)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M143 43v33M327 43v33" stroke="var(--ink)" stroke-width="13" stroke-linecap="round"/>
+        <path d="M143 43v33M327 43v33" stroke="var(--orange)" stroke-width="7" stroke-linecap="round"/>
+        <rect x="88" y="126" width="294" height="123" rx="4" fill="none" stroke="var(--muted)" stroke-width="2"/>
+        <path d="M130 126v123m42-123v123m42-123v123m42-123v123m42-123v123m42-123v123M88 167h294m-294 41h294" fill="none" stroke="var(--muted)" stroke-width="1.7" stroke-linecap="round"/>
+        <path d="M382 249v12h-12" fill="none" stroke="var(--muted)" opacity=".55" stroke-width="2" stroke-linecap="round"/>
+        <path d="M354 288h56" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+    </div>
   </section>
   <div id="planner-content" hidden>
     <section class="planner-panel planner-toolbar" aria-label="Navigation de la semaine">

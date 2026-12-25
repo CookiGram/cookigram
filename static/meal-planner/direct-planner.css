@@ -182,9 +182,10 @@
   }
 }
 
-/* Empty planner: one clear route back to the catalogue, before the illustration. */
+/* Empty planner: one visual, one action. The arrow and book stay together,
+   rather than pointing to a global header whose position changes on mobile. */
 .planner-empty-state {
-  gap: 12px;
+  margin: clamp(12px, 3vw, 32px) 0;
   text-align: center;
 }
 
@@ -192,14 +193,33 @@
   display: none;
 }
 
-.planner-empty-state h2,
-.planner-empty-state p {
-  margin: 0;
+.planner-empty-visual {
+  display: grid;
+  width: min(100%, 520px);
+  min-width: 0;
+  justify-items: center;
 }
 
-.planner-empty-state p {
-  max-width: 32rem;
-  color: var(--ink);
+.planner-empty-guide {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 8px;
+  padding: 6px;
+}
+
+.planner-empty-arrow {
+  display: block;
+  width: 92px;
+  height: 64px;
+  pointer-events: none;
+}
+
+.planner-empty-calendar {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
 }
 
 .planner-empty-state .planner-empty-cta {
@@ -208,15 +228,28 @@
   justify-content: center;
   min-height: 44px;
   min-width: 44px;
-  max-width: 100%;
-  border-color: var(--ink);
-  background: var(--ink);
-  color: var(--card);
-  font-weight: 650;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  flex: none;
+  border: 2px solid var(--ink);
+  background: var(--card);
+  color: var(--ink);
   text-decoration: none;
+}
+
+.planner-empty-state .planner-empty-cta:hover {
+  background: var(--cream);
 }
 
 .planner-empty-state .planner-empty-cta:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
+}
+
+.planner-empty-book {
+  display: block;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
 }

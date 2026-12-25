@@ -53,15 +53,22 @@ class PlannerEmptyStateTests(unittest.TestCase):
         self.fragment = EmptyFragment()
         self.fragment.feed(self.html)
 
-    def test_empty_state_explains_selection_and_has_one_native_cta(self):
+    def test_text_is_screen_reader_only_and_cta_has_accessible_name(self):
         self.assertEqual(len(self.fragment.tags("a")), 1, "Empty state needs one link to Recettes")
         tag, attrs = self.fragment.elements[0]
         self.assertEqual(tag, "section")
         self.assertIn("hidden", attrs)
         heading, = self.fragment.tags("h2")
+        description, = self.fragment.tags("p")
         self.assertEqual(attrs.get("aria-labelledby"), heading.get("id"))
+        self.assertEqual(attrs.get("aria-describedby"), description.get("id"))
+        for text in (heading, description):
+            self.assertIn("sr-only", text.get("class", "").split())
+            self.assertNotIn("hidden", text)
+            self.assertNotEqual(text.get("aria-hidden"), "true")
         link, = self.fragment.tags("a")
         self.assertEqual(link.get("href"), "../")
+        self.assertEqual(link.get("aria-label"), "Choisir des recettes")
         self.assertNotIn("target", link)
         self.assertNotIn("tabindex", link)
         self.assertNotIn("role", link)
@@ -69,9 +76,11 @@ class PlannerEmptyStateTests(unittest.TestCase):
         self.assertEqual(self.fragment.text, [
             "Aucune recette à planifier",
             "Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.",
-            "Choisir des recettes",
         ])
         self.assertEqual(self.html.count('class="btn planner-empty-cta"'), 1)
+        self.assertFalse(self.fragment.tags("button"))
+        sr_only = (SURFACE / "style.css").read_text(encoding="utf-8")
+        self.assertRegex(sr_only, r"\.sr-only\{[^}]*position:absolute[^}]*clip:rect\(0,0,0,0\)")
 
     def test_link_preserves_root_and_subpath_deployments(self):
         self.assertEqual(len(self.fragment.tags("a")), 1, "Empty state needs one link to Recettes")
@@ -82,12 +91,43 @@ class PlannerEmptyStateTests(unittest.TestCase):
         ]:
             self.assertEqual(urljoin(route, link["href"]), expected)
 
-    def test_decorative_image_follows_link_and_has_empty_alt(self):
-        image, = self.fragment.tags("img")
-        self.assertEqual(image.get("src"), "../assets/illustrations/empty-fridge.webp")
-        self.assertEqual(image.get("alt"), "")
-        tags = [tag for tag, _ in self.fragment.elements]
-        self.assertLess(tags.index("a"), tags.index("img"))
+    def test_empty_calendar_arrow_and_book_are_decorative(self):
+        svgs = self.fragment.tags("svg")
+        self.assertEqual([svg.get("class") for svg in svgs], [
+            "planner-empty-arrow", "planner-empty-book", "planner-empty-calendar",
+        ])
+        for svg in svgs:
+            self.assertEqual(svg.get("aria-hidden"), "true")
+            self.assertEqual(svg.get("focusable"), "false")
+            self.assertNotIn("tabindex", svg)
+        self.assertFalse(self.fragment.tags("img"))
+        self.assertFalse(self.fragment.tags("text"))
+        self.assertFalse(self.fragment.tags("title"))
+        self.assertNotIn("empty-fridge", self.html)
+        # Keep the actual arrow and book link together in document flow.
+        guide = re.search(
+            r'<div class="planner-empty-guide">\s*<svg[^>]*planner-empty-arrow.+?</svg>'
+            r'\s*<a[^>]*planner-empty-cta.+?<svg[^>]*planner-empty-book.+?</svg>\s*</a>\s*</div>',
+            self.html, re.S,
+        )
+        self.assertIsNotNone(guide)
+
+    def test_arrow_and_calendar_use_responsive_static_layout(self):
+        visual = re.search(r"\.planner-empty-visual\s*\{([^}]+)\}", self.css)
+        self.assertIsNotNone(visual)
+        self.assertRegex(visual.group(1), r"width:\s*min\(100%,\s*520px\);")
+        guide = re.search(r"\.planner-empty-guide\s*\{([^}]+)\}", self.css)
+        self.assertIsNotNone(guide)
+        self.assertRegex(guide.group(1), r"display:\s*flex;")
+        self.assertRegex(guide.group(1), r"justify-self:\s*end;")
+        self.assertNotIn("position:", guide.group(1))
+        calendar = re.search(r"\.planner-empty-calendar\s*\{([^}]+)\}", self.css)
+        self.assertIsNotNone(calendar)
+        self.assertRegex(calendar.group(1), r"width:\s*100%;")
+        self.assertRegex(calendar.group(1), r"height:\s*auto;")
+        # No movement is introduced, including with reduced-motion preference.
+        end_state = self.css.split("/* Empty planner:", 1)[1]
+        self.assertNotRegex(end_state, r"(?:animation|transition|transform):")
 
     def test_hidden_state_touch_target_and_keyboard_focus_are_styled(self):
         hidden = re.search(r"\.planner-empty-state\[hidden\]\s*\{([^}]+)\}", self.css)
