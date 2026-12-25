@@ -5,28 +5,70 @@
     <h2 id="planner-empty-title" class="sr-only">Aucune recette à planifier</h2>
     <p id="planner-empty-description" class="sr-only">Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.</p>
     <div class="planner-empty-visual">
-      <div class="planner-empty-guide">
-        <svg class="planner-empty-arrow" viewBox="0 0 92 64" aria-hidden="true" focusable="false">
-          <path d="M6 57C30 56 33 27 58 27H83M71 15l12 12-12 12" fill="none" stroke="var(--ink)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <a class="btn planner-empty-cta" href="../" aria-label="Choisir des recettes">
-          <svg class="planner-empty-book" aria-hidden="true" focusable="false" viewBox="0 0 24 24"><g transform="translate(12 12) scale(1.38 1.28) translate(-12 -12)"><rect x="3.5" y="3" width="16.5" height="18" rx="3" fill="var(--green)" stroke="var(--ink)" stroke-width="1.1"/><path d="M7 3v18" fill="none" stroke="var(--cream)" stroke-width="1.2" opacity=".9"/><path d="M12.5 3h4.1v6.2l-2.05-1.35L12.5 9.2z" fill="var(--orange)" stroke="var(--ink)" stroke-width=".7" stroke-linejoin="round"/><path d="M10.1 13.2v-1c-.9-.2-1.5-.9-1.5-1.8 0-1 .8-1.8 1.8-1.8.3-1 1.2-1.7 2.3-1.7 1.1 0 2 .7 2.3 1.7 1 0 1.8.8 1.8 1.8 0 .9-.6 1.6-1.5 1.8v1z" fill="var(--cream)" stroke="var(--cream)" stroke-width=".65" stroke-linejoin="round"/><rect x="10" y="13" width="5.4" height="1.3" rx=".5" fill="var(--cream)"/></g></svg>
-        </a>
-      </div>
-      <svg class="planner-empty-calendar" viewBox="0 0 480 340" aria-hidden="true" focusable="false">
-        <!-- An original, empty desk calendar: no dates, labels or simulated events. -->
-        <path d="M38 278C11 237 29 167 72 117 117 64 203 35 277 42 356 49 434 103 452 178 468 244 443 301 395 311H92C71 309 51 295 38 278Z" fill="var(--cream)"/>
-        <ellipse cx="240" cy="296" rx="178" ry="15" fill="var(--ink)" opacity=".10"/>
-        <path d="M91 96h268l55 193H66z" fill="var(--green)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M91 96h268l22 167H84z" fill="var(--cream)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-        <rect x="64" y="58" width="342" height="216" rx="17" fill="var(--card)" stroke="var(--ink)" stroke-width="3"/>
-        <path d="M64 104V75a17 17 0 0 1 17-17h308a17 17 0 0 1 17 17v29Z" fill="var(--green)" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>
-        <path d="M143 43v33M327 43v33" stroke="var(--ink)" stroke-width="13" stroke-linecap="round"/>
-        <path d="M143 43v33M327 43v33" stroke="var(--orange)" stroke-width="7" stroke-linecap="round"/>
-        <rect x="88" y="126" width="294" height="123" rx="4" fill="none" stroke="var(--muted)" stroke-width="2"/>
-        <path d="M130 126v123m42-123v123m42-123v123m42-123v123m42-123v123m42-123v123M88 167h294m-294 41h294" fill="none" stroke="var(--muted)" stroke-width="1.7" stroke-linecap="round"/>
-        <path d="M382 249v12h-12" fill="none" stroke="var(--muted)" opacity=".55" stroke-width="2" stroke-linecap="round"/>
-        <path d="M354 288h56" stroke="var(--ink)" stroke-width="3" stroke-linecap="round"/>
+      <svg class="planner-empty-calendar" viewBox="0 0 480 380" aria-hidden="true" focusable="false">
+        <!-- An original, slightly worn desk calendar. January 2027, Monday-first;
+             the dates are illustrative, not the live Planner week. No events. -->
+        <path d="M37 289C13 241 27 161 75 110 124 59 205 35 279 44 359 54 434 114 450 196 464 264 441 323 393 346H93C68 343 48 321 37 289Z" fill="var(--cream)"/>
+        <ellipse cx="240" cy="346" rx="178" ry="14" fill="var(--ink)" opacity=".10"/>
+        <path d="M89 98h269l59 242H63Z" fill="var(--green)" stroke="var(--ink)" stroke-width="2.7" stroke-linejoin="round"/>
+        <path d="M89 98h269l27 220H82Z" fill="var(--cream)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+        <!-- The front sheet is deliberately a little warped and turned up at the corner. -->
+        <path d="M64 74Q64 56 84 57Q180 61 240 59Q324 55 394 60Q414 61 415 79L410 313Q407 331 388 332Q233 337 84 328Q62 328 63 310Z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M64 74Q64 56 84 57Q180 61 240 59Q324 55 394 60Q414 61 415 79L414 94Q236 99 64 94Z" fill="var(--green)" stroke="var(--ink)" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M143 43q-1 16 0 34M327 45q1 14 0 34" fill="none" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/>
+        <path d="M143 43q-1 16 0 34M327 45q1 14 0 34" fill="none" stroke="var(--orange)" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Small faded patches and crease marks, not calendar entries. -->
+        <path d="M67 98Q89 99 115 102L100 120Q84 118 68 123ZM65 295q16 13 40 14l-2 17q-20 1-31-5ZM407 107q-14 3-24 13l27 8Z" fill="var(--cream)" opacity=".7"/>
+        <path d="M77 108q8 2 14 1M71 313q10 6 22 6M398 115l-7 7M81 322l8 3" fill="none" stroke="var(--muted)" stroke-width="1.15" stroke-linecap="round" opacity=".34"/>
+        <g fill="var(--ink)" text-anchor="middle" font-family="var(--font-serif)">
+          <text x="240" y="130" font-size="26" font-weight="700" letter-spacing="3">JANVIER</text>
+        </g>
+        <g fill="var(--muted)" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="650">
+          <text x="106" y="154">L</text>
+          <text x="151" y="154">M</text>
+          <text x="195" y="154">M</text>
+          <text x="240" y="154">J</text>
+          <text x="285" y="154">V</text>
+          <text x="329" y="154">S</text>
+          <text x="374" y="154">D</text>
+        </g>
+        <path d="M84 164Q240 165 396 164L394 309Q237 311 86 309Z" fill="none" stroke="var(--muted)" stroke-width="1.75" stroke-linejoin="round" opacity=".82"/>
+        <path d="M128 164v145m45-145v145m45-145v145m44-145v145m45-145v145m45-145v145M85 193h310m-310 29h310m-310 29h310m-310 29h310" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+        <g fill="var(--muted)" text-anchor="middle" font-family="var(--font-sans)" font-size="15" font-weight="550">
+          <text x="285" y="184">1</text>
+          <text x="329" y="184">2</text>
+          <text x="374" y="184">3</text>
+          <text x="106" y="213">4</text>
+          <text x="151" y="213">5</text>
+          <text x="195" y="213">6</text>
+          <text x="240" y="213">7</text>
+          <text x="285" y="213">8</text>
+          <text x="329" y="213">9</text>
+          <text x="374" y="213">10</text>
+          <text x="106" y="242">11</text>
+          <text x="151" y="242">12</text>
+          <text x="195" y="242">13</text>
+          <text x="240" y="242">14</text>
+          <text x="285" y="242">15</text>
+          <text x="329" y="242">16</text>
+          <text x="374" y="242">17</text>
+          <text x="106" y="271">18</text>
+          <text x="151" y="271">19</text>
+          <text x="195" y="271">20</text>
+          <text x="240" y="271">21</text>
+          <text x="285" y="271">22</text>
+          <text x="329" y="271">23</text>
+          <text x="374" y="271">24</text>
+          <text x="106" y="300">25</text>
+          <text x="151" y="300">26</text>
+          <text x="195" y="300">27</text>
+          <text x="240" y="300">28</text>
+          <text x="285" y="300">29</text>
+          <text x="329" y="300">30</text>
+          <text x="374" y="300">31</text>
+        </g>
+        <path d="M387 332Q397 323 397 311L410 313Q408 329 387 332Z" fill="var(--cream)" stroke="var(--muted)" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M413 340h-31" fill="none" stroke="var(--ink)" stroke-width="2.7" stroke-linecap="round"/>
       </svg>
     </div>
   </section>

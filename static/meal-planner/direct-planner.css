@@ -182,10 +182,10 @@
   }
 }
 
-/* Empty planner: one visual, one action. The arrow and book stay together,
-   rather than pointing to a global header whose position changes on mobile. */
+/* Empty planner: an illustrative calendar and a pointer to the existing
+   Recettes shortcut. Nothing is added to the tab order. */
 .planner-empty-state {
-  margin: clamp(12px, 3vw, 32px) 0;
+  margin: clamp(52px, 8vw, 88px) 0 32px;
   text-align: center;
 }
 
@@ -200,21 +200,6 @@
   justify-items: center;
 }
 
-.planner-empty-guide {
-  display: flex;
-  align-items: center;
-  justify-self: end;
-  gap: 8px;
-  padding: 6px;
-}
-
-.planner-empty-arrow {
-  display: block;
-  width: 92px;
-  height: 64px;
-  pointer-events: none;
-}
-
 .planner-empty-calendar {
   display: block;
   width: 100%;
@@ -222,34 +207,34 @@
   pointer-events: none;
 }
 
-.planner-empty-state .planner-empty-cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  min-width: 44px;
-  width: 56px;
-  height: 56px;
-  padding: 0;
-  flex: none;
+/* The true book stays in the global nav. An empty-only pointer is attached
+   to its own box, so wrapping/recentering the nav cannot move the target.
+   Without :has() the native, named Recettes link remains available. */
+body:has(#planner-empty:not([hidden])) .product-nav > .product-nav-link[href="../"] {
+  position: relative;
   border: 2px solid var(--ink);
   background: var(--card);
-  color: var(--ink);
-  text-decoration: none;
 }
 
-.planner-empty-state .planner-empty-cta:hover {
+body:has(#planner-empty:not([hidden])) .product-nav > .product-nav-link[href="../"]:hover {
   background: var(--cream);
 }
 
-.planner-empty-state .planner-empty-cta:focus-visible {
+body:has(#planner-empty:not([hidden])) .product-nav > .product-nav-link[href="../"]:focus-visible {
   outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
 
-.planner-empty-book {
-  display: block;
-  width: 34px;
-  height: 34px;
+body:has(#planner-empty:not([hidden])) .product-nav > .product-nav-link[href="../"]::after {
+  content: "";
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  width: 62px;
+  height: 60px;
+  transform: translateX(-50%);
+  background-color: var(--ink);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 60'%3E%3Cpath d='M54 53C35 52 31 32 31 9M19 21L31 9l12 12' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 62 60'%3E%3Cpath d='M54 53C35 52 31 32 31 9M19 21L31 9l12 12' fill='none' stroke='black' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
   pointer-events: none;
 }
