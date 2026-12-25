@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { calendarMonthLayout, renderEmptyCalendar } from "../static/meal-planner/planner-empty-calendar.js";
 
 process.env.TZ = "Europe/Paris";
 
@@ -149,4 +150,74 @@ test("planner shows the empty state only while Ma sélection is empty", async ()
     delete globalThis.CSS;
     delete globalThis.fetch;
   }
+});
+
+test("decorative calendar has local French dates and Monday-first rows in all 12 months", () => {
+  const fixtures = [
+    ["JANVIER", 31, 3, 5], ["FÉVRIER", 28, 6, 5], ["MARS", 31, 6, 6],
+    ["AVRIL", 30, 2, 5], ["MAI", 31, 4, 5], ["JUIN", 30, 0, 5],
+    ["JUILLET", 31, 2, 5], ["AOÛT", 31, 5, 6], ["SEPTEMBRE", 30, 1, 5],
+    ["OCTOBRE", 31, 3, 5], ["NOVEMBRE", 30, 6, 6], ["DÉCEMBRE", 31, 1, 5],
+  ];
+  for (const [month, [label, count, leading, weeks]] of fixtures.entries()) {
+    const actual = calendarMonthLayout(new RealDate(2026, month, 20, 12));
+    assert.deepEqual([actual.month, actual.count, actual.leading, actual.weeks], [label, count, leading, weeks]);
+    assert.deepEqual(actual.dates.map(date => date.day), Array.from({ length: count }, (_, i) => i + 1));
+    for (const [i, date] of actual.dates.entries()) {
+      assert.equal(date.column, (leading + i) % 7);
+      assert.equal(date.row, Math.floor((leading + i) / 7));
+      assert.ok(date.y > 164 && date.y < 309);
+    }
+    assert.equal((actual.rows.match(/M85 /g) || []).length, weeks - 1);
+  }
+  assert.equal(calendarMonthLayout(new RealDate(2027, 1, 15, 12)).weeks, 4);
+  assert.equal(calendarMonthLayout(new RealDate(2024, 1, 15, 12)).count, 29);
+  assert.equal(calendarMonthLayout(new RealDate(2000, 1, 15, 12)).count, 29);
+  assert.equal(calendarMonthLayout(new RealDate(2100, 1, 15, 12)).count, 28);
+});
+
+test("decorative calendar uses local date rather than UTC at month/year boundary", () => {
+  const savedTz = process.env.TZ;
+  try {
+    process.env.TZ = "Europe/Paris";
+    const december = calendarMonthLayout(new RealDate("2026-12-31T22:59:59Z"));
+    const january = calendarMonthLayout(new RealDate("2026-12-31T23:00:00Z"));
+    assert.deepEqual([december.month, december.year], ["DÉCEMBRE", 2026]);
+    assert.deepEqual([january.month, january.year, january.leading], ["JANVIER", 2027, 4]);
+    process.env.TZ = "America/Los_Angeles";
+    const localDecember = calendarMonthLayout(new RealDate("2027-01-01T04:30:00Z"));
+    assert.deepEqual([localDecember.month, localDecember.year], ["DÉCEMBRE", 2026]);
+  } finally { process.env.TZ = savedTz; }
+});
+
+test("calendar rendering replaces a previous month's dates without touching old shell", () => {
+  assert.equal(renderEmptyCalendar(null), false);
+  assert.equal(renderEmptyCalendar({ querySelector: () => null }), false);
+  const month = { textContent: "CALENDRIER" };
+  const lines = { d: "", setAttribute(name, value) { assert.equal(name, "d"); this.d = value; } };
+  const dates = { children: [], replaceChildren(fragment) { this.children = fragment.children; } };
+  const elements = new Map([
+    ["[data-calendar-month]", month], ["[data-calendar-rows]", lines], ["[data-calendar-dates]", dates],
+  ]);
+  const svg = {
+    querySelector: selector => elements.get(selector) || null,
+    ownerDocument: {
+      createDocumentFragment: () => ({children: [], appendChild(el) { this.children.push(el); }}),
+      createElementNS: (ns, tag) => {
+        assert.equal(ns, "http://www.w3.org/2000/svg"); assert.equal(tag, "text");
+        return {attrs: {}, textContent: "", setAttribute(key, value) { this.attrs[key] = value; }};
+      },
+    },
+  };
+  assert.equal(renderEmptyCalendar(svg, new RealDate(2026, 11, 31, 23, 59)), true);
+  assert.equal(month.textContent, "DÉCEMBRE");
+  assert.equal(dates.children.length, 31);
+  assert.equal(dates.children[0].attrs.x, 151);
+  assert.equal(renderEmptyCalendar(svg, new RealDate(2027, 0, 1, 0, 1)), true);
+  assert.equal(month.textContent, "JANVIER");
+  assert.equal(dates.children[0].attrs.x, 285);
+  assert.equal(renderEmptyCalendar(svg, new RealDate(2027, 1, 1, 12)), true);
+  assert.equal(month.textContent, "FÉVRIER");
+  assert.deepEqual(dates.children.map(el => el.textContent), Array.from({length: 28}, (_, i) => String(i + 1)));
+  assert.equal((lines.d.match(/M85 /g) || []).length, 3);
 });

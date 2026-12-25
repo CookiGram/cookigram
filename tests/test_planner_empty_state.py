@@ -85,14 +85,24 @@ class PlannerEmptyStateTests(unittest.TestCase):
         self.assertFalse(self.fragment.tags("img"))
         self.assertFalse(self.fragment.tags("title"))
         self.assertNotIn("empty-fridge", self.html)
-        # Month, Monday-first weekday header and coherent January 2027 dates.
-        self.assertEqual(self.fragment.text[2:], [
-            "JANVIER", *"LMMJVSD", *[str(n) for n in range(1, 32)],
-        ])
-        dates = self.fragment.tags("text")
-        self.assertEqual(len(dates), 39)
-        self.assertEqual((dates[8]["x"], dates[8]["y"]), ("285", "184"))  # Fri 1
-        self.assertEqual((dates[-1]["x"], dates[-1]["y"]), ("374", "300"))  # Sun 31
+        # With an older shell or missing optional module, the picture must
+        # not fabricate an out-of-date month or dates.
+        self.assertIn("data-planner-empty-calendar", svg)
+        self.assertEqual(self.fragment.text[2:], ["CALENDRIER", *"LMMJVSD"])
+        labels = self.fragment.tags("text")
+        self.assertEqual(len(labels), 8)
+        self.assertIn("data-calendar-month", labels[0])
+        self.assertEqual(sum("data-calendar-dates" in g for g in self.fragment.tags("g")), 1)
+        self.assertEqual(sum("data-calendar-rows" in path for path in self.fragment.tags("path")), 1)
+
+    def test_month_decoration_does_not_block_the_planner(self):
+        app = (SURFACE / "app.js").read_text(encoding="utf-8")
+        visual = (SURFACE / "planner-empty-calendar.js").read_text(encoding="utf-8")
+        self.assertIn("import './planner-app.js';", app)
+        self.assertIn("import('./planner-empty-calendar.js')", app)
+        self.assertIn(".catch(", app)
+        self.assertNotIn("localStorage", visual)
+        self.assertNotIn("fetch(", visual)
 
     def test_arrow_points_at_true_navigation_only_while_empty(self):
         target = 'body:has(#planner-empty:not([hidden])) .product-nav > .product-nav-link[href="../"]'
