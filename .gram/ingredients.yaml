@@ -3609,3 +3609,73 @@ ingredients:
     aliases:
     - compote de pommes
     category: Fruits et légumes
+
+  fraise:
+    name: Fraise
+    aliases:
+    - fraise
+    - fraises
+    category: Fruits
+  pulpe-fruit-de-la-passion:
+    name: Pulpe de fruit de la passion
+    aliases:
+    - pulpe de fruit de la passion
+    category: Fruits
+  lait-concentre-sucre:
+    name: Lait concentré sucré
+    aliases:
+    - lait concentré sucré
+    category: Produits laitiers et matières grasses
+  skyr-nature:
+    name: Skyr nature
+    aliases:
+    - skyr nature
+    - skyr
+    category: Produits laitiers et matières grasses
+  glace-chocolat:
+    name: Crème glacée au chocolat préparée
+    aliases:
+    - glace au chocolat préparée
+    category: Produits laitiers et matières grasses
+
+  biscuits-cacao-fourres-creme:
+    name: Biscuits cacao fourrés crème
+    aliases:
+    - biscuits cacao fourrés crème
+    category: Épicerie sucrée
+  glace-vanille:
+    name: Crème glacée à la vanille préparée
+    aliases:
+    - glace à la vanille préparée
+    category: Produits laitiers et matières grasses
+
+  puree-de-pomme-nature:
+    name: Purée de pomme nature
+    aliases:
+    - purée de pomme nature
+    category: Fruits
+  puree-de-pistache:
+    name: Purée de pistache
+    aliases:
+    - purée de pistache
+    category: Fruits à coque et graines
+  puree-de-noisette:
+    name: Purée de noisette
+    aliases:
+    - purée de noisette
+    category: Fruits à coque et graines
+  yaourt-fraise-lait-entier:
+    name: Yaourt à la fraise au lait entier sucré
+    aliases:
+    - yaourt à la fraise au lait entier sucré
+    category: Produits laitiers et matières grasses
+  caramel-beurre-sale:
+    name: Sauce caramel au beurre salé
+    aliases:
+    - sauce caramel au beurre salé
+    category: Épicerie sucrée
+  boisson-proteinee-chocolat:
+    name: Boisson protéinée chocolat
+    aliases:
+    - boisson protéinée chocolat
+    category: Produits laitiers et matières grasses

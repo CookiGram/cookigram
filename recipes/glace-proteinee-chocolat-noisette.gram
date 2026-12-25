@@ -1,0 +1,125 @@
+---
+title: Glace chocolat-noisette à la boisson protéinée
+date_published: 2026-12-25
+date_modified: 2026-12-25
+portions: 4
+prep_time: 8 min
+total_time: 24 h 20 min
+spiciness: 0
+description: Une proposition à base de boisson chocolatée protéinée, cacao et purée de noisette, travaillée sans
+  morceaux.
+source: https://boulanger.scene7.com/is/content/Boulanger/0622356292306_n_0#page=32
+author: CookiGram (formule originale proposée, non testée sur appareil)
+tags:
+- glace
+- chocolat
+- noisette
+- protéine
+- dessert
+appliances:
+  ice_cream_maker:
+  - ninja_swirl_nc701eu
+required_equipment:
+- Ninja CREAMi Scoop & Swirl NC701EU
+- Pot Swirl NC700 avec buse
+- Bol externe et couvercle de traitement
+- Pale Swirl Creamerizer
+- Balance
+- Saladier
+- Fouet
+- Cuillère
+- Congélateur 4 étoiles à -18 °C
+scaling:
+  enabled: true
+  min_portions: 4
+  max_portions: 12
+  step: 4
+  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 4 portions par pot NC700 compatible
+    ; 4, 8 ou 12 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
+    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
+    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
+    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
+    24 h à plat. Vérifier que le programme CREAMiFIT est disponible en mode SCOOP sur le NC701EU : la disponibilité du programme en mode SCOOP a été confirmée le 25 décembre 2026 par le propriétaire de son NC701EU
+    (menu uniquement, pas de test de cette recette). La notice et le guide décrivent cette compatibilité, certaines listes
+    commerciales ne la détaillent pas ; vérifier sur son propre appareil. Si absent, ne pas choisir une autre zone ou
+    programme sans requalification. CREAMiFIT vise des bases riches en protéines et moins
+    sucrées ; la composition des boissons prêtes à boire varie et la purée de noisette modifie la formule. Aucune
+    valeur nutritionnelle totale ni équivalence de substitution, résultat non garanti. Le lien source renvoie à
+    la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite.'
+image: images/glace-proteinee-chocolat-noisette.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale, recadrage centré au format 16:9 si nécessaire, redimensionnée et convertie en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/glace-proteinee-chocolat-noisette.md
+---
+
+[Mélanger la boisson protéinée]
+- Vérifier les allergènes de la boisson prête à boire sur son étiquette (lait, soja ou autres selon la composition réelle).
+- Vérifier les allergènes des autres produits du commerce (noisettes présentes dans cette recette).
+- Vérifier que le programme CREAMiFIT est disponible en mode SCOOP sur le NC701EU.
+- En l’absence de ce programme, ne pas utiliser un autre réglage sans qualification de la formule.
+- Verser la @boisson protéinée chocolat{340 g, prête à boire, pasteurisée ou UHT; vérifier l'étiquette} dans un #saladier{}.
+- Ajouter le @cacao en poudre{6 g, non sucré}.
+- Ajouter la @purée de noisette{18 g, 100 % noisettes, lisse}.
+- Fouetter jusqu'à dissolution du cacao et émulsion uniforme.
+
+[Mettre en pot et congeler]
+- Vérifier que le fond du #Pot Swirl NC700 avec buse{} est fermé.
+- Répartir la base homogène en parts égales, un lot par pot de 4 portions.
+- Verser la base dans chaque pot sans dépasser le repère MAX FILL ; ne jamais forcer le remplissage.
+- Si le mélange excède le repère, retirer le surplus, noter le volume réellement chargé et ne pas annoncer un rendement nutritionnel exact.
+- Fermer le pot avec son couvercle de stockage.
+- Congeler ~{24 h} au minimum à plat dans un congélateur adapté réglé à -18 °C.
+- Vérifier que la surface congelée est régulière et plane ; ne pas brasser un pot décongelé, en biais ou recongelé avec une surface irrégulière.
+
+[Installer le pot pour le brassage]
+- Sortir un seul pot à traiter du congélateur.
+- Garder les autres pots au congélateur.
+- Brancher la #Ninja CREAMi Scoop & Swirl NC701EU{} sur un plan stable.
+- Retirer le couvercle de stockage du pot si présent.
+- Insérer le pot dans son bol externe.
+- Fixer la pale dans le couvercle de brassage conformément à la notice.
+- Verrouiller ce couvercle sur le bol.
+- Verrouiller le bol externe sur son socle jusqu'au déclic.
+- Allumer l'appareil.
+- Vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+
+[Brasser la préparation]
+- Sélectionner le mode SCOOP.
+- Sélectionner le programme CREAMiFIT si présent dans ce mode.
+- Attendre l'arrêt automatique du programme ; ne pas imposer de durée fixe.
+- En maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Retirer le bol externe.
+- Déverrouiller le couvercle de brassage.
+- Vérifier la texture avec une cuillère, sans toucher la pale.
+
+[Ajuster si nécessaire]
+- Si la préparation est déjà lisse, passer directement au service.
+- Si la texture est anormalement dure ou que la machine signale une erreur, arrêter et consulter la notice.
+- Si la base est friable ou poudreuse et qu’aucun MIX-IN n’est prévu, verrouiller le couvercle de brassage sur le bol externe, pale correctement installée.
+- Dans ce cas uniquement, replacer le bol externe sur son socle, poignée centrée.
+- Dans ce cas uniquement, tourner la poignée vers la droite jusqu’au déclic de verrouillage.
+- Dans ce cas uniquement, vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+- Dans ce cas uniquement, sélectionner RE-SPIN.
+- Si RE-SPIN a été lancé, attendre son arrêt automatique.
+- Après ce cycle uniquement, en maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Après ce cycle uniquement, retirer le bol externe.
+- Après ce cycle uniquement, déverrouiller le couvercle de brassage.
+- Après ce cycle uniquement, vérifier la texture avec une cuillère, sans toucher la pale.
+- Si la texture reste trop dure, anormale ou la machine signale une erreur, arrêter et consulter la notice plutôt que multiplier les cycles.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Former des boules avec une cuillère.
+- Répartir chaque pot en 4 portions égales dans des coupes.
+- Servir aussitôt.
+- Pour chaque pot restant, reprendre l’installation du pot, le brassage et le service.
+- Débrancher l’appareil après le dernier pot.
+- Nettoyer la pale et les pièces amovibles conformément à la notice.

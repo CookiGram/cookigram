@@ -1343,6 +1343,61 @@ ingredients:
   compote-de-pommes:
     source: "Boulanger, La tarte aux pommes façon grand-mère (ingredient name; no nutrition or physical values added): https://www.boulanger.com/aide/recette/tarte-aux-pommes"
     status: incomplete
+
+  fraise:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  pulpe-fruit-de-la-passion:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  lait-concentre-sucre:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  skyr-nature:
+    source: 'Étiquette de référence pour une estimation séparée : https://yoplait.fr/nos-marques/skyr/yoplait-skyr-100gx4/
+      ; aucune donnée générique injectée dans la base.'
+    status: incomplete
+  glace-chocolat:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+
+  biscuits-cacao-fourres-creme:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  glace-vanille:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+
+  puree-de-pomme-nature:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  puree-de-pistache:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  puree-de-noisette:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  yaourt-fraise-lait-entier:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  caramel-beurre-sale:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
+  boisson-proteinee-chocolat:
+    source: 'Ingrédient proposé pour l''issue #681 ; composition selon produit/CIQUAL
+      à qualifier ; aucune valeur nutritionnelle ajoutée.'
+    status: incomplete
 sources:
   ciqual:
     name: Table Ciqual de l'ANSES
