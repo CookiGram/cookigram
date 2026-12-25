@@ -1,4 +1,5 @@
 import { getRecipeSelection, toggleRecipeSelection } from "../assets/js/modules/recipe-selection.js";
+import { showToast } from "../assets/js/modules/utils.js";
 import {
   consolidateShopping,
   setIngredientAvailable,
@@ -177,25 +178,54 @@ fetch("../recipes.json")
 
 const shoppingText = () => shoppingItemsToBuy().map(item => `${item.name} : ${item.textQty || "quantité non précisée"}`).join("\n");
 
-const copyShopping = async () => {
-  const text = shoppingText();
+// Keep the public consumer usable with the previous cached Core builder.
+const copyText = async (text) => {
   try {
     await navigator.clipboard.writeText(text);
-  } catch {
-    const area = document.createElement("textarea");
-    area.value = text;
-    document.body.append(area);
-    area.select();
-    document.execCommand("copy");
-    area.remove();
+    return true;
+  } catch (_) {
+    // Legacy copy may still work in browsers without the Clipboard API.
   }
+
+  const previousFocus = document.activeElement;
+  let area;
+  try {
+    area = document.createElement("textarea");
+    area.value = text;
+    area.readOnly = true;
+    area.tabIndex = -1;
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    return document.execCommand("copy") === true;
+  } catch (_) {
+    return false;
+  } finally {
+    area?.remove();
+    previousFocus?.focus?.({ preventScroll: true });
+  }
+};
+
+const copyShopping = async (text = shoppingText()) => {
+  const copied = await copyText(text);
+  showToast(copied
+    ? "Liste de courses copiée."
+    : "Copie impossible. Utilisez Exporter la liste de courses.");
 };
 
 document.querySelector("[data-copy-shopping]")?.addEventListener("click", async () => { await copyShopping(); });
 document.querySelector("[data-share-shopping]")?.addEventListener("click", async () => {
   const text = shoppingText();
-  if (navigator.share) await navigator.share({ title: "Courses · Ma sélection", text });
-  else await copyShopping();
+  if (typeof navigator.share === "function") {
+    try {
+      await navigator.share({ title: "Courses · Ma sélection", text });
+      return;
+    } catch (error) {
+      if (error?.name === "AbortError") return;
+    }
+  }
+  await copyShopping(text);
 });
 document.querySelector("[data-export-shopping]")?.addEventListener("click", () => {
   const blob = new Blob([shoppingText()], { type: "text/plain;charset=utf-8" });
