@@ -1,0 +1,97 @@
+---
+title: "Cœurs de canard laqués soja-gingembre, riz à l'ail et chimichurri"
+language: fr
+portions: 2
+---
+
+@use "./chimichurri-coriandre-gingembre.gram" as &chimichurri
+
+## Rincer et lancer le riz
+
+Rincer le @riz long blanc{150 g} dans une #passoire fine{} jusqu'à ce que l'eau soit presque claire.
+
+Égoutter le riz.
+
+Émincer finement l'@ail{3 gousses}.
+
+Râper le @gingembre frais{1 c. à café}.
+
+Chauffer l'@huile végétale{1 c. à café} dans une petite #poêle{} à feu doux.
+
+Faire revenir l'ail dans la poêle ~{1 min}; il doit devenir odorant sans brunir.
+
+Ajouter le gingembre dans la poêle.
+
+Faire revenir ~{1 min} en remuant; les aromates doivent rester pâles et parfumés.
+
+Transférer le riz égoutté dans la cuve du #rice cooker{}.
+
+Transférer l'ail, le gingembre et l'huile aromatique de la poêle dans la cuve avec le riz.
+
+Ajouter l'@huile de sésame{1 c. à café}.
+
+Ajouter la @sauce soja salée{1 c. à café}.
+
+Ajouter l'@eau{selon le repère du fabricant pour 150 g de riz}.
+
+Lancer le programme normal de cuisson du riz.
+
+Garder le riz fermé en maintien au chaud jusqu'au service; les grains doivent être tendres et le liquide absorbé.
+
+## Parer les cœurs et préparer le glaçage
+
+Ouvrir les @cœurs de canard{325 g} en portefeuille dans la longueur.
+
+Retirer les gros vaisseaux et les caillots avec un #couteau{}.
+
+Éponger soigneusement les cœurs avec du papier absorbant.
+
+Ajouter la @sauce soja salée{1.5 c. à soupe} dans un petit bol.
+
+Ajouter le @miel{1 c. à café} dans le bol.
+
+Ajouter le @vinaigre de riz{1 c. à café} dans le bol.
+
+Ajouter l'@eau{1 c. à soupe} dans le bol.
+
+Mélanger le glaçage jusqu'à ce que le miel soit dissous.
+
+Hacher finement l'@ail{2 gousses} dans un autre récipient.
+
+Râper le @gingembre frais{2 c. à café} avec l'ail.
+
+## Saisir et laquer les cœurs
+
+Chauffer l'@huile végétale{1 c. à soupe} dans une #poêle{} à feu moyen-vif jusqu'à ce qu'elle soit fluide et chatoyante.
+
+Disposer les cœurs ouverts en une seule couche dans la poêle chaude.
+
+Saisir les cœurs en les retournant pour colorer les deux faces; adapter la durée à leur taille et à la poêle.
+
+Baisser à feu moyen.
+
+Ajouter l'ail et le gingembre râpé dans la poêle.
+
+Remuer ~{30 s}; les aromates doivent être parfumés sans brunir.
+
+Verser le glaçage soja-miel dans la poêle.
+
+Remuer les cœurs dans le glaçage jusqu'à ce qu'il réduise et les nappe.
+
+Ajouter de l'@eau{1 c. à soupe supplémentaire si nécessaire} si le glaçage épaissit avant que les cœurs soient cuits.
+
+Vérifier chaque cœur ouvert au centre avec le #thermomètre alimentaire{}.
+
+Poursuivre la cuisson jusqu'à au moins ^{74 C}(à cœur) dans chaque morceau; les abats de volaille ne doivent pas être servis saignants.
+
+## Aérer et servir
+
+Aérer le riz à la #spatule à riz{} dès la fin du programme.
+
+Répartir le riz chaud dans deux assiettes.
+
+Répartir les cœurs laqués et leurs sucs sur le riz.
+
+Ajouter le &chimichurri{} cru au dernier moment.
+
+Servir aussitôt.

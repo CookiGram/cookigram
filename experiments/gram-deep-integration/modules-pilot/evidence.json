@@ -1,0 +1,1097 @@
+{
+  "activation_eligible": false,
+  "bounded_policy": {
+    "10": "refused:outside-bounds",
+    "2": "0.5",
+    "3": "refused:off-step",
+    "4": "1",
+    "8": "2"
+  },
+  "calls": [
+    {
+      "exit": 0,
+      "name": "version"
+    },
+    {
+      "exit": 1,
+      "name": "inline.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "inline.gram.build"
+    },
+    {
+      "exit": 1,
+      "name": "coeurs-de-canard-pilote.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "coeurs-de-canard-pilote.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "chimichurri-coriandre-gingembre.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "chimichurri-coriandre-gingembre.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "one-twice.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "one-twice.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "one-twice.gram.shop"
+    },
+    {
+      "exit": 0,
+      "name": "two-aliases.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "two-aliases.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "two-aliases.gram.shop"
+    },
+    {
+      "exit": 0,
+      "name": "single-whole-twice.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "single-whole-twice.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "single-whole-twice.gram.shop"
+    },
+    {
+      "exit": 0,
+      "name": "diamond.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "diamond.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "diamond.gram.shop"
+    },
+    {
+      "exit": 0,
+      "name": "partial.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "partial.gram.build"
+    },
+    {
+      "exit": 0,
+      "name": "partial.gram.shop"
+    },
+    {
+      "exit": 0,
+      "name": "whole-a.before"
+    },
+    {
+      "exit": 0,
+      "name": "whole-b.before"
+    },
+    {
+      "exit": 0,
+      "name": "bounded-2"
+    },
+    {
+      "exit": 0,
+      "name": "bounded-8"
+    },
+    {
+      "exit": 0,
+      "name": "whole-a.after"
+    },
+    {
+      "exit": 0,
+      "name": "whole-b.after"
+    },
+    {
+      "exit": 0,
+      "name": "batch-default-shop"
+    },
+    {
+      "exit": 0,
+      "name": "stock-real-shop"
+    },
+    {
+      "exit": 0,
+      "name": "stock-real-build"
+    },
+    {
+      "exit": 1,
+      "name": "cycle-a.gram.check"
+    },
+    {
+      "exit": 1,
+      "name": "missing.gram.check"
+    },
+    {
+      "exit": 1,
+      "name": "outside.gram.check"
+    },
+    {
+      "exit": 0,
+      "name": "outside-symlink.gram.check"
+    },
+    {
+      "exit": 1,
+      "name": "unsafe-url.gram.check"
+    },
+    {
+      "exit": 1,
+      "name": "unknown-ref.gram.check"
+    }
+  ],
+  "gram_version": "1.7.2",
+  "native_bounded_compile": {
+    "2": {
+      "occurrence_count": 1,
+      "portions": 2,
+      "quantity_g": 50,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    },
+    "8": {
+      "occurrence_count": 1,
+      "portions": 8,
+      "quantity_g": 200,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    }
+  },
+  "negatives": {
+    "cycle-a.gram": {
+      "diagnostics": [
+        {
+          "code": "SCOPE_CONFLICT",
+          "severity": "error"
+        },
+        {
+          "code": "MODULE_NOT_FOUND",
+          "severity": "error"
+        },
+        {
+          "code": "MODULE_CYCLE",
+          "severity": "error"
+        }
+      ],
+      "guard": "refused:cycle: cycle-a.gram -> cycle-b.gram -> cycle-a.gram",
+      "strict_exit": 1
+    },
+    "missing.gram": {
+      "diagnostics": [
+        {
+          "code": "MODULE_NOT_FOUND",
+          "severity": "error"
+        }
+      ],
+      "guard": "refused:missing or non-recipe path",
+      "strict_exit": 1
+    },
+    "outside-symlink.gram": {
+      "diagnostics": [],
+      "guard": "refused:symlink not permitted",
+      "strict_exit": 0
+    },
+    "outside.gram": {
+      "diagnostics": [
+        {
+          "code": "MODULE_NOT_FOUND",
+          "severity": "error"
+        },
+        {
+          "code": "MODULE_SPECIFIER_INVALID",
+          "severity": "error"
+        }
+      ],
+      "guard": "refused:path outside staging root",
+      "strict_exit": 1
+    },
+    "unknown-ref.gram": {
+      "diagnostics": [
+        {
+          "code": "UNUSED_IMPORT",
+          "severity": "warning"
+        },
+        {
+          "code": "UNDEFINED_REFERENCE",
+          "severity": "error"
+        }
+      ],
+      "guard": "passed structural graph only",
+      "strict_exit": 1
+    },
+    "unsafe-url.gram": {
+      "diagnostics": [
+        {
+          "code": "MODULE_NOT_FOUND",
+          "severity": "error"
+        },
+        {
+          "code": "MODULE_SCHEME_UNSUPPORTED",
+          "severity": "error"
+        }
+      ],
+      "guard": "refused:unqualified @use specifier or syntax",
+      "strict_exit": 1
+    }
+  },
+  "real": {
+    "checks": {
+      "chimichurri-coriandre-gingembre.gram": {
+        "diagnostics": [],
+        "exit": 0
+      },
+      "coeurs-de-canard-pilote.gram": {
+        "diagnostics": [
+          {
+            "code": "INVALID_UNIT",
+            "severity": "warning"
+          }
+        ],
+        "exit": 1
+      },
+      "inline.gram": {
+        "diagnostics": [
+          {
+            "code": "INVALID_UNIT",
+            "severity": "warning"
+          }
+        ],
+        "exit": 1
+      }
+    },
+    "declared_core_time": "35 min",
+    "fixed_target_rejections": [
+      4,
+      8,
+      10
+    ],
+    "graph": {
+      "leaves_first": [
+        "chimichurri-coriandre-gingembre.gram",
+        "coeurs-de-canard-pilote.gram"
+      ],
+      "nodes": {
+        "chimichurri-coriandre-gingembre.gram": {
+          "imports": [],
+          "sha256": "15b02e5bac2079095d6e0708511dca54c0a4c50741dadebd350f1bcc3d0192ca"
+        },
+        "coeurs-de-canard-pilote.gram": {
+          "imports": [
+            {
+              "binding": "chimichurri",
+              "target": "chimichurri-coriandre-gingembre.gram"
+            }
+          ],
+          "sha256": "dfb21612c31550acb207513277214541078e5135923044f2e7f32cc23c09e56c"
+        }
+      },
+      "read_once": 2
+    },
+    "inline_schedule_minutes": 138.5,
+    "modular_schedule_minutes": 139.5,
+    "module_scale": 1,
+    "module_wait_native": {
+      "activeDuration": 15,
+      "end": 35,
+      "start": 20
+    },
+    "nutrition_calculated": false,
+    "raw_ingredient_occurrences": 25,
+    "section_order_inline": [
+      "Rincer et lancer le riz",
+      "Préparer le chimichurri",
+      "Parer les cœurs et préparer le glaçage",
+      "Saisir et laquer les cœurs",
+      "Aérer et servir"
+    ],
+    "section_order_modular": [
+      "Préparer le chimichurri",
+      "Rincer et lancer le riz",
+      "Parer les cœurs et préparer le glaçage",
+      "Saisir et laquer les cœurs",
+      "Aérer et servir"
+    ],
+    "shopping": [
+      {
+        "id": "ail",
+        "multiUnit": true,
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "petite gousse"
+      },
+      {
+        "id": "ail",
+        "multiUnit": true,
+        "occurrence_count": 2,
+        "qty": 5,
+        "unit": "gousses"
+      },
+      {
+        "id": "coeurs-de-canard",
+        "occurrence_count": 1,
+        "qty": 325,
+        "unit": "g"
+      },
+      {
+        "id": "coriandre-fraiche",
+        "occurrence_count": 1,
+        "qty": 0.5,
+        "unit": "bouquet"
+      },
+      {
+        "id": "eau",
+        "multiUnit": true,
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "c. à soupe supplémentaire si nécessaire"
+      },
+      {
+        "id": "eau",
+        "multiUnit": true,
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "eau",
+        "multiUnit": true,
+        "occurrence_count": 1,
+        "variable_entries": [
+          "selon le repère du fabricant pour 150 g de riz"
+        ]
+      },
+      {
+        "id": "gingembre-frais",
+        "occurrence_count": 3,
+        "qty": 4,
+        "unit": "c. à café"
+      },
+      {
+        "id": "huile-de-sesame",
+        "occurrence_count": 2,
+        "qty": 1.5,
+        "unit": "c. à café"
+      },
+      {
+        "id": "huile-vegetale",
+        "occurrence_count": 3,
+        "parts": [
+          {
+            "qty": 1,
+            "unit": "c. à café"
+          },
+          {
+            "qty": 3,
+            "unit": "c. à soupe"
+          }
+        ],
+        "qty": 10,
+        "unit": "c. à café"
+      },
+      {
+        "id": "jus-de-citron-vert",
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "c. à soupe"
+      },
+      {
+        "id": "miel",
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "c. à café"
+      },
+      {
+        "id": "persil-plat",
+        "occurrence_count": 1,
+        "qty": 0.25,
+        "unit": "bouquet"
+      },
+      {
+        "id": "piment-rouge",
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "pincée"
+      },
+      {
+        "id": "riz-long-blanc",
+        "occurrence_count": 1,
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "id": "sauce-soja-salee",
+        "occurrence_count": 2,
+        "parts": [
+          {
+            "qty": 1,
+            "unit": "c. à café"
+          },
+          {
+            "qty": 1.5,
+            "unit": "c. à soupe"
+          }
+        ],
+        "qty": 5.5,
+        "unit": "c. à café"
+      },
+      {
+        "id": "sel",
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "pincée"
+      },
+      {
+        "id": "vinaigre-de-riz",
+        "occurrence_count": 1,
+        "qty": 1,
+        "unit": "c. à café"
+      }
+    ],
+    "shopping_equal": true,
+    "timers": [
+      [
+        "Préparer le chimichurri",
+        15
+      ],
+      [
+        "Rincer et lancer le riz",
+        1
+      ],
+      [
+        "Rincer et lancer le riz",
+        1
+      ],
+      [
+        "Saisir et laquer les cœurs",
+        0.5
+      ]
+    ],
+    "whole_unmeasured_quantity_requests_refused": [
+      "2",
+      "100 g",
+      "1 portion",
+      "0.5"
+    ]
+  },
+  "real_stock_observation": {
+    "item": {
+      "amount": null,
+      "category": "Other",
+      "id": "chimichurri",
+      "isEstimate": false,
+      "name": "Chimichurri coriandre et gingembre",
+      "qty": "-",
+      "recipes": [
+        "coeurs-de-canard-pilote"
+      ],
+      "unit": null
+    },
+    "nutrition_calculated": false,
+    "sections": [
+      "Rincer et lancer le riz",
+      "Parer les cœurs et préparer le glaçage",
+      "Saisir et laquer les cœurs",
+      "Aérer et servir"
+    ]
+  },
+  "shared_module_edit": {
+    "after": {
+      "whole-a": {
+        "occurrence_count": 1,
+        "portions": 4,
+        "quantity_g": 110,
+        "timers": [
+          [
+            "Base témoin",
+            2
+          ]
+        ]
+      },
+      "whole-b": {
+        "occurrence_count": 1,
+        "portions": 4,
+        "quantity_g": 110,
+        "timers": [
+          [
+            "Base témoin",
+            2
+          ]
+        ]
+      }
+    },
+    "batch_shop": {
+      "ingredientCount": 1,
+      "items": [
+        {
+          "amount": 200,
+          "category": "Other",
+          "id": "temoin-alpha",
+          "isEstimate": false,
+          "name": "temoin alpha",
+          "qty": "200 g",
+          "recipes": [
+            "whole-a",
+            "whole-b"
+          ],
+          "unit": "g"
+        }
+      ],
+      "recipeCount": 2,
+      "warnings": []
+    },
+    "before": {
+      "whole-a": {
+        "occurrence_count": 1,
+        "portions": 4,
+        "quantity_g": 100,
+        "timers": [
+          [
+            "Base témoin",
+            2
+          ]
+        ]
+      },
+      "whole-b": {
+        "occurrence_count": 1,
+        "portions": 4,
+        "quantity_g": 100,
+        "timers": [
+          [
+            "Base témoin",
+            2
+          ]
+        ]
+      }
+    }
+  },
+  "source_sha256": "d883085e42d0a940f2fd573c93c175db56f6168226cfb91382b3844e77461a60",
+  "synthetic": {
+    "diamond.gram": {
+      "diagnostics": [],
+      "graph_unique_files": 4,
+      "missing_db_entries": [],
+      "modules": [
+        {
+          "binding": "base",
+          "mode": "inline",
+          "scaleFactor": 1.5
+        },
+        {
+          "binding": "gauche",
+          "mode": "inline",
+          "scaleFactor": 1
+        },
+        {
+          "binding": "droite",
+          "mode": "inline",
+          "scaleFactor": 1
+        }
+      ],
+      "nutrition": {
+        "basis": {
+          "mass": 200,
+          "massStatus": "precise"
+        },
+        "coverage": 1,
+        "isEstimate": false,
+        "per100g": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "total": {
+          "calories": 200,
+          "carbs": 20,
+          "fat": 2,
+          "protein": 2
+        }
+      },
+      "section_instances": [
+        {
+          "binding": "base",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 50,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": "gauche",
+          "raw_quantities": [],
+          "title": "Gauche"
+        },
+        {
+          "binding": "base",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 150,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": "droite",
+          "raw_quantities": [],
+          "title": "Droite"
+        },
+        {
+          "binding": null,
+          "raw_quantities": [],
+          "title": "Usage"
+        }
+      ],
+      "shop": {
+        "ingredientCount": 1,
+        "items": [
+          {
+            "amount": 200,
+            "category": "Other",
+            "id": "temoin-alpha",
+            "isEstimate": false,
+            "name": "temoin alpha",
+            "qty": "200 g",
+            "recipes": [
+              "diamond"
+            ],
+            "unit": "g"
+          }
+        ],
+        "recipeCount": 1,
+        "warnings": []
+      },
+      "shopping": [
+        {
+          "id": "temoin-alpha",
+          "occurrence_count": 2,
+          "qty": 200,
+          "unit": "g"
+        }
+      ],
+      "strict_exit": 0,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ],
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    },
+    "one-twice.gram": {
+      "diagnostics": [],
+      "graph_unique_files": 2,
+      "missing_db_entries": [],
+      "modules": [
+        {
+          "binding": "base",
+          "mode": "inline",
+          "scaleFactor": 1
+        }
+      ],
+      "nutrition": {
+        "basis": {
+          "mass": 100,
+          "massStatus": "precise"
+        },
+        "coverage": 1,
+        "isEstimate": false,
+        "per100g": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "total": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        }
+      },
+      "section_instances": [
+        {
+          "binding": "base",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": null,
+          "raw_quantities": [],
+          "title": "Usage"
+        }
+      ],
+      "shop": {
+        "ingredientCount": 1,
+        "items": [
+          {
+            "amount": 100,
+            "category": "Other",
+            "id": "temoin-alpha",
+            "isEstimate": false,
+            "name": "temoin alpha",
+            "qty": "100 g",
+            "recipes": [
+              "one-twice"
+            ],
+            "unit": "g"
+          }
+        ],
+        "recipeCount": 1,
+        "warnings": []
+      },
+      "shopping": [
+        {
+          "id": "temoin-alpha",
+          "occurrence_count": 1,
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "strict_exit": 0,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    },
+    "partial.gram": {
+      "diagnostics": [],
+      "graph_unique_files": 2,
+      "missing_db_entries": [
+        "temoin-inconnu"
+      ],
+      "modules": [
+        {
+          "binding": "base",
+          "mode": "inline",
+          "scaleFactor": 1
+        }
+      ],
+      "nutrition": {
+        "basis": {
+          "mass": 100,
+          "massStatus": "precise"
+        },
+        "coverage": 0.5,
+        "isEstimate": false,
+        "per100g": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "total": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "warnings": [
+          {
+            "code": "MISSING_INGREDIENT",
+            "message": "Ingredient \"temoin-inconnu\" not found in database — nutritional metrics and density conversions unavailable."
+          }
+        ]
+      },
+      "section_instances": [
+        {
+          "binding": "base",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": null,
+          "raw_quantities": [
+            {
+              "id": "temoin-inconnu",
+              "qty": 50,
+              "unit": "g"
+            }
+          ],
+          "title": "Usage"
+        }
+      ],
+      "shop": {
+        "ingredientCount": 2,
+        "items": [
+          {
+            "amount": 100,
+            "category": "Other",
+            "id": "temoin-alpha",
+            "isEstimate": false,
+            "name": "temoin alpha",
+            "qty": "100 g",
+            "recipes": [
+              "partial"
+            ],
+            "unit": "g"
+          },
+          {
+            "amount": 50,
+            "category": "Other",
+            "id": "temoin-inconnu",
+            "isEstimate": false,
+            "name": "temoin inconnu",
+            "qty": "50 g",
+            "recipes": [
+              "partial"
+            ],
+            "unit": "g"
+          }
+        ],
+        "recipeCount": 1,
+        "warnings": []
+      },
+      "shopping": [
+        {
+          "id": "temoin-alpha",
+          "occurrence_count": 1,
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "id": "temoin-inconnu",
+          "occurrence_count": 1,
+          "qty": 50,
+          "unit": "g"
+        }
+      ],
+      "strict_exit": 0,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    },
+    "single-whole-twice.gram": {
+      "diagnostics": [],
+      "graph_unique_files": 2,
+      "missing_db_entries": [],
+      "modules": [
+        {
+          "binding": "base",
+          "mode": "inline",
+          "scaleFactor": 1
+        }
+      ],
+      "nutrition": {
+        "basis": {
+          "mass": 100,
+          "massStatus": "precise"
+        },
+        "coverage": 1,
+        "isEstimate": false,
+        "per100g": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "total": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        }
+      },
+      "section_instances": [
+        {
+          "binding": "base",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": null,
+          "raw_quantities": [],
+          "title": "Usage"
+        }
+      ],
+      "shop": {
+        "ingredientCount": 1,
+        "items": [
+          {
+            "amount": 100,
+            "category": "Other",
+            "id": "temoin-alpha",
+            "isEstimate": false,
+            "name": "temoin alpha",
+            "qty": "100 g",
+            "recipes": [
+              "single-whole-twice"
+            ],
+            "unit": "g"
+          }
+        ],
+        "recipeCount": 1,
+        "warnings": []
+      },
+      "shopping": [
+        {
+          "id": "temoin-alpha",
+          "occurrence_count": 1,
+          "qty": 100,
+          "unit": "g"
+        }
+      ],
+      "strict_exit": 0,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    },
+    "two-aliases.gram": {
+      "diagnostics": [],
+      "graph_unique_files": 2,
+      "missing_db_entries": [],
+      "modules": [
+        {
+          "binding": "seconde",
+          "mode": "inline",
+          "scaleFactor": 1
+        }
+      ],
+      "nutrition": {
+        "basis": {
+          "mass": 200,
+          "massStatus": "precise"
+        },
+        "coverage": 1,
+        "isEstimate": false,
+        "per100g": {
+          "calories": 100,
+          "carbs": 10,
+          "fat": 1,
+          "protein": 1
+        },
+        "total": {
+          "calories": 200,
+          "carbs": 20,
+          "fat": 2,
+          "protein": 2
+        }
+      },
+      "section_instances": [
+        {
+          "binding": "premiere",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": "seconde",
+          "raw_quantities": [
+            {
+              "id": "temoin-alpha",
+              "qty": 100,
+              "unit": "g"
+            }
+          ],
+          "title": "Base témoin"
+        },
+        {
+          "binding": null,
+          "raw_quantities": [],
+          "title": "Usage"
+        }
+      ],
+      "shop": {
+        "ingredientCount": 1,
+        "items": [
+          {
+            "amount": 200,
+            "category": "Other",
+            "id": "temoin-alpha",
+            "isEstimate": false,
+            "name": "temoin alpha",
+            "qty": "200 g",
+            "recipes": [
+              "two-aliases"
+            ],
+            "unit": "g"
+          }
+        ],
+        "recipeCount": 1,
+        "warnings": []
+      },
+      "shopping": [
+        {
+          "id": "temoin-alpha",
+          "occurrence_count": 2,
+          "qty": 200,
+          "unit": "g"
+        }
+      ],
+      "strict_exit": 0,
+      "timers": [
+        [
+          "Base témoin",
+          2
+        ],
+        [
+          "Base témoin",
+          2
+        ]
+      ]
+    }
+  }
+}
