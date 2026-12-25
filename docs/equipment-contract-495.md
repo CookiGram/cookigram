@@ -12,11 +12,15 @@ This contract was extended by issue [#520](https://github.com/CookiGram/cookigra
 have explicit capability matching, and fuels use the independent
 `fuel_requirements` metadata described in §11.
 
+Issue [#681](https://github.com/CookiGram/cookigram/issues/681) extends the
+contract with the `ice_cream_maker` family and the explicit
+`ninja_swirl_nc701eu` capability; see §3.2 and the activation boundary in §10.
+
 Lane B edits **no recipes and no prototype files** — contract + tests + docs
 only. Recipe migration belongs to its own lane; prototype profile/filter
 integration belongs to Lane C.
 
-## 1. Canonical key set (12 A+B+#520 families + kept legacy keys)
+## 1. Canonical key set (A+B+#520+#681 families + kept legacy keys)
 
 All keys are `snake_case`, matching the existing convention
 (`pizza_oven`, `rice_cooker`, `sous_vide`).
@@ -36,15 +40,17 @@ All keys are `snake_case`, matching the existing convention
 | 11 | `slow_cooker` | B | Mijoteuse | `[standard]` |
 | 12 | `barbecue` | #520 | Barbecue | `[charcoal_kettle \| gas_grill]` |
 | 13 | `plancha` | #520 | Plancha | `[standard]` |
+| 14 | `ice_cream_maker` | #681 | Machine à glaces | `[standard \| ninja_swirl_nc701eu]` |
 
 Kept legacy keys (unchanged, still valid): `thermomix`, `sous_vide`,
 `stovetop`. `thermomix` keeps its TM model list. `sous_vide` keeps
 `anova_precision_cooker` and adds `standard` for a non-branded generic device
 (see §2 and §12).
 
-Note on counting: waves A+B name 10 families; #520 adds two more. `four`/`oven`
-alignment normalizes an existing key (§5), while `thermomix`, `sous_vide`, and
-`stovetop` remain established families. The full closed vocabulary is §7.
+Note on counting: waves A+B name 10 families; #520 adds two more and #681
+adds one. `four`/`oven` alignment normalizes an existing key (§5), while
+`thermomix`, `sous_vide`, and `stovetop` remain established families. The full
+closed vocabulary is §7.
 
 ## 2. Preserved variants (must not be lost)
 
@@ -81,7 +87,9 @@ for `air_fryer`, `stand_mixer`, `rice_cooker`, `blender`,
 `immersion_blender`, `food_processor`, `microwave`, `slow_cooker`, and for
 `pizza_oven`/`pressure_cooker`/`four` when no model refinement applies.
 `plancha` uses `[standard]`. Barbecue and sous-vide use their explicit
-capabilities from §2.
+capabilities from §2. For ice cream makers, use the generic `[standard]` only
+when the recipe is actually qualified without a model-specific program;
+model-specific requirements follow §3.2.
 
 ## 3.1 BBQ and generic sous-vide capabilities (#520)
 
@@ -115,6 +123,49 @@ may declare `sous_vide: [standard]` for a generic circulator; it satisfies
 generic `[standard]` recipes but not a requirement explicitly naming
 `anova_precision_cooker`. An Anova capability satisfies generic `[standard]`
 requirements as well as the matching Anova-specific requirement.
+
+## 3.2 Ice cream maker and Ninja Swirl (#681)
+
+One canonical family; no brand appliance key and no new read alias:
+
+```yaml
+appliances:
+  ice_cream_maker: [standard]
+```
+
+```yaml
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+```
+
+The first describes a genuinely model-independent ice cream recipe. The
+second requires the specific Ninja CREAMi Scoop & Swirl NC701EU. Neither
+the generic family nor an unspecified CREAMi, other CREAMi model, sorbetière
+or turbine establishes ownership of that exact model. Do not extrapolate
+programs, capacities or compatibility from the brand.
+
+- Requirements are nonempty lists of known strings. Unknown or malformed
+  values (including `generic` in recipes) fail closed; an unknown capability
+  must not turn a specific requirement into a generic one. Recognized model
+  tokens normalize case and hyphens on read; canonical writers emit the
+  lowercase underscore value. No brand-name alias maps to NC701EU.
+- A profile explicitly owning `ninja_swirl_nc701eu` satisfies both generic
+  `[standard]` and NC701EU requirements. `[standard]` (another model) and
+  legacy-compatible generic ownership (`true` or `[generic]`) satisfy only
+  `[standard]`, never the named model. An absent, false, empty or unknown-only
+  profile satisfies neither. Other valid capability values or another
+  blender do not imply ownership of NC701EU.
+- Model-dependent requirements can combine with other families; the blender
+  / immersion blender disjunction in §6 remains independent and still
+  requires one of those devices when both are declared.
+- The UI family label is **Machine à glaces**. Refinements are **Machine à
+  glaces (autre modèle)** and **Ninja CREAMi Scoop & Swirl NC701EU**. The
+  model must be selected explicitly in a configured profile; a default
+  unconfigured catalogue is not a declaration of physical ownership.
+  Core owns the generic and exact-model pictograms
+  (`machine-a-glaces.webp`, `machine-a-glaces-swirl.webp`); the catalogue
+  does not duplicate them. Accessories such as a pot, spatule, pale,
+  couvercle or bac remain descriptive `required_equipment`.
 
 ## 4. Pressure-cooker family (hierarchical — decided)
 
@@ -187,8 +238,9 @@ for such recipes (in general: within one recipe, `blender` and
 - Closed vocabulary (canonical + read aliases): `air_fryer`, `stand_mixer`,
   `rice_cooker`, `pizza_oven`, `pressure_cooker`, `four`, `oven` (alias),
   `blender`, `immersion_blender`, `food_processor`, `microwave`,
-  `slow_cooker`, `barbecue`, `plancha`, `thermomix`, `sous_vide`, `stovetop`, plus migration-read
-  aliases `instant_pot`, `cookeo` (normalized per §4; new content must emit
+  `slow_cooker`, `barbecue`, `plancha`, `ice_cream_maker`, `thermomix`,
+  `sous_vide`, `stovetop`, plus migration-read aliases `instant_pot`, `cookeo`
+  (normalized per §4; new content must emit
   `pressure_cooker`).
 
 ## 8. Utensils stay OUT
@@ -202,9 +254,8 @@ charcoal dividers, and chimney starter. These functional accessories remain
 descriptive entries in `required_equipment`, never `appliances` keys, and do
 not block the equipment filter.
 
-Deferred P2/P3 devices (not in this contract): deep fryer, bread maker, ice
-cream maker, waffle maker, dehydrator,
-yogurt maker, raclette/fondue/etc.
+Deferred P2/P3 devices (not in this contract): deep fryer, bread maker,
+waffle maker, dehydrator, yogurt maker, raclette/fondue/etc.
 
 ## 9. No brands in primary UI labels
 
@@ -219,9 +270,20 @@ catalogue; no new brand labels are introduced.)
 
 `appliances` is a dict mapping each key to a **list of model strings**
 (`generator/schema.py` §8, `generator/models.py`: open `dict` shape, no key
-allowlist in `cookigram-core`). This contract introduces no core change: new
-canonical keys validate as long as the shape holds. See
-`docs/equipment-add-appliance.md` for the procedure to add a future appliance.
+allowlist in `cookigram-core`). The open shape does not establish support or
+semantic validity of every family/model. The #681 requirements and capability
+semantics above are checked
+by this catalogue's reference tests; actual filtering, preferences and
+pictograms are implemented in Core (proposed in
+[Core #466](https://github.com/CookiGram/cookigram-core/pull/466)). The legacy
+pinned builder `core-f86c6a1` does not know this family; shape validation alone
+is not sufficient to admit recipes. Only a qualified builder containing the
+Core support plus admitted #681 recipe content can make the family visible:
+the generated equipment list uses families declared by at least one recipe
+or variant. This contract-only change does not add recipes, change the builder
+pin, or expose the equipment selector by itself. Do not publish model-specific
+recipes against the old builder. See `docs/equipment-add-appliance.md` for
+the procedure to add a future appliance.
 
 ## 11. Fuel requirements (#520)
 

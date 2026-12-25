@@ -2795,3 +2795,993 @@ static/images/poulet-lentilles-moutarde.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/glace-vanille-madagascar.webp:
+  subject:
+    type: recipe
+    recipe: glace-vanille-madagascar
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace vanille de Madagascar
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules ivoire de crème glacée vanillée dans une coupe en céramique, texture lisse légèrement striée.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: fbbf14f83a6cb59fbd33305b1ea026f77219e86c532afbf60f119961bdef5771
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: 98c55f65f19ac44e5d1281db4c2925c3d2e167edf2a00d5d6b36ca0ed4dd780f
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2589433
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules ivoire de crème glacée vanillée dans une coupe en céramique, texture lisse légèrement striée.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 901d969321dda036c277495c1b3aedaa61f64c9a4637634a55de060ddccae0a9
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 108766
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/gelato-chocolat-noir-70.webp:
+  subject:
+    type: recipe
+    recipe: gelato-chocolat-noir-70
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Gelato chocolat noir 70 %
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules de gelato chocolat noir, brun profond, texture compacte et satinée dans une coupe sobre.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 19c93db4b72370563e9f1d81a3426672491275662f29f886aff8dbf45819c39a
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: 575dcf2aed96913cee547e2a8ea8c9fa7af6d4accae7034bfcbb6032f883710a
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2924185
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules de gelato chocolat noir, brun profond, texture compacte et satinée dans une coupe sobre.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 2b9185789318a355a000bc334f19861b5eb81114f006d41eaa1c6f652eeb4fea
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 157950
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/sorbet-mangue-passion.webp:
+  subject:
+    type: recipe
+    recipe: sorbet-mangue-passion
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Sorbet mangue-passion
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules de sorbet jaune orangé, surface lisse, coupe claire sans graines visibles ni fruits en décoration.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: bbafd3aabc39a323ac0208461e314bb133087c8e09f76e908f1769941c5b4f21
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: 46ecfdcb6b91c319ef97bdb0385c1c254a49660f97a889d61a0dba2fa1a6d3f8
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2611456
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules de sorbet jaune orangé, surface lisse, coupe claire sans graines visibles ni fruits en décoration.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: abe10b63c11816d5c859f388e020004eb346f3276b6a612d5cf36e07d7ec510a
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 117076
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-italienne-vanille.webp:
+  subject:
+    type: recipe
+    recipe: glace-italienne-vanille
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace italienne vanille
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon ivoire de glace italienne dans un petit bol refroidi, texture souple en spirale, sans cornet ni garniture.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 878e471209f64fb9193dfb5448e7aecf68cf86f4ae13e7da03d150b0c4c2fec1
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: a9b2833f0403b9830857f0c5007707ff2390a7406552880da66f2f0f0e5923eb
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2782262
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon ivoire de glace italienne dans un petit bol refroidi, texture souple en spirale, sans cornet ni garniture.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 7f074aab813a7673ad1bc1574bb4b7cacb6c74ed93961d2394de78e4f6284e2f
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 132576
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/frozen-yogurt-proteine-fraise-skyr.webp:
+  subject:
+    type: recipe
+    recipe: frozen-yogurt-proteine-fraise-skyr
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Frozen yogurt protéiné fraise-skyr
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon rose clair dans un bol froid, texture homogène sans morceaux de fruits.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: d8fd3835d3783547764dd071673c7f0913e7673b4b6d15b61a8c54df4e33f6f3
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: 07de4d621ec794b024bad920ea326e9d1dfda3a9628f481a4a3b039e149648a6
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2429861
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon rose clair dans un bol froid, texture homogène sans morceaux de fruits.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: b3fd518393dae02ea19e9205277745be55fd5c615d1999cb3c75705395f90b0b
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 87322
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/milkshake-chocolat-banane.webp:
+  subject:
+    type: recipe
+    recipe: milkshake-chocolat-banane
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Milkshake chocolat-banane
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux verres de milkshake brun clair, boisson dense et sans glaçon visible, aucune paille décorative nécessaire.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 19c5d85e013bde64d839e7c3fc457d5278c170e72d948b0473c3772cd078fcdd
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot1-2026-12-25
+    source_sha256: e9d330491ea4e908e95b8b896ab34573262e30645fb27613687e7816c33623d2
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2678369
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux verres de milkshake brun clair, boisson dense et sans glaçon visible, aucune paille décorative nécessaire.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: e769ffd7cf2d2abe4d888fbef94289fc5b2c786bd473b42bb3c1e85982743915
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 121936
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-banane-stracciatella.webp:
+  subject:
+    type: recipe
+    recipe: glace-banane-stracciatella
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace banane stracciatella
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Boules beige pâle de glace à la banane parsemées de fins éclats noirs de chocolat, dans une coupe froide.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 6cbb033dc2b2a4993c4034f653159e097458b877a64ccedb78880e1684e23104
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot2-2026-12-25
+    source_sha256: ac7ec84dc311512040901a7c3b79a5cdc121466e3264a60bd34171ff5ff88529
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2702282
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Boules beige pâle de glace à la banane parsemées de fins éclats noirs de chocolat, dans une coupe froide.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 76933c1053bd4480f8aa8fdc7b0d462c30350e0d2fccb04cd08d6ae96f226c07
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 137902
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-cookies-and-cream.webp:
+  subject:
+    type: recipe
+    recipe: glace-cookies-and-cream
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace cookies & cream
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Boules de crème glacée ivoire avec inclusions irrégulières de biscuits noirs au cacao, aucune marque visible.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 4a85873e7833318d0460b9a880017195df6c7af17706845a8b0ec802643d7806
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot2-2026-12-25
+    source_sha256: f18da2621acad34b2a7a50351ee109460ed2f7a5d628a4db3198dc0755a1e6a8
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2624264
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Boules de crème glacée ivoire avec inclusions irrégulières de biscuits noirs au cacao, aucune marque visible.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 1319692608829fdb7bcf37fd9bfc4bf4ff553ed6d877102b04956ecd4567def9
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 129172
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/milkshake-cafe-frappe.webp:
+  subject:
+    type: recipe
+    recipe: milkshake-cafe-frappe
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Milkshake café frappé
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux verres de milkshake café beige foncé, mousse légère, sans glaçons ni garniture.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: c9d692d91bf71b6ae14b6ebf9acf6146ab3c1d5311cd1d8f0d649e913d6742e7
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot2-2026-12-25
+    source_sha256: 09c656974eaf994bd1c973b0e8d361074cc668873380e674e172a38ca8912679
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2776588
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux verres de milkshake café beige foncé, mousse légère, sans glaçons ni garniture.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 9c4213d53bb76b9c0a567723ba04b208045533ee6c264a4a000e7b7fc4935b0f
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 137946
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/milkshake-cookies-and-cream.webp:
+  subject:
+    type: recipe
+    recipe: milkshake-cookies-and-cream
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Milkshake cookies & cream
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux verres de milkshake vanille gris brun clair avec petites particules de biscuit, aucune marque ni biscuit en décoration.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: b49b4d3305cee4f46f13e2fa80f312e853900e7826afd1925f8b980aaac0a3e5
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot2-2026-12-25
+    source_sha256: 256200094675799bae0042f31d420cad8105a2a14fb36218c42863bfaa264cee
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2803745
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux verres de milkshake vanille gris brun clair avec petites particules de biscuit, aucune marque ni biscuit en décoration.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 99d66deb3e81cd3eb9b474faa5adc910e0a3b90c587967d03c362339269443ca
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 139436
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/milkshake-fraise-vanille.webp:
+  subject:
+    type: recipe
+    recipe: milkshake-fraise-vanille
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Milkshake fraise-vanille
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux verres de milkshake rose fraise-vanille, texture onctueuse, sans morceaux ni fraises décoratives.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 300b25c4e60e1f0ca14e721e942533d816d4fe22588a8f4684296f834e60b8c9
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot2-2026-12-25
+    source_sha256: e5191f2439d2a089c3b5f93351760d050ce0e2f445df3b26b1621df266504c4e
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2482622
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux verres de milkshake rose fraise-vanille, texture onctueuse, sans morceaux ni fraises décoratives.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 4bd97ae7d2e8a03cb0acae25efdc79d555849e4e4dd6e453dfdef35458caba5c
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 99738
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-caramel-beurre-sale.webp:
+  subject:
+    type: recipe
+    recipe: glace-caramel-beurre-sale
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace caramel au beurre salé
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Boules de glace beige caramel, sans coulure ni morceau supplémentaire, dans une coupe claire.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: a6524793853cc23cf3b08db2141238343964710f3bc41834d90b38bff4e7c34b
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 0d090df3ada1038feac517549ee9d939f67a0b394b9e595a5c491c7ecff7ca4a
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2488125
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Boules de glace beige caramel, sans coulure ni morceau supplémentaire, dans une coupe claire.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 89655bb1baa1a13ea49acba299d90b80128c405a00e41cc16613789ac8b52b16
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 97776
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/gelato-pistache-veritable.webp:
+  subject:
+    type: recipe
+    recipe: gelato-pistache-veritable
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Gelato à la pistache véritable
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules de gelato pistache vert beige naturel, sans colorant, dans une coupe italienne unie.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: fe3177af49b0867c0c168688c5ed9ccced03020f678900490da114d82ad52653
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 3afc973f05307890c5a820ad6931cb7a017cb38130c0fe23350884448253f4e9
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2712184
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules de gelato pistache vert beige naturel, sans colorant, dans une coupe italienne unie.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: ea3c749df7990c3a67ca11952f9d435f6a0580b83debd05bcf311169f483ef08
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 118212
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/frozen-yogurt-fraise.webp:
+  subject:
+    type: recipe
+    recipe: frozen-yogurt-fraise
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Frozen yogurt fraise
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon rose tendre de yaourt glacé dans une coupe froide, sans morceaux ni décor.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 3e891705c4ad22032ec3f448f777d05018e4f4f62f5aaf6d93138a9ae97ba2eb
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 6dc052531fd00dc5b0f2146d2935711c107dafbd937acd80295459260289de31
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2567724
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon rose tendre de yaourt glacé dans une coupe froide, sans morceaux ni décor.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 22e712164a3c9d8e81f3e21c1e5c7d28763faa326443cee2bbe79a1aaa95cf34
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 105544
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/sorbet-citron-glace-italienne.webp:
+  subject:
+    type: recipe
+    recipe: sorbet-citron-glace-italienne
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Sorbet citron façon glace italienne
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Petit bol froid avec un tourbillon jaune ivoire de glace aux fruits citronnée, sans tranche de citron ajoutée.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 73346bade904e883a2ccfde5c91c4ff77b663da745981fae66cdef58c9b109a5
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 630eae01a6feae2222f9c8b62da3121b7196da8899830cc75b86bedb71840467
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2443663
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Petit bol froid avec un tourbillon jaune ivoire de glace aux fruits citronnée, sans tranche de citron ajoutée.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 9b6e9c48a18ed6cbc60e2fd80a1a1fed59b55bde7c948e2dac243662e118822e
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 99892
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-proteinee-chocolat-noisette.webp:
+  subject:
+    type: recipe
+    recipe: glace-proteinee-chocolat-noisette
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace protéinée chocolat-noisette
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules brunes de préparation chocolat-noisette, texture aérée dans une coupe froide sans fruits secs en morceaux.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 7a5598cec3201448abab8efd3c67a643e17852b7d8173675021290afcda05ec6
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 06c4990ee363e37c4672e9524018e10c19484a71298220a0488dc3875ad5d819
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2651678
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules brunes de préparation chocolat-noisette, texture aérée dans une coupe froide sans fruits secs en morceaux.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: e8b48856d164b921f095bf0dd1ab2fd373337671c00266276b2fbf32db7268f0
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 127512
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-italienne-banane-fraise.webp:
+  subject:
+    type: recipe
+    recipe: glace-italienne-banane-fraise
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace italienne banane-fraise
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon de glace fruitée rose pâle dans un petit bol froid, sans morceaux et sans fraise décorative.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 4fe9cc36f0efde51f4aa7c3005cedfb9b9ab2d7998e467d62d0b430743d04d5c
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: swirl-681-lot3-2026-12-25
+    source_sha256: 10415a46128f6c1861121b5847852ae85ff8971163991e306e2c7e710608d15f
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2247400
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon de glace fruitée rose pâle dans un petit bol froid, sans morceaux et sans fraise décorative.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 3fce51fa8f9d305574d3a055f7215d613e69211d3db7f4e7588e0983c419b95d
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 80692
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-banane-beurre-cacahuete.webp:
+  subject:
+    type: recipe
+    recipe: glace-banane-beurre-cacahuete
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace banane & beurre de cacahuète
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules de glace beige banane-cacahuète, texture crémeuse lisse sans morceau ni garniture.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 3b979a52d493d03a1e44df9d362ab610d2b77522d092d5937cbbaa27594c7615
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: pression-681-lot4-2026-12-25
+    source_sha256: 35e2e3e88ac615272d193cda919aaa12280641e6acc7d33d4eab75734058dea8
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2399158
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules de glace beige banane-cacahuète, texture crémeuse lisse sans morceau ni garniture.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 405f72c4581cd95d8dc519343138a53ac01006c5add13617287843f04a4a049a
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 93946
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/glace-banane-coco.webp:
+  subject:
+    type: recipe
+    recipe: glace-banane-coco
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Glace banane-coco
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Deux boules blanc cassé à beige pâle de glace banane-coco légèrement satinée, sans copeaux de coco décoratifs.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 4a9e8126d732c995aad3b3b25a2e974333ce33588c644618a26836a416d5da79
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: pression-681-lot4-2026-12-25
+    source_sha256: 4a261a43db7531123a47e259f5c267d7bb6bed83592f6fb2fabf097c0f476680
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2660881
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Deux boules blanc cassé à beige pâle de glace banane-coco légèrement satinée, sans copeaux de coco décoratifs.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: d7121a833d7feb077b8a1af8d550c7fde8e1da83b6473bfc7ac1113748252dff
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 120204
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/frozen-yogurt-proteine-myrtille-vanille.webp:
+  subject:
+    type: recipe
+    recipe: frozen-yogurt-proteine-myrtille-vanille
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Frozen yogurt protéiné myrtille-vanille
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon violet naturel de yaourt glacé dans un bol uni, sans baies décoratives.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 334d0c7bbe768912a85a82952fdeb36adcb1fd9aae5e022d10cfc0fad65ade35
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: pression-681-lot4-2026-12-25
+    source_sha256: c5efb464be04095584e06d732a8ff3b2747d8488f30ecc8f30d62275ef2dc497
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2502602
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon violet naturel de yaourt glacé dans un bol uni, sans baies décoratives.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: add52b23fc01af5c94de9590469793e998c820e4f2a05b326d93f970894684ce
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 98276
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/frozen-yogurt-proteine-chocolat.webp:
+  subject:
+    type: recipe
+    recipe: frozen-yogurt-proteine-chocolat
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Frozen yogurt protéiné chocolat
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon brun cacao dans un bol froid, texture satinée sans copeaux.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: 3b009097875cb7ab794aec4d7a82da2f5c2a3101c2e7f539590c95c7903fdfac
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: pression-681-lot4-2026-12-25
+    source_sha256: c3f74ae4b06bbc5a7f2944bbb199b4eb31b0bc32e4fc2af9ce02d757543cd040
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 3005056
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon brun cacao dans un bol froid, texture satinée sans copeaux.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: 4aec8d79cf2790362b0f4cc0a546ca5467b50d45edb7948fb57e223cccb79180
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 155784
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/frozen-yogurt-proteine-banane-caramel.webp:
+  subject:
+    type: recipe
+    recipe: frozen-yogurt-proteine-banane-caramel
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Proposition de prompt — Frozen yogurt protéiné banane-caramel
+
+
+    Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+    Sujet : Tourbillon crème caramel beige, uniforme et lisse, dans un petit bol froid.
+
+    Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+    Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.
+
+    Statut : prompt seulement, aucune image finale générée ou approuvée.'
+  sha256: f6a5ce7bca4cd3a7710eecce8a091df70fb9db7cd51198cb2d19a78a78430eb9
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: pression-681-lot4-2026-12-25
+    source_sha256: 269bfb22eca61971de1ef8291295109e90b5f5d6912bd49d0b864b6fa608fc33
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2653495
+    submitted_prompt: 'Illustration culinaire originale CookiGram, cadrage horizontal 16:9.
+
+      Sujet : Tourbillon crème caramel beige, uniforme et lisse, dans un petit bol froid.
+
+      Table de cuisine chaleureuse et épurée, vue à environ 45°, sujet centré, marges pour cartes mobiles et desktop. Fine encre, aquarelle chaleureuse et ombrage doux, traitement manga culinaire contemporain semi-réaliste, sans imitation d''artiste ou de photo existante.
+
+      Pas de texte, logo, marque, emballage, personne, mains, garniture ou ustensile non décrit.'
+    submitted_prompt_sha256: c954351afe5a6d3ae9adb431944f111f56f70c71bb4d6d6d5bad2f65f733654a
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 113746
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1

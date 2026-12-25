@@ -1,0 +1,151 @@
+---
+title: Frozen yogurt banane-caramel au skyr
+date_published: 2026-12-25
+date_modified: 2026-12-25
+portions: 2
+prep_time: 12 min
+total_time: 24 h 25 min
+spiciness: 0
+description: Un yaourt glacé au parfum de banane et caramel, crémeux et doux, avec une base de yaourt entier et
+  skyr. Texture de ce mélange non testée sur appareil.
+source: https://boulanger.scene7.com/is/content/Boulanger/0622356292306_n_0#page=32
+author: CookiGram (formule originale proposée, non testée sur appareil)
+tags:
+- banane
+- caramel
+- skyr
+- yaourt-glace
+- protéine
+- dessert
+- dessert-glace
+appliances:
+  ice_cream_maker:
+  - ninja_swirl_nc701eu
+  blender:
+  - standard
+  immersion_blender:
+  - standard
+required_equipment:
+- Ninja CREAMi Scoop & Swirl NC701EU
+- Pot Swirl NC700 avec buse
+- Bol externe et couvercle de traitement
+- Pale Swirl Creamerizer
+- Balance
+- Saladier
+- Fouet
+- Cuillère
+- Congélateur 4 étoiles à -18 °C
+- Couvercle de distribution et presse à tourbillon
+- Blender ou mixeur plongeant distinct de la Swirl
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 6
+  step: 2
+  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 2 portions par pot NC700 compatible
+    ; 2, 4 ou 6 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
+    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
+    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
+    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
+    24 h à plat. Estimation pour une des deux portions de base : environ 11,1 g de protéines provenant du yaourt
+    grec et du skyr uniquement (195 g de yaourt grec Ekia à 7,9 g/100 g et 72 g de skyr nature Yoplait à 9,3 g/100
+    g, divisé par deux). Hors contribution du lait entier et des autres ingrédients ; pas une valeur nutritionnelle
+    totale. Ce calcul suppose les produits et étiquettes indiqués, la totalité de chaque lot préparé servie en deux
+    parts égales, et aucun surplus retiré. Si produits différents ou surplus, l’estimation n’est plus applicable.
+    Aucune poudre de lactosérum ajoutée ; contient naturellement des protéines du lait. Conserver le yaourt entier
+    et le sucre ajouté ; ni skyr seul, ni suppression du sucre. Le lien source renvoie à la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite. Les références d’étiquettes Ekia
+    et Yoplait sont consignées dans le dossier documentaire #681.'
+image: images/frozen-yogurt-proteine-banane-caramel.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale, recadrage centré au format 16:9 si nécessaire, redimensionnée et convertie en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/frozen-yogurt-proteine-banane-caramel.md
+---
+
+[Préparer le yaourt parfumé]
+- Vérifier les allergènes sur les étiquettes des produits du commerce (lait présent dans cette recette).
+- Vérifier les autres allergènes éventuels de la sauce caramel sur son étiquette.
+- Déposer le @yaourt grec{195 g, au lait entier pasteurisé; référence Ekia} dans un #saladier{}.
+- Ajouter le @skyr nature{72 g, nature; référence Yoplait}.
+- Fouetter pour rendre le mélange homogène.
+- Peler la banane.
+- Peser la chair de @banane{65 g, mûre}.
+- Écraser en purée.
+- Incorporer la purée de banane.
+- Ajouter la @sauce caramel au beurre salé{24 g, lisse, préparée du commerce; vérifier le beurre salé sur l’étiquette}.
+- Verser le @lait entier{18 g, pasteurisé}.
+- Ajouter le @sucre{20 g}.
+- Mixer avec un appareil distinct pour éliminer les morceaux.
+
+[Mettre en pot et congeler]
+- Vérifier que le fond du #Pot Swirl NC700 avec buse{} est fermé.
+- Répartir la base homogène en parts égales, un lot par pot de 2 portions.
+- Verser la base dans chaque pot sans dépasser le repère MAX FILL ; ne jamais forcer le remplissage.
+- Viser au moins la moitié de la hauteur jusqu’au repère MAX FILL pour une meilleure texture ; un niveau moindre peut donner un résultat moins onctueux.
+- Si le mélange excède le repère, retirer le surplus, noter le volume réellement chargé et ne pas annoncer un rendement nutritionnel exact.
+- Fermer le pot avec son couvercle de stockage.
+- Congeler ~{24 h} au minimum à plat dans un congélateur adapté réglé à -18 °C.
+- Vérifier que la surface congelée est régulière et plane ; ne pas brasser un pot décongelé, en biais ou recongelé avec une surface irrégulière.
+
+[Installer le pot pour le brassage]
+- Sortir un seul pot à traiter du congélateur.
+- Garder les autres pots au congélateur.
+- Brancher la #Ninja CREAMi Scoop & Swirl NC701EU{} sur un plan stable.
+- Retirer le couvercle de stockage du pot si présent.
+- Insérer le pot dans son bol externe.
+- Fixer la pale dans le couvercle de brassage conformément à la notice.
+- Verrouiller ce couvercle sur le bol.
+- Verrouiller le bol externe sur son socle jusqu'au déclic.
+- Allumer l'appareil.
+- Vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+
+[Brasser la préparation]
+- Sélectionner le mode SOFT SERVE.
+- Sélectionner le programme FROZEN YOGHURT.
+- Attendre l'arrêt automatique du programme ; ne pas imposer de durée fixe.
+- En maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Retirer le bol externe.
+- Déverrouiller le couvercle de brassage.
+- Vérifier la texture avec une cuillère, sans toucher la pale.
+
+[Ajuster si nécessaire]
+- Si la préparation est déjà lisse, passer directement au service.
+- Si la texture est anormalement dure ou que la machine signale une erreur, arrêter et consulter la notice.
+- Si la base est friable ou poudreuse et qu’aucun MIX-IN n’est prévu, verrouiller le couvercle de brassage sur le bol externe, pale correctement installée.
+- Dans ce cas uniquement, replacer le bol externe sur son socle, poignée centrée.
+- Dans ce cas uniquement, tourner la poignée vers la droite jusqu’au déclic de verrouillage.
+- Dans ce cas uniquement, vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+- Dans ce cas uniquement, sélectionner RE-SPIN.
+- Si RE-SPIN a été lancé, attendre son arrêt automatique.
+- Après ce cycle uniquement, en maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Après ce cycle uniquement, retirer le bol externe.
+- Après ce cycle uniquement, déverrouiller le couvercle de brassage.
+- Après ce cycle uniquement, vérifier la texture avec une cuillère, sans toucher la pale.
+- Si la texture reste trop dure, anormale ou la machine signale une erreur, arrêter et consulter la notice plutôt que multiplier les cycles.
+
+[Distribuer la glace à l'italienne]
+- Retirer le pot du bol externe.
+- Vérifier que la texture est souple et lisse ; ne pas distribuer de gros morceaux.
+- Fixer le couvercle de distribution blanc sur le pot.
+- Verrouiller le pot dans la zone de distribution en alignant les repères bleus.
+- Ouvrir la base du pot en position Soft Serve d'après la notice.
+- Placer un bol refroidi sous la buse.
+- Actionner doucement la poignée de service.
+- Attendre le début de l'écoulement, qui peut prendre environ une quinzaine de secondes.
+- Relâcher la poignée pour interrompre le débit entre les portions.
+- Répartir chaque pot en 2 portions égales.
+- Servir aussitôt.
+- Si du produit reste, utiliser RETRACT pour rétracter la presse.
+- Attendre la rétraction complète du mécanisme.
+- Maintenir RELEASE et tourner le pot pour le déverrouiller.
+- Retirer le pot de la zone de distribution.
+- Pour chaque pot restant, reprendre l’installation du pot, le brassage, la distribution et le service.
+- Débrancher l’appareil après le dernier pot.
+- Nettoyer l’embout et les pièces amovibles selon la notice.

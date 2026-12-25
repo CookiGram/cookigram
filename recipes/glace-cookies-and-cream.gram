@@ -1,0 +1,137 @@
+---
+title: Glace cookies & cream
+date_published: 2026-12-25
+date_modified: 2026-12-25
+portions: 4
+prep_time: 12 min
+total_time: 24 h 25 min
+spiciness: 0
+description: Une crème glacée vanillée ponctuée de morceaux de biscuits cacao fourrés, incorporés après le premier
+  brassage.
+source: https://boulanger.scene7.com/is/content/Boulanger/0622356292306_n_0#page=32
+author: CookiGram (création proposée non testée)
+tags:
+- glace
+- vanille
+- biscuit
+- dessert
+- dessert-glace
+appliances:
+  ice_cream_maker:
+  - ninja_swirl_nc701eu
+required_equipment:
+- Ninja CREAMi Scoop & Swirl NC701EU
+- Pot Swirl NC700 avec buse
+- Bol externe et couvercle de traitement
+- Pale Swirl Creamerizer
+- Balance
+- Saladier
+- Fouet
+- Cuillère
+- Congélateur 4 étoiles à -18 °C
+scaling:
+  enabled: true
+  min_portions: 4
+  max_portions: 12
+  step: 4
+  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 4 portions par pot NC700 compatible
+    ; 4, 8 ou 12 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
+    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
+    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
+    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
+    24 h à plat. Peser les inclusions pour tous les pots puis les diviser en parts égales avant le brassage. Ajouter
+    une seule part dans le pot traité, au plus quatre cuillères à soupe d’inclusions par pot et sans dépasser MAX
+    FILL. Si surplus, ne pas forcer le remplissage ; rendement estimé à adapter à la charge réellement traitée.
+    Ne pas utiliser RE-SPIN avant MIX-IN. Le lien source renvoie à la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite.'
+image: images/glace-cookies-and-cream.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale, recadrage centré au format 16:9 si nécessaire, redimensionnée et convertie en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/glace-cookies-and-cream.md
+---
+
+[Préparer la crème]
+- Vérifier les allergènes sur les étiquettes des produits du commerce (lait présent dans cette recette).
+- Vérifier les allergènes des biscuits sur leur étiquette, notamment céréales contenant du gluten, lait ou soja selon la composition réelle.
+- Déposer le @fromage frais Philadelphia{15 g} dans un #saladier{}.
+- Ajouter le @sucre{42 g}.
+- Écraser au fouet jusqu'à obtenir une pâte homogène.
+- Incorporer la @crème liquide{115 g, entière pasteurisée}.
+- Verser le @lait entier{175 g, pasteurisé}.
+- Ajouter l'@extrait naturel de vanille{5 ml}.
+- Fouetter jusqu'à dissolution du sucre.
+
+[Mettre en pot et congeler]
+- Vérifier que le fond du #Pot Swirl NC700 avec buse{} est fermé.
+- Répartir la base homogène en parts égales, un lot par pot de quatre portions.
+- Verser la base dans chaque pot sans dépasser le repère MAX FILL ; ne jamais forcer le remplissage.
+- Si le mélange excède le repère, retirer le surplus, noter le volume réellement chargé et ne pas annoncer un rendement nutritionnel exact.
+- Fermer le pot avec son couvercle de stockage.
+- Congeler ~{24 h} au minimum à plat dans un congélateur adapté réglé à -18 °C.
+- Vérifier que la surface congelée est régulière et plane ; ne pas brasser un pot décongelé, en biais ou recongelé avec une surface irrégulière.
+
+[Peser et répartir les inclusions pour tous les pots]
+- Peser le total de @biscuits cacao fourrés crème{20 g}.
+- Diviser ce total par le nombre de pots prévus.
+- Réserver les parts séparément au sec et au frais.
+
+[Installer le pot pour le brassage]
+- Sortir un seul pot à traiter du congélateur.
+- Garder les autres pots au congélateur.
+- Brancher la #Ninja CREAMi Scoop & Swirl NC701EU{} sur un plan stable.
+- Retirer le couvercle de stockage du pot si présent.
+- Insérer le pot dans son bol externe.
+- Fixer la pale dans le couvercle de brassage conformément à la notice.
+- Verrouiller ce couvercle sur le bol.
+- Verrouiller le bol externe sur son socle jusqu'au déclic.
+- Allumer l'appareil.
+- Vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+
+[Brasser la préparation]
+- Sélectionner le mode SCOOP.
+- Sélectionner le programme ICE CREAM.
+- Attendre l'arrêt automatique du programme ; ne pas imposer de durée fixe.
+- En maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Retirer le bol externe.
+- Déverrouiller le couvercle de brassage.
+- Vérifier la texture avec une cuillère, sans toucher la pale.
+
+[Ajouter les inclusions après brassage d’un seul pot]
+- Arrêter si la glace est anormalement dure ou si l’appareil signale une erreur.
+- Ne pas lancer RE-SPIN avant MIX-IN.
+- Casser une part de biscuits en petits morceaux.
+- Creuser avec une cuillère un passage d’environ 4 cm de diamètre jusqu’au fond de la partie brassée.
+- Ajouter dans le passage la part de biscuits du lot en cours.
+- Ne pas dépasser quatre cuillères à soupe d’inclusions au total par pot.
+- Vérifier le niveau MAX FILL après ajout.
+- Retirer le surplus si besoin.
+- Ne pas démarrer au-delà du repère MAX FILL.
+- Vérifier la fermeture aisée du couvercle.
+- Verrouiller le couvercle de brassage sur le bol externe, pale correctement installée.
+- Replacer le bol externe sur son socle, poignée centrée.
+- Tourner la poignée vers la droite jusqu’au déclic de verrouillage.
+- Vérifier que le voyant READY est fixe ; s’il y a une erreur d’installation, arrêter et consulter la notice.
+- Sélectionner le mode SCOOP.
+- Sélectionner MIX-IN.
+- Attendre l’arrêt automatique du cycle.
+- En maintenant le bouton de déverrouillage situé à gauche de la base motorisée, tourner la poignée du bol vers le centre pour abaisser la plateforme.
+- Retirer le bol externe.
+- Déverrouiller le couvercle de traitement.
+- Vérifier la texture avec une cuillère, sans toucher la pale.
+- Si la texture est anormale ou la machine signale une erreur, arrêter et consulter la notice plutôt que multiplier les cycles.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Former des boules avec une cuillère.
+- Répartir chaque pot en quatre portions égales dans des coupes.
+- Servir aussitôt.
+- Pour chaque pot restant, reprendre l’installation du pot, le brassage, l’ajout de sa part d’inclusions et le service.
+- Débrancher l’appareil après le dernier pot.
+- Nettoyer la pale et les pièces amovibles conformément à la notice.
