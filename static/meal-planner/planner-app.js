@@ -117,7 +117,9 @@ const renderWeekProfiles = datesForWeek => {
 const renderDayNutrition = date => {
   const summary = summarizeDayNutrition(
     MOMENTS.map(moment => ({ moment, items: slotItems(date, moment) })),
-    recipeFor,
+    // Nutrition must come from the fetched catalogue, never the persisted
+    // selection snapshot. The summary can still use the item title as fallback.
+    item => catalog.get(item.slug),
   );
   if (!summary) return "";
   if (summary.partial) {
@@ -129,7 +131,7 @@ const renderDayNutrition = date => {
   const details = summary.entries
     .map(entry => `<li><span>${esc(entry.moment)} · ${esc(entry.title)}</span><strong>${formatCalories(entry.calories)} kcal</strong></li>`)
     .join("");
-  return `<details class="planner-day-nutrition"><summary aria-label="Environ ${formatCalories(summary.total)} kilocalories par portion">≈ ${formatCalories(summary.total)} kcal</summary><div class="planner-day-nutrition-detail"><span>Estimation par portion</span><ul>${details}</ul></div></details>`;
+  return `<details class="planner-day-nutrition"><summary aria-label="Environ ${formatCalories(summary.total)} kilocalories par portion">≈ ${formatCalories(summary.total)} kcal</summary><div class="planner-day-nutrition-detail"><span>Estimation par portion (méthode par défaut)</span><ul>${details}</ul></div></details>`;
 };
 
 const render = () => {
