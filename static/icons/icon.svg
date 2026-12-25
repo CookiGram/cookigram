@@ -1,6 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="112" fill="#fff8ed"/>
-  <circle cx="256" cy="256" r="166" fill="#e96f3a"/>
-  <path d="M174 177v100c0 42 34 76 76 76h88" fill="none" stroke="#fff8ed" stroke-width="42" stroke-linecap="round"/>
-  <path d="M312 177v176" stroke="#244f43" stroke-width="42" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-label="CookiGram, cocotte">
+  <rect x="12" y="12" width="488" height="488" rx="110" fill="#fff8ed"/>
+  <path d="M112 248H400l-16 108q-3 32-35 32H163q-32 0-35-32Z" fill="#e96f3a"/>
+  <path d="M81 253h56M375 253h56" fill="none" stroke="#244f43" stroke-width="24" stroke-linecap="round"/>
+  <path d="M136 227c11-44 66-65 120-65s109 21 120 65" fill="#244f43"/>
+  <path d="M98 227h316M227 151h58" stroke="#244f43" stroke-width="23" stroke-linecap="round"/>
+  <path d="M246 126c-31-16-26-41-3-47 24-6 40 6 36 23" fill="none" stroke="#e96f3a" stroke-width="18" stroke-linecap="round"/>
+  <path d="M202 316l32 32 72-73" fill="none" stroke="#fff8ed" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
