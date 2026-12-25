@@ -2795,3 +2795,181 @@ static/images/poulet-lentilles-moutarde.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/minestrone-haricots-blancs-orzo.webp:
+  subject:
+    type: recipe
+    recipe: minestrone-haricots-blancs-orzo
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Illustration Minestrone aux haricots blancs et à l’orzo
+
+
+    Prompt de génération utilisé (texte exact) :
+
+
+    Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of "Minestrone aux
+    haricots blancs et à l’orzo" based only on this written dish description, not on any existing photograph.
+
+    Scene/backdrop: simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: A single simple wide ceramic soup bowl with red-orange tomato broth, tender distinct ivory
+    white beans, small pale orzo pasta grains, softened diced orange carrot, green-skinned zucchini cubes
+    and small celery/onion pieces, just the chopped fresh basil mixed into the soup. Plentiful vegetables
+    and legumes, clearly a spoonable soup, not thick tomato pasta. No cheese, bread, other garnish or
+    accompaniment.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted
+    watercolour and soft cel shading, appetizing but believable food textures, a distinctive original
+    CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series
+    or artwork.
+
+    Composition/framing: landscape 16:9, three-quarter view around 45 degrees, bowl centered with generous
+    crop margins, no human figures; entire recognizable dish within central crop.
+
+    Lighting/mood: warm natural kitchen light, welcoming and homely.
+
+    Colour palette: tomato red-orange, ivory, warm green, carrot orange.
+
+    Constraints: visually faithful to the recipe, fully original composition, suitable as a website recipe
+    illustration.
+
+    Avoid: text, letters, logos, brand marks, watermarks, product packaging, characters, faces, hands,
+    third-party image imitation, photorealism.'
+  sha256: 6cccda20152aaf24ba722ca55ce3f7306cc594b6ee3670f982eeda2dd66b3d01
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: minestrone-haricots-blancs-orzo-2026-12-25-private-preview
+    source_sha256: 3a8025f9f246f6196f167bee8a8c7c7ccb863953aad94ebfc0c11fe73e4319e5
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 160890
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+static/images/soupe-poulet-carottes-nouilles.webp:
+  subject:
+    type: recipe
+    recipe: soupe-poulet-carottes-nouilles
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Illustration Soupe de poulet aux carottes et nouilles
+
+
+    Prompt de génération utilisé (texte exact) :
+
+
+    Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of "Soupe de poulet
+    aux carottes et nouilles" based only on this written dish description, not on any existing photograph.
+
+    Scene/backdrop: simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: A single white ceramic soup bowl with warm golden clear chicken broth, tender opaque boneless
+    skinless cooked chicken breast cubes of roughly 2–3 cm (no grilled or brown marks), small carrot half-moons,
+    fine pale wheat noodles, softened leek rings and tiny celery/onion pieces, a modest amount of chopped
+    fresh parsley mixed into the broth. Soup rather than stir fry. No eggs, mushrooms, extra herbs, sauce,
+    bread or accompaniment.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted
+    watercolour and soft cel shading, appetizing but believable food textures, a distinctive original
+    CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series
+    or artwork.
+
+    Composition/framing: landscape 16:9, three-quarter view around 45 degrees, bowl centered with generous
+    crop margins, no human figures; entire recognizable dish within central crop.
+
+    Lighting/mood: warm natural kitchen light, welcoming and homely.
+
+    Colour palette: golden amber, warm ivory, orange, muted greens.
+
+    Constraints: visually faithful to the recipe, fully original composition, suitable as a website recipe
+    illustration.
+
+    Avoid: text, letters, logos, brand marks, watermarks, product packaging, characters, faces, hands,
+    third-party image imitation, photorealism.'
+  sha256: 6ef13245e67cea9790cb8b5b84e66632870382d948acd0ecd435d008e19e7e0e
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: soupe-poulet-carottes-nouilles-2026-12-25-private-preview
+    source_sha256: aafc4d05a8131d2a9e2ebc79b1d82468c29fb944c1f518c764f89fa1578895d2
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 132444
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+static/images/soupe-orge-champignons-petits-pois.webp:
+  subject:
+    type: recipe
+    recipe: soupe-orge-champignons-petits-pois
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Illustration Soupe d’orge aux champignons et petits pois
+
+
+    Prompt de génération utilisé (texte exact) :
+
+
+    Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of "Soupe d’orge
+    aux champignons et petits pois" based only on this written dish description, not on any existing photograph.
+
+    Scene/backdrop: simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: A single rustic ceramic bowl of light brown vegetable broth with visible swollen pearled
+    barley grains, sautéed sliced white button mushrooms with lightly golden edges, bright cooked green
+    peas, ivory chickpeas and softened diced carrot, celery and onion, a small amount of chopped parsley
+    stirred in. Plentiful grains and vegetables in spoonable broth, not purée, not risotto. No cream,
+    meat, bread, extra garnish or accompaniment.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted
+    watercolour and soft cel shading, appetizing but believable food textures, a distinctive original
+    CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series
+    or artwork.
+
+    Composition/framing: landscape 16:9, three-quarter view around 45 degrees, bowl centered with generous
+    crop margins, no human figures; entire recognizable dish within central crop.
+
+    Lighting/mood: warm natural kitchen light, welcoming and homely.
+
+    Colour palette: warm pale brown, barley beige, pea green, carrot orange, mushroom ivory.
+
+    Constraints: visually faithful to the recipe, fully original composition, suitable as a website recipe
+    illustration.
+
+    Avoid: text, letters, logos, brand marks, watermarks, product packaging, characters, faces, hands,
+    third-party image imitation, photorealism.'
+  sha256: cd65b904bb890e8a5b5f84a54337fe0f45ad121e4d19a8f8a2b5e0922411b459
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: soupe-orge-champignons-petits-pois-2026-12-25-private-preview
+    source_sha256: 60ca554a76d9f64ea702fdad6518fea753315d65777194ba96773644b873d2b1
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 176634
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
