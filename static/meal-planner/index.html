@@ -1,9 +1,12 @@
 <link rel="stylesheet" href="./direct-planner.css">
 <main class="planner-main">
   <h1 class="sr-only">Planifier ma semaine</h1>
-  <div id="planner-empty" class="planner-empty-state" hidden>
-    <img src="../assets/illustrations/empty-fridge.webp" alt="Réfrigérateur vide" loading="lazy">
-  </div>
+  <section id="planner-empty" class="planner-empty-state" aria-labelledby="planner-empty-title" hidden>
+    <h2 id="planner-empty-title">Aucune recette à planifier</h2>
+    <p>Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.</p>
+    <a class="btn planner-empty-cta" href="../">Choisir des recettes</a>
+    <img src="../assets/illustrations/empty-fridge.webp" alt="" loading="lazy">
+  </section>
   <div id="planner-content" hidden>
     <section class="planner-panel planner-toolbar" aria-label="Navigation de la semaine">
       <h2 id="planner-week-title">Ma semaine</h2>

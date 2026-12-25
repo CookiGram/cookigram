@@ -181,3 +181,42 @@
     display: block;
   }
 }
+
+/* Empty planner: one clear route back to the catalogue, before the illustration. */
+.planner-empty-state {
+  gap: 12px;
+  text-align: center;
+}
+
+.planner-empty-state[hidden] {
+  display: none;
+}
+
+.planner-empty-state h2,
+.planner-empty-state p {
+  margin: 0;
+}
+
+.planner-empty-state p {
+  max-width: 32rem;
+  color: var(--ink);
+}
+
+.planner-empty-state .planner-empty-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--card);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.planner-empty-state .planner-empty-cta:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
