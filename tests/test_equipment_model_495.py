@@ -38,6 +38,7 @@ CANONICAL_KEYS = frozenset({
     "food_processor",
     "microwave",
     "slow_cooker",
+    "ice_cream_maker",
     "thermomix",
     "sous_vide",
     "barbecue",
@@ -68,6 +69,7 @@ UI_LABELS = {
     "food_processor": "Robot multifonction",
     "microwave": "Micro-ondes",
     "slow_cooker": "Mijoteuse",
+    "ice_cream_maker": "Machine à glaces",
     "thermomix": "Thermomix",
     "sous_vide": "Sous-vide",
     "barbecue": "Barbecue",
@@ -88,6 +90,7 @@ UTENSILS_OUT = frozenset({
 CAPABILITY_VALUES = {
     "barbecue": frozenset({"charcoal_kettle", "gas_grill"}),
     "sous_vide": frozenset({"standard", "anova_precision_cooker"}),
+    "ice_cream_maker": frozenset({"standard", "ninja_swirl_nc701eu"}),
 }
 FUEL_REQUIREMENTS = {
     "charcoal": frozenset({"briquettes"}),
@@ -130,11 +133,24 @@ EXPECTED_KEY_COUNTS = {
 BRAND_TOKENS = (
     "ooni", "koda", "fyra", "karu", "roccbox", "gozney", "cookeo",
     "instant pot", "instant_pot", "anova", "moulinex", "magimix",
-    "weber", "master touch", "master_touch",
+    "weber", "master touch", "master_touch", "ninja", "creami", "nc701eu",
 )
 
 
 # --- Minimal reference implementation of the contract ---
+
+def ice_cream_token(value):
+    return value.strip().lower().replace("-", "_") if isinstance(value, str) else None
+
+
+def ice_cream_requirements(values):
+    """Require a nonempty list of known capabilities; never degrade to a wildcard."""
+    if not isinstance(values, list) or not values:
+        raise ValueError("ice_cream_maker requires a nonempty capability list")
+    normalized = [ice_cream_token(value) for value in values]
+    if any(value not in CAPABILITY_VALUES["ice_cream_maker"] for value in normalized):
+        raise ValueError("unknown ice_cream_maker capability")
+    return list(dict.fromkeys(normalized))
 
 def parse_appliances_block(text):
     """Parse every top-level ``appliances:`` dict in a .gram source.
@@ -182,6 +198,8 @@ def normalize_appliances(raw):
         if key not in KNOWN_KEYS:
             raise ValueError(f"unknown appliance key: {key!r}")
         canonical = READ_ALIASES.get(key, key)
+        if canonical == "ice_cream_maker":
+            values = ice_cream_requirements(values)
         mapped = []
         for value in values:
             lowered = value.strip().lower()
@@ -210,6 +228,8 @@ def is_satisfied(requirements, user):
     - ``blender`` + ``immersion_blender`` combine with OR (either/or offer);
     - ``pizza_oven``: any owned value satisfies any required value;
     - ``pressure_cooker``: intersection of owned/required capabilities;
+    - ``ice_cream_maker``: strict named-model match; generic/standard ownership
+      covers only standard requirements; no unsupported capability fallback;
     - every other key: ownership of the key (any value) satisfies ``[standard]``
       and exact-value requirements alike (single-value families).
     """
@@ -228,6 +248,18 @@ def is_satisfied(requirements, user):
             continue  # generic filter matches any model value
         if key == "pressure_cooker":
             if not set(user[key]) & set(values):
+                return False
+        elif key == "ice_cream_maker":
+            try:
+                required = ice_cream_requirements(values)
+            except ValueError:
+                return False
+            raw = user[key]
+            items = ["generic"] if raw is True else raw if isinstance(raw, list) else []
+            owned = {ice_cream_token(value) for value in items}
+            known = owned & CAPABILITY_VALUES[key]
+            if not ((known or "generic" in owned) and
+                    ("standard" in required or known.intersection(required))):
                 return False
         elif key in CAPABILITY_VALUES:
             owned = set(user[key])
@@ -480,6 +512,73 @@ class BbqAndSousVideTests(unittest.TestCase):
             normalize_appliances({"barbecue": ["weber_kettle"]})
 
 
+class IceCreamMakerTests(unittest.TestCase):
+    family = "ice_cream_maker"
+    model = "ninja_swirl_nc701eu"
+
+    def test_canonical_family_and_nonbranded_primary_label(self):
+        self.assertIn(self.family, CANONICAL_KEYS)
+        self.assertEqual(UI_LABELS[self.family], "Machine à glaces")
+        self.assertEqual(CAPABILITY_VALUES[self.family], {"standard", self.model})
+        self.assertNotIn("creami", READ_ALIASES)
+        self.assertNotIn("ninja_swirl", READ_ALIASES)
+
+    def test_inline_block_and_canonical_value_normalization(self):
+        for source in (
+            "appliances:\n  ice_cream_maker: [ninja_swirl_nc701eu]\n",
+            "appliances:\n  ice_cream_maker:\n  - ninja_swirl_nc701eu\n",
+        ):
+            self.assertEqual(parse_appliances_block(source), [{self.family: [self.model]}])
+            self.assertEqual(normalize_appliances(parse_appliances_block(source)[0]), {self.family: [self.model]})
+        self.assertEqual(normalize_appliances({
+            self.family: ["NINJA_SWIRL_NC701EU", "ninja-swirl-nc701eu"],
+        }), {self.family: [self.model]})
+
+    def test_unknown_or_malformed_requirements_never_become_generic(self):
+        for key in ("ninja_swirl", "creami", "ninja_creami", "sorbetiere"):
+            with self.subTest(key=key), self.assertRaisesRegex(ValueError, "unknown appliance key"):
+                normalize_appliances({key: [self.model]})
+        for values in (
+            [], True, self.model, ["generic"], ["creami"],
+            ["ninja_creami_nc300eu"], ["ninja_swirl_nc702eu"],
+            [self.model, "typo"], [[self.model]], [self.model, [self.model]],
+            [{"model": self.model}], [None],
+        ):
+            with self.subTest(values=values), self.assertRaises(ValueError):
+                normalize_appliances({self.family: values})
+            self.assertFalse(is_satisfied({self.family: values}, {self.family: [self.model]}))
+
+    def test_generic_and_exact_ownership_are_distinct(self):
+        generic = {self.family: ["standard"]}
+        specific = {self.family: [self.model]}
+        for value in (True, ["generic"], ["standard"], [self.model],
+                      ["NINJA_SWIRL_NC701EU"], ["standard", self.model]):
+            self.assertTrue(is_satisfied(generic, {self.family: value}), value)
+        for value in (False, None, [], ["generic"], ["standard"], True,
+                      ["creami"], ["ninja_creami_nc300eu"], ["ninja_swirl_nc702eu"],
+                      [[self.model]], [["generic"]], [{"model": self.model}], self.model):
+            self.assertFalse(is_satisfied(specific, {self.family: value}), value)
+        for value in ([self.model], ["NINJA_SWIRL_NC701EU"], ["ninja-swirl-nc701eu"],
+                      ["standard", self.model], [self.model, ["typo"]]):
+            self.assertTrue(is_satisfied(specific, {self.family: value}), value)
+        for invalid in ({}, {self.family: False}, {self.family: ["creami"]},
+                        {self.family: ["ninja_creami_nc300eu"]}, {self.family: []},
+                        {self.family: [["standard"]]}, {"ninja_swirl": [self.model]}):
+            self.assertFalse(is_satisfied(generic, invalid), invalid)
+            self.assertFalse(is_satisfied(specific, invalid), invalid)
+
+    def test_blender_disjunction_does_not_weaken_exact_requirement(self):
+        recipe = {
+            self.family: [self.model],
+            "blender": ["standard"],
+            "immersion_blender": ["standard"],
+        }
+        for blender in ("blender", "immersion_blender"):
+            self.assertTrue(is_satisfied(recipe, {self.family: [self.model], blender: ["standard"]}))
+            self.assertFalse(is_satisfied(recipe, {self.family: ["standard"], blender: ["standard"]}))
+            self.assertFalse(is_satisfied(recipe, {blender: ["standard"]}))
+        self.assertFalse(is_satisfied(recipe, {self.family: [self.model]}))
+
 class FuelContractTests(unittest.TestCase):
     def test_fuels_are_structured_outside_appliances_and_ingredients(self):
         self.assertEqual(
@@ -524,7 +623,8 @@ class UILabelTests(unittest.TestCase):
     def test_labels_cover_all_contract_families(self):
         for key in ("air_fryer", "stand_mixer", "rice_cooker", "pizza_oven",
                     "pressure_cooker", "four", "blender", "immersion_blender",
-                    "food_processor", "microwave", "slow_cooker", "barbecue", "plancha"):
+                    "food_processor", "microwave", "slow_cooker", "barbecue", "plancha",
+                    "ice_cream_maker"):
             self.assertIn(key, UI_LABELS, key)
 
     def test_no_brands_in_primary_labels(self):

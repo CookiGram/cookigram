@@ -1,9 +1,47 @@
 <link rel="stylesheet" href="./direct-planner.css">
 <main class="planner-main">
   <h1 class="sr-only">Planifier ma semaine</h1>
-  <div id="planner-empty" class="planner-empty-state" hidden>
-    <img src="../assets/illustrations/empty-fridge.webp" alt="Réfrigérateur vide" loading="lazy">
-  </div>
+  <section id="planner-empty" class="planner-empty-state" aria-labelledby="planner-empty-title" aria-describedby="planner-empty-description" hidden>
+    <h2 id="planner-empty-title" class="sr-only">Aucune recette à planifier</h2>
+    <p id="planner-empty-description" class="sr-only">Ajoutez des recettes à Ma sélection, puis revenez les répartir dans votre semaine.</p>
+    <div class="planner-empty-visual">
+      <svg class="planner-empty-calendar" data-planner-empty-calendar viewBox="0 0 480 380" aria-hidden="true" focusable="false">
+        <!-- An original, slightly worn desk calendar. The local current month is
+             populated decoratively; an older/offline shell without the optional
+             script shows an undated calendar rather than the wrong month. -->
+        <path d="M37 289C13 241 27 161 75 110 124 59 205 35 279 44 359 54 434 114 450 196 464 264 441 323 393 346H93C68 343 48 321 37 289Z" fill="var(--cream)"/>
+        <ellipse cx="240" cy="346" rx="178" ry="14" fill="var(--ink)" opacity=".10"/>
+        <path d="M89 98h269l59 242H63Z" fill="var(--green)" stroke="var(--ink)" stroke-width="2.7" stroke-linejoin="round"/>
+        <path d="M89 98h269l27 220H82Z" fill="var(--cream)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/>
+        <!-- The front sheet is deliberately a little warped and turned up at the corner. -->
+        <path d="M64 74Q64 56 84 57Q180 61 240 59Q324 55 394 60Q414 61 415 79L410 313Q407 331 388 332Q233 337 84 328Q62 328 63 310Z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.8" stroke-linejoin="round"/>
+        <path d="M64 74Q64 56 84 57Q180 61 240 59Q324 55 394 60Q414 61 415 79L414 94Q236 99 64 94Z" fill="var(--green)" stroke="var(--ink)" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M143 43q-1 16 0 34M327 45q1 14 0 34" fill="none" stroke="var(--ink)" stroke-width="12" stroke-linecap="round"/>
+        <path d="M143 43q-1 16 0 34M327 45q1 14 0 34" fill="none" stroke="var(--orange)" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Small faded patches and crease marks, not calendar entries. -->
+        <path d="M67 98Q89 99 115 102L100 120Q84 118 68 123ZM65 295q16 13 40 14l-2 17q-20 1-31-5ZM407 107q-14 3-24 13l27 8Z" fill="var(--cream)" opacity=".7"/>
+        <path d="M77 108q8 2 14 1M71 313q10 6 22 6M398 115l-7 7M81 322l8 3" fill="none" stroke="var(--muted)" stroke-width="1.15" stroke-linecap="round" opacity=".34"/>
+        <g fill="var(--ink)" text-anchor="middle" font-family="var(--font-serif)">
+          <text data-calendar-month x="240" y="130" font-size="26" font-weight="700" letter-spacing="3">CALENDRIER</text>
+        </g>
+        <g fill="var(--muted)" text-anchor="middle" font-family="var(--font-sans)" font-size="13" font-weight="650">
+          <text x="106" y="154">L</text>
+          <text x="151" y="154">M</text>
+          <text x="195" y="154">M</text>
+          <text x="240" y="154">J</text>
+          <text x="285" y="154">V</text>
+          <text x="329" y="154">S</text>
+          <text x="374" y="154">D</text>
+        </g>
+        <path d="M84 164Q240 165 396 164L394 309Q237 311 86 309Z" fill="none" stroke="var(--muted)" stroke-width="1.75" stroke-linejoin="round" opacity=".82"/>
+        <path d="M128 164v145m45-145v145m45-145v145m44-145v145m45-145v145m45-145v145" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+        <path data-calendar-rows d="M85 193h310M85 222h310M85 251h310M85 280h310" fill="none" stroke="var(--muted)" stroke-width="1.2" stroke-linecap="round" opacity=".65"/>
+        <g data-calendar-dates fill="var(--muted)" text-anchor="middle" font-family="var(--font-sans)" font-size="15" font-weight="550"></g>
+        <path d="M387 332Q397 323 397 311L410 313Q408 329 387 332Z" fill="var(--cream)" stroke="var(--muted)" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M413 340h-31" fill="none" stroke="var(--ink)" stroke-width="2.7" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </section>
   <div id="planner-content" hidden>
     <section class="planner-panel planner-toolbar" aria-label="Navigation de la semaine">
       <h2 id="planner-week-title">Ma semaine</h2>
