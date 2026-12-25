@@ -40,17 +40,7 @@ scaling:
   min_portions: 2
   max_portions: 6
   step: 2
-  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 2 portions par pot NC700 compatible
-    ; 2, 4 ou 6 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
-    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
-    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
-    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
-    24 h à plat. Estimation pour une des deux portions de base : environ 11,8 g de protéines provenant du yaourt grec et du skyr uniquement (205 g de yaourt grec Ekia à 7,9 g/100 g et 80 g de skyr nature Yoplait à 9,3 g/100 g,
-    divisé par deux). Hors contribution du lait entier et des autres ingrédients ; pas une valeur nutritionnelle totale. Ce calcul
-    suppose les produits et étiquettes indiqués, la totalité de chaque lot préparé servie en deux parts égales,
-    et aucun surplus retiré. Si produits différents ou surplus, l’estimation n’est plus applicable. Aucune poudre
-    de lactosérum ajoutée ; contient naturellement des protéines du lait. Conserver le yaourt entier et le sucre
-    ajouté ; ni skyr seul, ni suppression du sucre. Le lien source renvoie à la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite. Références des étiquettes du yaourt grec Ekia et du skyr nature Yoplait : https://yaourt-ekia.fr/nos-produits/les-fromages-frais-et-specialites/yaourt-a-la-grecque/ et https://yoplait.fr/nos-marques/skyr/yoplait-skyr-100gx4/.'
+  note: 'Rendement estimé : 2 portions par pot. Répartir la préparation entre les pots sans dépasser MAX FILL.'
 image: images/frozen-yogurt-proteine-fraise-skyr.webp
 image_credit:
   author: CookiGram
@@ -68,6 +58,7 @@ image_generation:
 [Préparer le yaourt parfumé]
 - Vérifier les allergènes sur les étiquettes des produits du commerce (lait présent dans cette recette).
 - Déposer le @yaourt grec{205 g, au lait entier pasteurisé; référence Ekia} dans un #saladier{}.
+- Conserver le yaourt entier et le sucre ajouté ; ne pas remplacer le yaourt par du skyr seul ni supprimer le sucre.
 - Ajouter le @skyr nature{80 g, nature; référence Yoplait}.
 - Fouetter pour rendre le mélange homogène.
 - Rincer les @fraises{55 g, fraîches}.

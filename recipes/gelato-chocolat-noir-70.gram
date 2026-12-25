@@ -37,13 +37,7 @@ scaling:
   min_portions: 4
   max_portions: 12
   step: 4
-  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 4 portions par pot NC700 compatible
-    ; 4, 8 ou 12 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
-    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
-    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
-    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
-    24 h à plat. Pour plusieurs pots, prévoir un récipient de cuisson adapté et plusieurs récipients peu profonds
-    pour le refroidissement ; les durées totales sont indicatives. Le lien source renvoie à la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite.'
+  note: 'Rendement estimé : 4 portions par pot. Répartir la préparation entre les pots sans dépasser MAX FILL.'
 image: images/gelato-chocolat-noir-70.webp
 image_credit:
   author: CookiGram
