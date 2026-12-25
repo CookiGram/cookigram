@@ -120,6 +120,12 @@ const renderDayNutrition = date => {
     recipeFor,
   );
   if (!summary) return "";
+  if (summary.partial) {
+    const partialDetails = summary.entries
+      .map(entry => `<li><span>${esc(entry.moment)} · ${esc(entry.title)}</span></li>`)
+      .join("");
+    return `<details class="planner-day-nutrition"><summary>Énergie non calculée</summary><div class="planner-day-nutrition-detail"><span>Données nutritionnelles partielles ou non confirmées pour les recettes suivantes :</span><ul>${partialDetails}</ul></div></details>`;
+  }
   const details = summary.entries
     .map(entry => `<li><span>${esc(entry.moment)} · ${esc(entry.title)}</span><strong>${formatCalories(entry.calories)} kcal</strong></li>`)
     .join("");
