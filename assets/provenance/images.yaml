@@ -2795,3 +2795,83 @@ static/images/poulet-lentilles-moutarde.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/tomates-farcies-porc-boeuf.webp:
+  subject:
+    type: recipe
+    recipe: tomates-farcies-porc-boeuf
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: 'Use case: original CookiGram culinary illustration. Asset type: landscape 16:9 horizontal hero
+    for responsive recipe cards. Primary request: create an entirely original illustration of tomato shells
+    filled with cooked minced pork and beef, based solely on written culinary facts, not an existing photo.
+    Show four large firm red tomatoes baked until tender but still standing, in an unbranded shallow cream
+    or beige ovenproof ceramic baking dish, a few caps securely on top and one cap slightly offset to
+    reveal a moist, fine browned ground-meat stuffing with tiny softened tomato and onion flecks and finely
+    chopped parsley mixed into the filling. The cooked tomato skin is slightly wrinkled, a small amount
+    of thick red tomato cooking juices surrounds them in the baking dish. The minced meat visibly fully
+    cooked, no pink, no cheese, rice, eggs, salad, separate herbs, other garnish or accompaniment. A quiet
+    warm wooden kitchen table beside a plain unbranded linen cloth. Polished semi-realistic contemporary
+    manga culinary food illustration, delicate fine ink outlines, hand-painted watercolor and soft cel
+    shading, subtle warm natural light, appetizing and believable food. Three-quarter view around 45 degrees,
+    the dish centered with generous crop margins, horizontal 16:9 framing, uninterrupted composition,
+    warm red-orange, cooked meat brown and cream. No text, logo, watermark, people, hands, branded utensils,
+    packaging, panels or third-party image imitation. No photorealism.'
+  sha256: 8eec6da370a2138fbb3da7170a188b3dfdba58662a2985ebbb4503ec4c24dd9f
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: tomates-farcies-porc-boeuf-2026-12-25-private-preview
+    source_sha256: 65541374feceaee86a6b060eb6a7d2f43f69dd731405affee1b241d66688fb4d
+    source_format: PNG
+    source_dimensions: 1672x941
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 84
+    method: 6
+    output_bytes: 216608
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+static/images/courgettes-farcies-lentilles-corail-chevre.webp:
+  subject:
+    type: recipe
+    recipe: courgettes-farcies-lentilles-corail-chevre
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: 'Use case: original CookiGram culinary illustration. Asset type: landscape 16:9 horizontal hero
+    for responsive recipe cards. Primary request: create an entirely original illustration of oven-baked
+    half courgette boats stuffed with cooked red split lentils and goat cheese, based solely on written
+    culinary facts, not an existing photo. Show three or four longitudinal green-skinned courgette halves
+    in an unbranded shallow ceramic baking dish, gently roasted, tender but retaining their boat shape.
+    Each hollowed boat is generously filled to its rim with a thick golden-orange tender red split lentil
+    and finely softened zucchini flesh filling, subtle flecks of cumin and parsley mixed into the filling,
+    and irregular off-white crumbled goat cheese lightly toasted golden on top of each half. Lentils must
+    look like soft tiny orange split lentils, not rice or ground meat. No tomatoes, eggs, meat, melted
+    yellow shredded cheese, other vegetables, separate herbs, extra garnish or accompaniment. Quiet warm
+    wooden kitchen table and plain linen cloth. Polished semi-realistic contemporary manga culinary food
+    illustration, delicate fine ink contours, hand-painted watercolor and soft cel shading, subtle warm
+    natural light, appetizing believable food. Three-quarter view around 45 degrees, subject centered
+    with generous crop margins, horizontal 16:9 framing, uninterrupted composition. Warm golden orange,
+    fresh green and creamy goat cheese. No text, logos, watermarks, people, hands, packages, branded utensils,
+    panels or third-party image imitation. No photorealism.'
+  sha256: 80df91fae999ff05ba0c256ea3260ec698fb5fe490f05518ee9681b9db7c0ee2
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: courgettes-farcies-lentilles-corail-chevre-2026-12-25-private-preview
+    source_sha256: ffd1a6aa04d2c34733486ef357aae1f10b979130e52f79623600a97b817378f3
+    source_format: PNG
+    source_dimensions: 1672x941
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 84
+    method: 6
+    output_bytes: 227906
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
