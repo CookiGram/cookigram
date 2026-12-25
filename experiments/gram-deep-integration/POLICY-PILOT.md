@@ -82,3 +82,25 @@ python3 "$E/policy_pilot.py" qualify --repo "$REPO" --pilot-dir "$E" --work-dir 
 ~~~
 
 **NO-GO réécriture exhaustive/activation :** cette expérience démontre un format séparé utile et ses garde-fous sur l'échantillon seulement. Revoir la politique base-only si bornes manquantes, l'interprétation legacy et le pas plus strict avec le Human Owner. Qualifier les autres règles, effets utilisateurs et migrations avant toute fusion.
+
+## Témoin négatif : ne pas imbriquer les contraintes dans le frontmatter Gram
+
+Documentation amont au tag/commit `b00cb812fced7059bdb57f46c25e78673c30a4ce`, `packages/docs/src/content/docs/docs/reference/syntax/document-structure.mdx:19` et `packages/docs/src/content/docs/docs/reference/api/warnings.mdx:298` : Gram ne documente que les lignes plates ; une ligne indentée devrait rendre le bloc illisible. **La CLI réelle 1.7.2 testée a un comportement différent et plus insidieux** : les sous-clés `key: value` sont aplaties et deviennent des clés globales en chaînes, sans diagnostic. Ne pas prendre ce succès comme support d'un objet YAML.
+
+Trois témoins indépendants, sur des copies jetables du même fichier poulet natif, sans modification de source/sidecar. Aucun nom fictif n'est publié comme recette :
+
+| Cas | Strict / build | Sortie observée |
+|---|---|---|
+| Témoin natif exact | 0 / 0, aucun avertissement | titre réel, portions `'5'`, langue `'fr'` |
+| Bloc indenté `cookigram_constraints:` (enabled/base/min/max/step/version) | 0 / 0, aucun avertissement | clé `cookigram_constraints: ''`, clés `enabled: 'true'`, `base: '5'`, `min: '2'`, `max: '8'`, `step: '1'`, `version: '1'` au niveau racine ; aucun objet typé |
+| Collision volontaire, ajout indenté `title: SYNTHETIC COLLISION`, `portions: 99`, `language: en` en fin de frontmatter | 0 / 0, aucun avertissement | titre **SYNTHETIC COLLISION**, portions **99**, langue **en** écrasent les valeurs réelles |
+
+Ce dernier cas est une corruption de métadonnée artificielle sur une copie de test, pas une recette valide ni une mesure de capacité. Le test négatif appelle volontairement la CLI brute uniquement dans l'environnement jetable ; le wrapper métier vérifie SHA de la méthode et identité/portions. Le fichier natif normal est bit-identique à son original après les trois cas. Les champs plats d'identité du premier pilote sont des références informatives de comparaison, **pas** des contraintes d'exécution. Aucun nouveau champ natif ou namespacé n'est ajouté par ce pilote. La base `portions` native reste présente, vérifiée et cohérente avec `base` du sidecar.
+
+Reproduction (même CLI et même checkout que ci-dessus, WORK2 nouveau répertoire hors dépôt) :
+
+~~~sh
+python3 "$E/frontmatter_witness.py" --repo "$REPO" --pilot-dir "$E" --work-dir "$WORK2" --gram-cli "$GRAM_CLI"
+~~~
+
+[frontmatter-evidence.json](frontmatter-evidence.json) consigne les SHA des trois entrées/sorties, clés et valeurs, et les checks sans avertissement. **Conclusion renforcée :** refuser les contraintes imbriquées dans Gram, préférer le sidecar CookiGram versionné avec identité vérifiée. Le choix reste indépendant du parseur amont et des autres conditions de migration.
