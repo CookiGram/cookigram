@@ -4160,3 +4160,65 @@ static/images/courgettes-farcies-lentilles-corail-chevre.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+
+static/images/chili-vegetarien-doux-haricots-rouges-riz.webp:
+  subject:
+    type: recipe
+    recipe: chili-vegetarien-doux-haricots-rouges-riz
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Chili végétarien doux aux haricots rouges et riz — illustration prévue, non générée
+
+    Illustration culinaire CookiGram originale, style manga contemporain chaleureux : nourriture semi-réaliste et appétissante, fins contours à l''encre, texture d''aquarelle peinte et ombres cel shading douces. Illustration éditoriale horizontale 16:9, vue de trois quarts à environ 45°, bol peu profond centré avec marges généreuses préservant le plat lors d''un recadrage mobile. Le riz basmati blanc côtoie un chili végétarien épais rouge brique ; les haricots rouges cuits entiers, dés de carottes et de poivron rouge, grains de maïs sont reconnaissables dans la sauce tomate. Cuisine familiale simple, table discrète, lumière naturelle chaude, tons dérivés des aliments. Aucun ajout de viande, crème, fromage, coriandre ni autre garniture étrangère à la fiche. Aucune personne, main, marque, emballage, lettre, logo, filigrane. Pas de photoréalisme ni d''imitation d''une photographie, d''un artiste, studio ou œuvre existante. Illustration à générer uniquement depuis les faits de recette, pas de
+    prétention à une photographie ou un plat testé.'
+  sha256: 11acb9b52c50401740fcb70e001b10512fd8a9ce91e409e166b545940968126b
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: legumes-692-2026-12-25
+    source_sha256: 90a6412964ae6a7cbbfed7fab2e0a723ed28a19f16663e4854643df302068101
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2687179
+    submitted_prompt: 'Illustration culinaire CookiGram originale, style manga contemporain chaleureux : nourriture semi-réaliste et appétissante, fins contours à l''encre, texture d''aquarelle peinte et ombres cel shading douces. Illustration éditoriale horizontale 16:9, vue de trois quarts à environ 45°, bol peu profond centré avec marges généreuses préservant le plat lors d''un recadrage mobile. Le riz basmati blanc côtoie un chili végétarien épais rouge brique ; les haricots rouges cuits entiers, dés de carottes et de poivron rouge, grains de maïs sont reconnaissables dans la sauce tomate. Cuisine familiale simple, table discrète, lumière naturelle chaude, tons dérivés des aliments. Aucun ajout de viande, crème, fromage, coriandre ni autre garniture étrangère à la fiche. Aucune personne, main, marque, emballage, lettre, logo, filigrane. Pas de photoréalisme ni d''imitation d''une photographie, d''un artiste, studio ou œuvre existante. Illustration à générer uniquement depuis les faits
+      de recette, pas de prétention à une photographie ou un plat testé.'
+    submitted_prompt_sha256: ef9ab7f5371ad29982b0ebb9e0b1af2fcd9c300c20893bc2ddd15a6aa06fda9f
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 150216
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1
+
+static/images/mijote-haricots-blancs-poireaux-citron.webp:
+  subject:
+    type: recipe
+    recipe: mijote-haricots-blancs-poireaux-citron
+  origin: generated
+  generated_at: '2026-12-25'
+  prompt: '# Mijoté de haricots blancs, poireaux et citron — illustration prévue, non générée
+
+    Illustration culinaire CookiGram entièrement originale, manga contemporain chaleureux, nourriture semi-réaliste et appétissante, fins traits d''encre, aquarelle peinte et ombres cel shading douces. Composition horizontale 16:9, angle de trois quarts d''environ 45°, assiette creuse en céramique centrée, marges de recadrage mobile généreuses. Mijoté familial épais : haricots blancs cuits entiers, cubes de pommes de terre tendres, poireaux fondants en rondelles fines, feuilles d''épinards tombées, sauce naturelle claire légèrement liée ; aucune crème ni tomate. Lumière naturelle chaude, arrière-plan de table domestique calme et simple, tons alimentaires sobres. Aucun citron ajouté en garniture, fromage, pain ou herbes non présents dans la fiche. Aucune personne, main, texte, logo, marque, emballage ou filigrane. Pas de photoréalisme ni d''imitation d''une image, d''un artiste, studio ou œuvre existante. Illustration à générer, ne pas présenter comme preuve de dégustation.'
+  sha256: e4b7d677a224d5c09ae0b40ada333a98b4c2efb7f690ea6bd1c3c2f1aa6f458e
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: legumes-692-2026-12-25
+    source_sha256: 67cd274588c302f05a54f75b68b09121d08f6295c2701685bb4a805d5630d753
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2775258
+    submitted_prompt: 'Illustration culinaire CookiGram entièrement originale, manga contemporain chaleureux, nourriture semi-réaliste et appétissante, fins traits d''encre, aquarelle peinte et ombres cel shading douces. Composition horizontale 16:9, angle de trois quarts d''environ 45°, assiette creuse en céramique centrée, marges de recadrage mobile généreuses. Mijoté familial épais : haricots blancs cuits entiers, cubes de pommes de terre tendres, poireaux fondants en rondelles fines, feuilles d''épinards tombées, sauce naturelle claire légèrement liée ; aucune crème ni tomate. Lumière naturelle chaude, arrière-plan de table domestique calme et simple, tons alimentaires sobres. Aucun citron ajouté en garniture, fromage, pain ou herbes non présents dans la fiche. Aucune personne, main, texte, logo, marque, emballage ou filigrane. Pas de photoréalisme ni d''imitation d''une image, d''un artiste, studio ou œuvre existante. Illustration à générer, ne pas présenter comme preuve de dégustation.'
+    submitted_prompt_sha256: ca06d806f17fe662a78bc48d6ab22137ba8c1f444a418e54b259fe15ccf60fc5
+    output_format: WebP
+    output_dimensions: 1280x720
+    quality: 83
+    output_bytes: 149340
+    visual_profile:
+      name: CookiGram manga culinary
+      revision: 1

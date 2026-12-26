@@ -1,0 +1,107 @@
+---
+title: Chili végétarien doux aux haricots rouges et riz
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 20 min
+spiciness: 0
+description: "Haricots rouges et légumes mijotés dans une sauce tomate au cumin et paprika doux, servis sur du riz. Un plat familial sans appareil spécialisé."
+author: CookiGram
+source: https://www.canada.ca/fr/sante-canada/services/aliments-nutrition/salubrite-aliments/contaminants-chimiques/toxines-naturelles/lectines-legumineuses.html
+tags: [vegetarien, familial, chili, haricots-rouges, riz, plaque, mijote]
+meal:
+  completeness: complete
+  role: main
+required_equipment:
+  - Faitout à fond épais avec couvercle (au moins 4 L pour quatre portions)
+  - Casserole avec couvercle (au moins 2 L pour quatre portions)
+  - Passoire
+  - Planche à découper
+  - Couteau
+  - Cuillère en bois
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: "Les quantités affichées représentent l'ensemble des portions. À huit personnes utiliser un faitout d'au moins 6 L et une casserole d'au moins 3 L ; garder une marge pour remuer. Si le faitout est trop petit, répartir les ingrédients déjà pesés en deux lots proportionnels et les cuire séparément. Prévoir davantage de temps pour des fournées successives. Les haricots et le maïs sont cuits en conserve, pesés égouttés, le riz est pesé sec. Ne pas remplacer directement les conserves par des légumineuses sèches. Suivre la durée et les proportions de cuisson du riz indiquées sur le paquet. Les durées de mijotage ne sont pas multipliées. Le temps total indicatif correspond à une préparation séquentielle pour quatre ; le riz peut être cuit en parallèle de la sauce sur un second foyer. Adapter les durées aux ustensiles, à la tendreté réelle et aux éventuelles fournées. Recette originale CookiGram, proposition non testée. Référence technique haricots déjà cuits : Santé Canada. Le lien source renvoie uniquement à cette référence technique, pas à une recette reproduite."
+flavors:
+  pairing: [haricots rouges, tomates, poivron, cumin]
+  notes: [doux, réconfortant, épicé sans piment fort]
+  harmony: "Le cumin et le paprika doux parfument les légumes ; les haricots et le riz donnent de la consistance."
+image: images/chili-vegetarien-doux-haricots-rouges-riz.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale, recadrage centré au format 16:9 si nécessaire, redimensionnée et convertie en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/chili-vegetarien-doux-haricots-rouges-riz.md
+---
+
+[Préparer les ingrédients]
+- Éplucher et émincer l'@oignon{120 g}.
+- Éplucher et couper les @carottes{180 g} en petits dés.
+- Épépiner et couper le @poivron rouge{250 g} en dés.
+- Éplucher et hacher l'@ail{10 g}.
+- Rincer les haricots rouges déjà cuits en conserve dans une #passoire{}.
+- Laisser égoutter les haricots.
+- Peser les @haricots rouges{480 g, déjà cuits en conserve, poids égoutté}.
+- Égoutter le maïs en boîte.
+- Peser le @maïs en boîte{140 g, poids égoutté}.
+- Peser le @riz basmati{240 g, sec}.
+- Peser l'@huile d'olive{20 g}.
+- Peser le @cumin moulu{4 g}.
+- Peser le @paprika doux{5 g}.
+- Préparer les @tomates concassées{500 g}.
+- Peser l'@eau{480 g, pour le riz, ajuster selon les indications du paquet} dans un récipient.
+- Réserver cette eau pour le riz.
+- Peser l'@eau{150 g, pour la sauce} dans un autre récipient.
+- Réserver cette eau pour la sauce.
+- Peser le @sel{4 g, quantité indicative à ajuster selon les conserves}.
+- Peser le @poivre moulu{1 g}.
+- Si une cuisson en plusieurs lots est nécessaire, répartir proportionnellement ces quantités totales entre les lots.
+
+[Cuire le riz]
+- Rincer le riz.
+- Verser le riz dans la #casserole{}.
+- Ajouter l'eau prévue pour le riz, en ajustant selon les indications du paquet.
+- Porter à ébullition.
+- Réduire à feu doux.
+- Couvrir la casserole.
+- Cuire jusqu'à ce que le riz soit tendre et l'eau absorbée selon le paquet, environ ~{12 min} pour un basmati à cuisson directe.
+- Couper le feu.
+- Laisser reposer ~{5 min} à couvert.
+
+[Dorer les légumes]
+- Chauffer l'huile prévue dans le #faitout{} à feu moyen.
+- Ajouter l'oignon, les carottes et le poivron.
+- Faire revenir ~{8 min} en remuant jusqu'à légère coloration et oignon translucide.
+- Ajouter l'ail, le cumin et le paprika.
+- Remuer ~{1 min} à feu moyen, sans laisser brûler les épices.
+
+[Mijoter la sauce]
+- Verser les tomates concassées et l'eau prévue pour la sauce.
+- Porter à frémissement.
+- Couvrir partiellement le faitout.
+- Mijoter ~{15 min} en remuant de temps en temps jusqu'à ce que les carottes soient presque tendres.
+
+[Terminer le chili]
+- Ajouter les haricots rouges préparés et le maïs.
+- Laisser reprendre le frémissement.
+- Mijoter ~{8 min}.
+- Vérifier que les légumes sont tendres et les haricots chauds à cœur.
+- Prolonger doucement si les carottes sont encore fermes.
+- Si la sauce est trop liquide, retirer le couvercle et laisser réduire quelques minutes en remuant.
+- Goûter et ajouter progressivement le sel et le poivre prévus.
+- Couper le feu.
+
+[Servir]
+- Égrener le riz à la fourchette.
+- Répartir le riz dans les assiettes.
+- Ajouter le chili chaud.
