@@ -1,7 +1,7 @@
 ---
 title: Milkshake cookies & cream
 date_published: 2026-12-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 portions: 2
 prep_time: 8 min
 total_time: 12 min
@@ -32,13 +32,7 @@ scaling:
   min_portions: 2
   max_portions: 6
   step: 2
-  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 2 portions par pot NC700 compatible
-    ; 2, 4 ou 6 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
-    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
-    un seul pot à la fois et compter le temps des cycles successifs. Répartir chaque ingrédient en lots avant toute
-    préparation, sans verser le mélange de plusieurs lots dans un pot. Si un surplus est retiré, le rendement estimé
-    peut diminuer. Utiliser uniquement une crème glacée déjà préparée ; aucune nouvelle congélation ni glaçons.
-    Servir dans deux verres par lot. Le lien source renvoie à la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite.'
+  note: 'Rendement estimé : 2 verres par pot. Répartir la préparation entre les pots sans dépasser MAX FILL.'
 image: images/milkshake-cookies-and-cream.webp
 image_credit:
   author: CookiGram
@@ -115,5 +109,6 @@ image_generation:
 - Verser dans deux verres par lot.
 - Servir aussitôt, sans congeler de nouveau la boisson.
 - Pour chaque lot restant, reprendre le chargement, l’installation, le brassage et le service.
+- Les cycles de brassage successifs s’ajoutent au temps de brassage total.
 - Débrancher l’appareil après le dernier lot.
 - Nettoyer la pale et les pièces amovibles conformément à la notice.

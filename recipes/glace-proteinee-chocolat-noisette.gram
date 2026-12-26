@@ -1,7 +1,7 @@
 ---
 title: Glace chocolat-noisette à la boisson protéinée
 date_published: 2026-12-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 portions: 4
 prep_time: 8 min
 total_time: 24 h 20 min
@@ -35,18 +35,7 @@ scaling:
   min_portions: 4
   max_portions: 12
   step: 4
-  note: 'Quantités affichées pour l’ensemble des portions. Rendement estimé : 4 portions par pot NC700 compatible
-    ; 4, 8 ou 12 portions = 1, 2 ou 3 pots distincts. Prévoir un pot supplémentaire si nécessaire (deux pots sont
-    fournis avec le NC701EU). Le repère MAX FILL physique prévaut ; ne pas déduire le volume de la masse. Traiter
-    un seul pot à la fois et compter le temps des cycles successifs. Préparer une base homogène, puis répartir en
-    quantités égales avant congélation. Ne pas multiplier la charge d’un pot ni le temps minimal de congélation,
-    24 h à plat. Vérifier que le programme CREAMiFIT est disponible en mode SCOOP sur le NC701EU : la disponibilité du programme en mode SCOOP a été confirmée le 25 décembre 2026 par le propriétaire de son NC701EU
-    (menu uniquement, pas de test de cette recette). La notice et le guide décrivent cette compatibilité, certaines listes
-    commerciales ne la détaillent pas ; vérifier sur son propre appareil. Si absent, ne pas choisir une autre zone ou
-    programme sans requalification. CREAMiFIT vise des bases riches en protéines et moins
-    sucrées ; la composition des boissons prêtes à boire varie et la purée de noisette modifie la formule. Aucune
-    valeur nutritionnelle totale ni équivalence de substitution, résultat non garanti. Le lien source renvoie à
-    la notice technique du fabricant (NC701EU, p. 62-66), hébergée par Boulanger, et non à une recette constructeur reproduite.'
+  note: 'Rendement estimé : 4 portions par pot. Répartir la préparation entre les pots sans dépasser MAX FILL.'
 image: images/glace-proteinee-chocolat-noisette.webp
 image_credit:
   author: CookiGram
@@ -69,6 +58,7 @@ image_generation:
 - Verser la @boisson protéinée chocolat{340 g, prête à boire, pasteurisée ou UHT; vérifier l'étiquette} dans un #saladier{}.
 - Ajouter le @cacao en poudre{6 g, non sucré}.
 - Ajouter la @purée de noisette{18 g, 100 % noisettes, lisse}.
+- Garder la boisson et la purée prévues ; toute substitution modifie la formule et n’a pas d’équivalence nutritionnelle établie.
 - Fouetter jusqu'à dissolution du cacao et émulsion uniforme.
 
 [Mettre en pot et congeler]
@@ -122,5 +112,6 @@ image_generation:
 - Répartir chaque pot en 4 portions égales dans des coupes.
 - Servir aussitôt.
 - Pour chaque pot restant, reprendre l’installation du pot, le brassage et le service.
+- Les cycles de brassage successifs s’ajoutent au temps de brassage total.
 - Débrancher l’appareil après le dernier pot.
 - Nettoyer la pale et les pièces amovibles conformément à la notice.
