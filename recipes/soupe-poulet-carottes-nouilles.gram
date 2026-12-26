@@ -1,0 +1,94 @@
+---
+title: Soupe de poulet aux carottes et nouilles
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 5 min
+spiciness: 0
+description: "Un bouillon doré aux carottes, poireaux, morceaux de poulet tendre et nouilles fines, relevé de persil frais."
+author: CookiGram
+source: "Recette originale CookiGram — proposition culinaire à tester"
+tags: [soupe, familial, faitout, poulet, carottes, nouilles]
+meal:
+  completeness: complete
+  role: main
+required_equipment:
+  - Faitout avec couvercle (au moins 3 L pour 2 personnes, 5 L pour 4, 8 L pour 8)
+  - Planche pour les légumes
+  - Planche réservée au poulet cru
+  - Couteau de chef
+  - Cuillère en bois
+  - Écumoire propre
+  - Bol couvert réservé au poulet cru
+  - Bol propre pour le poulet cuit
+  - Sonde thermométrique
+  - Louche
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: "Utiliser un faitout assez grand, garder environ un quart du volume libre et tailler des dés de poulet réguliers. Ne pas multiplier les temps : atteindre chaque fois la température à cœur et respecter le temps de cuisson des nouilles. Le retour au frémissement peut prendre plus longtemps à 8."
+flavors:
+  pairing: [poulet, carotte, poireau, persil]
+  notes: [doux, doré, réconfortant, herbacé]
+  harmony: "Les carottes et le poireau apportent de la douceur au bouillon de volaille, le persil une note fraîche."
+image: images/soupe-poulet-carottes-nouilles.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: "Illustration originale générée à partir des seuls ingrédients de la fiche, proposition non sélectionnée par un humain."
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/soupe-poulet-carottes-nouilles.md
+---
+
+[Préparer les légumes]
+- Éplucher et émincer l'@oignon{120 g}.
+- Éplucher et découper les @carottes{300 g} en fines demi-rondelles.
+- Laver et émincer les @poireaux{200 g, blanc et vert tendre}.
+- Rincer et découper le @céleri{80 g, branche} en dés fins.
+- Laver et hacher le @persil frais{10 g}.
+
+[Préparer le poulet]
+- Sur une planche séparée, couper les @filets de poulet{500 g, crus et désossés} en dés de 2 à 3 cm.
+- Réserver le poulet cru dans un bol couvert au réfrigérateur pendant la préparation du bouillon.
+- Nettoyer à l'eau chaude savonneuse les ustensiles et la planche mis au contact du poulet cru.
+- Se laver les mains au savon.
+
+[Préparer le bouillon]
+- Chauffer l'@huile d'olive{20 g} dans le #faitout{} à feu moyen.
+- Ajouter l'oignon, les carottes et le céleri.
+- Faire revenir ~{5 min}, jusqu'à ce que l'oignon soit translucide.
+- Ajouter les poireaux.
+- Faire revenir ~{3 min}, jusqu'à ce qu'ils commencent à s'assouplir.
+- Verser le @bouillon de volaille{1500 g, préparé selon le dosage du fabricant}.
+- Porter à frémissement.
+- Mijoter ~{8 min}, jusqu'à ce que les carottes soient presque tendres.
+
+[Pocher le poulet]
+- Déposer les dés de poulet cru dans le bouillon frémissant sans les entasser.
+- Attendre le retour au frémissement.
+- Nettoyer à l’eau chaude savonneuse les ustensiles qui viennent de toucher le poulet cru.
+- Se laver les mains au savon.
+- Poursuivre le mijotage ~{10 min}, jusqu'à ce que le poulet soit cuit à cœur.
+- À la #sonde thermométrique{}, vérifier au moins ^{74 C} à cœur dans les plus gros morceaux ; prolonger au besoin et contrôler de nouveau avec la sonde nettoyée.
+- Retirer le poulet cuit à l'aide d'une #écumoire{} propre dans un bol propre.
+
+[Cuire les nouilles]
+- Ajouter les @nouilles chinoises{200 g, nouilles fines de blé sèches non instantanées, sans sachet d'assaisonnement}.
+- Cuire au frémissement ~{4 min}, en respectant le temps indiqué sur le paquet si différent, jusqu'à ce que les nouilles soient tendres.
+- Remettre le poulet cuit dans le bouillon.
+- Laisser reprendre le frémissement.
+
+[Assaisonner et servir]
+- Couper le feu.
+- Ajouter le persil frais haché.
+- Goûter le bouillon.
+- Rectifier avec le @sel{selon le goût} et le @poivre moulu{selon le goût}.
+- Servir aussitôt en répartissant poulet, nouilles et légumes.

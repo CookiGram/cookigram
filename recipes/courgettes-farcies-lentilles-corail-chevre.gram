@@ -1,0 +1,99 @@
+---
+title: Courgettes farcies aux lentilles corail et chèvre
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 30 min
+spiciness: 0
+description: Demi-courgettes tendres, farce de lentilles corail et pulpe réduite au cumin, chèvre émietté et légèrement doré au four.
+author: CookiGram (création originale proposée, non testée)
+source: https://github.com/CookiGram/cookigram/issues/689
+tags: [courgette, farci, lentilles-corail, chèvre, cumin, four, familial]
+image: images/courgettes-farcies-lentilles-corail-chevre.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale générée et proposée par un agent, cadrage centré, redimensionnement 1280 × 720 et encodage WebP ; sélection humaine en attente.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/courgettes-farcies-lentilles-corail-chevre.md
+appliances: {four: [standard]}
+required_equipment:
+  - Four
+  - Plat à four suffisamment large pour disposer les demi-courgettes sans les empiler
+  - Casserole avec couvercle
+  - Passoire fine
+  - Poêle
+  - Couteau
+  - Cuillère
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: Compter environ 250 g de courgettes par personne. Choisir un plat assez large, ou deux plats, pour conserver des coques de taille comparable en une couche. Au-delà de quatre portions, répartir proportionnellement les ingrédients entre lots si la place au four manque ; répéter les phases par lot sans multiplier les temps. Le temps total augmente si les fournées sont successives. Les lentilles sont pesées sèches avant cuisson ; ajuster l'eau au paquet et à la texture. Quantités hors base non testées.
+flavors:
+  pairing: [courgette, lentilles corail, cumin, chèvre]
+  notes: [fondant, doux, lacté, épicé doux]
+  harmony: Les lentilles corail et le cumin donnent du corps à la farce, le chèvre légèrement doré apporte une note acidulée.
+  tips: Faire évaporer l'excès d'eau de la pulpe et égoutter les lentilles si besoin pour conserver une garniture assez épaisse. Un féculent ou une salade à part peut compléter le repas, selon l'envie ; non inclus dans les quantités.
+---
+
+[dimensionner | Adapter le plat et préchauffer]
+- Choisir un #plat à four{} pouvant contenir les demi-courgettes côté coupé vers le haut, sans les superposer.
+- Si le four ne permet pas une seule fournée, répartir proportionnellement les ingrédients entre lots et préparer chaque lot séparément.
+- Préchauffer le #four{} à ^{190 C} en chaleur traditionnelle.
+
+[coques | Préparer et précuire les courgettes]
+- Laver les @courgettes{1000 g, moyennes et fermes}.
+- Prévoir environ 250 g de courgettes par personne.
+- Couper les extrémités.
+- Fendre les courgettes en deux dans la longueur.
+- Évider chaque demi-courgette avec une cuillère, en gardant environ 8 mm de paroi.
+- Réserver la pulpe.
+- Badigeonner les coques avec l'@huile d'olive{10 g}.
+- Disposer les coques ouvertes dans le plat.
+- Enfourner à ^{190 C} pendant ~{15 min}, jusqu'à ce que les coques commencent à s'attendrir sans perdre leur forme.
+- Sortir le plat du four.
+
+[lentilles | Cuire les lentilles corail]
+- Rincer les @lentilles corail{150 g, sèches} dans une #passoire fine{}.
+- Porter l'@eau{500 g, quantité indicative} à frémissement dans une #casserole{}.
+- Ajouter les lentilles.
+- Mijoter à feu doux ~{15 min}, en respectant les indications du paquet et jusqu'à ce que les lentilles soient tendres.
+- Si le liquide manque avant la fin de cuisson, ajouter un peu d'eau chaude.
+- Égoutter les lentilles s'il reste de l'eau libre.
+
+[pulpe | Préparer la garniture parfumée]
+- Éplucher et émincer l'@oignon{120 g}.
+- Éplucher et hacher l'@ail{6 g}.
+- Hacher la pulpe de courgettes réservée.
+- Chauffer l'@huile d'olive{10 g} dans une #poêle{} à feu moyen.
+- Ajouter l'oignon.
+- Faire revenir ~{5 min}, jusqu'à ce qu'il soit translucide.
+- Ajouter l'ail et le @cumin moulu{2 g}.
+- Remuer ~{30 s}, jusqu'à ce que les épices soient parfumées sans brûler.
+- Ajouter la pulpe de courgettes hachée.
+- Faire revenir à découvert ~{8 min}, jusqu'à ce que la pulpe soit fondante et que son eau libre soit évaporée.
+- Incorporer les lentilles cuites, égouttées si nécessaire.
+- Rincer et ciseler le @persil frais{10 g}.
+- Incorporer le persil, le @sel{2 g} et le @poivre moulu{1 g}.
+- Vérifier que la garniture est épaisse et ne rend plus de liquide libre.
+
+[farce | Garnir les courgettes]
+- Répartir la garniture dans les coques précuites sans déborder.
+- Si nécessaire, réserver l'excédent de garniture dans un petit plat allant au four.
+- Émietter le @crottin de chèvre{120 g, au lait pasteurisé} sur la garniture des coques et l'éventuel surplus.
+
+[cuisson | Dorer les courgettes farcies]
+- Enfourner les courgettes et l'éventuel petit plat d'excédent à ^{190 C}.
+- Cuire ~{18 min}, jusqu'à ce que les courgettes soient tendres à la pointe d'un couteau, la garniture bien chaude et le fromage légèrement doré.
+- Prolonger doucement si nécessaire, en protégeant le dessus avec une feuille de papier cuisson si le chèvre dore trop vite.
+- Sortir les courgettes du four.
+- Servir aussitôt en répartissant les demi-courgettes et tout surplus cuit.
+- Répéter ces phases pour les lots suivants, si nécessaire.

@@ -1,0 +1,107 @@
+---
+title: Soupe d'orge aux champignons et petits pois
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 40 min
+spiciness: 0
+description: "Soupe rustique aux grains d'orge moelleux, champignons dorés, petits pois et pois chiches, dans un bouillon parfumé."
+author: CookiGram
+source: "Recette originale CookiGram — proposition culinaire à tester"
+tags: [soupe, familial, faitout, orge, champignons, petits-pois, légumes, pois-chiches]
+meal:
+  completeness: complete
+  role: main
+required_equipment:
+  - Faitout à fond épais avec couvercle (au moins 3 L pour 2 personnes, 5 L pour 4, 8 L pour 8)
+  - Passoire fine
+  - Planche à découper
+  - Couteau de chef
+  - Cuillère en bois
+  - Louche
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: "Les capacités indiquées sont des repères minimaux ; garder au moins un quart du faitout libre. Si besoin, prendre un faitout plus grand ou diviser l'ensemble en deux lots proportionnels. Répartir l'huile des champignons entre leurs fournées. L'orge est pesé sec, les pois chiches cuits et égouttés. Le temps total estimé pour quatre portions est donné pour l'orge à cuisson directe, hors éventuel trempage requis sur le paquet. Le temps total augmente si les lots ou fournées sont successifs. Les durées de cuisson individuelles ne se multiplient pas ; suivre les indications du paquet et la tendreté réelle de l'orge et des petits pois."
+flavors:
+  pairing: [orge perlé, champignons de Paris, petits pois, persil]
+  notes: [boisé, fondant, céréales, réconfortant]
+  harmony: "Les champignons dorés donnent du caractère au bouillon ; l'orge et les pois chiches apportent de la mâche."
+image: images/soupe-orge-champignons-petits-pois.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: "Illustration originale générée à partir des seuls ingrédients de la fiche, proposition non sélectionnée par un humain."
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/soupe-orge-champignons-petits-pois.md
+---
+
+[Dimensionner la cuisson]
+- Choisir un faitout de taille adaptée aux quantités affichées.
+- À huit portions, prévoir un faitout d'au moins 8 L, en gardant au moins un quart de sa capacité libre.
+- Si ce volume libre ne peut pas être conservé, choisir un faitout plus grand ou répartir tous les ingrédients proportionnellement entre deux lots.
+- Pour chaque lot, répéter les phases suivantes en utilisant uniquement la part correspondante des quantités affichées.
+
+[Préparer l'orge]
+- Peser l'@orge perlé{200 g, sec, non précuit}.
+- Consulter les indications de trempage et de cuisson du paquet.
+- Si le paquet prescrit un trempage, faire tremper l'orge dans de l'eau selon la durée indiquée.
+- Égoutter l'orge trempé si nécessaire.
+- Rincer l'orge à la #passoire fine{}.
+
+[Préparer les ingrédients]
+- Éplucher et émincer l'@oignon{120 g}.
+- Nettoyer et émincer les @champignons de Paris blancs{400 g, frais} en grosses lamelles.
+- Éplucher et couper les @carottes{200 g} en dés de 1 cm.
+- Rincer et découper le @céleri{80 g, branche} en dés de 1 cm.
+- Rincer les @pois chiches{240 g, cuits en conserve, poids égoutté}.
+- Laisser égoutter les pois chiches.
+- Rincer et hacher le @persil frais{10 g}.
+
+[Dorer les champignons]
+- Si les champignons risquent d'encombrer le fond du #faitout{}, les répartir en plusieurs fournées.
+- Répartir l'@huile d'olive{20 g} entre les fournées de champignons.
+- Chauffer la part d'huile de la fournée en cours dans le faitout à feu moyen-vif.
+- Ajouter la part correspondante des champignons.
+- Faire revenir ~{8 min} en remuant jusqu'à évaporation de leur eau et légère coloration.
+- Réserver les champignons dorés sur une assiette propre.
+- Répéter cette phase pour les autres fournées de champignons si nécessaire, sans ajouter d'huile au-delà du total prévu.
+
+[Construire le bouillon]
+- Baisser à feu moyen.
+- Chauffer l'@huile d'olive{10 g} dans le faitout.
+- Ajouter les oignons, les carottes et le céleri.
+- Faire revenir ~{5 min} en remuant, jusqu'à ce que les oignons soient translucides.
+- Verser le @bouillon de légumes{1500 g, préparé selon le dosage du fabricant}.
+- Ajouter l'orge rincé.
+- Porter à frémissement.
+
+[Mijoter l'orge]
+- Couvrir partiellement le faitout.
+- Mijoter au frémissement en remuant occasionnellement.
+- Contrôler la texture de l'orge après ~{25 min} de cuisson, plus tôt si le paquet indique une cuisson plus courte.
+- Poursuivre le mijotage jusqu'à ce que l'orge soit gonflé et presque tendre, encore légèrement ferme ; il finira de cuire avec les petits pois.
+- Si le bouillon est trop réduit, ajouter l’@eau{150 g, chaude, facultative}, progressivement jusqu’à la consistance souhaitée.
+
+[Terminer la soupe]
+- Ajouter les champignons dorés et les pois chiches.
+- Ajouter les @petits pois{300 g, surgelés}.
+- Laisser reprendre le frémissement.
+- Mijoter ~{8 min} à compter du retour au frémissement, en adaptant la durée aux indications du paquet des petits pois.
+- Vérifier que les petits pois sont tendres et bien cuits et que l'orge est moelleux.
+- Prolonger doucement si l'un des deux est encore ferme.
+
+[Assaisonner et servir]
+- Couper le feu.
+- Incorporer le persil.
+- Goûter le bouillon.
+- Rectifier avec le @sel{selon le goût} et le @poivre moulu{selon le goût}.
+- Servir chaud.
