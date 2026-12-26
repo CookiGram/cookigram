@@ -1,0 +1,84 @@
+---
+title: Minestrone aux haricots blancs et à l'orzo
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 5 min
+spiciness: 0
+description: "Bouillon tomaté généreux, légumes en dés, haricots blancs tendres et petites pâtes orzo, parfumé de basilic frais."
+author: CookiGram
+source: "Recette originale CookiGram — proposition culinaire à tester"
+tags: [soupe, familial, faitout, haricots-blancs, légumes, pâtes, italien]
+meal:
+  completeness: complete
+  role: main
+required_equipment:
+  - Faitout avec couvercle (au moins 3 L pour 2 personnes, 5 L pour 4, 8 L pour 8)
+  - Passoire
+  - Planche à découper
+  - Couteau de chef
+  - Cuillère en bois
+  - Louche
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: "Utiliser un faitout assez grand et garder environ un quart du volume libre. Les légumineuses sont déjà cuites et pesées égouttées. Les durées de mijotage ne se multiplient pas ; le retour au frémissement et la préparation peuvent prendre plus longtemps à 8. Ajuster le liquide selon l'absorption des pâtes."
+flavors:
+  pairing: [tomate, haricots blancs, basilic, orzo]
+  notes: [acidulé, fondant, herbacé, réconfortant]
+  harmony: "Les haricots blancs adoucissent la tomate et l'orzo lie légèrement le bouillon."
+image: images/minestrone-haricots-blancs-orzo.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: "Illustration originale générée à partir des seuls ingrédients de la fiche, proposition non sélectionnée par un humain."
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/minestrone-haricots-blancs-orzo.md
+---
+
+[Préparer les légumes]
+- Éplucher et émincer l'@oignon{120 g}.
+- Éplucher et couper les @carottes{200 g} en dés de 1 cm.
+- Rincer et couper le @céleri{80 g, branche} en dés de 1 cm.
+- Laver et couper la @courgette{250 g} en dés de 1,5 cm.
+- Éplucher et hacher l'@ail{10 g}.
+- Rincer les @haricots blancs{400 g, cuits en conserve, poids égoutté} dans une #passoire{}.
+- Laisser égoutter les haricots.
+- Rincer et ciseler le @basilic frais{10 g}.
+
+[Construire le fond de soupe]
+- Chauffer l'@huile d'olive{25 g} dans le #faitout{} à feu moyen.
+- Ajouter l'oignon, les carottes et le céleri.
+- Faire revenir ~{7 min} en remuant, jusqu'à ce que l'oignon soit translucide.
+- Ajouter l'ail.
+- Remuer ~{30 s}, jusqu'à ce que l'ail parfume le mélange sans brunir.
+
+[Cuire les légumes]
+- Verser les @tomates concassées{400 g, en conserve}.
+- Verser le @bouillon de légumes{1200 g, préparé selon le dosage du fabricant}.
+- Porter à frémissement.
+- Couvrir partiellement le faitout.
+- Mijoter ~{12 min}, jusqu'à ce que les carottes commencent à s'attendrir.
+- Ajouter les courgettes et les haricots blancs.
+- Poursuivre la cuisson au frémissement ~{5 min}, jusqu'à ce que les courgettes commencent à s'attendrir.
+
+[Cuire l'orzo]
+- Ajouter l'@orzo{180 g, sec}.
+- Cuire au frémissement ~{8 min} en remuant de temps en temps, jusqu'à la durée indiquée sur le paquet et une texture tendre, encore légèrement ferme.
+- Si les pâtes épaississent trop le bouillon, ajouter l’@eau{150 g, chaude, facultative}, progressivement jusqu’à la consistance souhaitée.
+- Vérifier que les légumes sont tendres.
+
+[Assaisonner et servir]
+- Couper le feu.
+- Incorporer le basilic ciselé.
+- Goûter le bouillon.
+- Rectifier avec le @sel{selon le goût} et le @poivre moulu{selon le goût}.
+- Servir chaud, en répartissant les légumes, les pâtes et les haricots dans chaque bol.
