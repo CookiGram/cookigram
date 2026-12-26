@@ -1,7 +1,7 @@
 ---
 title: Frozen yogurt fraise-skyr
 date_published: 2026-12-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 portions: 2
 prep_time: 12 min
 total_time: 24 h 25 min
@@ -131,5 +131,6 @@ image_generation:
 - Maintenir RELEASE et tourner le pot pour le déverrouiller.
 - Retirer le pot de la zone de distribution.
 - Pour chaque pot restant, reprendre l’installation du pot, le brassage et le service.
+- Les cycles de brassage successifs s’ajoutent au temps de brassage total.
 - Débrancher l’appareil après le dernier pot.
 - Nettoyer l’embout et les pièces amovibles selon la notice.

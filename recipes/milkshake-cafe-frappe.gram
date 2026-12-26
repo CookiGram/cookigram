@@ -1,7 +1,7 @@
 ---
 title: Milkshake café frappé
 date_published: 2026-12-25
-date_modified: 2026-12-25
+date_modified: 2026-12-26
 portions: 2
 prep_time: 8 min
 total_time: 15 min
@@ -32,7 +32,7 @@ scaling:
   min_portions: 2
   max_portions: 6
   step: 2
-  note: 'Rendement estimé : 2 verres par pot. Répartir la préparation entre les pots sans dépasser MAX FILL.'
+  note: 'Rendement estimé : 2 verres par pot. Répartir les lots sans dépasser MAX FILL. Les durées excluent la préparation préalable de l’espresso froid et de la glace.'
 image: images/milkshake-cafe-frappe.webp
 image_credit:
   author: CookiGram
@@ -110,5 +110,6 @@ image_generation:
 - Verser dans deux verres par lot.
 - Servir aussitôt, sans congeler de nouveau la boisson.
 - Pour chaque lot restant, reprendre la préparation de la boisson, le chargement, l’installation, le brassage et le service.
+- Les cycles de brassage successifs s’ajoutent au temps de brassage total.
 - Débrancher l’appareil après le dernier lot.
 - Nettoyer la pale et les pièces amovibles conformément à la notice.
