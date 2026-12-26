@@ -1,0 +1,105 @@
+---
+title: Mijoté de haricots blancs, poireaux et citron
+date_published: "2026-12-26"
+date_modified: "2026-12-26"
+portions: 4
+prep_time: 20 min
+total_time: 1 h 05 min
+spiciness: 0
+description: "Haricots blancs, pommes de terre, poireaux et épinards mijotés au citron. La sauce se lie en écrasant une petite partie des pommes de terre et des haricots."
+author: CookiGram
+source: https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/cooking-skills/eight-canned-foods-keep-hand.html
+tags: [vegetarien, familial, haricots-blancs, poireaux, pommes-de-terre, plaque, mijote]
+meal:
+  completeness: complete
+  role: main
+required_equipment:
+  - Faitout à fond épais avec couvercle (au moins 4 L pour quatre portions)
+  - Passoire
+  - Planche à découper
+  - Couteau
+  - Cuillère en bois
+  - Fourchette
+scaling:
+  enabled: true
+  min_portions: 2
+  max_portions: 8
+  step: 1
+  note: "Les quantités affichées couvrent l'ensemble des portions. Prévoir un faitout d'au moins 6 L pour huit ; cette capacité est un repère, pas une garantie de volume. Garder au moins un quart du faitout libre et prévoir la place pour les épinards avant qu'ils ne tombent. Si la marge ne suffit pas, choisir un faitout plus grand ou répartir les ingrédients déjà pesés en deux lots proportionnels. Le temps total augmente si les lots sont successifs ; les durées de mijotage ne sont pas multipliées. Les haricots sont déjà cuits en conserve, pesés égouttés ; ne pas les remplacer directement par des haricots secs. Adapter le liquide final à la texture souhaitée et au volume du faitout. Recette originale CookiGram, proposition non testée. Référence technique conserves : Santé Canada. Le lien source renvoie uniquement à cette référence technique, pas à une recette reproduite."
+flavors:
+  pairing: [haricots blancs, poireaux, pommes de terre, citron]
+  notes: [fondant, doux, acidulé]
+  harmony: "Le citron apporte de la fraîcheur aux légumes fondants, tandis que les pommes de terre et les haricots épaississent la sauce sans crème."
+image: images/mijote-haricots-blancs-poireaux-citron.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Illustration originale, recadrage centré au format 16:9 si nécessaire, redimensionnée et convertie en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-25"
+  prompt_file: image-prompts/mijote-haricots-blancs-poireaux-citron.md
+---
+
+[Préparer les ingrédients]
+- Fendre les @poireaux{300 g, blancs et vert tendre} dans la longueur.
+- Rincer soigneusement les poireaux entre les feuilles.
+- Émincer les poireaux.
+- Éplucher et couper les @pommes de terre{500 g} en cubes d'environ 2 cm.
+- Éplucher et hacher l'@ail{10 g}.
+- Rincer les haricots blancs déjà cuits en conserve dans une #passoire{}.
+- Laisser égoutter les haricots.
+- Peser les @haricots blancs{480 g, déjà cuits en conserve, poids égoutté}.
+- Rincer les @épinards frais{200 g}.
+- Égoutter les épinards.
+- Presser autant de citrons que nécessaire pour obtenir la quantité de jus affichée.
+- Peser le @jus de citron{30 g, fraîchement pressé}.
+- Réserver le jus de citron.
+- Peser l'@huile d'olive{20 g}.
+- Préparer le @bouillon de légumes{500 g, selon le dosage du fabricant}.
+- Peser l'@eau{100 g, facultative pour ajuster la sauce}.
+- Peser le @sel{3 g, quantité indicative selon le bouillon et les conserves}.
+- Peser le @poivre moulu{1 g}.
+- Si une cuisson en plusieurs lots est nécessaire, répartir proportionnellement ces quantités totales entre les lots.
+
+[Attendrir les poireaux]
+- Chauffer l'huile prévue dans le #faitout{} à feu moyen.
+- Ajouter les poireaux.
+- Faire revenir ~{8 min} en remuant jusqu'à ce qu'ils s'assouplissent sans trop colorer.
+- Ajouter l'ail.
+- Remuer ~{1 min}.
+
+[Cuire les pommes de terre]
+- Ajouter les cubes de pommes de terre.
+- Verser le bouillon préparé.
+- Porter à frémissement.
+- Couvrir partiellement le faitout.
+- Mijoter ~{18 min}.
+- Vérifier que la pointe d'un couteau pénètre presque sans résistance dans un cube.
+- Poursuivre la cuisson si les pommes de terre sont encore fermes.
+
+[Lier la sauce]
+- Ajouter les haricots blancs préparés.
+- Laisser reprendre le frémissement.
+- Mijoter ~{8 min} jusqu'à ce que les haricots soient chauds à cœur et les pommes de terre tendres.
+- Prélever quelques cubes de pommes de terre et quelques haricots dans une assiette.
+- Les écraser à la fourchette.
+- Incorporer la purée obtenue à la sauce.
+- Remuer doucement.
+- Si la sauce est trop épaisse, ajouter progressivement une partie de l'eau facultative prévue.
+- Laisser reprendre le frémissement.
+
+[Finir le mijoté]
+- Vérifier que le faitout conserve une marge suffisante pour remuer.
+- Ajouter une poignée d'épinards.
+- Remuer doucement à feu moyen jusqu'à ce que cette poignée tombe.
+- Répéter par poignées successives, sans encombrer le faitout.
+- Si la marge devient insuffisante, répartir le mijoté et les épinards restants entre deux lots proportionnels.
+- Après le dernier ajout, remuer jusqu'à ce que les épinards soient entièrement tombés et cuits, environ ~{3 min}.
+- Couper le feu.
+- Incorporer progressivement le jus de citron jusqu'à l'acidité souhaitée.
+- Goûter et rectifier avec le sel et le poivre prévus.
+- Servir chaud.
