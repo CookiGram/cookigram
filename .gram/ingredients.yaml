@@ -2568,12 +2568,22 @@ ingredients:
     - feta AOP
     - fromage feta
     category: Lait et produits laitiers
+    nutrition:
+      calories: 284
+      carbs: 0.45
+      fat: 24.3
+      protein: 14.8
   lentilles-vertes:
     name: Lentilles vertes
     aliases:
     - lentilles vertes du Puy
     - lentilles
     category: Fruits, légumes, légumineuses et oléagineux
+    nutrition:
+      calories: 327
+      carbs: 44.5
+      fat: 1.8
+      protein: 25.1
   vinaigre-de-vin:
     name: Vinaigre de vin
     aliases:
@@ -3053,6 +3063,11 @@ ingredients:
     - flocon d'avoine
     - rolled oats
     category: Céréales et féculents
+    nutrition:
+      calories: 369
+      carbs: 57.7
+      fat: 7.82
+      protein: 11.4
   graines-de-chia:
     name: Graines de chia
     aliases:

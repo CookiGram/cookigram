@@ -36,9 +36,9 @@ ingredients:
     source: Ingrédient générique ; valeur nutritionnelle à compléter depuis CIQUAL.
     status: incomplete
   flocons-d-avoine:
-    source: Ingrédient générique ajouté pour le work-item CookiGram/cookigram-core#333
-      ; valeur nutritionnelle à compléter depuis CIQUAL.
-    status: incomplete
+    source: ANSES-CIQUAL
+    status: verified
+    note: "Anses, Table Ciqual 2025, diffusion FR du 03/11/2025, alim_code 32140 (Flocons d'avoine). Pour 100 g de partie comestible : énergie UE 1169/2011 (kcal), protéines N × 6,25, glucides, lipides (g). Flocons pesés secs, avant hydratation ; ne pas assimiler à 100 g de porridge préparé. Données nutritionnelles uniquement, aucune densité/masse unitaire validée. Provenance historique : Ingrédient générique ajouté pour le work-item CookiGram/cookigram-core#333 ; valeur nutritionnelle à compléter depuis CIQUAL."
   graines-de-chia:
     source: Ingrédient générique ajouté pour le work-item CookiGram/cookigram-core#333
       ; valeur nutritionnelle à compléter depuis CIQUAL.
@@ -832,13 +832,13 @@ ingredients:
     source: Recettes de salades CookiGram (salade César, grecque, lentilles, pois
       chiches, pâtes)
   feta:
-    status: manual
-    source: Recettes de salades CookiGram (salade César, grecque, lentilles, pois
-      chiches, pâtes)
+    source: ANSES-CIQUAL
+    status: verified
+    note: "Anses, Table Ciqual 2025, diffusion FR du 03/11/2025, alim_code 12066 (Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum). Pour 100 g de partie comestible : énergie UE 1169/2011 (kcal), protéines N × 6,25, glucides, lipides (g). Feta AOP, masse de fromage (égoutté le cas échéant), pas un fromage blanc en saumure générique ni une référence lait de vache. Données nutritionnelles uniquement, aucune densité/masse unitaire validée. Provenance historique : Recettes de salades CookiGram (salade César, grecque, lentilles, pois chiches, pâtes)"
   lentilles-vertes:
-    status: manual
-    source: Recettes de salades CookiGram (salade César, grecque, lentilles, pois
-      chiches, pâtes)
+    source: ANSES-CIQUAL
+    status: verified
+    note: "Anses, Table Ciqual 2025, diffusion FR du 03/11/2025, alim_code 20585 (Lentille verte, sèche). Pour 100 g de partie comestible : énergie UE 1169/2011 (kcal), protéines N × 6,25, glucides, lipides (g). Les quatre usages actuels sont pesés secs, avant cuisson. Pour une quantité pesée cuite, utiliser une référence distincte (20587), sans conversion arbitraire. Données nutritionnelles uniquement, aucune densité/masse unitaire validée. Provenance historique : Recettes de salades CookiGram (salade César, grecque, lentilles, pois chiches, pâtes)"
   vinaigre-de-vin:
     status: manual
     source: Recettes de salades CookiGram (salade César, grecque, lentilles, pois
