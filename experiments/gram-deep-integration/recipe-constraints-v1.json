@@ -1,0 +1,318 @@
+{
+  "activation_eligible": false,
+  "recipes": {
+    "air-fryer-ailes-poulet-croustillantes": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max",
+        "min": "min",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 6,
+      "methods": [
+        {
+          "native_file": "native/air-fryer-ailes-poulet-croustillantes.gram",
+          "native_sha256": "5677044f6101b233e8ff712e5cf187ab08a03011f3b941dddb0bec94c6cab8f8",
+          "variant_id": "default"
+        }
+      ],
+      "min": 2,
+      "mode": "bounded",
+      "source_blob": "f7c7be31660b783da15ef3c5e6021f179cfb8dcf",
+      "source_path": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+      "source_sha256": "0aa4348aab528b3f85b9041a84bb799656794440e03cf07e3d9af5d5957d7a78",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "croquettes-de-poissons": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": null,
+        "min": null,
+        "step": "default-1"
+      },
+      "enabled": true,
+      "max": null,
+      "methods": [
+        {
+          "native_file": "native/croquettes-de-poissons.gram",
+          "native_sha256": "0e7ff5eba101e605b6113de4b15476bf73042dc994ad7fc4e4e56898d501853a",
+          "variant_id": "default"
+        }
+      ],
+      "min": null,
+      "mode": "base-only-missing-bounds",
+      "source_blob": "94e6a2b2e51beb6ea899bbde978fe4d715b38ffa",
+      "source_path": "recipes/croquettes-de-poissons.gram",
+      "source_sha256": "d27da9beb0056a84dbb8f0ec8fae9b5b543c926cf2c931c9500e1ba54681fc36",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "overnight-oats-pomme-cannelle-chia": {
+      "base": 1,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 4,
+      "methods": [
+        {
+          "native_file": "native/overnight-oats-pomme-cannelle-chia.gram",
+          "native_sha256": "4684833151e5b654b8a4c0162b4d05c6c14649b6d01001c588b5123f8068b57f",
+          "variant_id": "default"
+        }
+      ],
+      "min": 1,
+      "mode": "bounded",
+      "source_blob": "01ad52c5f0645852c8d9d8331574f21f18529967",
+      "source_path": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+      "source_sha256": "f1f98aee93825f1914fad172a4305d7b098bde85dfd30c08891b47be35e05b81",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "poulet-basquaise": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 6,
+      "methods": [
+        {
+          "native_file": "native/poulet-basquaise--thermomix.gram",
+          "native_sha256": "fb075d11464317fc74b5a42b549ef78f571e37d3d0ef4a33b7be6e1f15b0a4fb",
+          "variant_id": "thermomix"
+        },
+        {
+          "native_file": "native/poulet-basquaise--cocotte-fonte.gram",
+          "native_sha256": "eb9c708312acd7e22cdd079792c075b01aab6a78312b2533ef88ee0ff8ee508b",
+          "variant_id": "cocotte-fonte"
+        }
+      ],
+      "min": 2,
+      "mode": "bounded",
+      "source_blob": "3648420c35a8ca58bd830fdd0ccf6f0a34b039c6",
+      "source_path": "recipes/poulet-basquaise.gram",
+      "source_sha256": "62d6dc93c256116038219369f91bf12d114fe82d2a522a1f7e675fde1189b17b",
+      "step": 2,
+      "step_anchor": "base"
+    },
+    "poulet-lentilles-moutarde": {
+      "base": 5,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 8,
+      "methods": [
+        {
+          "native_file": "native/poulet-lentilles-moutarde.gram",
+          "native_sha256": "78df1939074f4fd40e208dc08a9c5b6df01b0fe72e6d22b0022afff38dc954f2",
+          "variant_id": "default"
+        }
+      ],
+      "min": 2,
+      "mode": "bounded",
+      "source_blob": "bfe8f2ee263f35b0a4be228e98e80072b66f966e",
+      "source_path": "recipes/poulet-lentilles-moutarde.gram",
+      "source_sha256": "c1e1022862e2f1ab6e340f869e8b47a325a5d946d2837bc8bebc48ef922c5983",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "pulled-pork-fume-au-chene": {
+      "base": 8,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": null,
+        "min": null,
+        "step": "default-1"
+      },
+      "enabled": false,
+      "max": null,
+      "methods": [
+        {
+          "native_file": "native/pulled-pork-fume-au-chene.gram",
+          "native_sha256": "3010ffb9d591881cae12da43cbb6f334cd189afd3e09c1fb9bdaf9610183db91",
+          "variant_id": "default"
+        }
+      ],
+      "min": null,
+      "mode": "base-only-disabled",
+      "source_blob": "6ed2a61b089e0bbf1d31345d14b67e681a92a700",
+      "source_path": "recipes/pulled-pork-fume-au-chene.gram",
+      "source_sha256": "da974eb4bd31e1f930a771d2dee6c64c8a977ab536de74281cdccf9242798c6d",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "risotto-champignons-thermomix": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": null,
+        "min": null,
+        "step": "default-1"
+      },
+      "enabled": false,
+      "max": null,
+      "methods": [
+        {
+          "native_file": "native/risotto-champignons-thermomix.gram",
+          "native_sha256": "e706cf81a39c3395e4fac39de6cafc6dd387f4facb703c4c28ee25dd6debc46e",
+          "variant_id": "default"
+        }
+      ],
+      "min": null,
+      "mode": "base-only-disabled",
+      "source_blob": "411c5a02f426dbd76205fd8fa7b3d3985531232b",
+      "source_path": "recipes/risotto-champignons-thermomix.gram",
+      "source_sha256": "b7f96d626cebf24b552913ed430f0f750df496b0c50778087c1b6a27780bb859",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "roti-de-porc-sauce-echalote": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": null,
+        "min": null,
+        "step": "default-1"
+      },
+      "enabled": false,
+      "max": null,
+      "methods": [
+        {
+          "native_file": "native/roti-de-porc-sauce-echalote--thermomix-varoma.gram",
+          "native_sha256": "ad4c42cd9d6347bebb40193f573e74091ff8030886fff623d5ffe6049e94400b",
+          "variant_id": "thermomix-varoma"
+        }
+      ],
+      "min": null,
+      "mode": "base-only-disabled",
+      "source_blob": "aacd062f016d3f27c4d3e29270251b64628361a8",
+      "source_path": "recipes/roti-de-porc-sauce-echalote.gram",
+      "source_sha256": "f833a98e3bf9f7c52409a59e66d480b18184171679988341302ecc2d5f2f7699",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "salade-de-lentilles": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 8,
+      "methods": [
+        {
+          "native_file": "native/salade-de-lentilles.gram",
+          "native_sha256": "047f153bbca079a318b8e0ba2314b71a49a18c3c8521698fa228875faeb59da2",
+          "variant_id": "default"
+        }
+      ],
+      "min": 2,
+      "mode": "bounded",
+      "source_blob": "4ff3518f42cde8a0362d879f46c230020b655b59",
+      "source_path": "recipes/salade-de-lentilles.gram",
+      "source_sha256": "3e53d305462ad218147487ec5ebbc753d6a492a592a59c91d05e37a2b46e0cff",
+      "step": 2,
+      "step_anchor": "base"
+    },
+    "sauce-bolognaise-rapide": {
+      "base": 5,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": null,
+        "min": null,
+        "step": "default-1"
+      },
+      "enabled": false,
+      "max": null,
+      "methods": [
+        {
+          "native_file": "native/sauce-bolognaise-rapide.gram",
+          "native_sha256": "acf2bd193a59c4bca32e4b4d629288b1a0d8e2e848b14527bfb2cc51f1ca40e7",
+          "variant_id": "default"
+        }
+      ],
+      "min": null,
+      "mode": "base-only-disabled",
+      "source_blob": "0fabbaacc23e35150138c5019773fa4a28f9081b",
+      "source_path": "recipes/sauce-bolognaise-rapide.gram",
+      "source_sha256": "dc7e3062645b31f704caa48b3c05a3d02408b26e6dada451209ddd0204f6f5f6",
+      "step": 1,
+      "step_anchor": "base"
+    },
+    "sauce-mayonnaise": {
+      "base": 4,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 8,
+      "methods": [
+        {
+          "native_file": "native/sauce-mayonnaise--thermomix.gram",
+          "native_sha256": "28354d90b3025685c995e3eaf0c9be872bdae22f3ab9430c0c5314c6361aa032",
+          "variant_id": "thermomix"
+        },
+        {
+          "native_file": "native/sauce-mayonnaise--mixeur-plongeant.gram",
+          "native_sha256": "b746a5101f5d069261fd1e552ac59d1f438a1b2f5e08b89079b87ad64c6f663f",
+          "variant_id": "mixeur-plongeant"
+        }
+      ],
+      "min": 2,
+      "mode": "bounded",
+      "source_blob": "6aad5c9ae0a6378cf016b54e027cb97d02fe358b",
+      "source_path": "recipes/sauce-mayonnaise.gram",
+      "source_sha256": "f79320381cc686e026af03b23e3205d58a8bebe7dc09b936e39a28575f7e6114",
+      "step": 2,
+      "step_anchor": "base"
+    },
+    "sheet-pan-poulet-citron-haricots-verts": {
+      "base": 6,
+      "bound_source": {
+        "enabled": "enabled",
+        "max": "max_portions",
+        "min": "min_portions",
+        "step": "step"
+      },
+      "enabled": true,
+      "max": 6,
+      "methods": [
+        {
+          "native_file": "native/sheet-pan-poulet-citron-haricots-verts.gram",
+          "native_sha256": "5dc19c0a2099954eff24982e28c39d5f60877dbf7011b12585b32cadd8315cc6",
+          "variant_id": "default"
+        }
+      ],
+      "min": 3,
+      "mode": "bounded",
+      "source_blob": "cfcc781a6c9447c285eb5af5b9fd054a6851affe",
+      "source_path": "recipes/sheet-pan-poulet-citron-haricots-verts.gram",
+      "source_sha256": "b4710a180f389abe463599f11b0ae573a5be2dcd61589214e007c5cbf7a0cbae",
+      "step": 1,
+      "step_anchor": "base"
+    }
+  },
+  "schema": "cookigram.recipe-constraints",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "version": 1
+}

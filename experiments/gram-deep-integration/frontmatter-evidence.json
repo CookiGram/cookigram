@@ -1,0 +1,141 @@
+{
+  "activation_eligible": false,
+  "cases": {
+    "collision": {
+      "build_exit": 0,
+      "compiled_sha256": "ef545ea0485b965e987f2dbbd788968c24183cbbd16adf8a234fb5bea8332dee",
+      "compiled_title": "SYNTHETIC COLLISION",
+      "diagnostics": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "input_sha256": "5360e94a490a589a56ea4dc1ac9d87e7d3c8f252da4b817527d3b2db4ab4bff3",
+      "metadata_keys": [
+        "title",
+        "description",
+        "author",
+        "source",
+        "tags",
+        "portions",
+        "language",
+        "cookigram_recipe_id",
+        "cookigram_variant_id",
+        "cookigram_source_blob",
+        "prep_time",
+        "total_time",
+        "cookigram_constraints",
+        "enabled",
+        "base",
+        "min",
+        "max",
+        "step",
+        "version"
+      ],
+      "selected_metadata": {
+        "base": "5",
+        "cookigram_constraints": "",
+        "enabled": "true",
+        "language": "en",
+        "max": "8",
+        "min": "2",
+        "portions": "99",
+        "step": "1",
+        "title": "SYNTHETIC COLLISION",
+        "version": "1"
+      },
+      "strict_check_exit": 0
+    },
+    "nested": {
+      "build_exit": 0,
+      "compiled_sha256": "948e84c4e8cb7ec240a75d170525959549a01b6f5fadcffd2d4819684a37045e",
+      "compiled_title": "Poulet doré aux lentilles et à la moutarde",
+      "diagnostics": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "input_sha256": "f57bd0def10aebdbf8bdc58806f2cfddf9144e37658c6a35f887cb674f428e4d",
+      "metadata_keys": [
+        "title",
+        "description",
+        "author",
+        "source",
+        "tags",
+        "portions",
+        "language",
+        "cookigram_recipe_id",
+        "cookigram_variant_id",
+        "cookigram_source_blob",
+        "prep_time",
+        "total_time",
+        "cookigram_constraints",
+        "enabled",
+        "base",
+        "min",
+        "max",
+        "step",
+        "version"
+      ],
+      "selected_metadata": {
+        "base": "5",
+        "cookigram_constraints": "",
+        "enabled": "true",
+        "language": "fr",
+        "max": "8",
+        "min": "2",
+        "portions": "5",
+        "step": "1",
+        "title": "Poulet doré aux lentilles et à la moutarde",
+        "version": "1"
+      },
+      "strict_check_exit": 0
+    },
+    "normal": {
+      "build_exit": 0,
+      "compiled_sha256": "99123c42b1827cfe89bc4a8236feb1baa7529c52bb92870f54f13b2217210fbd",
+      "compiled_title": "Poulet doré aux lentilles et à la moutarde",
+      "diagnostics": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "input_sha256": "78df1939074f4fd40e208dc08a9c5b6df01b0fe72e6d22b0022afff38dc954f2",
+      "metadata_keys": [
+        "title",
+        "description",
+        "author",
+        "source",
+        "tags",
+        "portions",
+        "language",
+        "cookigram_recipe_id",
+        "cookigram_variant_id",
+        "cookigram_source_blob",
+        "prep_time",
+        "total_time"
+      ],
+      "selected_metadata": {
+        "language": "fr",
+        "portions": "5",
+        "title": "Poulet doré aux lentilles et à la moutarde"
+      },
+      "strict_check_exit": 0
+    }
+  },
+  "docs_behavior": "Nested/indented lines are documented as unread frontmatter (whole block), not supported.",
+  "measured_behavior": "Indented key/value map silently flattened. Collision overwrites real title, portions and language. Strict and build passed without warnings.",
+  "native_source_unchanged": true,
+  "schema": "cookigram.gram-frontmatter-negative-witness.v1",
+  "source_preserved_sha256": "78df1939074f4fd40e208dc08a9c5b6df01b0fe72e6d22b0022afff38dc954f2",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "upstream_doc_commit": "b00cb812fced7059bdb57f46c25e78673c30a4ce",
+  "upstream_doc_paths": [
+    "packages/docs/src/content/docs/docs/reference/syntax/document-structure.mdx:19",
+    "packages/docs/src/content/docs/docs/reference/api/warnings.mdx:298"
+  ],
+  "upstream_version": "1.7.2"
+}
