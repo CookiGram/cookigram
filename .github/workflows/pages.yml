@@ -37,6 +37,20 @@ jobs:
       CONTENT_SHA: ${{ github.event_name == 'workflow_dispatch' && inputs.content_sha || github.event.workflow_run.head_sha }}
       CI_RUN_ID: ${{ github.event_name == 'workflow_dispatch' && inputs.ci_run_id || github.event.workflow_run.id }}
     steps:
+      - name: Reject stale automatic CI run
+        # #652 : les dispatch manuels contrôlés gardent leur sémantique actuelle.
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$CONTENT_SHA" =~ ^[0-9a-f]{40}$ ]]
+          current_main="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [[ "$current_main" != "$CONTENT_SHA" ]]; then
+            echo "Stale Pages content: $CONTENT_SHA != current main $current_main" >&2
+            exit 1
+          fi
+
       - name: Checkout CookiGram Recettes (Public)
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -172,6 +186,20 @@ jobs:
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: _site
+
+      - name: Reject stale automatic deployment
+        # #652 : les dispatch manuels contrôlés gardent leur sémantique actuelle.
+        if: github.event_name == 'workflow_run'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$CONTENT_SHA" =~ ^[0-9a-f]{40}$ ]]
+          current_main="$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)"
+          if [[ "$current_main" != "$CONTENT_SHA" ]]; then
+            echo "Stale Pages content: $CONTENT_SHA != current main $current_main" >&2
+            exit 1
+          fi
 
       - id: deployment
         name: Deploy to GitHub Pages

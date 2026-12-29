@@ -6,7 +6,10 @@ l'artefact Pages aux runs qualifiés sur `main`, et nettoyer après déploiement
 
 from pathlib import Path
 
+import json
+import os
 import re
+import subprocess
 
 import yaml
 
@@ -72,3 +75,110 @@ def test_pages_can_delete_consumed_artifacts() -> None:
 def test_sync_workflow_uploads_no_artifact() -> None:
     text = (WORKFLOWS / "sync-core-pin.yml").read_text(encoding="utf-8")
     assert "actions/upload-artifact@" not in text
+
+
+def _qualifying_run(sha: str, **overrides) -> dict:
+    run = {
+        "id": 123,
+        "path": ".github/workflows/ci.yml",
+        "event": "push",
+        "head_branch": "main",
+        "head_sha": sha,
+        "status": "completed",
+        "conclusion": "success",
+    }
+    return {**run, **overrides}
+
+
+def _run_pages_step(step, tmp_path, sha, main_sha, run, *, event="push", api_status=0):
+    # Exécuter le Bash du workflow, pas une réimplémentation du garde.
+    # Toute commande gh passe par ce double local ; aucun accès réseau.
+    fake_gh = r"""
+gh() {
+    if [[ "$#" -eq 4 && "$1" == api &&
+          "$2" == "repos/$GITHUB_REPOSITORY/commits/main" &&
+          "$3" == --jq && "$4" == .sha ]]; then
+        printf '%s\n' "$FIXTURE_MAIN_SHA"
+        return "$FIXTURE_MAIN_STATUS"
+    elif [[ "$#" -eq 2 && "$1" == api &&
+            "$2" == "repos/$GITHUB_REPOSITORY/actions/runs/123" ]]; then
+        printf '%s\n' "$FIXTURE_CI_RUN"
+    else
+        echo "Unexpected gh invocation" >&2
+        return 99
+    fi
+}
+"""
+    env = {
+        "PATH": os.environ["PATH"],
+        "GH_TOKEN": "fixture",
+        "GITHUB_REPOSITORY": "fixture/catalogue",
+        "RUNNER_TEMP": str(tmp_path),
+        "CONTENT_SHA": sha,
+        "EXPECTED_CONTENT_SHA": sha,
+        "EXPECTED_CI_RUN_ID": "123",
+        "EXPECTED_CI_EVENT": event,
+        "FIXTURE_MAIN_SHA": main_sha,
+        "FIXTURE_MAIN_STATUS": str(api_status),
+        "FIXTURE_CI_RUN": json.dumps(run),
+    }
+    return subprocess.run(
+        ["bash", "-c", fake_gh + step["run"]],
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+
+
+def test_pages_refuses_stale_automatic_ci_even_when_successful(tmp_path) -> None:
+    steps = _steps(_load("pages.yml"), "build")
+    guard = steps[0]
+    assert guard["name"] == "Reject stale automatic CI run"
+    assert guard["if"] == "github.event_name == 'workflow_run'"
+    assert steps[1]["name"] == "Checkout CookiGram Recettes (Public)"
+    qualify = next(step for step in steps if step.get("name") == "Verify qualifying CI provenance")
+    old, current = "a" * 40, "b" * 40
+    # Une CI A encore valide ne doit pas publier automatiquement après B.
+    assert _run_pages_step(qualify, tmp_path, old, current, _qualifying_run(old)).returncode == 0
+    assert _run_pages_step(guard, tmp_path, old, current, _qualifying_run(old)).returncode != 0
+    assert _run_pages_step(guard, tmp_path, current, current, _qualifying_run(current)).returncode == 0
+    # Échec API => refus, même si stdout semble correct.
+    assert _run_pages_step(guard, tmp_path, current, current, _qualifying_run(current), api_status=1).returncode != 0
+    # Le dispatch manuel contrôlé conserve sa sémantique : seuls les gardes
+    # automatiques sont conditionnels, la qualification CI reste obligatoire.
+    manual = _qualifying_run(old, event="workflow_dispatch")
+    assert _run_pages_step(qualify, tmp_path, old, current, manual, event="workflow_dispatch").returncode == 0
+
+
+def test_pages_keeps_exact_ci_gates_with_current_main(tmp_path) -> None:
+    qualify = next(step for step in _steps(_load("pages.yml"), "build") if step.get("name") == "Verify qualifying CI provenance")
+    assert "if" not in qualify
+    current = "b" * 40
+    # La nouvelle égalité au main ne remplace jamais la preuve CI.
+    assert _run_pages_step(qualify, tmp_path, current, current, _qualifying_run(current)).returncode == 0
+    for overrides in (
+        {"conclusion": "failure"}, {"status": "in_progress"},
+        {"head_branch": "feature"}, {"head_sha": "a" * 40},
+        {"id": 124}, {"path": ".github/workflows/other.yml"},
+    ):
+        result = _run_pages_step(qualify, tmp_path, current, current, _qualifying_run(current, **overrides))
+        assert result.returncode != 0, overrides
+    pr = _qualifying_run(current, event="pull_request")
+    assert _run_pages_step(qualify, tmp_path, current, current, pr, event="pull_request").returncode != 0
+
+
+def test_pages_rechecks_automatic_main_immediately_before_deploy(tmp_path) -> None:
+    steps = _steps(_load("pages.yml"), "build")
+    index = next(i for i, step in enumerate(steps) if step.get("name") == "Reject stale automatic deployment")
+    assert steps[index - 1]["name"] == "Upload Pages Artifact"
+    assert steps[index + 1]["name"] == "Deploy to GitHub Pages"
+    guard = steps[index]
+    assert guard["if"] == "github.event_name == 'workflow_run'"
+    assert not guard.get("continue-on-error")
+    old, current = "a" * 40, "b" * 40
+    # Le contenu A était encore courant au début, B arrive pendant les validations.
+    assert _run_pages_step(steps[0], tmp_path, old, old, _qualifying_run(old)).returncode == 0
+    assert _run_pages_step(guard, tmp_path, old, current, _qualifying_run(old)).returncode != 0
+    assert _run_pages_step(guard, tmp_path, current, current, _qualifying_run(current)).returncode == 0
+    assert _run_pages_step(guard, tmp_path, current, "", _qualifying_run(current)).returncode != 0
+    assert _run_pages_step(guard, tmp_path, current, current, _qualifying_run(current), api_status=1).returncode != 0
