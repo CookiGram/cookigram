@@ -5036,3 +5036,225 @@ static/images/glace-rocky-road.webp:
   visual_profile:
     name: cookigram
     revision: 1
+static/images/glace-proteinee-chocolat-banane.webp:
+  subject:
+    type: recipe
+    recipe: glace-proteinee-chocolat-banane
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace protéinée chocolat-banane" - Le cacao et la banane mûre parfument cette glace à la whey nature, servie avec quelques rondelles de banane fraîche. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace protéinée chocolat-banane" - Le cacao et la banane mûre parfument cette glace à la whey nature, servie avec quelques rondelles de banane fraîche.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: A single small warm ivory ceramic dessert coupe containing two small scoops of smooth deep cocoa-brown banana chocolate ice cream with subtle scoop marks and just three thin round slices of freshly peeled ripe banana arranged on top. No fruit chunks inside, no chocolate chips, no syrup, no mint, no spoon or other garnish. Light oak worktop with a softly blurred sunny background. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+  sha256: e64ef5854d8b55777ad4aebfe0900faf0a31e73492d0eafe38f09b3be5fd1047
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot5-20261230
+    source_sha256: a76680013a731da278a514ea5ad2a97020d2e95a60de47fb928b4d7e68064376
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2169578
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace protéinée chocolat-banane" - Le cacao et la banane mûre parfument cette glace à la whey nature, servie avec quelques rondelles de banane fraîche. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace protéinée chocolat-banane" - Le cacao et la banane mûre parfument cette glace à la whey nature, servie avec quelques rondelles de banane fraîche.
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: A single small warm ivory ceramic dessert coupe containing two small scoops of smooth deep cocoa-brown banana chocolate ice cream with subtle scoop marks and just three thin round slices of freshly peeled ripe banana arranged on top. No fruit chunks inside, no chocolate chips, no syrup, no mint, no spoon or other garnish. Light oak worktop with a softly blurred sunny background. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+    submitted_prompt_sha256: 95a723de4aa6a7d89282e90130d1f62ce81349113a567dae128e4d24010bb1ba
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 93980
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-italienne-proteinee-vanille.webp:
+  subject:
+    type: recipe
+    recipe: glace-italienne-proteinee-vanille
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace à l’italienne protéinée à la vanille" - La whey vanillée et le sirop d’agave donnent une saveur douce à cette glace au lait écrémé servie en tourbillon. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace à l’italienne protéinée à la vanille" - La whey vanillée et le sirop d’agave donnent une saveur douce à cette glace au lait écrémé servie en tourbillon.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: One delicate low fluted clear glass dessert coupe holding a single continuous smooth pale vanilla ivory spiral of freshly dispensed vanilla soft serve, with elegant curved ridges, about three low turns and a little curled tip. The swirling texture is the hero. No scooped balls, no cone, no vanilla pods, no agave drizzle, no specks, no garnish, no spoon. Light maple table, subtle sage green kitchen in the distance. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+  sha256: b8343cc2260c2d3ac83be935bbace86b00748b90f14cd2ddd8af201a1ef579f9
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot5-20261230
+    source_sha256: a9db1761aae65007bb675e396358a9de608d233b524e2fdfade290b5c9839e38
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2088926
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace à l’italienne protéinée à la vanille" - La whey vanillée et le sirop d’agave donnent une saveur douce à cette glace au lait écrémé servie en tourbillon. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace à l’italienne protéinée à la vanille" - La whey vanillée et le sirop d’agave donnent une saveur douce à cette glace au lait écrémé servie en tourbillon.
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: One delicate low fluted clear glass dessert coupe holding a single continuous smooth pale vanilla ivory spiral of freshly dispensed vanilla soft serve, with elegant curved ridges, about three low turns and a little curled tip. The swirling texture is the hero. No scooped balls, no cone, no vanilla pods, no agave drizzle, no specks, no garnish, no spoon. Light maple table, subtle sage green kitchen in the distance. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+    submitted_prompt_sha256: 449c6d0d8947dd57e366a1fae8336eb26e10de179b0e35ae77cd27262c41e85a
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 71218
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-proteinee-snickerdoodle.webp:
+  subject:
+    type: recipe
+    recipe: glace-proteinee-snickerdoodle
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace protéinée façon snickerdoodle" - La cannelle et la vanille parfument cette glace au yaourt grec, avec la pointe acidulée typique du snickerdoodle. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace protéinée façon snickerdoodle" - La cannelle et la vanille parfument cette glace au yaourt grec, avec la pointe acidulée typique du snickerdoodle.
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: A shallow rounded turquoise ceramic dessert bowl with two round small scoops of smooth light warm cinnamon-beige vanilla and Greek yogurt ice cream with subtle finely speckled cinnamon evenly dispersed within the scoops, fine natural scoop ridges catching the soft light. Simple chestnut wood table, blurred warm kitchen. No cookie, no biscuit crumbs, no apple, no topping, no cinnamon sticks or powder on top, no spoon, no garnish. This is scooped ice cream, not soft serve. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+  sha256: a23d1b33e384a9dce7e622c6d1e8a87ec01f8da4806d215bc83f9b681887c243
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot5-20261230
+    source_sha256: 11893719ada5d98c8b6f5088ac8c95c87ed2d1ed023b58619ad2f2078266396e
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2329900
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace protéinée façon snickerdoodle" - La cannelle et la vanille parfument cette glace au yaourt grec, avec la pointe acidulée typique du snickerdoodle. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace protéinée façon snickerdoodle" - La cannelle et la vanille parfument cette glace au yaourt grec, avec la pointe acidulée typique du snickerdoodle.
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: A shallow rounded turquoise ceramic dessert bowl with two round small scoops of smooth light warm cinnamon-beige vanilla and Greek yogurt ice cream with subtle finely speckled cinnamon evenly dispersed within the scoops, fine natural scoop ridges catching the soft light. Simple chestnut wood table, blurred warm kitchen. No cookie, no biscuit crumbs, no apple, no topping, no cinnamon sticks or powder on top, no spoon, no garnish. This is scooped ice cream, not soft serve. Keep the entire vessel and dessert fully visible, centered with generous breathing space and wide margins, within the middle 60 percent of the horizontal frame.'
+    submitted_prompt_sha256: e88361747aa091ef82823b2aae9338ed268cd57b495ce9cb7ba1218149a5b743
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 121524
+  visual_profile:
+    name: cookigram
+    revision: 1

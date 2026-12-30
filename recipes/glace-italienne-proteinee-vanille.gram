@@ -1,0 +1,119 @@
+---
+title: Glace à l’italienne protéinée à la vanille
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 4
+prep_time: 5 min
+total_time: 24 h 11 min
+spiciness: 0
+description: La whey vanillée et le sirop d’agave donnent une saveur douce à cette glace au lait écrémé servie en tourbillon.
+source: https://device.report/m/e6e5ebccd2e698d5eb690ae4c66030f61e98176c710016f3495cfcad4fe43573
+author: Ninja
+tags: [dessert, dessert-glace, glace, glace-italienne, vanille]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Verre gradué
+  - Cuillères doseuses
+  - Fouet
+  - Cuillère
+  - Balance
+  - Grand saladier
+  - Couvercle de distribution et mélangeur à tourbillon
+  - Bac d’égouttage
+scaling:
+  enabled: false
+  reason: "Un pot pour quatre coupes. Conserver les proportions de la base et la charge du distributeur."
+image: images/glace-italienne-proteinee-vanille.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-italienne-proteinee-vanille.md
+---
+
+[Délayer la whey vanillée]
+- Vérifier les étiquettes et les précautions d’emploi (lait, coco, traces éventuelles, données nutritionnelles partielles).
+- Respecter les restrictions de la poudre Protéalpes, notamment en cas de grossesse ou d’insuffisance rénale ou hépatique.
+- Mesurer le @lait écrémé{400 ml, pasteurisé et froid} au #verre gradué{}.
+- Verser 100 ml de ce lait dans un grand #saladier{}.
+- Peser la @whey vanille classique Protéalpes{20 g, version au sucre de canne} avec la #balance{}.
+- Ajouter la poudre et le @sirop d’agave{15 ml, une cuillère à soupe rase} dans le saladier.
+- Fouetter au #fouet{} jusqu’à disparition des grumeaux.
+- Incorporer progressivement les 300 ml de lait restants au fouet.
+- Transvaser la base lisse et homogène dans le verre gradué.
+
+[Contrôler la charge]
+- Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base au-dessus de MAX FILL, inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Sortir le pot du congélateur juste avant le brassage.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode glace à l’italienne]
+- Sélectionner SOFT SERVE.
+- Sélectionner CREAMiFIT.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier que la texture est souple et homogène à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Installer le pot pour la distribution]
+- Retirer le pot du bol externe.
+- Vérifier la présence du mélangeur à tourbillon sur le #couvercle de distribution{}.
+- Visser ce couvercle sur le pot dans le sens horaire.
+- Aligner la languette bleue du pot avec le repère bleu de la zone de distribution à gauche.
+- Tourner le pot dans le sens horaire jusqu’au déclic.
+- Retirer le bac d’égouttage de la base.
+- Tourner la base blanche du pot dans le sens horaire jusqu’à ouverture complète de la buse.
+
+[Former les tourbillons]
+- Placer une coupe sous la buse.
+- Tirer doucement la poignée de distribution vers soi jusqu’à ce que la glace commence à sortir.
+- Former un tourbillon dans la coupe.
+- Relâcher la poignée pour arrêter le débit.
+- Répéter pour répartir le pot entre quatre coupes.
+- Servir immédiatement.
+
+[Démonter le distributeur]
+- S’il reste de la glace dans le pot, appuyer sur RETRACT.
+- Attendre la rétraction complète du poussoir, automatique si le pot est vide.
+- Maintenir RELEASE en tournant le pot dans le sens inverse des aiguilles d’une montre.
+- Retirer le pot.
+- Éteindre la machine.
+- Débrancher la machine.
+- Démonter les pièces amovibles selon la notice.
+- Nettoyer les pièces, y compris la buse et le mélangeur à tourbillon.

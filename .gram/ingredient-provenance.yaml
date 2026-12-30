@@ -1,4 +1,28 @@
 ingredients:
+  concentre-whey-bio-nature-alter-nutrition:
+    source: https://www.alter-nutrition.com/produit/whey-protein-bio/ • https://laraclevenger.com/ninja-creami-chocolate-banana-protein-ice-cream/ • https://nakednutrition.com/products/grass-fed-whey-protein-powder?variant=67968410943582
+    status: incomplete
+    note: Whey Protein Bio Nature Alter Nutrition, concentré de lactosérum de lait comme seul ingrédient. Adaptation française à masse égale aux deux dosettes de Naked Whey nature, sans équivalence nutritionnelle présumée.
+  lait-ecreme:
+    source: https://device.report/m/e6e5ebccd2e698d5eb690ae4c66030f61e98176c710016f3495cfcad4fe43573 • https://thesweetsimplethings.com/ninja-creami-cinnamon-ice-cream/
+    status: incomplete
+    note: Lait de vache écrémé, distinct du demi-écrémé et du lait entier. Mesure en volume.
+  whey-vanille-classique-protealpes:
+    source: https://www.nutristore.fr/proteines-en-poudre-whey/whey-proteine-isolat-gout-vanille-gamme-classique-1465 • https://device.report/m/e6e5ebccd2e698d5eb690ae4c66030f61e98176c710016f3495cfcad4fe43573
+    status: incomplete
+    note: Protéalpes vanille classique à base d’isolat de lactosérum (lait), avec sucre de canne complet et farine de coco. La base vanille du guide NC701EU p. 204 laisse le choix de la poudre.
+  sirop-agave:
+    source: https://device.report/m/e6e5ebccd2e698d5eb690ae4c66030f61e98176c710016f3495cfcad4fe43573
+    status: incomplete
+    note: Sirop d’agave de la base vanille du guide NC701EU p. 204. Mesure en volume, sans conversion en masse.
+  isolat-whey-vanille-decathlon:
+    source: https://www.decathlon.fr/p/pure-whey-proteine-100percent-isolate-vanille-900g/339761/g116m8756411 • https://thesweetsimplethings.com/ninja-creami-cinnamon-ice-cream/
+    status: incomplete
+    note: Decathlon Pure Whey 100 % Isolate vanille 900 g, référence 8756411, avec glycosides de stéviol et lécithines. Contient lait et soja. Vérifier les traces et précautions sur le produit.
+  creme-de-tartre:
+    source: https://thesweetsimplethings.com/ninja-creami-cinnamon-ice-cream/ • https://www.laboutiqueapatisser.com/creme-de-tartre-20-g-a1431.html
+    status: incomplete
+    note: Crème de tartre alimentaire en poudre (E336), distincte d’une levure chimique composée.
   pate-guimauve-fluff-vanille:
     source: https://marshmallowfluff.com/marshmallow-ice-cream-topping/ • https://marshmallowfluff.com/nutritionfacts/ • https://www.coursesu.com/p/pate-de-marshmallow-gout-vanille-fluff-213g/27388909.html
     status: incomplete
