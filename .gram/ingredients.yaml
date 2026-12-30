@@ -1,4 +1,22 @@
 ingredients:
+  concentre-whey-bio-nature-alter-nutrition:
+    name: Concentré de whey bio nature Alter Nutrition
+    category: Produits laitiers et matières grasses
+  lait-ecreme:
+    name: Lait écrémé
+    category: Produits laitiers et matières grasses
+  whey-vanille-classique-protealpes:
+    name: Whey vanille classique Protéalpes
+    category: Produits laitiers et matières grasses
+  sirop-agave:
+    name: Sirop d’agave
+    category: Épicerie sucrée
+  isolat-whey-vanille-decathlon:
+    name: Isolat de whey vanille Decathlon
+    category: Produits laitiers et matières grasses
+  creme-de-tartre:
+    name: Crème de tartre
+    category: Épicerie sucrée
   pate-guimauve-fluff-vanille:
     name: Pâte de guimauve Fluff vanille
     category: Épicerie sucrée
