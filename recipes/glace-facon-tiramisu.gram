@@ -1,0 +1,102 @@
+---
+title: Glace façon tiramisu
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 4
+prep_time: 1 min
+total_time: 24 h 01 min
+spiciness: 0
+description: Le mascarpone adoucit le café et le cacao dans cette glace à la vanille et à l’amande, parfumée au rhum.
+source: https://ihackeddiabetes.com/tiramisu-ice-cream/
+author: Oscar Chimenti
+tags: [dessert, dessert-glace, glace, cafe, cacao]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+  blender: [standard]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Blender
+  - Verre gradué
+  - Cuillères doseuses
+  - Cuillère
+  - Balance
+scaling:
+  enabled: false
+  reason: "Un seul pot Swirl pour quatre portions. Contrôler le niveau du mélange au repère MAX FILL."
+image: images/glace-facon-tiramisu.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-facon-tiramisu.md
+---
+
+[Préparer la base]
+- Prévoir la durée du brassage automatique en plus du temps minimum indiqué.
+- Vérifier les étiquettes des produits utilisés (lait, amande, caféine, alcool dans l’émulsion et données nutritionnelles partielles).
+- Mesurer la @boisson aux amandes vanillée sans sucres{355 ml, froide} au #verre gradué{}.
+- Verser la boisson dans le #blender{}.
+- Peser le @mascarpone{56.7 g, pasteurisé} sur la #balance{}.
+- Ajouter le mascarpone dans le blender.
+- Vérifier la référence du pudding vanille instantané sans sucre Simply Delish ou Simply Desserts (sachet de 48 g, code 751217950038).
+- Mesurer la @préparation instantanée Simply Delish pour pudding vanille sans sucre{2 c. à soupe, rases, poudre sans cuisson à l’érythritol et à la stévia}.
+- Ajouter la poudre dans le blender.
+- Incorporer le @cacao en poudre non sucré{1 c. à soupe} et le @café espresso soluble{1 c. à soupe}.
+- Ajouter l’@émulsion alimentaire au rhum LorAnn{0.25 c. à café}.
+- Fermer le blender.
+- Mixer ~{30 s} jusqu’à obtenir une base homogène sans grumeaux.
+
+[Contrôler la charge]
+- Attendre l’arrêt complet des lames.
+- Ouvrir le blender.
+- Mesurer la base homogène au #verre gradué{} après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner LITE ICE CREAM.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Répartir la glace en quatre parts égales dans des coupes.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.

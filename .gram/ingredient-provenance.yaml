@@ -1,4 +1,28 @@
 ingredients:
+  boisson-amande-vanille-sans-sucres:
+    source: https://ihackeddiabetes.com/tiramisu-ice-cream/ • https://www.biocoop.fr/boisson-amande-vanille-sans-sucre-1l-hm1036-000.html
+    status: incomplete
+    note: Boisson vanillée aux amandes non sucrée, distincte du lait et des amandes en poudre.
+  pudding-vanille-simply-delish-sans-sucre:
+    source: https://ihackeddiabetes.com/tiramisu-ice-cream/ • https://www.opentip.com/Simply-Delish-Instant-Pudding-Vanilla-p-15582703.html • https://fr.iherb.com/pr/simply-desserts-plant-based-instant-pudding-sugar-free-vanilla-1-7-oz-48-g/92663
+    status: incomplete
+    note: Simply Delish et Simply Desserts, vanille 48 g, UPC 751217950038, érythritol et stévia. Deux cuillères à soupe selon la mesure principale de la fiche. Aucune conversion en masse.
+  espresso-soluble:
+    source: https://ihackeddiabetes.com/tiramisu-ice-cream/ • https://www.kaufland.fr/product/512844041/
+    status: incomplete
+    note: Café soluble lyophilisé pour espresso. Dosage en volume avant dilution, distinct du café préparé.
+  emulsion-rhum-lorann:
+    source: https://ihackeddiabetes.com/tiramisu-ice-cream/ • https://www.lorannoils.com/products/rum-bakery-emulsion • https://www.planete-gateau.com/fr/aromes-alimentaires/16229-ar%C3%B4me-alimentaire-rhum-lorann-118-ml.html
+    status: incomplete
+    note: LorAnn Rum Bakery Emulsion 118 ml, référence reliée par la fiche. Contient de l’alcool. Ne pas utiliser de rhum pur.
+  creme-coco-sucree-coco-lopez:
+    source: https://www.gracelikerainblog.com/ninja-creami-coconut-ice-cream/ • https://www.targetmart.fr/creme-de-noix-de-coco-coco-lopez-15-oz-425-g • https://www.oogywawa.net/shop/coco-lopez-cream-of-coconut-425g-5192
+    status: incomplete
+    note: Cream of Coconut sucrée en boîte de 425 g. Un tiers par pot. Distincte de la crème de coco ordinaire. Aucune densité déduite.
+  pudding-instantane-vanille:
+    source: https://thetastytravelers.com/ninja-creami-blueberry-pie-ice-cream/ • https://www.americangrocer.co.uk/products/jell-o-instant-vanilla-pudding-pie-filling-96g • https://americanfizz.co.uk/jell-o-vanilla-instant-pudding-3
+    status: incomplete
+    note: Jell-O Vanilla Instant Pudding sucré sans cuisson en boîte de 96 g. Mesure en volume. Aucune équivalence avec une poudre sans sucre ou à cuire.
   creme-liquide-36-mg:
     source: https://www.windingcreekranch.org/ninja-creami-mint-chocolate-chip-ice-cream/ • https://www.law.cornell.edu/cfr/text/21/131.150 • https://gral-gie.com/partenaires/luxlait/ • https://idreamoficecream.com/ninja-creami-lemon-ice-cream/ • https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/ • https://www.salon.com/2021/07/21/out-of-half-and-half-here-are-four-easy-substitutes_partner/
     status: incomplete
