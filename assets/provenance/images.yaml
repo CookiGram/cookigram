@@ -4592,3 +4592,225 @@ static/images/glace-cheesecake-fraise.webp:
   visual_profile:
     name: cookigram
     revision: 1
+static/images/glace-facon-tiramisu.webp:
+  subject:
+    type: recipe
+    recipe: glace-facon-tiramisu
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace façon tiramisu" - Le mascarpone adoucit le café et le cacao dans cette glace à la vanille et à l’amande, parfumée au rhum. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace façon tiramisu" - Le mascarpone adoucit le café et le cacao dans cette glace à la vanille et à l’amande, parfumée au rhum..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two scoops of smooth light mocha-coloured ice cream in a small low ceramic bowl, with the colour of the fully blended coffee and cocoa. No garnish, layers, biscuit, cream, liquid, spoon, cocoa dusting or coffee beans. Warm wooden table, bowl centred with ample space on each side.'
+  sha256: 802c21a9c942c2de894ba50743245d5a7ad7a6e0e615372562e14b12fbf43e2e
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot2-20261230
+    source_sha256: cef8762ce99d9abab6e36a3bae81752d0d5b11ec1880c5ee3c8c492ddb060d22
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2607105
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace façon tiramisu" - Le mascarpone adoucit le café et le cacao dans cette glace à la vanille et à l’amande, parfumée au rhum. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace façon tiramisu" - Le mascarpone adoucit le café et le cacao dans cette glace à la vanille et à l’amande, parfumée au rhum..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two scoops of smooth light mocha-coloured ice cream in a small low ceramic bowl, with the colour of the fully blended coffee and cocoa. No garnish, layers, biscuit, cream, liquid, spoon, cocoa dusting or coffee beans. Warm wooden table, bowl centred with ample space on each side.'
+    submitted_prompt_sha256: f65ce6133a2f59fc25296f4add8b5d03db54a32a5233ec114fcd695b4c6cd754
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 149112
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-noix-de-coco.webp:
+  subject:
+    type: recipe
+    recipe: glace-noix-de-coco
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace à la noix de coco" - Une crème de coco sucrée parfume cette glace lactée, mixée finement avant la congélation et servie à la cuillère. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace à la noix de coco" - Une crème de coco sucrée parfume cette glace lactée, mixée finement avant la congélation et servie à la cuillère..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two generous scoops of smooth, finely blended, ivory-white coconut ice cream with subtle scoop marks in one small deep jade ceramic bowl. Light honey-coloured wooden tabletop, warm light and a softly blurred kitchen backdrop. No coconut pieces, coconut shell, flakes, toppings, fruit, sauces, leaves or utensils. Do not depict soft serve. Centre the whole bowl within the middle 65% of the image with breathing room on all sides.'
+  sha256: 5a114bb20e24193ba1a1dd30a2f5b1e8f518d732b7c8fdebee04d7ea6f1b9da1
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot2-20261230
+    source_sha256: 9bb3b659ac9a73c42acb7a7db2e14e92570fae02969f9c4e9c2c9e83e12e1a8d
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2300050
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace à la noix de coco" - Une crème de coco sucrée parfume cette glace lactée, mixée finement avant la congélation et servie à la cuillère. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace à la noix de coco" - Une crème de coco sucrée parfume cette glace lactée, mixée finement avant la congélation et servie à la cuillère..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two generous scoops of smooth, finely blended, ivory-white coconut ice cream with subtle scoop marks in one small deep jade ceramic bowl. Light honey-coloured wooden tabletop, warm light and a softly blurred kitchen backdrop. No coconut pieces, coconut shell, flakes, toppings, fruit, sauces, leaves or utensils. Do not depict soft serve. Centre the whole bowl within the middle 65% of the image with breathing room on all sides.'
+    submitted_prompt_sha256: 31e0f6f390f08cf57326007de74f30e9e651e85d3874c25744b1f994ae403fc4
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 105656
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-tarte-myrtilles.webp:
+  subject:
+    type: recipe
+    recipe: glace-tarte-myrtilles
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace façon tarte aux myrtilles" - Une compotée de myrtilles fraîches colore la base à la vanille. Des miettes de biscuit au beurre et à la cannelle évoquent la pâte à tarte. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace façon tarte aux myrtilles" - Une compotée de myrtilles fraîches colore la base à la vanille. Des miettes de biscuit au beurre et à la cannelle évoquent la pâte à tarte..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two scoops of blueberry pie ice cream, the base evenly mixed with cooked mashed blueberry compote, soft lavender violet with tiny dark blue berry skin flecks, scattered golden cinnamon Graham cracker crumbs mixed throughout. One low cream-coloured ceramic dessert bowl with a blue rim, warm blond wood table. No pie slice or crust, no whole berries or fruit, no garnish, syrup, cream, leaves or utensils. Frame the whole bowl within the middle 65% of the width with breathing room on all sides.'
+  sha256: 25e01bd71c5ea8dda5a23396f2e934a3445f5ea2d87e8abbe4b3edaa514666dd
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-lot2-20261230
+    source_sha256: 6e72be529bec572ea363dd76fb752e7e5e483da45d74835af9a24dd9c137bcf4
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2568574
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace façon tarte aux myrtilles" - Une compotée de myrtilles fraîches colore la base à la vanille. Des miettes de biscuit au beurre et à la cannelle évoquent la pâte à tarte. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace façon tarte aux myrtilles" - Une compotée de myrtilles fraîches colore la base à la vanille. Des miettes de biscuit au beurre et à la cannelle évoquent la pâte à tarte..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two scoops of blueberry pie ice cream, the base evenly mixed with cooked mashed blueberry compote, soft lavender violet with tiny dark blue berry skin flecks, scattered golden cinnamon Graham cracker crumbs mixed throughout. One low cream-coloured ceramic dessert bowl with a blue rim, warm blond wood table. No pie slice or crust, no whole berries or fruit, no garnish, syrup, cream, leaves or utensils. Frame the whole bowl within the middle 65% of the width with breathing room on all sides.'
+    submitted_prompt_sha256: c275ecdd9d9ddd726dc87a5d895e4925ee615cddb49eb646a5997c1af99326a0
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 162488
+  visual_profile:
+    name: cookigram
+    revision: 1

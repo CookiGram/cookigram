@@ -1,4 +1,22 @@
 ingredients:
+  boisson-amande-vanille-sans-sucres:
+    name: Boisson aux amandes vanillée sans sucres
+    category: Boissons et liquides
+  pudding-vanille-simply-delish-sans-sucre:
+    name: Préparation instantanée Simply Delish pour pudding vanille sans sucre
+    category: Épicerie sucrée
+  espresso-soluble:
+    name: Café espresso soluble
+    category: Boissons et liquides
+  emulsion-rhum-lorann:
+    name: Émulsion alimentaire au rhum LorAnn
+    category: Épicerie sucrée
+  creme-coco-sucree-coco-lopez:
+    name: Crème de coco sucrée Coco López
+    category: Épicerie sucrée
+  pudding-instantane-vanille:
+    name: Préparation instantanée Jell-O pour pudding à la vanille
+    category: Épicerie sucrée
   creme-liquide-36-mg:
     name: Crème liquide à 36 % MG
     category: Produits laitiers et matières grasses

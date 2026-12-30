@@ -9,7 +9,7 @@ from pathlib import Path
 
 APPROVED_MANIFEST = Path(".gram/approved-recipes.json")
 # Updated only with a reviewed change to the approved recipe baseline.
-APPROVED_MANIFEST_SHA256 = "df13d13b335dd9734a1dc41a963f80c0b3cf8f3f572354c2ae493dfb5f43ae2e"
+APPROVED_MANIFEST_SHA256 = "8e8ad7beb176191089a988f9144dd35b888638be490a397785509ea7a0caea9b"
 
 
 def sha256(data: bytes) -> str:
