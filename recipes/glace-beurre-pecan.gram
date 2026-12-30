@@ -1,0 +1,142 @@
+---
+title: Glace au beurre et aux noix de pécan
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 3
+prep_time: 10 min
+total_time: 24 h 31 min
+spiciness: 0
+description: Des noix de pécan grillées au beurre puis caramélisées croquent dans une glace au sucre roux et à la vanille.
+source: https://www.windingcreekranch.org/ninja-creami-butter-pecan-ice-cream/
+author: Jeri Walker
+tags: [dessert, dessert-glace, glace, pecan, vanille]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Verre gradué
+  - Cuillères doseuses
+  - Fouet
+  - Cuillère
+  - Couteau
+  - Planche à découper
+  - Petite poêle
+  - Plaque de cuisson
+  - Spatule
+  - Assiette
+  - Réfrigérateur
+scaling:
+  enabled: false
+  reason: "Trois parts pour un seul pot, soit les trois quarts des quatre parts de la recette source. Conserver la charge et la dose d’inclusions."
+image: images/glace-beurre-pecan.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-beurre-pecan.md
+---
+
+[Dissoudre le sucre dans la base]
+- Prévoir la durée des cycles automatiques en plus du temps indiqué.
+- Vérifier les étiquettes des produits utilisés (lait, noix de pécan et traces éventuelles d’autres fruits à coque, données nutritionnelles partielles).
+- Mesurer le @sucre roux{81.4 ml, sucre brun humide, dont 22.2 ml à réserver} avec les #cuillères doseuses{}.
+- Réserver 22.2 ml de sucre pour les noix.
+- Verser le @lait entier{177.5 ml, pasteurisé et froid} et la @crème liquide à 36 % MG{88.7 ml, pasteurisée et froide} dans un grand #verre gradué{}.
+- Ajouter les 59.2 ml de sucre restants et l’@extrait naturel de vanille{3.7 ml, trois quarts de cuillère à café US}.
+- Fouetter au #fouet{} jusqu’à dissolution du sucre et obtention d’une base homogène.
+
+[Contrôler la charge]
+- Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Torréfier les noix au beurre]
+- Garder le pot au congélateur pendant la préparation des noix.
+- Hacher les @noix de pécan{88.7 ml, nature, volume après hachage} au #couteau{} sur une #planche à découper{}.
+- Mesurer les éclats sans les tasser.
+- Déposer le @beurre doux{11.1 ml, ramolli, trois quarts de cuillère à soupe US} dans une petite #poêle{}.
+- Régler la #plaque de cuisson{} sur feu moyen-doux.
+- Faire fondre le beurre jusqu’à ce qu’il soit liquide.
+- Ajouter les éclats de pécan.
+- Remuer régulièrement à la #spatule{} pendant ~{3 min} jusqu’à sentir une odeur de noix grillée.
+- Si nécessaire, poursuivre jusqu’à une minute de plus sans laisser noircir les noix.
+
+[Caraméliser et refroidir les éclats]
+- Ajouter le sucre réservé.
+- Remuer sans interruption pendant ~{1 min} jusqu’à ce que le sucre fonde et enrobe les noix.
+- Si nécessaire, prolonger jusqu’à une minute de plus en surveillant la coloration.
+- Couper le feu dès que les éclats sont brillants et ambrés.
+- Étaler les éclats sur une #assiette{} en les séparant à la spatule.
+- Laisser refroidir au #réfrigérateur{} pendant ~{10 min}.
+- Attendre que les noix soient complètement froides, en prévoyant jusqu’à 15 min de refroidissement au total.
+- Écarter tout bloc de caramel dur et compact.
+- Mesurer 44.4 ml de petits éclats froids pour le brassage (trois cuillères à soupe US rases).
+- Ne jamais dépasser quatre cuillères à soupe au total.
+- Réserver le reste des noix pour le service.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Sortir le pot du congélateur juste avant le brassage.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner ICE CREAM.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Incorporer les éclats mesurés]
+- Creuser à la cuillère un puits de 4 cm de diamètre jusqu’au fond de la glace brassée.
+- Verser les éclats mesurés dans le puits sans les tasser.
+- Arrêter si les éclats mesurés ne tiennent pas sans forcer.
+- Arrêter si le mélange dépasse MAX FILL ou si le couvercle résiste.
+- Verrouiller le couvercle muni de la pale sur le bol externe.
+- Replacer le bol sur le socle, poignée centrée.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Vérifier que le voyant READY est fixe.
+- Sélectionner SCOOP sans RE-SPIN préalable.
+- Lancer MIX-IN.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier que la glace est souple et les éclats bien répartis.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Répartir la glace dans trois coupes.
+- Parsemer les coupes des éclats de pécan réservés.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.
