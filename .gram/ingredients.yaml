@@ -1,4 +1,7 @@
 ingredients:
+  pate-a-tartiner-speculoos:
+    name: Pâte à tartiner au spéculoos
+    category: Épicerie sucrée
   boisson-amande-vanille-sans-sucres:
     name: Boisson aux amandes vanillée sans sucres
     category: Boissons et liquides

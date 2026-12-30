@@ -1,0 +1,115 @@
+---
+title: Glace au spéculoos
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 1
+prep_time: 5 min
+total_time: 24 h 05 min
+spiciness: 0
+description: La pâte de spéculoos fondue parfume cette glace lisse aux notes de biscuit caramélisé, de cannelle et de vanille.
+source: https://www.atasteofmadness.com/ninja-creami-biscoff-ice-cream/
+author: Cathleen Childs
+tags: [dessert, dessert-glace, glace, speculoos, biscuit]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Verre gradué
+  - Cuillères doseuses
+  - Fouet
+  - Cuillère
+  - Bol résistant à la chaleur
+  - Casserole
+  - Spatule
+  - Pichet
+  - Saladier
+scaling:
+  enabled: false
+  reason: "Une portion désigne un pot à partager, soit les trois quarts de la formule source. Conserver cette charge."
+image: images/glace-speculoos.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-speculoos.md
+---
+
+[Faire fondre la pâte de spéculoos]
+- Prévoir le temps de refroidissement et le brassage automatique en plus des durées indiquées.
+- Vérifier les étiquettes des produits utilisés (blé, soja et lait, données nutritionnelles partielles).
+- Placer la @pâte à tartiner au spéculoos{88.7 ml, Biscoff Creamy lisse, volume après fonte} dans un #bol résistant à la chaleur{}.
+- Poser le bol sur une #casserole{} d’eau chaude hors du feu, sans immerger le fond.
+- Remuer à la #spatule{} jusqu’à ce que la pâte coule en ruban.
+- Retirer le bol du bain-marie.
+- Mesurer la pâte fondue dans un #verre gradué{}.
+- Remettre les 88.7 ml mesurés dans le bol vide.
+
+[Préparer la base vanillée]
+- Mesurer le @lait entier{244 ml, pasteurisé et froid, dont 66.5 ml à réserver}.
+- Réserver 66.5 ml de lait dans un petit #pichet{}.
+- Verser les 177.5 ml de lait restants dans un #saladier{}.
+- Vérifier la référence Jell-O Vanilla Instant Pudding sucré sans cuisson en boîte de 96 g.
+- Ajouter la @préparation instantanée Jell-O pour pudding à la vanille{22.2 ml, une cuillère à soupe US et demie, à ras, poudre seule}.
+- Fouetter au #fouet{} jusqu’à disparition des grumeaux.
+- Incorporer la pâte de spéculoos fondue en fouettant jusqu’à obtenir une couleur uniforme.
+
+[Compléter avec le mélange de lait et de crème]
+- Ajouter la @crème liquide à 36 % MG{22.2 ml, pasteurisée et froide} au lait réservé pour reconstituer le half-and-half.
+- Mélanger le contenu du pichet.
+- Incorporer le mélange à la base jusqu’à obtenir une crème homogène sans dépôt.
+- Laisser refroidir complètement la préparation.
+- Transvaser la crème dans le verre gradué propre.
+
+[Contrôler la charge]
+- Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Sortir le pot du congélateur juste avant le brassage.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner ICE CREAM.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Dresser la glace à la cuillère dans des coupes à partager.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.
