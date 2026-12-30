@@ -1,0 +1,142 @@
+---
+title: Glace Rocky Road
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 4
+prep_time: 10 min
+total_time: 24 h 13 min
+spiciness: 0
+description: Des amandes hachées et des mini-pépites croquent dans la glace au chocolat, avec un nappage à la guimauve servi à part.
+source: https://device.report/m/e6e5ebccd2e698d5eb690ae4c66030f61e98176c710016f3495cfcad4fe43573
+author: Ninja
+tags: [dessert, dessert-glace, glace, chocolat, amande, guimauve]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Verre gradué
+  - Cuillères doseuses
+  - Fouet
+  - Cuillère
+  - Balance
+  - Grand saladier
+  - Couteau
+  - Planche à découper
+  - Bol compatible micro-ondes
+  - Four à micro-ondes
+  - Ramequin
+scaling:
+  enabled: false
+  reason: "Un seul pot de quatre parts avec quatre cuillères à soupe d’extras au maximum. Le lot de nappage est préparé séparément."
+image: images/glace-rocky-road.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-rocky-road.md
+---
+
+[Mélanger le cacao et le fromage à la crème]
+- Prévoir en plus la préparation des extras, le mélange du nappage et le cycle MIX-IN.
+- Vérifier les étiquettes (lait, amandes, œuf dans le Fluff, soja possible dans les pépites et autres traces éventuelles, données nutritionnelles partielles).
+- Peser le @sucre en poudre{60 g} et le @fromage frais Philadelphia{18 g, nature et ramolli} avec la #balance{}.
+- Réunir le sucre, le fromage et l’@extrait naturel de vanille{15 ml, trois cuillères à café} dans un grand #saladier{}.
+- Ajouter le @cacao en poudre non sucré{3 c. à soupe, rases} avec les #cuillères doseuses{}.
+- Travailler le mélange au #fouet{} jusqu’à obtenir une pâte sans grumeaux.
+
+[Délayer la base au chocolat]
+- Incorporer peu à peu la @crème fraîche liquide{150 ml, entière à 30 % MG, froide} au fouet.
+- Verser progressivement le @lait entier{230 ml, pasteurisé et froid} en fouettant doucement.
+- Mélanger jusqu’à dissolution du sucre et obtention d’une base homogène.
+- Transvaser la base dans un grand #verre gradué{}.
+
+[Contrôler la charge]
+- Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Doser les deux extras]
+- Laisser le pot au congélateur pendant la préparation des extras et du nappage.
+- Hacher finement les @amandes{2 c. à soupe, décortiquées, mesure rase après hachage} au #couteau{} sur une #planche à découper{}.
+- Mesurer les éclats sans les tasser.
+- Mesurer les @petites pépites de chocolat{2 c. à soupe, rases, format mini}.
+- Limiter les extras à ces quatre cuillères à soupe au total, sans ajouter les pépites de la recette de base.
+
+[Préparer le nappage à part selon Durkee-Mower]
+- Déposer la @pâte de guimauve Fluff vanille{4 c. à soupe, bien bombées, pot de 213 g} dans un grand #bol compatible micro-ondes{}.
+- Ajouter l’@eau{45 ml, trois cuillères à soupe}.
+- Placer le bol dans le #four à micro-ondes{}.
+- Régler sur puissance maximale.
+- Chauffer pendant ~{15 s}.
+- Sortir le bol avec précaution.
+- Remuer à la #cuillère{} jusqu’à obtenir un nappage lisse.
+- Garder le nappage à part, sans jamais mettre de sauce ni de pâte de guimauve dans le pot Swirl.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Sortir le pot du congélateur juste avant le brassage.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner ICE CREAM.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Incorporer les amandes et les mini-pépites]
+- Creuser à la cuillère un puits de 4 cm de diamètre jusqu’au fond de la glace brassée.
+- Verser les amandes et les mini-pépites dans le puits sans les tasser.
+- Arrêter si les amandes et les mini-pépites ne tiennent pas sans forcer.
+- Arrêter si le mélange dépasse MAX FILL ou si le couvercle résiste.
+- Verrouiller le couvercle muni de la pale sur le bol externe.
+- Replacer le bol sur le socle, poignée centrée.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Vérifier que le voyant READY est fixe.
+- Sélectionner SCOOP sans RE-SPIN préalable.
+- Lancer MIX-IN.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier que la glace est souple et les deux extras bien répartis.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Prélever une seule cuillère à soupe rase de nappage fini (15 ml pour les quatre parts) dans un #ramequin{}.
+- Écarter le surplus du service.
+- Répartir la glace à la cuillère dans quatre coupes.
+- Présenter le ramequin de nappage à part pour les quatre coupes.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.
