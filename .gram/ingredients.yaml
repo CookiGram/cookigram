@@ -1,4 +1,43 @@
 ingredients:
+  creme-liquide-36-mg:
+    name: Crème liquide à 36 % MG
+    category: Produits laitiers et matières grasses
+  extrait-menthe-poivree:
+    name: Extrait de menthe poivrée
+    category: Épicerie sucrée
+  colorant-alimentaire-vert:
+    name: Colorant alimentaire vert
+    category: Épicerie sucrée
+  petites-pepites-chocolat:
+    name: Petites pépites de chocolat
+    category: Épicerie sucrée
+  ananas-morceaux-au-jus:
+    name: Morceaux d'ananas en conserve au jus
+    category: Fruits
+  jus-ananas:
+    name: Jus d'ananas
+    category: Boissons
+  puree-courge-nature:
+    name: Purée de courge nature
+    category: Légumes et aromates
+  epices-tarte-citrouille:
+    name: Épices pour tarte à la citrouille
+    category: Herbes et épices
+  pudding-instantane-citron:
+    name: Préparation instantanée Jell-O pour pudding au citron
+    category: Épicerie sucrée
+  sables-au-citron:
+    name: Sablés au citron
+    category: Produits céréaliers
+  pudding-instantane-cheesecake:
+    name: Préparation instantanée Jell-O pour pudding saveur cheesecake
+    category: Épicerie sucrée
+  biscuit-graham:
+    name: Biscuit Graham
+    category: Produits céréaliers
+  pate-de-vanille:
+    name: Pâte de vanille
+    category: Épicerie sucrée
   ail:
     aliases:
     - ail

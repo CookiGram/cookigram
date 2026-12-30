@@ -4222,3 +4222,373 @@ static/images/mijote-haricots-blancs-poireaux-citron.webp:
     visual_profile:
       name: CookiGram manga culinary
       revision: 1
+static/images/glace-menthe-chocolat.webp:
+  subject:
+    type: recipe
+    recipe: glace-menthe-chocolat
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace menthe-chocolat" - Une crème glacée vert pâle à la menthe poivrée, parsemée de petites pépites de chocolat après le premier brassage. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace menthe-chocolat" - Une crème glacée vert pâle à la menthe poivrée, parsemée de petites pépites de chocolat après le premier brassage..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Pale mint green ice cream in two small rounded scoops, many tiny irregular dark chocolate chips folded evenly through the surface and interior. One low ivory dessert bowl with a slender dark teal rim. No garnish, no mint leaves, no sauce or loose chocolate. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+  sha256: 30c52a5de73c63886ce163d3e20993f851dfeb6a9f25ca29d7b129b4bba009a2
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-private-20261230
+    source_sha256: d3c7e58c97b1dd87493e500df3bfa55b764a27a6bc91bfbcbdd2243011c42ef9
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2642111
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace menthe-chocolat" - Une crème glacée vert pâle à la menthe poivrée, parsemée de petites pépites de chocolat après le premier brassage. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace menthe-chocolat" - Une crème glacée vert pâle à la menthe poivrée, parsemée de petites pépites de chocolat après le premier brassage..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Pale mint green ice cream in two small rounded scoops, many tiny irregular dark chocolate chips folded evenly through the surface and interior. One low ivory dessert bowl with a slender dark teal rim. No garnish, no mint leaves, no sauce or loose chocolate. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+    submitted_prompt_sha256: abd9f4b2ccf26e961e380b14bbe0376c33980592c90965c004b69e52f92471f2
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 153704
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/dessert-glace-ananas-lait.webp:
+  subject:
+    type: recipe
+    recipe: dessert-glace-ananas-lait
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Dessert glacé ananas-lait façon Dole Whip" - L’ananas en morceaux, son jus et le lait entier donnent une glace jaune pâle à la texture fine, servie à la cuillère. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Dessert glacé ananas-lait façon Dole Whip" - L’ananas en morceaux, son jus et le lait entier donnent une glace jaune pâle à la texture fine, servie à la cuillère..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: A single low turquoise ceramic dessert bowl of delicately pale golden pineapple and milk frozen dessert. Two small soft-edged spooned mounds, fine silky texture with subtle scoop marks. No fruit chunks, garnish, swirl, leaves or toppings. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+  sha256: 86d1ed4ddd9e0634a35689ce192599b76b5a80f80bdb096d22c3b0baea74b168
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-private-20261230
+    source_sha256: 556e274a6a33f39bb190bca68232c03d67cb48b8668c138cf7e30e598c692fb9
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2462446
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Dessert glacé ananas-lait façon Dole Whip" - L’ananas en morceaux, son jus et le lait entier donnent une glace jaune pâle à la texture fine, servie à la cuillère. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Dessert glacé ananas-lait façon Dole Whip" - L’ananas en morceaux, son jus et le lait entier donnent une glace jaune pâle à la texture fine, servie à la cuillère..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: A single low turquoise ceramic dessert bowl of delicately pale golden pineapple and milk frozen dessert. Two small soft-edged spooned mounds, fine silky texture with subtle scoop marks. No fruit chunks, garnish, swirl, leaves or toppings. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+    submitted_prompt_sha256: 7dfe920d6c4801b7c3bffc7c4395c2f9acb393958a76301deb9ee83767a5405c
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 127620
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-courge-epices.webp:
+  subject:
+    type: recipe
+    recipe: glace-courge-epices
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace à la courge et aux épices" - La purée de courge se mêle au fromage cottage, au sirop d’érable et aux épices dans une glace douce et veloutée. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace à la courge et aux épices" - La purée de courge se mêle au fromage cottage, au sirop d’érable et aux épices dans une glace douce et veloutée..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two small softly rounded scoops of velvety muted pumpkin orange cottage cheese ice cream with sparse tiny warm cinnamon-brown flecks blended inside, in one simple shallow off-white stoneware bowl. No whole spices, nuts, vegetables, syrup drizzle, crumbs or decoration. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+  sha256: 575670f47bf7ac9b98773a7cf91bab1be7ed8fd6e984e506f3586749f745d6b7
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-private-20261230
+    source_sha256: 768c16eb019761ca3de567ab9a2b6718e0e95121567341137d309995e8ad9aed
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2455284
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace à la courge et aux épices" - La purée de courge se mêle au fromage cottage, au sirop d’érable et aux épices dans une glace douce et veloutée. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace à la courge et aux épices" - La purée de courge se mêle au fromage cottage, au sirop d’érable et aux épices dans une glace douce et veloutée..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two small softly rounded scoops of velvety muted pumpkin orange cottage cheese ice cream with sparse tiny warm cinnamon-brown flecks blended inside, in one simple shallow off-white stoneware bowl. No whole spices, nuts, vegetables, syrup drizzle, crumbs or decoration. Keep the entire bowl comfortably inside the central 65% of the horizontal canvas. No other objects.'
+    submitted_prompt_sha256: 4ab880bac40d3f2371c909e534135269e2fdf83d7edbf5dbac148309cde45e4f
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 118822
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-citron-biscuit.webp:
+  subject:
+    type: recipe
+    recipe: glace-citron-biscuit
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace citron-biscuit" - Une crème glacée au citron doux, fouettée à froid et parsemée d’éclats de sablés au citron après brassage. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace citron-biscuit" - Une crème glacée au citron doux, fouettée à froid et parsemée d’éclats de sablés au citron après brassage..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two hand-scooped mounds of smooth pale lemon-yellow ice cream, studded throughout with small irregular pieces of golden butter shortbread. A single shallow white porcelain dessert cup with a fine blue rim on a clean sunlit wood tabletop. Focus on the contrast of crisp biscuit fragments and creamy delicate lemon-colored folds. No whole biscuits, lemon fruit or slices, no leaves, no zest, no decorations, no syrup, no spoons. Wide composition with ample clear space on all sides and the cup within the central 65% of the width.'
+  sha256: f4be5913770af0f938054f0b3e061a09f2a44893665c457c8163480067328217
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-20261230
+    source_sha256: ccaf66761cc1b02f529ace0bf2af612174030fc3bca85344860d828e40088af6
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2386560
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace citron-biscuit" - Une crème glacée au citron doux, fouettée à froid et parsemée d’éclats de sablés au citron après brassage. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace citron-biscuit" - Une crème glacée au citron doux, fouettée à froid et parsemée d’éclats de sablés au citron après brassage..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two hand-scooped mounds of smooth pale lemon-yellow ice cream, studded throughout with small irregular pieces of golden butter shortbread. A single shallow white porcelain dessert cup with a fine blue rim on a clean sunlit wood tabletop. Focus on the contrast of crisp biscuit fragments and creamy delicate lemon-colored folds. No whole biscuits, lemon fruit or slices, no leaves, no zest, no decorations, no syrup, no spoons. Wide composition with ample clear space on all sides and the cup within the central 65% of the width.'
+    submitted_prompt_sha256: 6a1dada92cc60ad628911c9bcfca531786cb19bac27a7059986a4dacc435854d
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 129238
+  visual_profile:
+    name: cookigram
+    revision: 1
+static/images/glace-cheesecake-fraise.webp:
+  subject:
+    type: recipe
+    recipe: glace-cheesecake-fraise
+  origin: generated
+  generated_at: '2026-12-30'
+  prompt: 'Use case: illustration-story
+
+    Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+    Primary request: Create an entirely original manga-inspired culinary illustration of
+
+    "Glace cheesecake à la fraise" - Des fraises mixées parfument une glace façon cheesecake, avec des éclats de biscuit Graham au second brassage. based only on these written culinary facts, not on any existing photograph.
+
+    Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+    Subject: "Glace cheesecake à la fraise" - Des fraises mixées parfument une glace façon cheesecake, avec des éclats de biscuit Graham au second brassage..
+
+    Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+    Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+    Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+    Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+    Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+    Visual profile: cookigram revision 1.
+
+    Visual details: Two mounds of scoopable pale strawberry pink cheesecake-flavoured ice cream with subtle tiny strawberry seed flecks in the smooth fully blended base, scattered small golden-brown Graham cracker fragments mixed through it. One simple low blue-grey ceramic dessert cup on a warm bare wooden table. No fruit garnish, no fruit pieces, no cheesecake slices, no whole crackers, no syrup, no mint, no utensil. Keep the entire cup within the central 65% of the width with breathing room all around it.'
+  sha256: 08d493489ac2b596e6c12aaf43eebc54a03ee2b575e19c3e3fd553b21e65483a
+  attribution: CookiGram
+  generation:
+    tool: image_gen
+    provider: OpenAI
+    model: unknown
+    batch: 710-nc700-20261230
+    source_sha256: 6299e075effff9bf08065f082a23a0f11b40cd553ea3773745916814018f3410
+    source_format: PNG
+    source_dimensions: 1672x941
+    source_bytes: 2537879
+    submitted_prompt: 'Use case: illustration-story
+
+      Asset type: horizontal 16:9 hero illustration for a responsive recipe website
+
+      Primary request: Create an entirely original manga-inspired culinary illustration of
+
+      "Glace cheesecake à la fraise" - Des fraises mixées parfument une glace façon cheesecake, avec des éclats de biscuit Graham au second brassage. based only on these written culinary facts, not on any existing photograph.
+
+      Scene/backdrop: A simple warm home-kitchen tabletop, softly suggested and uncluttered.
+
+      Subject: "Glace cheesecake à la fraise" - Des fraises mixées parfument une glace façon cheesecake, avec des éclats de biscuit Graham au second brassage..
+
+      Style/medium: polished contemporary manga food illustration, elegant fine ink contours, hand-painted watercolour and soft cel shading, appetizing but believable food textures, a distinctive original CookiGram visual identity; generic manga aesthetic, not imitating any named artist, studio, series or existing artwork. Semi-realistic food with manga illustration rendering, not photorealism and not a comic scene.
+
+      Composition/framing: landscape 16:9, three-quarter view at about 45 degrees, dish centred with safe crop margins for mobile and desktop cards, no human figures
+
+      Lighting/mood: Warm natural kitchen light, welcoming and homely.
+
+      Constraints: Visually faithful to the given culinary facts only; fully original composition, not based on any existing photograph; garnish, vessel and utensil only when supported by the facts; suitable as a website illustration.
+
+      Avoid: Text, letters, logos, brand marks, watermarks, product packaging, people, hands, faces, characters, third-party image imitation and photorealism.
+
+      Visual profile: cookigram revision 1.
+
+      Visual details: Two mounds of scoopable pale strawberry pink cheesecake-flavoured ice cream with subtle tiny strawberry seed flecks in the smooth fully blended base, scattered small golden-brown Graham cracker fragments mixed through it. One simple low blue-grey ceramic dessert cup on a warm bare wooden table. No fruit garnish, no fruit pieces, no cheesecake slices, no whole crackers, no syrup, no mint, no utensil. Keep the entire cup within the central 65% of the width with breathing room all around it.'
+    submitted_prompt_sha256: a613a73d235a10b4b3e53b7886469104b8c23328a020ce346cc5a0c73b59a7d7
+    output_format: WebP
+    output_dimensions: 1280x720
+    output_bytes: 144638
+  visual_profile:
+    name: cookigram
+    revision: 1

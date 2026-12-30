@@ -1,0 +1,124 @@
+---
+title: Glace cheesecake à la fraise
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 1
+prep_time: 5 min
+total_time: 24 h 05 min
+spiciness: 0
+description: Des fraises mixées parfument une glace façon cheesecake, avec des éclats de biscuit Graham au second brassage.
+source: https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/
+author: Lauren Cardona
+tags: [dessert, dessert-glace, glace, fraise, biscuit]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+  blender: [standard]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Blender
+  - Verre gradué
+  - Cuillères doseuses
+  - Cuillère
+  - Balance
+  - Couteau
+  - Planche à découper
+scaling:
+  enabled: false
+  reason: "Une portion correspond au lot entier à partager. Un seul pot Swirl, avec de la place pour le biscuit sous MAX FILL."
+image: images/glace-cheesecake-fraise.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/glace-cheesecake-fraise.md
+---
+
+[Préparer les fraises]
+- Prévoir la durée des cycles automatiques en plus du temps minimum indiqué.
+- Vérifier les étiquettes des produits utilisés (lait, blé, orge, données nutritionnelles partielles).
+- Rincer les @fraises{3, de taille moyenne}.
+- Équeuter les fraises.
+- Couper les fraises en quartiers.
+
+[Mixer la base]
+- Pour reproduire la base au lait et au half-and-half, verser le @lait entier{244 ml, pasteurisé et froid} et la @crème liquide à 36 % MG{22 ml, pasteurisée et froide} dans le #blender{}.
+- Pour cette adaptation, utiliser uniquement la préparation sucrée Jell-O Instant Pudding & Pie Filling Cheesecake sans cuisson (boîte de 96 g). Elle remplace la poudre de la recette source.
+- Ajouter la @préparation instantanée jell-o pour pudding saveur cheesecake{1.5 c. à soupe, rases, poudre sucrée sans cuisson} et le @sucre{37.5 g}.
+- Incorporer la @pâte de vanille{0.75 c. à café}.
+- Ajouter les quartiers de fraises.
+- Fermer le blender.
+- Mixer jusqu’à dissolution du sucre et disparition des morceaux de fruit.
+
+[Contrôler la charge]
+- Attendre l’arrêt complet des lames.
+- Ouvrir le blender.
+- Mesurer la base homogène au #verre gradué{} après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner ICE CREAM.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Incorporer le biscuit]
+- Casser le @biscuit Graham{0.75, trois quarts d’une feuille entière} en petits morceaux.
+- Mesurer les morceaux sans les tasser.
+- Arrêter si les morceaux dépassent quatre cuillères à soupe au total.
+- Creuser à la cuillère un puits de 4 cm de diamètre jusqu’au fond de la glace brassée.
+- Verser les morceaux dans le puits.
+- Arrêter si le mélange dépasse MAX FILL ou si le couvercle résiste.
+- Verrouiller le couvercle muni de la pale sur le bol externe.
+- Replacer le bol sur le socle, poignée centrée.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Vérifier que le voyant READY est fixe.
+- Sélectionner SCOOP sans RE-SPIN préalable.
+- Lancer MIX-IN.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier que la glace est souple et le biscuit bien réparti.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Dresser la glace à la cuillère dans des coupes à partager.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.

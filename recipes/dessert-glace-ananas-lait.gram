@@ -1,0 +1,97 @@
+---
+title: Dessert glacé ananas-lait façon Dole Whip
+date_published: "2026-12-30"
+date_modified: "2026-12-30"
+portions: 1
+prep_time: 10 min
+total_time: 24 h 10 min
+spiciness: 0
+description: L’ananas en morceaux, son jus et le lait entier donnent une glace jaune pâle à la texture fine, servie à la cuillère.
+source: https://thetopmeal.com/ninja-creami-dole-whip/
+author: Tatiana
+tags: [dessert, dessert-glace, glace, ananas]
+appliances:
+  ice_cream_maker: [ninja_swirl_nc701eu]
+  blender: [standard]
+required_equipment:
+  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
+  - Pot Swirl NC700 avec buse et couvercle de stockage
+  - Bol externe et couvercle de traitement
+  - Pale Swirl Creamerizer
+  - Congélateur à −18 °C
+  - Blender
+  - Verre gradué
+  - Cuillères doseuses
+  - Cuillère
+  - Écumoire
+scaling:
+  enabled: false
+  reason: "Un seul pot Swirl. Le volume après mixage et la limite MAX FILL empêchent de multiplier les quantités."
+image: images/dessert-glace-ananas-lait.webp
+image_credit:
+  author: CookiGram
+  source: https://github.com/CookiGram/cookigram
+  license: Illustration générée pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use/
+  modifications: Redimensionnement et recadrage centré au format 16:9, conversion en WebP.
+image_generation:
+  provider: OpenAI
+  model: unknown
+  generated_at: "2026-12-30"
+  prompt_file: image-prompts/dessert-glace-ananas-lait.md
+---
+
+[Préparer la base]
+- Prévoir la durée des cycles automatiques en plus du temps minimum indiqué.
+- Vérifier les étiquettes des produits utilisés (lait présent, données nutritionnelles partielles).
+- Mesurer les @morceaux d'ananas en conserve au jus{177.5 ml, prélevés à l’écumoire, sans le jus} au verre gradué.
+- Verser les morceaux dans le #blender{}.
+- Mesurer le @jus d'ananas{39.5 ml, issu de la même conserve}.
+- Ajouter le jus mesuré et le @lait entier{59 ml, pasteurisé}.
+- Fermer le blender.
+- Mixer jusqu'à disparition complète des morceaux.
+
+[Contrôler la charge]
+- Attendre l’arrêt complet des lames.
+- Ouvrir le blender.
+- Mesurer la base homogène au #verre gradué{} après dissipation de la mousse.
+- Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+- Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+- Si le lot entier ne tient pas sous le repère, arrêter la préparation.
+- Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+- Fermer le pot avec le couvercle de stockage.
+
+[Congeler à plat]
+- Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+- Congeler au moins ~{24 h} sans déplacer le pot.
+- Vérifier que la base a pris uniformément et que le dessus est plat.
+- Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
+
+[Installer le pot]
+- Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+- Retirer le couvercle de stockage.
+- Insérer le pot dans le bol externe.
+- Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+- Verrouiller le couvercle sur le bol dans le sens horaire.
+- Brancher la machine.
+- Engager le bol sur le socle, poignée centrée sous le panneau.
+- Tourner la poignée vers la droite jusqu’au déclic.
+- Allumer la machine.
+- Vérifier que le voyant READY est fixe.
+
+[Brasser en mode cuillère]
+- Sélectionner SCOOP.
+- Sélectionner SORBET.
+- Attendre l’arrêt automatique du programme.
+- Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+- Retirer le bol du socle.
+- Ouvrir le couvercle de brassage.
+- Vérifier la texture à la cuillère, à distance de la pale.
+- Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
+
+[Servir]
+- Retirer le pot du bol externe.
+- Débrancher la machine.
+- Dresser le dessert fruité à la cuillère dans une coupe.
+- Servir aussitôt.
+- Nettoyer les pièces amovibles selon la notice.

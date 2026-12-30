@@ -1,4 +1,56 @@
 ingredients:
+  creme-liquide-36-mg:
+    source: https://www.windingcreekranch.org/ninja-creami-mint-chocolate-chip-ice-cream/ • https://www.law.cornell.edu/cfr/text/21/131.150 • https://gral-gie.com/partenaires/luxlait/ • https://idreamoficecream.com/ninja-creami-lemon-ice-cream/ • https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/ • https://www.salon.com/2021/07/21/out-of-half-and-half-here-are-four-easy-substitutes_partner/
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  extrait-menthe-poivree:
+    source: https://www.windingcreekranch.org/ninja-creami-mint-chocolate-chip-ice-cream/ • https://www.dille-kamille.fr/extrait-de-menthe-poivree-60-ml-00012096.html
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  colorant-alimentaire-vert:
+    source: https://www.windingcreekranch.org/ninja-creami-mint-chocolate-chip-ice-cream/
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  petites-pepites-chocolat:
+    source: https://www.windingcreekranch.org/ninja-creami-mint-chocolate-chip-ice-cream/
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  ananas-morceaux-au-jus:
+    source: https://thetopmeal.com/ninja-creami-dole-whip/ • https://www.carrefour.fr/p/ananas-morceaux-et-jus-dole-0038900719357
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  jus-ananas:
+    source: https://thetopmeal.com/ninja-creami-dole-whip/
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  puree-courge-nature:
+    source: https://www.jaroflemons.com/pumpkin-ice-cream/ • https://www.myamericanmarket.com/fr/americas-finest-puree-de-citrouille
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  epices-tarte-citrouille:
+    source: https://www.jaroflemons.com/pumpkin-ice-cream/ • https://www.lecomptoirauxepices.fr/product-page/melange-pumpkin-spice
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  pudding-instantane-citron:
+    source: https://idreamoficecream.com/ninja-creami-lemon-ice-cream/ • https://www.myamericanmarket.com/fr/jell-o-instant-pudding-lemon-creme-dessert-citron
+    status: incomplete
+    note: La source indique une poudre instantanée au citron. Cette adaptation retient la référence sucrée vendue en France. Référence retenue exclusivement pour cette recette, Jell-O Instant Pudding & Pie Filling Lemon sucré sans cuisson, boîte de 96 g. La contenance du paquet ne représente pas la dose. Aucune équivalence avec une autre poudre ni conversion en masse.
+  sables-au-citron:
+    source: https://idreamoficecream.com/ninja-creami-lemon-ice-cream/ • https://lespetitscagniotes.com/products/sables-citron
+    status: incomplete
+    note: Ingrédient mesuré en volume. Aucune masse, densité ou valeur nutritionnelle ajoutée.
+  pudding-instantane-cheesecake:
+    source: https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/ • https://popsamerica.com/jello-desserts-americains/3995-jell-o-instant-pudding-pie-filling-cheesecake.html
+    status: incomplete
+    note: La poudre liée par Lauren Cardona est différente. Cette substitution documentée conserve la mesure en volume. Présence d’orge à vérifier sur l’emballage. Référence retenue exclusivement pour cette recette, Jell-O Instant Pudding & Pie Filling Cheesecake sucré sans cuisson, boîte de 96 g. La contenance du paquet ne représente pas la dose. Aucune équivalence avec une autre poudre ni conversion en masse.
+  biscuit-graham:
+    source: https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/ • https://popsamerica.com/biscuits-americains/4379-nabisco-graham-crackers-original.html
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
+  pate-de-vanille:
+    source: https://thetastytravelers.com/ninja-creami-strawberry-cheesecake-ice-cream/ • https://www.carrefour.fr/p/gousse-de-vanille-bourbon-pate-vahine-3179142000449
+    status: incomplete
+    note: Identité uniquement. Sans masse, densité ou valeurs nutritionnelles ajoutées.
   betterave:
     source: Ingrédient générique ; valeur nutritionnelle à compléter depuis CIQUAL.
     status: incomplete
