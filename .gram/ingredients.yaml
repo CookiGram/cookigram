@@ -1,84 +1,138 @@
 ingredients:
   concentre-whey-bio-nature-alter-nutrition:
     name: Concentré de whey bio nature Alter Nutrition
+    aliases:
+    - "Concentré de whey bio nature Alter Nutrition"
     category: Produits laitiers et matières grasses
   lait-ecreme:
     name: Lait écrémé
+    aliases:
+    - "Lait écrémé"
     category: Produits laitiers et matières grasses
   whey-vanille-classique-protealpes:
     name: Whey vanille classique Protéalpes
+    aliases:
+    - "Whey vanille classique Protéalpes"
     category: Produits laitiers et matières grasses
   sirop-agave:
     name: Sirop d’agave
+    aliases:
+    - "Sirop d’agave"
     category: Épicerie sucrée
   isolat-whey-vanille-decathlon:
     name: Isolat de whey vanille Decathlon
+    aliases:
+    - "Isolat de whey vanille Decathlon"
     category: Produits laitiers et matières grasses
   creme-de-tartre:
     name: Crème de tartre
+    aliases:
+    - "Crème de tartre"
     category: Épicerie sucrée
   pate-guimauve-fluff-vanille:
     name: Pâte de guimauve Fluff vanille
+    aliases:
+    - "Pâte de guimauve Fluff vanille"
     category: Épicerie sucrée
   pate-a-tartiner-speculoos:
     name: Pâte à tartiner au spéculoos
+    aliases:
+    - "Pâte à tartiner au spéculoos"
     category: Épicerie sucrée
   boisson-amande-vanille-sans-sucres:
     name: Boisson aux amandes vanillée sans sucres
+    aliases:
+    - "Boisson aux amandes vanillée sans sucres"
     category: Boissons et liquides
   pudding-vanille-simply-delish-sans-sucre:
     name: Préparation instantanée Simply Delish pour pudding vanille sans sucre
+    aliases:
+    - "Préparation instantanée Simply Delish pour pudding vanille sans sucre"
     category: Épicerie sucrée
   espresso-soluble:
     name: Café espresso soluble
+    aliases:
+    - "Café espresso soluble"
     category: Boissons et liquides
   emulsion-rhum-lorann:
     name: Émulsion alimentaire au rhum LorAnn
+    aliases:
+    - "Émulsion alimentaire au rhum LorAnn"
     category: Épicerie sucrée
   creme-coco-sucree-coco-lopez:
     name: Crème de coco sucrée Coco López
+    aliases:
+    - "Crème de coco sucrée Coco López"
     category: Épicerie sucrée
   pudding-instantane-vanille:
     name: Préparation instantanée Jell-O pour pudding à la vanille
+    aliases:
+    - "Préparation instantanée Jell-O pour pudding à la vanille"
     category: Épicerie sucrée
   creme-liquide-36-mg:
     name: Crème liquide à 36 % MG
+    aliases:
+    - "Crème liquide à 36 % MG"
     category: Produits laitiers et matières grasses
   extrait-menthe-poivree:
     name: Extrait de menthe poivrée
+    aliases:
+    - "Extrait de menthe poivrée"
     category: Épicerie sucrée
   colorant-alimentaire-vert:
     name: Colorant alimentaire vert
+    aliases:
+    - "Colorant alimentaire vert"
     category: Épicerie sucrée
   petites-pepites-chocolat:
     name: Petites pépites de chocolat
+    aliases:
+    - "Petites pépites de chocolat"
     category: Épicerie sucrée
   ananas-morceaux-au-jus:
     name: Morceaux d'ananas en conserve au jus
+    aliases:
+    - "Morceaux d'ananas en conserve au jus"
     category: Fruits
   jus-ananas:
     name: Jus d'ananas
+    aliases:
+    - "Jus d'ananas"
     category: Boissons
   puree-courge-nature:
     name: Purée de courge nature
+    aliases:
+    - "Purée de courge nature"
     category: Légumes et aromates
   epices-tarte-citrouille:
     name: Épices pour tarte à la citrouille
+    aliases:
+    - "Épices pour tarte à la citrouille"
     category: Herbes et épices
   pudding-instantane-citron:
     name: Préparation instantanée Jell-O pour pudding au citron
+    aliases:
+    - "Préparation instantanée Jell-O pour pudding au citron"
     category: Épicerie sucrée
   sables-au-citron:
     name: Sablés au citron
+    aliases:
+    - "Sablés au citron"
     category: Produits céréaliers
   pudding-instantane-cheesecake:
     name: Préparation instantanée Jell-O pour pudding saveur cheesecake
+    aliases:
+    - "Préparation instantanée Jell-O pour pudding saveur cheesecake"
     category: Épicerie sucrée
   biscuit-graham:
     name: Biscuit Graham
+    aliases:
+    - "Biscuit Graham"
     category: Produits céréaliers
   pate-de-vanille:
     name: Pâte de vanille
+    aliases:
+    - "Pâte de vanille"
     category: Épicerie sucrée
   ail:
     aliases:
