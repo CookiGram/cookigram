@@ -1,0 +1,407 @@
+{
+  "appliances_source": null,
+  "blocked_activation": true,
+  "body_sha256": "d9434493a08fc6624e2d3ab842332940ce45bfa788d952e56a6dd30d6ab0bf5d",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "flavors",
+    "conservation",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "b6483264b673ad5f32d95eeed6e24c88718a6a53a06ef756c8e70a04bb152138",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [
+    {
+      "kind": "heading-or-prelude",
+      "line": 40,
+      "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+      "source_line_sha256": "d08f3acdb7e09bb0d0f6d41025adf842eacc8ab3a842952d2c5221f5f8184999"
+    }
+  ],
+  "metadata_keys": [
+    "author",
+    "conservation",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "scaling",
+    "source",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": null,
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Le Coup de Grâce",
+        "cookigram_recipe_id": "overnight-oats-pomme-cannelle-chia",
+        "cookigram_source_blob": "01ad52c5f0645852c8d9d8331574f21f18529967",
+        "cookigram_variant_id": "default",
+        "description": "Overnight oats crémeux au yaourt grec, pomme râpée et cannelle, épaissi doucement par les graines de chia.",
+        "language": "fr",
+        "portions": 1,
+        "prep_time": "5 min",
+        "source": "https://lecoupdegrace.ca/recette/gruau-overnight-a-la-pomme-et-a-la-cannelle/",
+        "tags": [
+          "petit-déjeuner",
+          "sans cuisson",
+          "overnight oats",
+          "avoine",
+          "pomme",
+          "cannelle",
+          "chia"
+        ],
+        "title": "Overnight oats pomme, cannelle & chia",
+        "total_time": "6 h 05 min"
+      },
+      "native_bytes": 1410,
+      "native_file": "native/overnight-oats-pomme-cannelle-chia.gram",
+      "native_lines": 46,
+      "native_sha256": "4684833151e5b654b8a4c0162b4d05c6c14649b6d01001c588b5123f8068b57f",
+      "prep_time": "5 min",
+      "section_mapping": [
+        {
+          "action": "Préparer la pomme",
+          "origin": {
+            "line": 42,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 0,
+          "step_id": "preparer-la-pomme",
+          "units": [
+            {
+              "equipment": [
+                "bocal hermétique"
+              ],
+              "ingredients": [
+                {
+                  "name": "pomme",
+                  "quantity": "110 g, avec la peau"
+                }
+              ],
+              "kind": "substep",
+              "line": 43,
+              "native_unit_sha256": "6636de082facb3c9c04acc84db5931edb3aaed05eb09fae114c88753115f5a6e",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "74995afcf1679c377a46f5df1d1b1c74d54049e8b58feb8e39cda43402f5871f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            }
+          ]
+        },
+        {
+          "action": "Ajouter les ingrédients secs",
+          "origin": {
+            "line": 45,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 1,
+          "step_id": "ajouter-les-ingredients-secs",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "flocons d'avoine",
+                  "quantity": "50 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 46,
+              "native_unit_sha256": "502bf84e5fc92648bf4291b62c43adc542ba4057dbf9dcf5aee2672d9aef4dd4",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "502bf84e5fc92648bf4291b62c43adc542ba4057dbf9dcf5aee2672d9aef4dd4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "graines de chia",
+                  "quantity": "10 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 47,
+              "native_unit_sha256": "a32c16ca436482929fd4214d6710e0ad7b95598ac4d72ad23f86047058673831",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "a32c16ca436482929fd4214d6710e0ad7b95598ac4d72ad23f86047058673831",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "cannelle",
+                  "quantity": "1/2 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 48,
+              "native_unit_sha256": "3f84fcc6af9b5d0e11662edaf71b6423602c942de51f5a5fea71922fb11ca85a",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "3f84fcc6af9b5d0e11662edaf71b6423602c942de51f5a5fea71922fb11ca85a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "1 pincée"
+                }
+              ],
+              "kind": "substep",
+              "line": 49,
+              "native_unit_sha256": "8492314c81452f3dccc1371f986f9d0c329a0061c191bdc08a71ebf1bba685ca",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 3,
+              "section_index": 1,
+              "source_unit_sha256": "8492314c81452f3dccc1371f986f9d0c329a0061c191bdc08a71ebf1bba685ca",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Former la base crémeuse",
+          "origin": {
+            "line": 51,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 2,
+          "step_id": "former-la-base-cremeuse",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "yaourt grec",
+                  "quantity": "170 g"
+                },
+                {
+                  "name": "sirop d'érable",
+                  "quantity": "8 g, facultatif"
+                }
+              ],
+              "kind": "substep",
+              "line": 52,
+              "native_unit_sha256": "b8280c2d8632c83a2eaa635ff58e86eeb830341acee0d1e98c32f675572402ea",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "6c3396b41b0234e78d0e2b1054ce21e909f82f2f116f5fdea59fba667dd7efcb",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            }
+          ]
+        },
+        {
+          "action": "Mélanger",
+          "origin": {
+            "line": 54,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 3,
+          "step_id": "melanger",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 55,
+              "native_unit_sha256": "834b24ffec94390540e9ace492abcc6e2ac07c23c5f16bddad893f99db2f6942",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 3,
+              "source_unit_sha256": "834b24ffec94390540e9ace492abcc6e2ac07c23c5f16bddad893f99db2f6942",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Laisser épaissir",
+          "origin": {
+            "line": 57,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 4,
+          "step_id": "laisser-epaissir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 58,
+              "native_unit_sha256": "e2eccdf922d177e970695962381b23aa6e201905dee44617aff1ca3906e9153d",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 4,
+              "source_unit_sha256": "e2eccdf922d177e970695962381b23aa6e201905dee44617aff1ca3906e9153d",
+              "temperature": [],
+              "timers": [
+                "6 h"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Servir",
+          "origin": {
+            "line": 60,
+            "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram"
+          },
+          "section_index": 5,
+          "step_id": "servir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 61,
+              "native_unit_sha256": "0789f679c5647cf384fdb284dab5945cc14ac32b670ad275fcde193d82620931",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 0,
+              "section_index": 5,
+              "source_unit_sha256": "0789f679c5647cf384fdb284dab5945cc14ac32b670ad275fcde193d82620931",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "noix",
+                  "quantity": "10 g, concassées, facultatif"
+                }
+              ],
+              "kind": "substep",
+              "line": 62,
+              "native_unit_sha256": "83dfc9e415e5185472277c3ebffc2d50834604cf59bbdbd0d9d5e35f8f106c95",
+              "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+              "paragraph_index": 1,
+              "section_index": 5,
+              "source_unit_sha256": "e6d58eee3b124da5f7138920881b3adc6231e9b054f9e14f499f649df3e67114",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            }
+          ]
+        }
+      ],
+      "total_time": "6 h 05 min",
+      "transforms": [
+        {
+          "after": "@pomme{110 g}(avec la peau)",
+          "amount_after": "110 g",
+          "amount_before": "110 g",
+          "before": "@pomme{110 g, avec la peau}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 43,
+          "note": "avec la peau",
+          "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+          "paragraph_index": 0,
+          "step_id": "preparer-la-pomme"
+        },
+        {
+          "after": "@?sirop d'érable{8 g}(facultatif)",
+          "amount_after": "8 g",
+          "amount_before": "8 g",
+          "before": "@sirop d'érable{8 g, facultatif}",
+          "explicit_optional": true,
+          "kind": "ingredient-note/range",
+          "line": 52,
+          "note": "facultatif",
+          "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+          "paragraph_index": 0,
+          "step_id": "former-la-base-cremeuse"
+        },
+        {
+          "after": "@?noix{10 g}(concassées, facultatif)",
+          "amount_after": "10 g",
+          "amount_before": "10 g",
+          "before": "@noix{10 g, concassées, facultatif}",
+          "explicit_optional": true,
+          "kind": "ingredient-note/range",
+          "line": 62,
+          "note": "concassées, facultatif",
+          "origin": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+          "paragraph_index": 1,
+          "step_id": "servir"
+        }
+      ],
+      "variant_context_as_recorded": null,
+      "variant_equipment_overlay": null,
+      "variant_id": "default",
+      "variant_ingredients_overlay": null,
+      "variant_name": null,
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 2324,
+  "recipe_id": "overnight-oats-pomme-cannelle-chia",
+  "required_equipment": null,
+  "sample_reason": "long resting time, optional garnish, 1–4 and per-bocal note",
+  "scaling_source": {
+    "enabled": true,
+    "max_portions": 4,
+    "min_portions": 1,
+    "note": "Multiplier les ingrédients et préparer chaque portion dans un bocal séparé ; conserver le repos d'au moins 6 h.",
+    "step": 1
+  },
+  "source_appliances": null,
+  "source_as_recorded": "https://lecoupdegrace.ca/recette/gruau-overnight-a-la-pomme-et-a-la-cannelle/",
+  "source_author": "Le Coup de Grâce",
+  "source_blob": "01ad52c5f0645852c8d9d8331574f21f18529967",
+  "source_path": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "f1f98aee93825f1914fad172a4305d7b098bde85dfd30c08891b47be35e05b81"
+}

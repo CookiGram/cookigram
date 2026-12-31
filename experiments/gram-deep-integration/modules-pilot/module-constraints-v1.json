@@ -1,0 +1,631 @@
+{
+  "activation_eligible": false,
+  "declared_prep_time": "20 min",
+  "declared_total_time": "35 min",
+  "host_constraints": {
+    "base": 2,
+    "bound_source": {
+      "enabled": "enabled",
+      "max": null,
+      "min": null,
+      "step": "default-1"
+    },
+    "enabled": false,
+    "max": null,
+    "min": null,
+    "mode": "base-only-disabled",
+    "step": 1,
+    "step_anchor": "base"
+  },
+  "lexical_transforms": [
+    {
+      "after": "@coriandre fraîche{1/2 bouquet}(feuilles et tiges tendres)",
+      "amount_after": "1/2 bouquet",
+      "amount_before": "1/2 bouquet",
+      "before": "@coriandre fraîche{1/2 bouquet, feuilles et tiges tendres}",
+      "explicit_optional": false,
+      "kind": "ingredient-note/range",
+      "note": "feuilles et tiges tendres",
+      "source_line": 63
+    },
+    {
+      "after": "@persil plat{1/4 bouquet}(feuilles et tiges tendres)",
+      "amount_after": "1/4 bouquet",
+      "amount_before": "1/4 bouquet",
+      "before": "@persil plat{1/4 bouquet, feuilles et tiges tendres}",
+      "explicit_optional": false,
+      "kind": "ingredient-note/range",
+      "note": "feuilles et tiges tendres",
+      "source_line": 64
+    },
+    {
+      "after": "^{74 C}(à cœur)",
+      "before": "^{74 C à cœur}",
+      "kind": "explicit-temperature-qualifier",
+      "note": "qualifier retained visibly; no temperature or appliance setting changed",
+      "source_line": 98
+    }
+  ],
+  "module_policy": {
+    "mass_yield": null,
+    "output": "single whole preparation as originally used in host",
+    "quantified_references_admitted": false,
+    "standalone_portions": null,
+    "volume_yield": null
+  },
+  "module_step_id": "preparer-le-chimichurri",
+  "native_hashes": {
+    "chimichurri-coriandre-gingembre.gram": "15b02e5bac2079095d6e0708511dca54c0a4c50741dadebd350f1bcc3d0192ca",
+    "coeurs-de-canard-pilote.gram": "dfb21612c31550acb207513277214541078e5135923044f2e7f32cc23c09e56c",
+    "inline-oracle": "148bb43e5e1896968a8d2844bbb0ed2aae7252fecd86029c2c4e24f2eb8935f9"
+  },
+  "schema": "cookigram.experimental-module-extraction",
+  "service_reference": {
+    "after": "Ajouter le &chimichurri{} cru au dernier moment.",
+    "before": "Ajouter le chimichurri cru au dernier moment.",
+    "quantity": null
+  },
+  "source_appliances": {
+    "rice_cooker": [
+      "standard"
+    ]
+  },
+  "source_as_recorded": "Recette originale proposée par le propriétaire du projet dans l'issue CookiGram #647; pas encore testée après cuisson.",
+  "source_author": "Pierre Cousin & CookiGram",
+  "source_blob": "e5b9729bc6795e93c524e5ec6fb4ef0bc278d439",
+  "source_order": [
+    "rincer-et-lancer-le-riz",
+    "preparer-le-chimichurri",
+    "parer-les-curs-et-preparer-le-glacage",
+    "saisir-et-laquer-les-curs",
+    "aerer-et-servir"
+  ],
+  "source_path": "recipes/coeurs-de-canard-soja-gingembre-riz.gram",
+  "source_required_equipment": [
+    "Rice cooker avec graduation de dosage adaptée",
+    "Poêle",
+    "Thermomètre alimentaire à lecture rapide",
+    "Passoire fine",
+    "Planche à découper",
+    "Couteau"
+  ],
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_scaling": {
+    "enabled": false,
+    "reason": "Le repère d'eau et le programme dépendent du rice cooker utilisé; les portions et la géométrie de cuisson des cœurs ne sont pas validées au-delà de deux portions."
+  },
+  "source_sha256": "d883085e42d0a940f2fd573c93c175db56f6168226cfb91382b3844e77461a60",
+  "source_units": [
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "154e2592635ab080e133ca98580f4f25941a8b5db5d544c7d3ee88062f12dc28",
+      "ordinal": 0,
+      "source_line": 46,
+      "source_sha256": "154e2592635ab080e133ca98580f4f25941a8b5db5d544c7d3ee88062f12dc28",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "59cbd2c2e88c6e8be1db4a87f79cc536976716a13501bed89e9c1bc22367b95b",
+      "ordinal": 1,
+      "source_line": 47,
+      "source_sha256": "59cbd2c2e88c6e8be1db4a87f79cc536976716a13501bed89e9c1bc22367b95b",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "931bbd2dcde569f9573ee612e0594baa61607c2f35ad80dd9bc67f6efd6a87fc",
+      "ordinal": 2,
+      "source_line": 48,
+      "source_sha256": "931bbd2dcde569f9573ee612e0594baa61607c2f35ad80dd9bc67f6efd6a87fc",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "31cbeaefb64e8b76f37004859ff8fd63beb6c65184f6c715e803c66c42ecc3c2",
+      "ordinal": 3,
+      "source_line": 49,
+      "source_sha256": "31cbeaefb64e8b76f37004859ff8fd63beb6c65184f6c715e803c66c42ecc3c2",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "1d8dc8f08d754b11cb545bb65f4b42125bc8340e1f2e5999369ea57b8f3f4087",
+      "ordinal": 4,
+      "source_line": 50,
+      "source_sha256": "1d8dc8f08d754b11cb545bb65f4b42125bc8340e1f2e5999369ea57b8f3f4087",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "e9a2342569c879748c94a172eeb6171c9d532b86aff904c40e233118ada04daa",
+      "ordinal": 5,
+      "source_line": 51,
+      "source_sha256": "e9a2342569c879748c94a172eeb6171c9d532b86aff904c40e233118ada04daa",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": [
+        "1 min"
+      ]
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "8f21f8e2895a9847b987eb5093508fe5976f80634ddcff020fe5e9b8a4a6f354",
+      "ordinal": 6,
+      "source_line": 52,
+      "source_sha256": "8f21f8e2895a9847b987eb5093508fe5976f80634ddcff020fe5e9b8a4a6f354",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "b392363cbb0f1726d4c64a0fe90f6d860853c0ebbc66b635f14f7285ce70e0b0",
+      "ordinal": 7,
+      "source_line": 53,
+      "source_sha256": "b392363cbb0f1726d4c64a0fe90f6d860853c0ebbc66b635f14f7285ce70e0b0",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": [
+        "1 min"
+      ]
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "0fc85f6aab555d712036acc1711713e9f2a0eb5d531da25600354a2c7c1f4a9d",
+      "ordinal": 8,
+      "source_line": 54,
+      "source_sha256": "0fc85f6aab555d712036acc1711713e9f2a0eb5d531da25600354a2c7c1f4a9d",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "43e9b3ac12daa6c425d1105fc013566ada166eba681b11b4f619f7251e53b526",
+      "ordinal": 9,
+      "source_line": 55,
+      "source_sha256": "43e9b3ac12daa6c425d1105fc013566ada166eba681b11b4f619f7251e53b526",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "c099a9d0d66d7caa47eddf9998daee0f30bf867c73343131b68178cb77236b57",
+      "ordinal": 10,
+      "source_line": 56,
+      "source_sha256": "c099a9d0d66d7caa47eddf9998daee0f30bf867c73343131b68178cb77236b57",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "ebd4aaad369c7bc6d908c001470ec14fb4ed6b9b47f06c1232bacc36207ac611",
+      "ordinal": 11,
+      "source_line": 57,
+      "source_sha256": "ebd4aaad369c7bc6d908c001470ec14fb4ed6b9b47f06c1232bacc36207ac611",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "51454f2b060658a23ffbe03a883b764b5311e2ffda790c763aa3fde6154aef8a",
+      "ordinal": 12,
+      "source_line": 58,
+      "source_sha256": "51454f2b060658a23ffbe03a883b764b5311e2ffda790c763aa3fde6154aef8a",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "5cce39ccbaf325c038005ed99fba4326bea7c8d043ead81e984ae3e5b86478a3",
+      "ordinal": 13,
+      "source_line": 59,
+      "source_sha256": "5cce39ccbaf325c038005ed99fba4326bea7c8d043ead81e984ae3e5b86478a3",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "cb38476865f35255aae79f940a0a5a2eb6d919b0cd7ef679e8496f526e283281",
+      "ordinal": 14,
+      "source_line": 60,
+      "source_sha256": "cb38476865f35255aae79f940a0a5a2eb6d919b0cd7ef679e8496f526e283281",
+      "step_id": "rincer-et-lancer-le-riz",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "0ffccebeaaf26b2bf5077e387319654400ca927d88494a79e394c7eba364bbe6",
+      "ordinal": 0,
+      "source_line": 63,
+      "source_sha256": "d6014e824a5a3f59e7c9447b9050ed6366b54531ae8688ccf2320f1dd3c10a77",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "3eb3dd8a4d44318d2e85b2fda9ea6dc4a69b9da3d9605305b1f44540283aa4e5",
+      "ordinal": 1,
+      "source_line": 64,
+      "source_sha256": "2dfb1b7fc462adf0e87d82358e1aa66398ac7cc9407f9e8d5c4135aba622ef2d",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "e278cd74704cae95fa5b501a7fca963d1ac131d50ac3bb01d6a896d00f87de76",
+      "ordinal": 2,
+      "source_line": 65,
+      "source_sha256": "e278cd74704cae95fa5b501a7fca963d1ac131d50ac3bb01d6a896d00f87de76",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "3a53bfcab049380eb210e0776589380bf669da65914a1142aff23e7a9cf428be",
+      "ordinal": 3,
+      "source_line": 66,
+      "source_sha256": "3a53bfcab049380eb210e0776589380bf669da65914a1142aff23e7a9cf428be",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "22d1c713f8330ffded73e576f365e3273ca2f0f3082f1a1260f15e3b592a60bb",
+      "ordinal": 4,
+      "source_line": 67,
+      "source_sha256": "22d1c713f8330ffded73e576f365e3273ca2f0f3082f1a1260f15e3b592a60bb",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "117e2732eebb996f93468f665f62fa5dd3b419c0f2993c5de97fc083285377c2",
+      "ordinal": 5,
+      "source_line": 68,
+      "source_sha256": "117e2732eebb996f93468f665f62fa5dd3b419c0f2993c5de97fc083285377c2",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "e9355694ce9f47fc74671f723d00320d1ebfe65346046d0e23a0027c9c159e25",
+      "ordinal": 6,
+      "source_line": 69,
+      "source_sha256": "e9355694ce9f47fc74671f723d00320d1ebfe65346046d0e23a0027c9c159e25",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "6b8918f33feb66efc298235cc9fb97cba3824e1fdb1882328b02ff42a43c41fe",
+      "ordinal": 7,
+      "source_line": 70,
+      "source_sha256": "6b8918f33feb66efc298235cc9fb97cba3824e1fdb1882328b02ff42a43c41fe",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "7635b072448bacf57017545a4a1c5d5a25f4d95fb131dc42d1dd1cf5ea391cad",
+      "ordinal": 8,
+      "source_line": 71,
+      "source_sha256": "7635b072448bacf57017545a4a1c5d5a25f4d95fb131dc42d1dd1cf5ea391cad",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "cecf9c8c1edff1a7378ddab7ef41981d653fa7370fcba776d3a40af94454cfe7",
+      "ordinal": 9,
+      "source_line": 72,
+      "source_sha256": "cecf9c8c1edff1a7378ddab7ef41981d653fa7370fcba776d3a40af94454cfe7",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "92c56289891f06b0cfe98b5a7482d8f2d0d68b59c66ed3494285e8817ac8cfe7",
+      "ordinal": 10,
+      "source_line": 73,
+      "source_sha256": "92c56289891f06b0cfe98b5a7482d8f2d0d68b59c66ed3494285e8817ac8cfe7",
+      "step_id": "preparer-le-chimichurri",
+      "temperatures": [],
+      "timers": [
+        "15 min"
+      ]
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "b4191c6a5153db4d6419744d1f6d58cbce8f53ee8293cc8133dbde71b21cf466",
+      "ordinal": 0,
+      "source_line": 76,
+      "source_sha256": "b4191c6a5153db4d6419744d1f6d58cbce8f53ee8293cc8133dbde71b21cf466",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "32735bf3a247160f19bde030418065751aa3fbb664e4e4fab1afab849f702ad8",
+      "ordinal": 1,
+      "source_line": 77,
+      "source_sha256": "32735bf3a247160f19bde030418065751aa3fbb664e4e4fab1afab849f702ad8",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "a66f6aff83e86494bd0f76312627f41696a18528146f1bf63965d3f9ae0555c2",
+      "ordinal": 2,
+      "source_line": 78,
+      "source_sha256": "a66f6aff83e86494bd0f76312627f41696a18528146f1bf63965d3f9ae0555c2",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "0ae83c6da3bf0cf39c3586ba2ff40fbdc667ab1c6c19d00aa55cab6dc1b10f26",
+      "ordinal": 3,
+      "source_line": 79,
+      "source_sha256": "0ae83c6da3bf0cf39c3586ba2ff40fbdc667ab1c6c19d00aa55cab6dc1b10f26",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "bc8956946fd94cce979513d56da0a7105210e939c8ca57187bad054eb9f28d37",
+      "ordinal": 4,
+      "source_line": 80,
+      "source_sha256": "bc8956946fd94cce979513d56da0a7105210e939c8ca57187bad054eb9f28d37",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "ce1111fabf7b170bed65aff9118049c5644416cc42d84b66284e40ad683154dd",
+      "ordinal": 5,
+      "source_line": 81,
+      "source_sha256": "ce1111fabf7b170bed65aff9118049c5644416cc42d84b66284e40ad683154dd",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "a673adc3d1d32d52a04673a10c3a34f85953a0927c164a98f867789971ef1b33",
+      "ordinal": 6,
+      "source_line": 82,
+      "source_sha256": "a673adc3d1d32d52a04673a10c3a34f85953a0927c164a98f867789971ef1b33",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "2e7af4e0e65afa13f83f0e345c990692d396d11b2b8491fba3ed28f9095880bb",
+      "ordinal": 7,
+      "source_line": 83,
+      "source_sha256": "2e7af4e0e65afa13f83f0e345c990692d396d11b2b8491fba3ed28f9095880bb",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "659cbbfe154507a5133932a1cafb599c224a2c3997f2ddd0837aaf5d23efca87",
+      "ordinal": 8,
+      "source_line": 84,
+      "source_sha256": "659cbbfe154507a5133932a1cafb599c224a2c3997f2ddd0837aaf5d23efca87",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "4ea043ff20a277fff821aec5745c4443dfef1b353b44b79a174b5609067303d6",
+      "ordinal": 9,
+      "source_line": 85,
+      "source_sha256": "4ea043ff20a277fff821aec5745c4443dfef1b353b44b79a174b5609067303d6",
+      "step_id": "parer-les-curs-et-preparer-le-glacage",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "5d406523e9529d942777dbb5f47795876c1adb083adb081e2f190117908cd1bd",
+      "ordinal": 0,
+      "source_line": 88,
+      "source_sha256": "5d406523e9529d942777dbb5f47795876c1adb083adb081e2f190117908cd1bd",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "d6332d14fc6b9a8102fd6c18a3b98125502cc9247fdf6fb92e4cfbd8792f9673",
+      "ordinal": 1,
+      "source_line": 89,
+      "source_sha256": "d6332d14fc6b9a8102fd6c18a3b98125502cc9247fdf6fb92e4cfbd8792f9673",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "144886566dfd7785628129b7da19b040ae30964466620f21f76e720d69d95010",
+      "ordinal": 2,
+      "source_line": 90,
+      "source_sha256": "144886566dfd7785628129b7da19b040ae30964466620f21f76e720d69d95010",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "465967a6d52061f1294fbdee30ef8f710db2ef9603ec32de24298f1d155910d9",
+      "ordinal": 3,
+      "source_line": 91,
+      "source_sha256": "465967a6d52061f1294fbdee30ef8f710db2ef9603ec32de24298f1d155910d9",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "a9904761f3291d3955a58dbcb49157500149123b0b0c156bae4fc2fb35c2185c",
+      "ordinal": 4,
+      "source_line": 92,
+      "source_sha256": "a9904761f3291d3955a58dbcb49157500149123b0b0c156bae4fc2fb35c2185c",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "0d66851e77dae74953af76622134313b2cbc4c87275db039272b7ccab85c0479",
+      "ordinal": 5,
+      "source_line": 93,
+      "source_sha256": "0d66851e77dae74953af76622134313b2cbc4c87275db039272b7ccab85c0479",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": [
+        "30 s"
+      ]
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "9d06fbca5af41f6e332f1273e0e4d967937dc3590acd2fe53f0877c7cc59d915",
+      "ordinal": 6,
+      "source_line": 94,
+      "source_sha256": "9d06fbca5af41f6e332f1273e0e4d967937dc3590acd2fe53f0877c7cc59d915",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "6fb6ef67f18ea06d086eae7ecbc4f8933cf470d287f12457445c8bc25a81286f",
+      "ordinal": 7,
+      "source_line": 95,
+      "source_sha256": "6fb6ef67f18ea06d086eae7ecbc4f8933cf470d287f12457445c8bc25a81286f",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 1,
+      "native_sha256": "a5d02fa8c7d9cdc0c50ac6306dc300e181a6ac16a6a8321b87acfd7913e1150a",
+      "ordinal": 8,
+      "source_line": 96,
+      "source_sha256": "a5d02fa8c7d9cdc0c50ac6306dc300e181a6ac16a6a8321b87acfd7913e1150a",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "bc30669d3a74fa413dc0d04aaa7073d3b4c6a6fb27f062fffd874544126a9744",
+      "ordinal": 9,
+      "source_line": 97,
+      "source_sha256": "bc30669d3a74fa413dc0d04aaa7073d3b4c6a6fb27f062fffd874544126a9744",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "d636a777e61f6db5f6394eb8820eea022d37e7e9e405122ec1bcbc3fcd8a64ef",
+      "ordinal": 10,
+      "source_line": 98,
+      "source_sha256": "c6ded7fbf7426dca6c98e22fed3b697ad5a0147b8f392d3f308688d9dc4e98e2",
+      "step_id": "saisir-et-laquer-les-curs",
+      "temperatures": [
+        "74 C à cœur"
+      ],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "632f8943e68acd747f4046be3a5fb3187f36d325ea0733b40cbba0e3181a2503",
+      "ordinal": 0,
+      "source_line": 101,
+      "source_sha256": "632f8943e68acd747f4046be3a5fb3187f36d325ea0733b40cbba0e3181a2503",
+      "step_id": "aerer-et-servir",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "1f2c93d901982bcbabab058c6b775987298a72dfc5885c7aee1d0972a3faafe8",
+      "ordinal": 1,
+      "source_line": 102,
+      "source_sha256": "1f2c93d901982bcbabab058c6b775987298a72dfc5885c7aee1d0972a3faafe8",
+      "step_id": "aerer-et-servir",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "383a49b0bf261330e93d43856207aaa774dbf67bd600b2355cd6cbddced6b73d",
+      "ordinal": 2,
+      "source_line": 103,
+      "source_sha256": "383a49b0bf261330e93d43856207aaa774dbf67bd600b2355cd6cbddced6b73d",
+      "step_id": "aerer-et-servir",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "fcf3319faf7bd3c10174d083278d5d5d2f495eda68b00a6c1a46598c24ea3762",
+      "ordinal": 3,
+      "source_line": 104,
+      "source_sha256": "fcf3319faf7bd3c10174d083278d5d5d2f495eda68b00a6c1a46598c24ea3762",
+      "step_id": "aerer-et-servir",
+      "temperatures": [],
+      "timers": []
+    },
+    {
+      "ingredient_occurrences": 0,
+      "native_sha256": "1673d2d48cfcf0b84d63e2789ed8ed7dd4c899b3c7a684189651c70979e128e5",
+      "ordinal": 4,
+      "source_line": 105,
+      "source_sha256": "1673d2d48cfcf0b84d63e2789ed8ed7dd4c899b3c7a684189651c70979e128e5",
+      "step_id": "aerer-et-servir",
+      "temperatures": [],
+      "timers": []
+    }
+  ],
+  "version": 1
+}

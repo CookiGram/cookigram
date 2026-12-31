@@ -1,0 +1,318 @@
+{
+  "appliances_source": {
+    "air_fryer": [
+      "standard"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "8d71fc4702eef3d88a8a15def20cdb75597d733f47ac5ce4125549295ce6182e",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "b9c7bcea3bf0000674cdce9800b41f0c5e453e9a01da63ead57986705a462276",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "date_modified",
+    "date_published",
+    "description",
+    "image",
+    "image_credit",
+    "image_generation",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "scaling",
+    "source",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "air_fryer": [
+          "standard"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Anna Glover",
+        "cookigram_recipe_id": "air-fryer-ailes-poulet-croustillantes",
+        "cookigram_source_blob": "f7c7be31660b783da15ef3c5e6021f179cfb8dcf",
+        "cookigram_variant_id": "default",
+        "description": "Ailes de poulet dorées et croustillantes à l’air fryer, relevées d’ail et d’épices pour un partage convivial.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "5 min",
+        "source": "https://www.bbcgoodfood.com/recipes/air-fried-chicken-wings/",
+        "tags": [
+          "air-fryer",
+          "poulet",
+          "apéritif"
+        ],
+        "title": "Ailes de poulet croustillantes",
+        "total_time": "40 min"
+      },
+      "native_bytes": 1098,
+      "native_file": "native/air-fryer-ailes-poulet-croustillantes.gram",
+      "native_lines": 40,
+      "native_sha256": "5677044f6101b233e8ff712e5cf187ab08a03011f3b941dddb0bec94c6cab8f8",
+      "prep_time": "5 min",
+      "section_mapping": [
+        {
+          "action": "Assaisonner",
+          "origin": {
+            "line": 26,
+            "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram"
+          },
+          "section_index": 0,
+          "step_id": "assaisonner",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "ailes de poulet",
+                  "quantity": "1 kg"
+                }
+              ],
+              "kind": "substep",
+              "line": 27,
+              "native_unit_sha256": "18c6af37184a3bd93d73b99e436371548cbb96bcb070a79f37c9eb9ec767f5af",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "18c6af37184a3bd93d73b99e436371548cbb96bcb070a79f37c9eb9ec767f5af",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 28,
+              "native_unit_sha256": "f4570ec8a3fac812875d095042718d3ac9d5c6dd88c3ca92dfef5d2c54032737",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "f4570ec8a3fac812875d095042718d3ac9d5c6dd88c3ca92dfef5d2c54032737",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile d'olive",
+                  "quantity": "1 c. à soupe"
+                }
+              ],
+              "kind": "substep",
+              "line": 29,
+              "native_unit_sha256": "767cc2f084fcb6079342d79f0d25f86e22246281892a97803ab6bcbcf57738b7",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "767cc2f084fcb6079342d79f0d25f86e22246281892a97803ab6bcbcf57738b7",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "1 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 30,
+              "native_unit_sha256": "6d6cfb4a74f2132ae2606e57dba8b68db560f6e64473c09a5136a4bbdd2262d3",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 3,
+              "section_index": 0,
+              "source_unit_sha256": "6d6cfb4a74f2132ae2606e57dba8b68db560f6e64473c09a5136a4bbdd2262d3",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "poivre moulu",
+                  "quantity": "1/2 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 31,
+              "native_unit_sha256": "25de3ae766879794fe4ac48e795d465e4473d8770e8fbb6245c0934513e510ee",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 4,
+              "section_index": 0,
+              "source_unit_sha256": "25de3ae766879794fe4ac48e795d465e4473d8770e8fbb6245c0934513e510ee",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "ail en poudre",
+                  "quantity": "1 c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 32,
+              "native_unit_sha256": "79c60cb7265ca3a42b18e1846281f0ecead224965138dfe8ad8fa4e5df57348d",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 5,
+              "section_index": 0,
+              "source_unit_sha256": "79c60cb7265ca3a42b18e1846281f0ecead224965138dfe8ad8fa4e5df57348d",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 33,
+              "native_unit_sha256": "688c6b59a1592c001622a2b110d1873b4be2471ec5fd5bb18d4a176380c267f4",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 6,
+              "section_index": 0,
+              "source_unit_sha256": "688c6b59a1592c001622a2b110d1873b4be2471ec5fd5bb18d4a176380c267f4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Cuire",
+          "origin": {
+            "line": 34,
+            "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram"
+          },
+          "section_index": 1,
+          "step_id": "cuire",
+          "units": [
+            {
+              "equipment": [
+                "panier air fryer"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 35,
+              "native_unit_sha256": "143c2da38ae29467d51c325468eb055b8b51c69a817bcfccf927b8ee69ffd9e5",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "143c2da38ae29467d51c325468eb055b8b51c69a817bcfccf927b8ee69ffd9e5",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 36,
+              "native_unit_sha256": "425773e67f305b931f32c0b4813dde8dc33852af2152475df011d9d800f29be6",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "425773e67f305b931f32c0b4813dde8dc33852af2152475df011d9d800f29be6",
+              "temperature": [
+                "200 C"
+              ],
+              "timers": [
+                "35 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 37,
+              "native_unit_sha256": "df3557ae83dd211bce7befbf8a294489b0f897ecec4fa21e251a249217fc3232",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "df3557ae83dd211bce7befbf8a294489b0f897ecec4fa21e251a249217fc3232",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 38,
+              "native_unit_sha256": "fc207379ad3ec04ae23ff0052d56f7f872f14ed899139b3aaa74aa8fd0cae609",
+              "origin": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+              "paragraph_index": 3,
+              "section_index": 1,
+              "source_unit_sha256": "fc207379ad3ec04ae23ff0052d56f7f872f14ed899139b3aaa74aa8fd0cae609",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "40 min",
+      "transforms": [],
+      "variant_context_as_recorded": null,
+      "variant_equipment_overlay": null,
+      "variant_id": "default",
+      "variant_ingredients_overlay": null,
+      "variant_name": null,
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 1510,
+  "recipe_id": "air-fryer-ailes-poulet-croustillantes",
+  "required_equipment": null,
+  "sample_reason": "simple equipment and timed recipe, historical min/max scaling",
+  "scaling_source": {
+    "enabled": true,
+    "max": 6,
+    "min": 2,
+    "step": 1
+  },
+  "source_appliances": null,
+  "source_as_recorded": "https://www.bbcgoodfood.com/recipes/air-fried-chicken-wings/",
+  "source_author": "Anna Glover",
+  "source_blob": "f7c7be31660b783da15ef3c5e6021f179cfb8dcf",
+  "source_path": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "0aa4348aab528b3f85b9041a84bb799656794440e03cf07e3d9af5d5957d7a78"
+}

@@ -1,0 +1,617 @@
+{
+  "appliances_source": {
+    "thermomix": [
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "28ef9da6486705524e1070078de94ee0ed752d756a0da6b54d5c15dde1c07b2c",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "flavors",
+    "conservation",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "f2eaf57cd127fd76b035dd27ce96490d602601f1b596c701c1d0a10ca0a6d066",
+  "fuel_requirements": null,
+  "help_receipt": {
+    "blob": "d7e28ab30ac3df69f98078d10cc4a8df258d754a",
+    "native_activation": false,
+    "refs": [
+      {
+        "exact_id_match": true,
+        "help_fields": [
+          "why",
+          "how"
+        ],
+        "mapped_id": "faire-revenir",
+        "review_status": "proposed",
+        "step_ref": "macro:03:faire-revenir",
+        "variant_id": "default"
+      },
+      {
+        "exact_id_match": true,
+        "help_fields": [
+          "why",
+          "how"
+        ],
+        "mapped_id": "mijoter-la-sauce",
+        "review_status": "proposed",
+        "step_ref": "macro:06:mijoter-la-sauce",
+        "variant_id": "default"
+      }
+    ],
+    "sha256": "0fcc4fd79c0a7834e4218301de6d2bbf03fb6f58033f49d406da33fca3c578d9",
+    "source_path": "pilot/step-enrichment/v0/pilot-541.yaml",
+    "source_recipe_sha_matches": true,
+    "status": "receipt-only; original product opt-in and source hash required",
+    "transferred_to_native_instructions": false
+  },
+  "ignored_prelude_receipts": [],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "conservation",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "source_appliances",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "existing-aid-reference-preserved-but-not-bound-to-native-ui"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "CookiGram (adaptation originale)",
+        "cookigram_recipe_id": "sauce-bolognaise-rapide",
+        "cookigram_source_blob": "0fabbaacc23e35150138c5019773fa4a28f9081b",
+        "cookigram_variant_id": "default",
+        "description": "Adaptation originale CookiGram inspirée de Cookidoo et Cookomix : sauce au bœuf, tomate et vin rouge en 50 minutes.",
+        "language": "fr",
+        "portions": 5,
+        "prep_time": "10 min",
+        "source": "https://cookidoo.fr/recipes/recipe/fr-FR/r154302",
+        "tags": [
+          "sauce",
+          "bolognaise",
+          "bœuf",
+          "tomate",
+          "thermomix",
+          "familial"
+        ],
+        "title": "Sauce bolognaise rapide",
+        "total_time": "50 min"
+      },
+      "native_bytes": 2286,
+      "native_file": "native/sauce-bolognaise-rapide.gram",
+      "native_lines": 70,
+      "native_sha256": "acf2bd193a59c4bca32e4b4d629288b1a0d8e2e848b14527bfb2cc51f1ca40e7",
+      "prep_time": "10 min",
+      "section_mapping": [
+        {
+          "action": "Préparer les légumes",
+          "origin": {
+            "line": 53,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 0,
+          "step_id": "preparer-les-legumes",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "oignon",
+                  "quantity": "120 g"
+                },
+                {
+                  "name": "carotte",
+                  "quantity": "100 g"
+                },
+                {
+                  "name": "branche de céleri",
+                  "quantity": "60 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 54,
+              "native_unit_sha256": "0117451a932855ce92b5b434ed053ce1e6d76992072377ea387d3480084f6298",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "0117451a932855ce92b5b434ed053ce1e6d76992072377ea387d3480084f6298",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 55,
+              "native_unit_sha256": "918ce9437011a08556e1e8c00a408899ddaf7e9cb735fef91c9a1498305f696c",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "918ce9437011a08556e1e8c00a408899ddaf7e9cb735fef91c9a1498305f696c",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "gousses d'ail",
+                  "quantity": "2"
+                }
+              ],
+              "kind": "substep",
+              "line": 56,
+              "native_unit_sha256": "70f1691c4ab20b4d231a874a64bda4d427cba8fad6a03aae92823166e4f1b1f6",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "70f1691c4ab20b4d231a874a64bda4d427cba8fad6a03aae92823166e4f1b1f6",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Hacher le soffritto",
+          "origin": {
+            "line": 58,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 1,
+          "step_id": "hacher-le-soffritto",
+          "units": [
+            {
+              "equipment": [
+                "bol Thermomix"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 59,
+              "native_unit_sha256": "69589591731df404f32bef0d01fd3053a50e7cbd623d2d29d2615a2010fad3a5",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "69589591731df404f32bef0d01fd3053a50e7cbd623d2d29d2615a2010fad3a5",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 60,
+              "native_unit_sha256": "5a85b792ddee026b2b4587f55493a253668ed395b4fb1bc75485c3d51cd63226",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "5a85b792ddee026b2b4587f55493a253668ed395b4fb1bc75485c3d51cd63226",
+              "temperature": [],
+              "timers": [
+                "5 s"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "spatule"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 61,
+              "native_unit_sha256": "d8498510a7c9a196eb7c6622d529e11fb57eaecb37daf4471a5d1c8002a13f72",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "d8498510a7c9a196eb7c6622d529e11fb57eaecb37daf4471a5d1c8002a13f72",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Faire revenir",
+          "origin": {
+            "line": 63,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 2,
+          "step_id": "faire-revenir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile d'olive",
+                  "quantity": "20 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 64,
+              "native_unit_sha256": "ee94f3a80ce6c235c446fafbb89cae4f75e144f0f8788f8d44ce43bd8b343810",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "ee94f3a80ce6c235c446fafbb89cae4f75e144f0f8788f8d44ce43bd8b343810",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "panier cuisson"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 65,
+              "native_unit_sha256": "37715523fe53fb4df6087ca2e2fc7ded94d00d12ccebe6ac27c09cf7e01ffc82",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "37715523fe53fb4df6087ca2e2fc7ded94d00d12ccebe6ac27c09cf7e01ffc82",
+              "temperature": [
+                "120 C"
+              ],
+              "timers": [
+                "5 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 66,
+              "native_unit_sha256": "8c37f60a6d75e5d52b50f5929e92f64a41cf33d685f9e3629bebc3d2159ee30f",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "8c37f60a6d75e5d52b50f5929e92f64a41cf33d685f9e3629bebc3d2159ee30f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Cuire le bœuf",
+          "origin": {
+            "line": 68,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 3,
+          "step_id": "cuire-le-buf",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "bœuf haché",
+                  "quantity": "500 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 69,
+              "native_unit_sha256": "1662bbd3314e1060608ab3b3026d31eb8e7ed1ba7486eabad038648182a034a1",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 3,
+              "source_unit_sha256": "1662bbd3314e1060608ab3b3026d31eb8e7ed1ba7486eabad038648182a034a1",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 70,
+              "native_unit_sha256": "0bb993d6d656d1a81d1f9dd54b7cffe07a4e78df010ab9ae35ea168086658c2f",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 3,
+              "source_unit_sha256": "0bb993d6d656d1a81d1f9dd54b7cffe07a4e78df010ab9ae35ea168086658c2f",
+              "temperature": [
+                "100 C"
+              ],
+              "timers": [
+                "7 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 71,
+              "native_unit_sha256": "a4ee435e79a1b52731f7469b9c9dec8fa489c5da91c731ddc7dd4e2beb4a82d4",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 3,
+              "source_unit_sha256": "a4ee435e79a1b52731f7469b9c9dec8fa489c5da91c731ddc7dd4e2beb4a82d4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Déglacer au vin",
+          "origin": {
+            "line": 73,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 4,
+          "step_id": "deglacer-au-vin",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vin rouge",
+                  "quantity": "80 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 74,
+              "native_unit_sha256": "c4ccf78da08434fa79faab3e3d1d7eca1324202e2f8d760c75a3bd89ea1fb7fe",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 4,
+              "source_unit_sha256": "c4ccf78da08434fa79faab3e3d1d7eca1324202e2f8d760c75a3bd89ea1fb7fe",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 75,
+              "native_unit_sha256": "c000331ccb05306f1c22694daaf35b5faf10d3f1df7fd62dc6fdfd65f7e8fe9a",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 4,
+              "source_unit_sha256": "c000331ccb05306f1c22694daaf35b5faf10d3f1df7fd62dc6fdfd65f7e8fe9a",
+              "temperature": [
+                "100 C"
+              ],
+              "timers": [
+                "3 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 76,
+              "native_unit_sha256": "3682454d51fb1c84ed821b192202416f7de34a6cfb43d568ce62197502a6c728",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 4,
+              "source_unit_sha256": "3682454d51fb1c84ed821b192202416f7de34a6cfb43d568ce62197502a6c728",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Mijoter la sauce",
+          "origin": {
+            "line": 78,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 5,
+          "step_id": "mijoter-la-sauce",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "coulis de tomate",
+                  "quantity": "500 g"
+                },
+                {
+                  "name": "concentré de tomate",
+                  "quantity": "40 g"
+                },
+                {
+                  "name": "feuille de laurier",
+                  "quantity": "1"
+                },
+                {
+                  "name": "origan séché",
+                  "quantity": "1 c. à café"
+                },
+                {
+                  "name": "sel",
+                  "quantity": "1/2 c. à café"
+                },
+                {
+                  "name": "poivre noir",
+                  "quantity": "2 pincées"
+                }
+              ],
+              "kind": "substep",
+              "line": 79,
+              "native_unit_sha256": "027d13515b91bafbe687220dac33dc0b38389029278e58a9d3a1e17b123efd6a",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 5,
+              "source_unit_sha256": "027d13515b91bafbe687220dac33dc0b38389029278e58a9d3a1e17b123efd6a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 80,
+              "native_unit_sha256": "5da6b0a9cc7042b7565863afa50699017e327a06b612a7acd15f4b952c331e39",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 5,
+              "source_unit_sha256": "5da6b0a9cc7042b7565863afa50699017e327a06b612a7acd15f4b952c331e39",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 81,
+              "native_unit_sha256": "6fc341a67e54d0ca9cb6a1b5a2a06c5913218858a4df35f94b17084ef5bfb3d1",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 2,
+              "section_index": 5,
+              "source_unit_sha256": "6fc341a67e54d0ca9cb6a1b5a2a06c5913218858a4df35f94b17084ef5bfb3d1",
+              "temperature": [
+                "100 C"
+              ],
+              "timers": [
+                "25 min"
+              ],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 82,
+              "native_unit_sha256": "edf0ea761c927318cc123ea9a13a649b11743350446ec50bdfad8da2cbd449c3",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 3,
+              "section_index": 5,
+              "source_unit_sha256": "edf0ea761c927318cc123ea9a13a649b11743350446ec50bdfad8da2cbd449c3",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Rectifier et servir",
+          "origin": {
+            "line": 84,
+            "origin": "recipes/sauce-bolognaise-rapide.gram"
+          },
+          "section_index": 6,
+          "step_id": "rectifier-et-servir",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 85,
+              "native_unit_sha256": "13704bc942c7ae589e40df9871843bac2e199de16c5e50223ba0bbfecf48d2b4",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 0,
+              "section_index": 6,
+              "source_unit_sha256": "13704bc942c7ae589e40df9871843bac2e199de16c5e50223ba0bbfecf48d2b4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 86,
+              "native_unit_sha256": "ae3d6c54163159b5d2eee01d6922f5aed7c494c588bb4f78323e00e1c57d8d37",
+              "origin": "recipes/sauce-bolognaise-rapide.gram",
+              "paragraph_index": 1,
+              "section_index": 6,
+              "source_unit_sha256": "ae3d6c54163159b5d2eee01d6922f5aed7c494c588bb4f78323e00e1c57d8d37",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "50 min",
+      "transforms": [],
+      "variant_context_as_recorded": null,
+      "variant_equipment_overlay": null,
+      "variant_id": "default",
+      "variant_ingredients_overlay": null,
+      "variant_name": null,
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    }
+  ],
+  "original_bytes": 3896,
+  "recipe_id": "sauce-bolognaise-rapide",
+  "required_equipment": [
+    "Thermomix TM5, TM6 ou TM7",
+    "Panier cuisson"
+  ],
+  "sample_reason": "exact opt-in #541 help receipt tied to source digest and step ID",
+  "scaling_source": {
+    "enabled": false,
+    "reason": "Quantités calibrées pour cinq portions et le bol Thermomix ; ne pas augmenter au-delà du repère maximal de remplissage."
+  },
+  "source_appliances": {
+    "thermomix": [
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "source_as_recorded": "https://cookidoo.fr/recipes/recipe/fr-FR/r154302",
+  "source_author": "CookiGram (adaptation originale)",
+  "source_blob": "0fabbaacc23e35150138c5019773fa4a28f9081b",
+  "source_path": "recipes/sauce-bolognaise-rapide.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "dc7e3062645b31f704caa48b3c05a3d02408b26e6dada451209ddd0204f6f5f6"
+}

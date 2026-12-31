@@ -1,0 +1,1963 @@
+{
+  "activation_eligible": false,
+  "checker": {
+    "compiled_files": [
+      "air-fryer-ailes-poulet-croustillantes.json",
+      "croquettes-de-poissons.json",
+      "overnight-oats-pomme-cannelle-chia.json",
+      "poulet-lentilles-moutarde.json",
+      "pulled-pork-fume-au-chene.json",
+      "risotto-champignons-thermomix.json",
+      "roti-de-porc-sauce-echalote--thermomix-varoma.json",
+      "salade-de-lentilles.json",
+      "sauce-bolognaise-rapide.json",
+      "sauce-mayonnaise--mixeur-plongeant.json",
+      "sauce-mayonnaise--thermomix.json",
+      "sheet-pan-poulet-citron-haricots-verts.json"
+    ],
+    "native_strict": {
+      "air-fryer-ailes-poulet-croustillantes.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "croquettes-de-poissons.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "overnight-oats-pomme-cannelle-chia.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "poulet-basquaise--cocotte-fonte.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 28,
+            "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "poulet-basquaise--thermomix.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 40,
+            "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g, coupées en hauts de cuisse et pilons}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "poulet-lentilles-moutarde.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "pulled-pork-fume-au-chene.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "risotto-champignons-thermomix.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "roti-de-porc-sauce-echalote--thermomix-varoma.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "salade-de-lentilles.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "sauce-bolognaise-rapide.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "sauce-mayonnaise--mixeur-plongeant.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "sauce-mayonnaise--thermomix.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      },
+      "sheet-pan-poulet-citron-haricots-verts.gram": {
+        "diagnostics": [],
+        "errors": 0,
+        "strict_pass": true,
+        "warnings": 0
+      }
+    },
+    "raw": {
+      "air-fryer-ailes-poulet-croustillantes.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 26,
+            "message": "Line 26, col 14:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "croquettes-de-poissons.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 38,
+            "message": "Line 38, col 22:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "overnight-oats-pomme-cannelle-chia.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 42,
+            "message": "Line 42, col 20:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "poulet-basquaise.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 71,
+            "message": "Line 71, col 53:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "poulet-lentilles-moutarde.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 36,
+            "message": "Line 36, col 11:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "pulled-pork-fume-au-chene.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 46,
+            "message": "Line 46, col 20:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "risotto-champignons-thermomix.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 45,
+            "message": "Line 45, col 18:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "roti-de-porc-sauce-echalote.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 71,
+            "message": "Line 71, col 64:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "salade-de-lentilles.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 47,
+            "message": "Line 47, col 44:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "sauce-bolognaise-rapide.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 53,
+            "message": "Line 53, col 23:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "sauce-mayonnaise.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 105,
+            "message": "Line 105, col 16:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      },
+      "sheet-pan-poulet-citron-haricots-verts.gram": {
+        "diagnostics": [
+          {
+            "code": "PARSE_ERROR",
+            "line": 36,
+            "message": "Line 36, col 31:",
+            "severity": "error"
+          }
+        ],
+        "errors": 1,
+        "strict_pass": false,
+        "warnings": 0
+      }
+    },
+    "repeat_poulet_same_bytes": true,
+    "runs": {
+      "build": {
+        "args": [
+          "build",
+          "accepted/*.gram",
+          "--skip-db",
+          "--no-mass-standardization",
+          "--no-yield-calculation",
+          "--no-nutrition-estimation",
+          "--output",
+          "compiled"
+        ],
+        "exit": 0,
+        "wall_seconds_observed": 1.038
+      },
+      "native": {
+        "args": [
+          "check",
+          "native/*.gram",
+          "--skip-db",
+          "--format",
+          "json"
+        ],
+        "exit": 1,
+        "wall_seconds_observed": 0.98
+      },
+      "raw": {
+        "args": [
+          "check",
+          "originals/*.gram",
+          "--skip-db",
+          "--format",
+          "json"
+        ],
+        "exit": 1,
+        "wall_seconds_observed": 0.957
+      },
+      "strict": {
+        "args": [
+          "check",
+          "native/*.gram",
+          "--skip-db",
+          "--strict",
+          "--format",
+          "json"
+        ],
+        "exit": 1,
+        "wall_seconds_observed": 0.874
+      },
+      "version": {
+        "args": [
+          "--version"
+        ],
+        "exit": 0,
+        "wall_seconds_observed": 0.169
+      }
+    }
+  },
+  "comparison": {
+    "amount_nominal-different": 2,
+    "amount_nominal-equal": 113,
+    "amount_non-comparable-unit": 5,
+    "amount_non-comparable-unquantified": 10,
+    "compiled_metadata_and_structure_verified": 12,
+    "compound_parts_visible": 2,
+    "core_macros_ids_verified": 60,
+    "core_substeps_mapped": 238,
+    "declared_vs_native_total_different": 12,
+    "equipment_occurrences_aligned": 26,
+    "explicit_optional_typed": 6,
+    "explicit_timer_different-or-untyped": 2,
+    "explicit_timer_equal": 31,
+    "flat_meta_equal": 108,
+    "ingredient_occurrences_aligned": 130,
+    "ingredient_range_endpoints_equal": 5,
+    "lifted_notes_exact": 40,
+    "native_macros_aligned": 54,
+    "native_paragraphs_aligned": 216,
+    "parallel_ids_preserved_receipt": 1,
+    "temperature_literal_preserved": 5,
+    "temperature_numeric_equal": 14,
+    "timer_range_endpoints_equal": 2,
+    "variant_context_exact": 3
+  },
+  "core_revision": "f86c6a197cb1450dcd26f971e67475ff33b476ce",
+  "diagnostic_only": true,
+  "footprint": {
+    "compiled_bytes_local_only": 180968,
+    "index_bytes": 5238,
+    "lexical_transforms": 49,
+    "native_bytes": 29989,
+    "per_recipe": [
+      {
+        "lexical_transforms": 7,
+        "methods": 1,
+        "native_bytes": 2853,
+        "receipt_bytes": 22963,
+        "recipe": "poulet-lentilles-moutarde",
+        "source_bytes": 3717
+      },
+      {
+        "lexical_transforms": 3,
+        "methods": 1,
+        "native_bytes": 2540,
+        "receipt_bytes": 21608,
+        "recipe": "roti-de-porc-sauce-echalote",
+        "source_bytes": 3758
+      },
+      {
+        "lexical_transforms": 4,
+        "methods": 2,
+        "native_bytes": 3979,
+        "receipt_bytes": 28726,
+        "recipe": "poulet-basquaise",
+        "source_bytes": 5051
+      },
+      {
+        "lexical_transforms": 4,
+        "methods": 2,
+        "native_bytes": 3276,
+        "receipt_bytes": 27710,
+        "recipe": "sauce-mayonnaise",
+        "source_bytes": 4581
+      },
+      {
+        "lexical_transforms": 8,
+        "methods": 1,
+        "native_bytes": 2413,
+        "receipt_bytes": 29612,
+        "recipe": "risotto-champignons-thermomix",
+        "source_bytes": 3602
+      },
+      {
+        "lexical_transforms": 0,
+        "methods": 1,
+        "native_bytes": 1098,
+        "receipt_bytes": 11643,
+        "recipe": "air-fryer-ailes-poulet-croustillantes",
+        "source_bytes": 1510
+      },
+      {
+        "lexical_transforms": 10,
+        "methods": 1,
+        "native_bytes": 2214,
+        "receipt_bytes": 23174,
+        "recipe": "sheet-pan-poulet-citron-haricots-verts",
+        "source_bytes": 2973
+      },
+      {
+        "lexical_transforms": 3,
+        "methods": 1,
+        "native_bytes": 3253,
+        "receipt_bytes": 23167,
+        "recipe": "pulled-pork-fume-au-chene",
+        "source_bytes": 4678
+      },
+      {
+        "lexical_transforms": 4,
+        "methods": 1,
+        "native_bytes": 2166,
+        "receipt_bytes": 21054,
+        "recipe": "croquettes-de-poissons",
+        "source_bytes": 2790
+      },
+      {
+        "lexical_transforms": 3,
+        "methods": 1,
+        "native_bytes": 1410,
+        "receipt_bytes": 14491,
+        "recipe": "overnight-oats-pomme-cannelle-chia",
+        "source_bytes": 2324
+      },
+      {
+        "lexical_transforms": 3,
+        "methods": 1,
+        "native_bytes": 2501,
+        "receipt_bytes": 20599,
+        "recipe": "salade-de-lentilles",
+        "source_bytes": 3668
+      },
+      {
+        "lexical_transforms": 0,
+        "methods": 1,
+        "native_bytes": 2286,
+        "receipt_bytes": 21612,
+        "recipe": "sauce-bolognaise-rapide",
+        "source_bytes": 3896
+      }
+    ],
+    "receipts_bytes": 266359,
+    "source_bytes": 42548
+  },
+  "limitations": [
+    "nominal quantity equality is not authoring or nutritional equivalence",
+    "no ingredient DB, mass/yield/nutrition, safety, variant selector or Cook Mode state qualified",
+    "active/passive and default per-paragraph/mise-en-place timing differ",
+    "tested scale does not qualify equipment capacity; out-of-bound acceptance proves missing gate"
+  ],
+  "local_tests": {
+    "ruff": "pass",
+    "stdlib_unittest": 7
+  },
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": null,
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 8,
+        "min": 2,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 7,
+        "amount_non-comparable-unit": 1,
+        "amount_non-comparable-unquantified": 3,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 5,
+        "core_substeps_mapped": 21,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "explicit_optional_typed": 1,
+        "explicit_timer_different-or-untyped": 2,
+        "explicit_timer_equal": 3,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 11,
+        "ingredient_range_endpoints_equal": 1,
+        "lifted_notes_exact": 4,
+        "native_macros_aligned": 5,
+        "native_paragraphs_aligned": 21,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_numeric_equal": 1,
+        "timer_range_endpoints_equal": 2
+      },
+      "declared_prep": "10 min",
+      "declared_total": "1 h 5 min",
+      "examples": [
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "huile d'olive",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "un filet",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "un filet",
+          "step": "mijoter-les-lentilles-a-decouvert"
+        },
+        {
+          "core_seconds": 1500,
+          "endpoint_match": true,
+          "kind": "timer-range",
+          "native_minutes": 22.5,
+          "native_range": {
+            "max": 25,
+            "min": 20
+          },
+          "native_schedule_nominal_minutes": 25,
+          "source": "20 à 25 min",
+          "step": "mijoter-les-lentilles-a-decouvert"
+        },
+        {
+          "core": 160.0,
+          "core_unit": "g",
+          "ingredient": "filets de poulet",
+          "kind": "amount-non-comparable-unit",
+          "native_nominal": 5.0,
+          "native_unit": "pièces",
+          "result": "non-comparable-unit",
+          "source_quantity": "5 pièces, environ 160 g chacun",
+          "step": "dorer-le-poulet"
+        },
+        {
+          "core_seconds": 600,
+          "endpoint_match": true,
+          "kind": "timer-range",
+          "native_minutes": 8.5,
+          "native_range": {
+            "max": 10,
+            "min": 7
+          },
+          "native_schedule_nominal_minutes": 10,
+          "source": "7 à 10 min",
+          "step": "terminer-la-cuisson"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "poivre moulu",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon le goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon le goût",
+          "step": "lier-la-sauce-et-servir"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "sel",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon le goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon le goût",
+          "step": "lier-la-sauce-et-servir"
+        }
+      ],
+      "file": "poulet-lentilles-moutarde.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "poulet-lentilles-moutarde",
+      "schedule": {
+        "declared_total_minutes": 65.0,
+        "difference_metric_minus_declared_minutes": 27.0,
+        "native_active_minutes": 72,
+        "native_metrics_total_minutes": 92,
+        "native_preparation_minutes": 20,
+        "native_scheduler_total_minutes": 96,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 8,
+        "min_portions": 2,
+        "note": "Base 5 portions. Ne pas multiplier les durées. Le volume d'eau affiché est un point de départ : ajuster selon l'évaporation et la taille de la cocotte. Émietter le cube pour doser la fraction affichée. Dorer le poulet en plusieurs fournées si nécessaire et utiliser une cocotte assez large pour finir la cuisson sans empiler les filets.",
+        "step": 1
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": false,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 12,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 4,
+        "core_substeps_mapped": 21,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 5,
+        "explicit_timer_equal": 4,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 12,
+        "lifted_notes_exact": 2,
+        "native_macros_aligned": 4,
+        "native_paragraphs_aligned": 21,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_literal_preserved": 3,
+        "temperature_numeric_equal": 1,
+        "variant_context_exact": 1
+      },
+      "declared_prep": "10 min",
+      "declared_total": "1 h 15 min",
+      "examples": [
+        {
+          "kind": "temperature-literal-no-control-equivalence",
+          "native_text": "Varoma",
+          "source": "Varoma"
+        },
+        {
+          "kind": "temperature-literal-no-control-equivalence",
+          "native_text": "Varoma",
+          "source": "Varoma"
+        },
+        {
+          "kind": "temperature-literal-no-control-equivalence",
+          "native_text": "Varoma",
+          "source": "Varoma"
+        }
+      ],
+      "file": "roti-de-porc-sauce-echalote--thermomix-varoma.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "roti-de-porc-sauce-echalote",
+      "schedule": {
+        "declared_total_minutes": 75.0,
+        "difference_metric_minus_declared_minutes": 43.08333333333333,
+        "native_active_minutes": 97.08333333333333,
+        "native_metrics_total_minutes": 118.08333333333333,
+        "native_preparation_minutes": 21,
+        "native_scheduler_total_minutes": 118.08333333333333,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": false,
+        "reason": "Cuisson vapeur d'une pièce entière au Varoma."
+      },
+      "variant_id": "thermomix-varoma"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 6,
+        "min": 2,
+        "step": 2
+      },
+      "counts": {
+        "core_macros_ids_verified": 3,
+        "core_substeps_mapped": 11,
+        "parallel_ids_preserved_receipt": 0
+      },
+      "declared_prep": "20 min",
+      "declared_total": "55 min",
+      "examples": [],
+      "file": "poulet-basquaise--thermomix.gram",
+      "issues": [
+        "native parse refused: preserve incompatible source"
+      ],
+      "native_strict_pass": false,
+      "parse_errors": 1,
+      "recipe_id": "poulet-basquaise",
+      "refused_diagnostics": [
+        {
+          "code": "PARSE_ERROR",
+          "line": 40,
+          "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g, coupées en hauts de cuisse et pilons}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+          "severity": "error"
+        }
+      ],
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 6,
+        "min_portions": 2,
+        "note": "Choisir des cuisses fermières coupées en deux (haut de cuisse et pilon).",
+        "step": 2
+      },
+      "variant_id": "thermomix"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 6,
+        "min": 2,
+        "step": 2
+      },
+      "counts": {
+        "core_macros_ids_verified": 3,
+        "core_substeps_mapped": 12,
+        "parallel_ids_preserved_receipt": 0
+      },
+      "declared_prep": "20 min",
+      "declared_total": "1 h 05 min",
+      "examples": [],
+      "file": "poulet-basquaise--cocotte-fonte.gram",
+      "issues": [
+        "native parse refused: preserve incompatible source"
+      ],
+      "native_strict_pass": false,
+      "parse_errors": 1,
+      "recipe_id": "poulet-basquaise",
+      "refused_diagnostics": [
+        {
+          "code": "PARSE_ERROR",
+          "line": 28,
+          "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+          "severity": "error"
+        }
+      ],
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 6,
+        "min_portions": 2,
+        "note": "Choisir des cuisses fermières coupées en deux (haut de cuisse et pilon).",
+        "step": 2
+      },
+      "variant_id": "cocotte-fonte"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 8,
+        "min": 2,
+        "step": 2
+      },
+      "counts": {
+        "amount_nominal-equal": 5,
+        "amount_non-comparable-unit": 1,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 2,
+        "core_substeps_mapped": 12,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "explicit_timer_equal": 1,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 6,
+        "ingredient_range_endpoints_equal": 1,
+        "lifted_notes_exact": 2,
+        "native_macros_aligned": 2,
+        "native_paragraphs_aligned": 12,
+        "parallel_ids_preserved_receipt": 0,
+        "variant_context_exact": 1
+      },
+      "declared_prep": "5 min",
+      "declared_total": "10 min",
+      "examples": [
+        {
+          "core": 1.0,
+          "core_unit": "pincée",
+          "ingredient": "poivre",
+          "kind": "amount-non-comparable-unit",
+          "native_nominal": 1.0,
+          "native_unit": "pincée moulue",
+          "result": "non-comparable-unit",
+          "source_quantity": "1 pincée moulue",
+          "step": "emulsion"
+        }
+      ],
+      "file": "sauce-mayonnaise--thermomix.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "sauce-mayonnaise",
+      "schedule": {
+        "declared_total_minutes": 10.0,
+        "difference_metric_minus_declared_minutes": 25.0,
+        "native_active_minutes": 24,
+        "native_metrics_total_minutes": 35,
+        "native_preparation_minutes": 11,
+        "native_scheduler_total_minutes": 35,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 8,
+        "min_portions": 2,
+        "note": "Garder le ratio huile-jaunes ; verser toujours en mince filet, surtout en grande quantité.",
+        "step": 2
+      },
+      "variant_id": "thermomix"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {},
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 8,
+        "min": 2,
+        "step": 2
+      },
+      "counts": {
+        "amount_nominal-equal": 5,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 3,
+        "core_substeps_mapped": 13,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 5,
+        "lifted_notes_exact": 2,
+        "native_macros_aligned": 3,
+        "native_paragraphs_aligned": 13,
+        "parallel_ids_preserved_receipt": 0,
+        "variant_context_exact": 1
+      },
+      "declared_prep": "5 min",
+      "declared_total": "5 min",
+      "examples": [],
+      "file": "sauce-mayonnaise--mixeur-plongeant.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "sauce-mayonnaise",
+      "schedule": {
+        "declared_total_minutes": 5.0,
+        "difference_metric_minus_declared_minutes": 31.0,
+        "native_active_minutes": 26,
+        "native_metrics_total_minutes": 36,
+        "native_preparation_minutes": 10,
+        "native_scheduler_total_minutes": 36,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 8,
+        "min_portions": 2,
+        "note": "Garder le ratio huile-jaunes ; verser toujours en mince filet, surtout en grande quantité.",
+        "step": 2
+      },
+      "variant_id": "mixeur-plongeant"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": false,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 12,
+        "amount_non-comparable-unit": 1,
+        "amount_non-comparable-unquantified": 1,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 7,
+        "core_substeps_mapped": 28,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "explicit_optional_typed": 2,
+        "explicit_timer_equal": 6,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 14,
+        "lifted_notes_exact": 8,
+        "native_macros_aligned": 7,
+        "native_paragraphs_aligned": 28,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_literal_preserved": 2,
+        "temperature_numeric_equal": 1
+      },
+      "declared_prep": "15 min",
+      "declared_total": "41 min",
+      "examples": [
+        {
+          "kind": "temperature-literal-no-control-equivalence",
+          "native_text": "Varoma",
+          "source": "Varoma"
+        },
+        {
+          "kind": "temperature-literal-no-control-equivalence",
+          "native_text": "Varoma",
+          "source": "Varoma"
+        },
+        {
+          "core": 0.5,
+          "core_unit": "c. à café",
+          "ingredient": "sel",
+          "kind": "amount-non-comparable-unit",
+          "native_nominal": 0.5,
+          "native_unit": "c. à café rase",
+          "result": "non-comparable-unit",
+          "source_quantity": "0,5 c. à café rase",
+          "step": "cuire-dans-le-bouillon"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "poivre moulu",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "au goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "au goût",
+          "step": "finir-et-servir"
+        }
+      ],
+      "file": "risotto-champignons-thermomix.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "risotto-champignons-thermomix",
+      "schedule": {
+        "declared_total_minutes": 41.0,
+        "difference_metric_minus_declared_minutes": 63.16666666666666,
+        "native_active_minutes": 73.16666666666667,
+        "native_metrics_total_minutes": 104.16666666666666,
+        "native_preparation_minutes": 31,
+        "native_scheduler_total_minutes": 104.16666666666666,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": false,
+        "reason": "Quantités et volume de liquide calibrés pour quatre portions et la capacité du bol Thermomix ; une autre échelle n'est pas validée."
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "air_fryer": [
+          "standard"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 5,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 2,
+        "core_substeps_mapped": 11,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "explicit_timer_equal": 1,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 5,
+        "native_macros_aligned": 2,
+        "native_paragraphs_aligned": 11,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_numeric_equal": 1
+      },
+      "declared_prep": "5 min",
+      "declared_total": "40 min",
+      "examples": [],
+      "file": "air-fryer-ailes-poulet-croustillantes.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "air-fryer-ailes-poulet-croustillantes",
+      "schedule": {
+        "declared_total_minutes": 40.0,
+        "difference_metric_minus_declared_minutes": 21.0,
+        "native_active_minutes": 55,
+        "native_metrics_total_minutes": 61,
+        "native_preparation_minutes": 6,
+        "native_scheduler_total_minutes": 61,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max": 6,
+        "min": 2,
+        "step": 1
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": null,
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 6,
+        "min": 3,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 12,
+        "amount_non-comparable-unit": 1,
+        "amount_non-comparable-unquantified": 6,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 4,
+        "core_substeps_mapped": 16,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 2,
+        "explicit_timer_equal": 3,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 19,
+        "ingredient_range_endpoints_equal": 3,
+        "lifted_notes_exact": 9,
+        "native_macros_aligned": 4,
+        "native_paragraphs_aligned": 16,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_numeric_equal": 2
+      },
+      "declared_prep": "15 min",
+      "declared_total": "1 h 15 min",
+      "examples": [
+        {
+          "core": 5.5,
+          "core_unit": "pièce",
+          "ingredient": "pommes de terre",
+          "kind": "amount-non-comparable-unit",
+          "native_nominal": 5.5,
+          "native_unit": "petites",
+          "result": "non-comparable-unit",
+          "source_quantity": "5 à 6 petites, coupées en quartiers",
+          "step": "precuire-les-pommes-de-terre"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "sel",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon goût",
+          "step": "precuire-les-pommes-de-terre"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "poivre moulu",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon goût",
+          "step": "precuire-les-pommes-de-terre"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "jus de citron",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": 1.0,
+          "native_unit": "citron",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "1 citron",
+          "step": "assaisonner-le-poulet"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "zeste de citron",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": 1.0,
+          "native_unit": "citron",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "1 citron",
+          "step": "assaisonner-le-poulet"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "sel",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon goût",
+          "step": "assaisonner-le-poulet"
+        },
+        {
+          "core": null,
+          "core_unit": "",
+          "ingredient": "poivre moulu",
+          "kind": "amount-non-comparable-unquantified",
+          "native_nominal": null,
+          "native_unit": "selon goût",
+          "result": "non-comparable-unquantified",
+          "source_quantity": "selon goût",
+          "step": "assaisonner-le-poulet"
+        }
+      ],
+      "file": "sheet-pan-poulet-citron-haricots-verts.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "sheet-pan-poulet-citron-haricots-verts",
+      "schedule": {
+        "declared_total_minutes": 75.0,
+        "difference_metric_minus_declared_minutes": 47.0,
+        "native_active_minutes": 86,
+        "native_metrics_total_minutes": 122,
+        "native_preparation_minutes": 36,
+        "native_scheduler_total_minutes": 122,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 6,
+        "min_portions": 3,
+        "note": "Conserver une seule couche sur la plaque ; utiliser deux plaques au-delà de six portions.",
+        "step": 1
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "barbecue": [
+          "charcoal_kettle"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": false,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-different": 2,
+        "amount_nominal-equal": 8,
+        "compiled_metadata_and_structure_verified": 1,
+        "compound_parts_visible": 2,
+        "core_macros_ids_verified": 7,
+        "core_substeps_mapped": 23,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 3,
+        "explicit_timer_equal": 1,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 10,
+        "lifted_notes_exact": 3,
+        "native_macros_aligned": 7,
+        "native_paragraphs_aligned": 23,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_numeric_equal": 4
+      },
+      "declared_prep": "20 min",
+      "declared_total": "22 h 20 min",
+      "examples": [
+        {
+          "core": 1.0,
+          "core_unit": "c. à soupe",
+          "ingredient": "sucre roux",
+          "kind": "amount-nominal-different",
+          "native_nominal": 4.75,
+          "native_unit": "c. à café",
+          "result": "nominal-different",
+          "source_quantity": "1 c. à soupe + 1 3/4 c. à café",
+          "step": "preparer-le-melange-depices"
+        },
+        {
+          "core": 1.0,
+          "core_unit": "c. à soupe",
+          "ingredient": "sucre roux",
+          "kind": "explicit-compound",
+          "native_nominal": 4.75,
+          "native_parts": [
+            {
+              "qty": 1,
+              "unit": "c. à soupe"
+            },
+            {
+              "qty": {
+                "denominator": 4,
+                "numerator": 7,
+                "text": "1 3/4",
+                "type": "fraction",
+                "value": 1.75
+              },
+              "unit": "c. à café"
+            }
+          ],
+          "native_unit": "c. à café",
+          "result": "nominal-different",
+          "source": "1 c. à soupe + 1 3/4 c. à café"
+        },
+        {
+          "core": 1.0,
+          "core_unit": "c. à soupe",
+          "ingredient": "sucre",
+          "kind": "amount-nominal-different",
+          "native_nominal": 4.75,
+          "native_unit": "c. à café",
+          "result": "nominal-different",
+          "source_quantity": "1 c. à soupe + 1 3/4 c. à café",
+          "step": "preparer-le-melange-depices"
+        },
+        {
+          "core": 1.0,
+          "core_unit": "c. à soupe",
+          "ingredient": "sucre",
+          "kind": "explicit-compound",
+          "native_nominal": 4.75,
+          "native_parts": [
+            {
+              "qty": 1,
+              "unit": "c. à soupe"
+            },
+            {
+              "qty": {
+                "denominator": 4,
+                "numerator": 7,
+                "text": "1 3/4",
+                "type": "fraction",
+                "value": 1.75
+              },
+              "unit": "c. à café"
+            }
+          ],
+          "native_unit": "c. à café",
+          "result": "nominal-different",
+          "source": "1 c. à soupe + 1 3/4 c. à café"
+        }
+      ],
+      "file": "pulled-pork-fume-au-chene.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "pulled-pork-fume-au-chene",
+      "schedule": {
+        "declared_total_minutes": 1340.0,
+        "difference_metric_minus_declared_minutes": -557.0,
+        "native_active_minutes": 764,
+        "native_metrics_total_minutes": 783,
+        "native_preparation_minutes": 19,
+        "native_scheduler_total_minutes": 783,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": false,
+        "reason": "La masse et la géométrie de l'épaule ainsi que la durée de combustion du serpent de briquettes ne se multiplient pas linéairement."
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 13,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 4,
+        "core_substeps_mapped": 20,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 4,
+        "explicit_optional_typed": 1,
+        "explicit_timer_equal": 4,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 13,
+        "lifted_notes_exact": 4,
+        "native_macros_aligned": 4,
+        "native_paragraphs_aligned": 20,
+        "parallel_ids_preserved_receipt": 0
+      },
+      "declared_prep": "20 min",
+      "declared_total": "1 h 30 min",
+      "examples": [],
+      "file": "croquettes-de-poissons.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "croquettes-de-poissons",
+      "schedule": {
+        "declared_total_minutes": 90.0,
+        "difference_metric_minus_declared_minutes": 31.316666666666663,
+        "native_active_minutes": 96.31666666666666,
+        "native_metrics_total_minutes": 121.31666666666666,
+        "native_preparation_minutes": 25,
+        "native_scheduler_total_minutes": 121.31666666666666,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": null,
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 4,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 8,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 6,
+        "core_substeps_mapped": 10,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 1,
+        "explicit_optional_typed": 2,
+        "explicit_timer_equal": 1,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 8,
+        "lifted_notes_exact": 3,
+        "native_macros_aligned": 6,
+        "native_paragraphs_aligned": 10,
+        "parallel_ids_preserved_receipt": 0
+      },
+      "declared_prep": "5 min",
+      "declared_total": "6 h 05 min",
+      "examples": [],
+      "file": "overnight-oats-pomme-cannelle-chia.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "overnight-oats-pomme-cannelle-chia",
+      "schedule": {
+        "declared_total_minutes": 365.0,
+        "difference_metric_minus_declared_minutes": 28.0,
+        "native_active_minutes": 378,
+        "native_metrics_total_minutes": 393,
+        "native_preparation_minutes": 15,
+        "native_scheduler_total_minutes": 393,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 4,
+        "min_portions": 1,
+        "note": "Multiplier les ingrédients et préparer chaque portion dans un bocal séparé ; conserver le repos d'au moins 6 h.",
+        "step": 1
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": null,
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": true,
+        "max": 8,
+        "min": 2,
+        "step": 2
+      },
+      "counts": {
+        "amount_nominal-equal": 13,
+        "amount_non-comparable-unit": 1,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 3,
+        "core_substeps_mapped": 19,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 3,
+        "explicit_timer_equal": 2,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 14,
+        "lifted_notes_exact": 3,
+        "native_macros_aligned": 3,
+        "native_paragraphs_aligned": 20,
+        "parallel_ids_preserved_receipt": 1
+      },
+      "declared_prep": "10 min",
+      "declared_total": "35 min",
+      "examples": [
+        {
+          "core": 10.0,
+          "core_unit": "branche",
+          "ingredient": "persil frais",
+          "kind": "amount-non-comparable-unit",
+          "native_nominal": 10.0,
+          "native_unit": "branches",
+          "result": "non-comparable-unit",
+          "source_quantity": "10 branches, effeuillées",
+          "step": "preparer-la-vinaigrette-tiede-au-saladier"
+        }
+      ],
+      "file": "salade-de-lentilles.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "salade-de-lentilles",
+      "schedule": {
+        "declared_total_minutes": 35.0,
+        "difference_metric_minus_declared_minutes": 55.0,
+        "native_active_minutes": 67,
+        "native_metrics_total_minutes": 90,
+        "native_preparation_minutes": 23,
+        "native_scheduler_total_minutes": 90,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": true,
+        "max_portions": 8,
+        "min_portions": 2,
+        "note": "Doubler ou diviser les quantités de lentilles et de garniture selon le nombre de convives.",
+        "step": 2
+      },
+      "variant_id": "default"
+    },
+    {
+      "activation_eligible": false,
+      "appliances_preserved_in_receipt": {
+        "thermomix": [
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "core_method_id_order_verified": true,
+      "core_scaling": {
+        "enabled": false,
+        "max": 12,
+        "min": 1,
+        "step": 1
+      },
+      "counts": {
+        "amount_nominal-equal": 13,
+        "compiled_metadata_and_structure_verified": 1,
+        "core_macros_ids_verified": 7,
+        "core_substeps_mapped": 21,
+        "declared_vs_native_total_different": 1,
+        "equipment_occurrences_aligned": 3,
+        "explicit_timer_equal": 5,
+        "flat_meta_equal": 9,
+        "ingredient_occurrences_aligned": 13,
+        "native_macros_aligned": 7,
+        "native_paragraphs_aligned": 21,
+        "parallel_ids_preserved_receipt": 0,
+        "temperature_numeric_equal": 4
+      },
+      "declared_prep": "10 min",
+      "declared_total": "50 min",
+      "examples": [],
+      "file": "sauce-bolognaise-rapide.gram",
+      "issues": [],
+      "native_strict_pass": true,
+      "parse_errors": 0,
+      "recipe_id": "sauce-bolognaise-rapide",
+      "schedule": {
+        "declared_total_minutes": 50.0,
+        "difference_metric_minus_declared_minutes": 38.08333333333333,
+        "native_active_minutes": 72.08333333333334,
+        "native_metrics_total_minutes": 88.08333333333333,
+        "native_preparation_minutes": 16,
+        "native_scheduler_total_minutes": 88.08333333333333,
+        "qualification": "different inferred model; not measured cooking duration"
+      },
+      "source_scaling": {
+        "enabled": false,
+        "reason": "Quantités calibrées pour cinq portions et le bol Thermomix ; ne pas augmenter au-delà du repère maximal de remplissage."
+      },
+      "variant_id": "default"
+    }
+  ],
+  "non_publication": {
+    "contract_1.2.0": "pass",
+    "experiment_or_gram_paths_in_site": 0,
+    "generated_surface_check": "pass",
+    "image_audit": "pass",
+    "pinned_public_builder": "pass",
+    "public_frontmatter_lint_warn_only": "pass",
+    "published_snapshot_recipe_count": 280,
+    "recipes_json_sha256": "df2a1283d3145e6b43d3cb9cb1e6ee4c4778a5afe15fcf952b96712c13c9eb8e",
+    "same_recipe_json_bytes_as_published_snapshot": true,
+    "source_guard": "pass"
+  },
+  "scale_witness": {
+    "poulet-lentilles-moutarde.gram": {
+      "10-outside": {
+        "exit": 0,
+        "items": [
+          {
+            "name": "lentilles vertes",
+            "qty": 750,
+            "unit": "g"
+          },
+          {
+            "name": "oignons",
+            "qty": 4,
+            "unit": "pièces"
+          },
+          {
+            "name": "carottes",
+            "qty": 4,
+            "unit": "pièces"
+          },
+          {
+            "name": "huile d'olive",
+            "qty": null,
+            "unit": "un filet"
+          },
+          {
+            "name": "eau",
+            "qty": 2.4,
+            "unit": "l"
+          },
+          {
+            "name": "cube de bouillon de volaille",
+            "qty": 2,
+            "unit": "pièce"
+          },
+          {
+            "name": "filets de poulet",
+            "qty": 10,
+            "unit": "pièces"
+          },
+          {
+            "name": "moutarde",
+            "qty": 4,
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "crème",
+            "qty": {
+              "range": {
+                "max": 10,
+                "min": 8
+              },
+              "type": "range",
+              "value": 9
+            },
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "poivre moulu",
+            "qty": null,
+            "unit": "selon le goût"
+          },
+          {
+            "name": "sel",
+            "qty": null,
+            "unit": "selon le goût"
+          }
+        ],
+        "portions": "10",
+        "timers": [
+          {
+            "minutes": 5,
+            "range": null,
+            "raw": "5 min"
+          },
+          {
+            "minutes": 22.5,
+            "range": {
+              "max": 25,
+              "min": 20
+            },
+            "raw": "20-25 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 8.5,
+            "range": {
+              "max": 10,
+              "min": 7
+            },
+            "raw": "7-10 min"
+          }
+        ]
+      },
+      "2": {
+        "exit": 0,
+        "items": [
+          {
+            "name": "lentilles vertes",
+            "qty": 150,
+            "unit": "g"
+          },
+          {
+            "name": "oignons",
+            "qty": 0.8,
+            "unit": "pièces"
+          },
+          {
+            "name": "carottes",
+            "qty": 0.8,
+            "unit": "pièces"
+          },
+          {
+            "name": "huile d'olive",
+            "qty": null,
+            "unit": "un filet"
+          },
+          {
+            "name": "eau",
+            "qty": 0.48,
+            "unit": "l"
+          },
+          {
+            "name": "cube de bouillon de volaille",
+            "qty": 0.4,
+            "unit": "pièce"
+          },
+          {
+            "name": "filets de poulet",
+            "qty": 2,
+            "unit": "pièces"
+          },
+          {
+            "name": "moutarde",
+            "qty": 0.8,
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "crème",
+            "qty": {
+              "range": {
+                "max": 2,
+                "min": 1.6
+              },
+              "type": "range",
+              "value": 1.8
+            },
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "poivre moulu",
+            "qty": null,
+            "unit": "selon le goût"
+          },
+          {
+            "name": "sel",
+            "qty": null,
+            "unit": "selon le goût"
+          }
+        ],
+        "portions": "2",
+        "timers": [
+          {
+            "minutes": 5,
+            "range": null,
+            "raw": "5 min"
+          },
+          {
+            "minutes": 22.5,
+            "range": {
+              "max": 25,
+              "min": 20
+            },
+            "raw": "20-25 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 8.5,
+            "range": {
+              "max": 10,
+              "min": 7
+            },
+            "raw": "7-10 min"
+          }
+        ]
+      },
+      "8": {
+        "exit": 0,
+        "items": [
+          {
+            "name": "lentilles vertes",
+            "qty": 600,
+            "unit": "g"
+          },
+          {
+            "name": "oignons",
+            "qty": 3.2,
+            "unit": "pièces"
+          },
+          {
+            "name": "carottes",
+            "qty": 3.2,
+            "unit": "pièces"
+          },
+          {
+            "name": "huile d'olive",
+            "qty": null,
+            "unit": "un filet"
+          },
+          {
+            "name": "eau",
+            "qty": 1.92,
+            "unit": "l"
+          },
+          {
+            "name": "cube de bouillon de volaille",
+            "qty": 1.6,
+            "unit": "pièce"
+          },
+          {
+            "name": "filets de poulet",
+            "qty": 8,
+            "unit": "pièces"
+          },
+          {
+            "name": "moutarde",
+            "qty": 3.2,
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "crème",
+            "qty": {
+              "range": {
+                "max": 8,
+                "min": 6.4
+              },
+              "type": "range",
+              "value": 7.2
+            },
+            "unit": "c. à soupe"
+          },
+          {
+            "name": "poivre moulu",
+            "qty": null,
+            "unit": "selon le goût"
+          },
+          {
+            "name": "sel",
+            "qty": null,
+            "unit": "selon le goût"
+          }
+        ],
+        "portions": "8",
+        "timers": [
+          {
+            "minutes": 5,
+            "range": null,
+            "raw": "5 min"
+          },
+          {
+            "minutes": 22.5,
+            "range": {
+              "max": 25,
+              "min": 20
+            },
+            "raw": "20-25 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 2,
+            "range": null,
+            "raw": "2 min"
+          },
+          {
+            "minutes": 8.5,
+            "range": {
+              "max": 10,
+              "min": 7
+            },
+            "raw": "7-10 min"
+          }
+        ]
+      }
+    },
+    "roti-de-porc-sauce-echalote--thermomix-varoma.gram": {
+      "8-disabled": {
+        "exit": 0,
+        "items": [
+          {
+            "name": "rôti de porc",
+            "qty": 1600,
+            "unit": "g"
+          },
+          {
+            "name": "gousses d'ail",
+            "qty": 4,
+            "unit": "pièces"
+          },
+          {
+            "name": "eau",
+            "qty": 2000,
+            "unit": "g"
+          },
+          {
+            "name": "bouillon de légumes",
+            "qty": 2,
+            "unit": "dose"
+          },
+          {
+            "name": "herbes de Provence",
+            "qty": 2,
+            "unit": "c. à café"
+          },
+          {
+            "name": "sel",
+            "qty": 4,
+            "unit": "pincées"
+          },
+          {
+            "name": "poivre",
+            "qty": 4,
+            "unit": "pincées"
+          },
+          {
+            "name": "thym",
+            "qty": 4,
+            "unit": "pincées"
+          },
+          {
+            "name": "feuilles de laurier",
+            "qty": 6,
+            "unit": "feuilles"
+          },
+          {
+            "name": "échalotes",
+            "qty": 8,
+            "unit": "pièces"
+          },
+          {
+            "name": "vin blanc",
+            "qty": 340,
+            "unit": "g"
+          },
+          {
+            "name": "maïzena",
+            "qty": 20,
+            "unit": "g"
+          }
+        ],
+        "portions": "8",
+        "timers": [
+          {
+            "minutes": 45,
+            "range": null,
+            "raw": "45 min"
+          },
+          {
+            "minutes": 0.08333333333333333,
+            "range": null,
+            "raw": "5 s"
+          },
+          {
+            "minutes": 3,
+            "range": null,
+            "raw": "3 min"
+          },
+          {
+            "minutes": 15,
+            "range": null,
+            "raw": "15 min"
+          }
+        ]
+      }
+    }
+  },
+  "schema": "cookigram.gram-native-pilot.evidence.v1",
+  "source_recovery": {
+    "activation_eligible": false,
+    "native_methods_verified": 14,
+    "originals_recovered_byte_exact": 12,
+    "roundtrip_from_compiled_output": false
+  },
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "upstream": {
+    "commit": "b00cb812fced7059bdb57f46c25e78673c30a4ce",
+    "npm_lock_sha256": "a363890a4c6cad9cd7d59a613d78341b0434fee2637cdd07d1db1bf71b7ec805",
+    "tag": "v.1.7.2",
+    "version": "1.7.2"
+  }
+}

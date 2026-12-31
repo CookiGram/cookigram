@@ -1,0 +1,3428 @@
+{
+  "activation_eligible": false,
+  "base_methods_built": 12,
+  "base_timers_equal_core_countdown": 33,
+  "duration_differences_remain": 12,
+  "duration_witness": [
+    {
+      "declared": 40.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 61,
+      "native_scheduler": 61,
+      "recipe": "air-fryer-ailes-poulet-croustillantes",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 90.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 121.31666666666666,
+      "native_scheduler": 121.31666666666666,
+      "recipe": "croquettes-de-poissons",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 365.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 393,
+      "native_scheduler": 393,
+      "recipe": "overnight-oats-pomme-cannelle-chia",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 65.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 92,
+      "native_scheduler": 96,
+      "recipe": "poulet-lentilles-moutarde",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 1340.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 783,
+      "native_scheduler": 783,
+      "recipe": "pulled-pork-fume-au-chene",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 41.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 104.16666666666666,
+      "native_scheduler": 104.16666666666666,
+      "recipe": "risotto-champignons-thermomix",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 75.0,
+      "difference_remains": true,
+      "method": "thermomix-varoma",
+      "native_metrics": 118.08333333333333,
+      "native_scheduler": 118.08333333333333,
+      "recipe": "roti-de-porc-sauce-echalote",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 35.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 90,
+      "native_scheduler": 90,
+      "recipe": "salade-de-lentilles",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 50.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 88.08333333333333,
+      "native_scheduler": 88.08333333333333,
+      "recipe": "sauce-bolognaise-rapide",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 10.0,
+      "difference_remains": true,
+      "method": "thermomix",
+      "native_metrics": 35,
+      "native_scheduler": 35,
+      "recipe": "sauce-mayonnaise",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 5.0,
+      "difference_remains": true,
+      "method": "mixeur-plongeant",
+      "native_metrics": 36,
+      "native_scheduler": 36,
+      "recipe": "sauce-mayonnaise",
+      "unchanged_from_original_experiment": true
+    },
+    {
+      "declared": 75.0,
+      "difference_remains": true,
+      "method": "default",
+      "native_metrics": 122,
+      "native_scheduler": 122,
+      "recipe": "sheet-pan-poulet-citron-haricots-verts",
+      "unchanged_from_original_experiment": true
+    }
+  ],
+  "limitations": [
+    "policy approves diagnostic input only, not recipe capacity or semantic equivalence",
+    "no timer UI or state integration",
+    "native metrics/schedule not rewritten",
+    "no inferred bounds, compound quantities untouched, basquaise still refused"
+  ],
+  "observed_wall_seconds": 19.841,
+  "policy_version": 1,
+  "range_endpoints_preserved": 2,
+  "requests": [
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ailes de poulet",
+          "qty": 1,
+          "unit": "kg"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 1,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "sel",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": {
+            "denominator": 2,
+            "numerator": 1,
+            "text": "1/2",
+            "type": "fraction",
+            "value": 0.5
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "ail en poudre",
+          "qty": 1,
+          "unit": "c. à café"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "a1e14d00d968a52662c1206c5f448a57ed61136b89994c71a4c5659315cebf41",
+      "recipe": "air-fryer-ailes-poulet-croustillantes",
+      "source_declared_total": "40 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 2100,
+          "countdown_seconds": 2100,
+          "max_seconds": 2100,
+          "min_seconds": 2100,
+          "native_nominal_seconds": 2100,
+          "native_raw": "35 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "35 min",
+          "step_id": "cuire",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Assaisonner"
+          },
+          {
+            "duration": 41,
+            "label": "section_active:Cuire"
+          }
+        ],
+        "activeTime": 55,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 5,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          }
+        ],
+        "preparationTime": 6,
+        "totalBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Assaisonner"
+          },
+          {
+            "duration": 41,
+            "label": "section_active:Cuire"
+          }
+        ],
+        "totalTime": 61
+      },
+      "unmodified_native_schedule_total": 61
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "persil frais",
+          "qty": 30,
+          "unit": "feuilles"
+        },
+        {
+          "name": "gousses d'ail",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "échalotes",
+          "qty": 30,
+          "unit": "g"
+        },
+        {
+          "name": "pain de mie",
+          "qty": 45,
+          "unit": "g"
+        },
+        {
+          "name": "lait demi-écrémé",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "filets de merlan",
+          "qty": 400,
+          "unit": "g"
+        },
+        {
+          "name": "emmental râpé",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "name": "sel",
+          "qty": 0.5,
+          "unit": "c. à café"
+        },
+        {
+          "name": "piment d'Espelette",
+          "qty": 1,
+          "unit": "pincée"
+        },
+        {
+          "name": "oeuf",
+          "qty": 1,
+          "unit": "pièce"
+        },
+        {
+          "name": "chapelure",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "name": "huile végétale",
+          "qty": 2,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "citron",
+          "qty": 1,
+          "unit": "pièce"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "bef94eece17c707701d6b859a251b082b6eb719b2345665ac04cf2be8744a7e7",
+      "recipe": "croquettes-de-poissons",
+      "source_declared_total": "1 h 30 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 4,
+          "countdown_seconds": 4,
+          "max_seconds": 4,
+          "min_seconds": 4,
+          "native_nominal_seconds": 4,
+          "native_raw": "4 s",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "4 s",
+          "step_id": "hacher-les-aromates",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 15,
+          "countdown_seconds": 15,
+          "max_seconds": 15,
+          "min_seconds": 15,
+          "native_nominal_seconds": 15,
+          "native_raw": "15 s",
+          "paragraph_index": 6,
+          "range_preserved": false,
+          "source_label": "15 s",
+          "step_id": "mixer-la-pate-de-poisson-et-repos-au-frais",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 3600,
+          "countdown_seconds": 3600,
+          "max_seconds": 3600,
+          "min_seconds": 3600,
+          "native_nominal_seconds": 3600,
+          "native_raw": "60 min",
+          "paragraph_index": 7,
+          "range_preserved": false,
+          "source_label": "60 min",
+          "step_id": "mixer-la-pate-de-poisson-et-repos-au-frais",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 240,
+          "countdown_seconds": 240,
+          "max_seconds": 240,
+          "min_seconds": 240,
+          "native_nominal_seconds": 240,
+          "native_raw": "4 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "4 min",
+          "step_id": "cuisson-a-la-poele",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 6.066666666666666,
+            "label": "section_active:Hacher les aromates"
+          },
+          {
+            "duration": 72.25,
+            "label": "section_active:Mixer la pâte de poisson et repos au frais"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Façonnage et panure à l'anglaise"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Cuisson à la poêle"
+          }
+        ],
+        "activeTime": 96.31666666666666,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 13,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 4,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_pain-de-mie"
+          },
+          {
+            "duration": 2,
+            "label": "prep_filets-de-merlan"
+          },
+          {
+            "duration": 2,
+            "label": "prep_huile-vegetale"
+          },
+          {
+            "duration": 2,
+            "label": "prep_citron"
+          }
+        ],
+        "preparationTime": 25,
+        "totalBreakdown": [
+          {
+            "duration": 6.066666666666663,
+            "label": "section_active:Hacher les aromates"
+          },
+          {
+            "duration": 72.25,
+            "label": "section_active:Mixer la pâte de poisson et repos au frais"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Façonnage et panure à l'anglaise"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Cuisson à la poêle"
+          }
+        ],
+        "totalTime": 121.31666666666666
+      },
+      "unmodified_native_schedule_total": 121.31666666666666
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "1",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pomme",
+          "qty": 110,
+          "unit": "g"
+        },
+        {
+          "name": "flocons d'avoine",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "name": "graines de chia",
+          "qty": 10,
+          "unit": "g"
+        },
+        {
+          "name": "cannelle",
+          "qty": {
+            "denominator": 2,
+            "numerator": 1,
+            "text": "1/2",
+            "type": "fraction",
+            "value": 0.5
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "sel",
+          "qty": 1,
+          "unit": "pincée"
+        },
+        {
+          "name": "yaourt grec",
+          "qty": 170,
+          "unit": "g"
+        },
+        {
+          "name": "sirop d'érable",
+          "qty": 8,
+          "unit": "g"
+        },
+        {
+          "name": "noix",
+          "qty": 10,
+          "unit": "g"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "c40a5c60740709a48d85ae041f0a8b01cd76be0ceb577ae4f630a5513d32ba24",
+      "recipe": "overnight-oats-pomme-cannelle-chia",
+      "source_declared_total": "6 h 05 min",
+      "status": "diagnostic-built",
+      "target": 1,
+      "timers": [
+        {
+          "core_seconds": 21600,
+          "countdown_seconds": 21600,
+          "max_seconds": 21600,
+          "min_seconds": 21600,
+          "native_nominal_seconds": 21600,
+          "native_raw": "6 h",
+          "paragraph_index": 0,
+          "range_preserved": false,
+          "source_label": "6 h",
+          "step_id": "laisser-epaissir",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 2,
+            "label": "section_active:Préparer la pomme"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Ajouter les ingrédients secs"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Former la base crémeuse"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Mélanger"
+          },
+          {
+            "duration": 360,
+            "label": "section_active:Laisser épaissir"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Servir"
+          }
+        ],
+        "activeTime": 378,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 8,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_pomme"
+          },
+          {
+            "duration": 2,
+            "label": "prep_sirop-d-erable"
+          },
+          {
+            "duration": 2,
+            "label": "prep_noix"
+          }
+        ],
+        "preparationTime": 15,
+        "totalBreakdown": [
+          {
+            "duration": 2,
+            "label": "section_active:Préparer la pomme"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Ajouter les ingrédients secs"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Former la base crémeuse"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Mélanger"
+          },
+          {
+            "duration": 360,
+            "label": "section_active:Laisser épaissir"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Servir"
+          }
+        ],
+        "totalTime": 393
+      },
+      "unmodified_native_schedule_total": 393
+    },
+    {
+      "activation_eligible": false,
+      "code": "native-check-refused",
+      "diagnostics": [
+        {
+          "code": "PARSE_ERROR",
+          "line": 40,
+          "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g, coupées en hauts de cuisse et pilons}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+          "severity": "error"
+        }
+      ],
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 1
+        }
+      ],
+      "method": "thermomix",
+      "recipe": "poulet-basquaise",
+      "status": "cli-refused",
+      "target": 4
+    },
+    {
+      "activation_eligible": false,
+      "code": "native-check-refused",
+      "diagnostics": [
+        {
+          "code": "PARSE_ERROR",
+          "line": 28,
+          "message": "Gram Syntax Error: Invalid quantity '{4 pièces, 800 g}' for ingredient 'cuisses de poulet'. Expected a number and/or a unit, e.g. {200 g} or {1/2 c.à.s}.",
+          "severity": "error"
+        }
+      ],
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 1
+        }
+      ],
+      "method": "cocotte-fonte",
+      "recipe": "poulet-basquaise",
+      "status": "cli-refused",
+      "target": 4
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "5",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lentilles vertes",
+          "qty": 375,
+          "unit": "g"
+        },
+        {
+          "name": "oignons",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "carottes",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": null,
+          "unit": "un filet"
+        },
+        {
+          "name": "eau",
+          "qty": 1.2,
+          "unit": "l"
+        },
+        {
+          "name": "cube de bouillon de volaille",
+          "qty": 1,
+          "unit": "pièce"
+        },
+        {
+          "name": "filets de poulet",
+          "qty": 5,
+          "unit": "pièces"
+        },
+        {
+          "name": "moutarde",
+          "qty": 2,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "crème",
+          "qty": {
+            "range": {
+              "max": 5,
+              "min": 4
+            },
+            "text": "4-5",
+            "type": "range",
+            "value": 4.5
+          },
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "selon le goût"
+        },
+        {
+          "name": "sel",
+          "qty": null,
+          "unit": "selon le goût"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "99123c42b1827cfe89bc4a8236feb1baa7529c52bb92870f54f13b2217210fbd",
+      "recipe": "poulet-lentilles-moutarde",
+      "source_declared_total": "1 h 5 min",
+      "status": "diagnostic-built",
+      "target": 5,
+      "timers": [
+        {
+          "core_seconds": 300,
+          "countdown_seconds": 300,
+          "max_seconds": 300,
+          "min_seconds": 300,
+          "native_nominal_seconds": 300,
+          "native_raw": "5 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1200,
+          "native_nominal_seconds": 1350,
+          "native_raw": "20-25 min",
+          "paragraph_index": 5,
+          "range_preserved": true,
+          "source_label": "20 à 25 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 600,
+          "countdown_seconds": 600,
+          "max_seconds": 600,
+          "min_seconds": 420,
+          "native_nominal_seconds": 510,
+          "native_raw": "7-10 min",
+          "paragraph_index": 0,
+          "range_preserved": true,
+          "source_label": "7 à 10 min",
+          "step_id": "terminer-la-cuisson",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "activeTime": 72,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 11,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_lentilles-vertes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_carottes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_eau"
+          },
+          {
+            "duration": 2,
+            "label": "prep_filets-de-poulet"
+          }
+        ],
+        "preparationTime": 20,
+        "totalBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "totalTime": 92
+      },
+      "unmodified_native_schedule_total": 96
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "8",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "épaule de porc",
+          "qty": 2.2,
+          "unit": "kg"
+        },
+        {
+          "name": "sel",
+          "qty": 2.5,
+          "unit": "c. à café"
+        },
+        {
+          "name": "sucre roux",
+          "qty": 4.75,
+          "unit": "c. à café"
+        },
+        {
+          "name": "sucre",
+          "qty": 4.75,
+          "unit": "c. à café"
+        },
+        {
+          "name": "paprika",
+          "qty": 1,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "ail en poudre",
+          "qty": {
+            "denominator": 2,
+            "numerator": 3,
+            "text": "1 1/2",
+            "type": "fraction",
+            "value": 1.5
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": {
+            "denominator": 4,
+            "numerator": 3,
+            "text": "3/4",
+            "type": "fraction",
+            "value": 0.75
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "gingembre en poudre",
+          "qty": {
+            "denominator": 4,
+            "numerator": 3,
+            "text": "3/4",
+            "type": "fraction",
+            "value": 0.75
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "oignon en poudre",
+          "qty": {
+            "denominator": 4,
+            "numerator": 3,
+            "text": "3/4",
+            "type": "fraction",
+            "value": 0.75
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "romarin",
+          "qty": {
+            "denominator": 2,
+            "numerator": 1,
+            "text": "1/2",
+            "type": "fraction",
+            "value": 0.5
+          },
+          "unit": "c. à café"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "ebdc15e65ca25d3f94c0d5f14da30f341a358385ffc4dd0dee3ea9131c321df8",
+      "recipe": "pulled-pork-fume-au-chene",
+      "source_declared_total": "22 h 20 min",
+      "status": "diagnostic-built",
+      "target": 8,
+      "timers": [
+        {
+          "core_seconds": 43200,
+          "countdown_seconds": 43200,
+          "max_seconds": 43200,
+          "min_seconds": 43200,
+          "native_nominal_seconds": 43200,
+          "native_raw": "12 h",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "12 h",
+          "step_id": "preparer-lepaule",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 722,
+            "label": "section_active:Préparer l’épaule"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Préparer le mélange d’épices"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Former le serpent"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Stabiliser la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Fumer l’épaule"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Envelopper et attendrir"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Reposer et effilocher"
+          }
+        ],
+        "activeTime": 764,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 10,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 3,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_epaule-de-porc"
+          },
+          {
+            "duration": 2,
+            "label": "prep_sel"
+          },
+          {
+            "duration": 2,
+            "label": "prep_romarin"
+          }
+        ],
+        "preparationTime": 19,
+        "totalBreakdown": [
+          {
+            "duration": 722,
+            "label": "section_active:Préparer l’épaule"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Préparer le mélange d’épices"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Former le serpent"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Stabiliser la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Fumer l’épaule"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Envelopper et attendrir"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Reposer et effilocher"
+          }
+        ],
+        "totalTime": 783
+      },
+      "unmodified_native_schedule_total": 783
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "gousse d'ail",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "name": "cèpes séchés",
+          "qty": 5,
+          "unit": "g"
+        },
+        {
+          "name": "échalotes",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 20,
+          "unit": "g"
+        },
+        {
+          "name": "champignons de Paris",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "name": "riz à risotto",
+          "qty": 320,
+          "unit": "g"
+        },
+        {
+          "name": "vin blanc",
+          "qty": 120,
+          "unit": "g"
+        },
+        {
+          "name": "eau",
+          "qty": 750,
+          "unit": "g"
+        },
+        {
+          "name": "cube de bouillon",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "name": "sel",
+          "qty": 0.5,
+          "unit": "c. à café rase"
+        },
+        {
+          "name": "beurre doux",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "name": "parmesan",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "au goût"
+        },
+        {
+          "name": "persil frais",
+          "qty": 3,
+          "unit": "brins"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "52a7f79b883e4d79f52bec1d1e5ceec09d6f69006f66fd25e54a58cf17e27517",
+      "recipe": "risotto-champignons-thermomix",
+      "source_declared_total": "41 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 5,
+          "countdown_seconds": 5,
+          "max_seconds": 5,
+          "min_seconds": 5,
+          "native_nominal_seconds": 5,
+          "native_raw": "5 s",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 s",
+          "step_id": "parfumer-le-riz",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 5,
+          "countdown_seconds": 5,
+          "max_seconds": 5,
+          "min_seconds": 5,
+          "native_nominal_seconds": 5,
+          "native_raw": "5 s",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 s",
+          "step_id": "preparer-l-echalote",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 180,
+          "countdown_seconds": 180,
+          "max_seconds": 180,
+          "min_seconds": 180,
+          "native_nominal_seconds": 180,
+          "native_raw": "3 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "3 min",
+          "step_id": "faire-blondir-l-echalote",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 360,
+          "countdown_seconds": 360,
+          "max_seconds": 360,
+          "min_seconds": 360,
+          "native_nominal_seconds": 360,
+          "native_raw": "6 min",
+          "paragraph_index": 3,
+          "range_preserved": false,
+          "source_label": "6 min",
+          "step_id": "ajouter-le-riz-aux-champignons",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1020,
+          "countdown_seconds": 1020,
+          "max_seconds": 1020,
+          "min_seconds": 1020,
+          "native_nominal_seconds": 1020,
+          "native_raw": "17 min",
+          "paragraph_index": 6,
+          "range_preserved": false,
+          "source_label": "17 min",
+          "step_id": "cuire-dans-le-bouillon",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 180,
+          "countdown_seconds": 180,
+          "max_seconds": 180,
+          "min_seconds": 180,
+          "native_nominal_seconds": 180,
+          "native_raw": "3 min",
+          "paragraph_index": 8,
+          "range_preserved": false,
+          "source_label": "3 min",
+          "step_id": "cuire-dans-le-bouillon",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 2.0833333333333335,
+            "label": "section_active:Parfumer le riz"
+          },
+          {
+            "duration": 4.083333333333334,
+            "label": "section_active:Préparer l'échalote"
+          },
+          {
+            "duration": 5,
+            "label": "section_active:Faire blondir l'échalote"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Préparer les champignons"
+          },
+          {
+            "duration": 12,
+            "label": "section_active:Ajouter le riz aux champignons"
+          },
+          {
+            "duration": 34,
+            "label": "section_active:Cuire dans le bouillon"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Finir et servir"
+          }
+        ],
+        "activeTime": 73.16666666666667,
+        "idleTime": -1.4210854715202004e-14,
+        "prepBreakdown": [
+          {
+            "duration": 14,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_cepes-seches"
+          },
+          {
+            "duration": 2,
+            "label": "prep_echalotes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_riz-a-risotto"
+          },
+          {
+            "duration": 2,
+            "label": "prep_vin-blanc"
+          },
+          {
+            "duration": 2,
+            "label": "prep_cube-de-bouillon"
+          },
+          {
+            "duration": 2,
+            "label": "prep_beurre-doux"
+          },
+          {
+            "duration": 2,
+            "label": "prep_parmesan"
+          },
+          {
+            "duration": 2,
+            "label": "prep_persil-frais"
+          }
+        ],
+        "preparationTime": 31,
+        "totalBreakdown": [
+          {
+            "duration": 2.0833333333333286,
+            "label": "section_active:Parfumer le riz"
+          },
+          {
+            "duration": 4.083333333333329,
+            "label": "section_active:Préparer l'échalote"
+          },
+          {
+            "duration": 5,
+            "label": "section_active:Faire blondir l'échalote"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Préparer les champignons"
+          },
+          {
+            "duration": 12,
+            "label": "section_active:Ajouter le riz aux champignons"
+          },
+          {
+            "duration": 34,
+            "label": "section_active:Cuire dans le bouillon"
+          },
+          {
+            "duration": 10,
+            "label": "section_active:Finir et servir"
+          }
+        ],
+        "totalTime": 104.16666666666666
+      },
+      "unmodified_native_schedule_total": 104.16666666666666
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "rôti de porc",
+          "qty": 800,
+          "unit": "g"
+        },
+        {
+          "name": "gousses d'ail",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "eau",
+          "qty": 1000,
+          "unit": "g"
+        },
+        {
+          "name": "bouillon de légumes",
+          "qty": 1,
+          "unit": "dose"
+        },
+        {
+          "name": "herbes de Provence",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "sel",
+          "qty": 2,
+          "unit": "pincées"
+        },
+        {
+          "name": "poivre",
+          "qty": 2,
+          "unit": "pincées"
+        },
+        {
+          "name": "thym",
+          "qty": 2,
+          "unit": "pincées"
+        },
+        {
+          "name": "feuilles de laurier",
+          "qty": 3,
+          "unit": "feuilles"
+        },
+        {
+          "name": "échalotes",
+          "qty": 4,
+          "unit": "pièces"
+        },
+        {
+          "name": "vin blanc",
+          "qty": 170,
+          "unit": "g"
+        },
+        {
+          "name": "maïzena",
+          "qty": 10,
+          "unit": "g"
+        }
+      ],
+      "method": "thermomix-varoma",
+      "raw_compiled_sha256": "9dd41ce59552ce8304f95333bb66b649e52ec471b1bdeff0a2c97a6077bf6105",
+      "recipe": "roti-de-porc-sauce-echalote",
+      "source_declared_total": "1 h 15 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 2700,
+          "countdown_seconds": 2700,
+          "max_seconds": 2700,
+          "min_seconds": 2700,
+          "native_nominal_seconds": 2700,
+          "native_raw": "45 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "45 min",
+          "step_id": "steam-cook",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 5,
+          "countdown_seconds": 5,
+          "max_seconds": 5,
+          "min_seconds": 5,
+          "native_nominal_seconds": 5,
+          "native_raw": "5 s",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "5 s",
+          "step_id": "make-sauce",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 180,
+          "countdown_seconds": 180,
+          "max_seconds": 180,
+          "min_seconds": 180,
+          "native_nominal_seconds": 180,
+          "native_raw": "3 min",
+          "paragraph_index": 4,
+          "range_preserved": false,
+          "source_label": "3 min",
+          "step_id": "make-sauce",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 900,
+          "countdown_seconds": 900,
+          "max_seconds": 900,
+          "min_seconds": 900,
+          "native_nominal_seconds": 900,
+          "native_raw": "15 min",
+          "paragraph_index": 7,
+          "range_preserved": false,
+          "source_label": "15 min",
+          "step_id": "make-sauce",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 12,
+            "label": "section_active:Préparer le rôti et lancer le bouillon vapeur"
+          },
+          {
+            "duration": 53,
+            "label": "section_active:Cuisson vapeur au Varoma"
+          },
+          {
+            "duration": 28.083333333333332,
+            "label": "section_active:Rissoler les échalotes et lier la sauce"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Tranchage et service"
+          }
+        ],
+        "activeTime": 97.08333333333333,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 12,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 5,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_gousses-d-ail"
+          },
+          {
+            "duration": 2,
+            "label": "prep_echalotes"
+          }
+        ],
+        "preparationTime": 21,
+        "totalBreakdown": [
+          {
+            "duration": 12,
+            "label": "section_active:Préparer le rôti et lancer le bouillon vapeur"
+          },
+          {
+            "duration": 53,
+            "label": "section_active:Cuisson vapeur au Varoma"
+          },
+          {
+            "duration": 28.08333333333333,
+            "label": "section_active:Rissoler les échalotes et lier la sauce"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Tranchage et service"
+          }
+        ],
+        "totalTime": 118.08333333333333
+      },
+      "unmodified_native_schedule_total": 118.08333333333333
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lentilles vertes",
+          "qty": 300,
+          "unit": "g"
+        },
+        {
+          "name": "eau",
+          "qty": 1000,
+          "unit": "g"
+        },
+        {
+          "name": "oignon",
+          "qty": 1,
+          "unit": "pièce"
+        },
+        {
+          "name": "clous de girofle",
+          "qty": 3,
+          "unit": "pièces"
+        },
+        {
+          "name": "thym",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "laurier",
+          "qty": 1,
+          "unit": "feuille"
+        },
+        {
+          "name": "sel",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "lardons",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "name": "échalotes",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "persil frais",
+          "qty": 10,
+          "unit": "branches"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 30,
+          "unit": "g"
+        },
+        {
+          "name": "vinaigre de vin",
+          "qty": 15,
+          "unit": "g"
+        },
+        {
+          "name": "moutarde de dijon",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "poivre",
+          "qty": 1,
+          "unit": "pincée"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "34a783825063b0af60f12fa127d66e5eb9f30f9d1c2d432b2dc496510250d48a",
+      "recipe": "salade-de-lentilles",
+      "source_declared_total": "35 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1500,
+          "native_nominal_seconds": 1500,
+          "native_raw": "25 min",
+          "paragraph_index": 4,
+          "range_preserved": false,
+          "source_label": "25 min",
+          "step_id": "cuire-les-lentilles-vertes-a-la-casserole",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 360,
+          "countdown_seconds": 360,
+          "max_seconds": 360,
+          "min_seconds": 360,
+          "native_nominal_seconds": 360,
+          "native_raw": "6 min",
+          "paragraph_index": 6,
+          "range_preserved": false,
+          "source_label": "6 min",
+          "step_id": "cuire-les-lentilles-vertes-a-la-casserole",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 41,
+            "label": "section_active:Cuire les lentilles vertes à la casserole"
+          },
+          {
+            "duration": 18,
+            "label": "section_active:Préparer la vinaigrette tiède au saladier"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Égoutter et assembler la salade de bistrot"
+          }
+        ],
+        "activeTime": 67,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 14,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 3,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_oignon"
+          },
+          {
+            "duration": 2,
+            "label": "prep_lardons"
+          },
+          {
+            "duration": 2,
+            "label": "prep_persil-frais"
+          }
+        ],
+        "preparationTime": 23,
+        "totalBreakdown": [
+          {
+            "duration": 41,
+            "label": "section_active:Cuire les lentilles vertes à la casserole"
+          },
+          {
+            "duration": 18,
+            "label": "section_active:Préparer la vinaigrette tiède au saladier"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Égoutter et assembler la salade de bistrot"
+          }
+        ],
+        "totalTime": 90
+      },
+      "unmodified_native_schedule_total": 90
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "5",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "oignon",
+          "qty": 120,
+          "unit": "g"
+        },
+        {
+          "name": "carotte",
+          "qty": 100,
+          "unit": "g"
+        },
+        {
+          "name": "branche de céleri",
+          "qty": 60,
+          "unit": "g"
+        },
+        {
+          "name": "gousses d'ail",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 20,
+          "unit": "g"
+        },
+        {
+          "name": "bœuf haché",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "name": "vin rouge",
+          "qty": 80,
+          "unit": "g"
+        },
+        {
+          "name": "coulis de tomate",
+          "qty": 500,
+          "unit": "g"
+        },
+        {
+          "name": "concentré de tomate",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "name": "feuille de laurier",
+          "qty": 1,
+          "unit": null
+        },
+        {
+          "name": "origan séché",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "sel",
+          "qty": {
+            "denominator": 2,
+            "numerator": 1,
+            "text": "1/2",
+            "type": "fraction",
+            "value": 0.5
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "poivre noir",
+          "qty": 2,
+          "unit": "pincées"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "4e1924b39f335774fc5eb65a9b4e7a9cd87aece6bdc72b457c8fb860c300d1ce",
+      "recipe": "sauce-bolognaise-rapide",
+      "source_declared_total": "50 min",
+      "status": "diagnostic-built",
+      "target": 5,
+      "timers": [
+        {
+          "core_seconds": 5,
+          "countdown_seconds": 5,
+          "max_seconds": 5,
+          "min_seconds": 5,
+          "native_nominal_seconds": 5,
+          "native_raw": "5 s",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 s",
+          "step_id": "hacher-le-soffritto",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 300,
+          "countdown_seconds": 300,
+          "max_seconds": 300,
+          "min_seconds": 300,
+          "native_nominal_seconds": 300,
+          "native_raw": "5 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 min",
+          "step_id": "faire-revenir",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 420,
+          "countdown_seconds": 420,
+          "max_seconds": 420,
+          "min_seconds": 420,
+          "native_nominal_seconds": 420,
+          "native_raw": "7 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "7 min",
+          "step_id": "cuire-le-buf",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 180,
+          "countdown_seconds": 180,
+          "max_seconds": 180,
+          "min_seconds": 180,
+          "native_nominal_seconds": 180,
+          "native_raw": "3 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "3 min",
+          "step_id": "deglacer-au-vin",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1500,
+          "native_nominal_seconds": 1500,
+          "native_raw": "25 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "25 min",
+          "step_id": "mijoter-la-sauce",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer les légumes"
+          },
+          {
+            "duration": 4.083333333333334,
+            "label": "section_active:Hacher le soffritto"
+          },
+          {
+            "duration": 9,
+            "label": "section_active:Faire revenir"
+          },
+          {
+            "duration": 11,
+            "label": "section_active:Cuire le bœuf"
+          },
+          {
+            "duration": 7,
+            "label": "section_active:Déglacer au vin"
+          },
+          {
+            "duration": 31,
+            "label": "section_active:Mijoter la sauce"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Rectifier et servir"
+          }
+        ],
+        "activeTime": 72.08333333333334,
+        "idleTime": -1.4210854715202004e-14,
+        "prepBreakdown": [
+          {
+            "duration": 13,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 3,
+            "label": "cookware_overhead"
+          }
+        ],
+        "preparationTime": 16,
+        "totalBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer les légumes"
+          },
+          {
+            "duration": 4.083333333333329,
+            "label": "section_active:Hacher le soffritto"
+          },
+          {
+            "duration": 9,
+            "label": "section_active:Faire revenir"
+          },
+          {
+            "duration": 11,
+            "label": "section_active:Cuire le bœuf"
+          },
+          {
+            "duration": 7,
+            "label": "section_active:Déglacer au vin"
+          },
+          {
+            "duration": 31,
+            "label": "section_active:Mijoter la sauce"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Rectifier et servir"
+          }
+        ],
+        "totalTime": 88.08333333333333
+      },
+      "unmodified_native_schedule_total": 88.08333333333333
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "huile de tournesol",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "name": "jaunes d'œufs",
+          "qty": 2,
+          "unit": null
+        },
+        {
+          "name": "moutarde de Dijon",
+          "qty": {
+            "range": {
+              "max": 2,
+              "min": 1
+            },
+            "text": "1-2",
+            "type": "range",
+            "value": 1.5
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "vinaigre de vin",
+          "qty": 1,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "sel",
+          "qty": 1,
+          "unit": "pincée"
+        },
+        {
+          "name": "poivre",
+          "qty": 1,
+          "unit": "pincée moulue"
+        }
+      ],
+      "method": "thermomix",
+      "raw_compiled_sha256": "d983a6c5b4406849e94216b717d1301a3c85b6b46a664fbdb8d98e0e5ebe29ba",
+      "recipe": "sauce-mayonnaise",
+      "source_declared_total": "10 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 9,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "emulsion",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 20,
+            "label": "section_active:Émulsion"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Repos"
+          }
+        ],
+        "activeTime": 24,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 6,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_moutarde-de-dijon"
+          },
+          {
+            "duration": 2,
+            "label": "prep_vinaigre-de-vin"
+          }
+        ],
+        "preparationTime": 11,
+        "totalBreakdown": [
+          {
+            "duration": 20,
+            "label": "section_active:Émulsion"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Repos"
+          }
+        ],
+        "totalTime": 35
+      },
+      "unmodified_native_schedule_total": 35
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "œuf",
+          "qty": 67,
+          "unit": "g"
+        },
+        {
+          "name": "jus de citron",
+          "qty": 13,
+          "unit": "ml"
+        },
+        {
+          "name": "moutarde de Dijon",
+          "qty": 7,
+          "unit": "ml"
+        },
+        {
+          "name": "sel",
+          "qty": {
+            "denominator": 3,
+            "numerator": 2,
+            "text": "⅔",
+            "type": "fraction",
+            "value": 0.6666666666666666
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "huile végétale",
+          "qty": 320,
+          "unit": "ml"
+        }
+      ],
+      "method": "mixeur-plongeant",
+      "raw_compiled_sha256": "ca6b2cced3177b601888221bc06353c35e9f34cbc48653e2c7e6fb13dfe9ddd0",
+      "recipe": "sauce-mayonnaise",
+      "source_declared_total": "5 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Mettre les ingrédients dans le pot"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Monter l'émulsion"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Fermer et conserver"
+          }
+        ],
+        "activeTime": 26,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 5,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_oeuf"
+          },
+          {
+            "duration": 2,
+            "label": "prep_huile-vegetale"
+          }
+        ],
+        "preparationTime": 10,
+        "totalBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Mettre les ingrédients dans le pot"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Monter l'émulsion"
+          },
+          {
+            "duration": 6,
+            "label": "section_active:Fermer et conserver"
+          }
+        ],
+        "totalTime": 36
+      },
+      "unmodified_native_schedule_total": 36
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "6",
+      "factor": "1",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pommes de terre",
+          "qty": {
+            "range": {
+              "max": 6,
+              "min": 5
+            },
+            "text": "5-6",
+            "type": "range",
+            "value": 5.5
+          },
+          "unit": "petites"
+        },
+        {
+          "name": "oignon",
+          "qty": 1,
+          "unit": "pièce"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 1.5,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "sel",
+          "qty": null,
+          "unit": "selon goût"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "selon goût"
+        },
+        {
+          "name": "hauts de cuisse de poulet",
+          "qty": 6,
+          "unit": "pièces"
+        },
+        {
+          "name": "beurre doux",
+          "qty": 50,
+          "unit": "g"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 1.5,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "jus de citron",
+          "qty": 1,
+          "unit": "citron"
+        },
+        {
+          "name": "zeste de citron",
+          "qty": 1,
+          "unit": "citron"
+        },
+        {
+          "name": "ail",
+          "qty": {
+            "range": {
+              "max": 8,
+              "min": 6
+            },
+            "text": "6-8",
+            "type": "range",
+            "value": 7
+          },
+          "unit": "gousses"
+        },
+        {
+          "name": "moutarde à l'ancienne",
+          "qty": 2,
+          "unit": "c. à café"
+        },
+        {
+          "name": "paprika",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "herbes italiennes",
+          "qty": 1,
+          "unit": "c. à café"
+        },
+        {
+          "name": "thym frais",
+          "qty": {
+            "range": {
+              "max": 4,
+              "min": 3
+            },
+            "text": "3-4",
+            "type": "range",
+            "value": 3.5
+          },
+          "unit": "brins"
+        },
+        {
+          "name": "sel",
+          "qty": null,
+          "unit": "selon goût"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "selon goût"
+        },
+        {
+          "name": "haricots verts",
+          "qty": 250,
+          "unit": "g"
+        },
+        {
+          "name": "persil frais",
+          "qty": 2,
+          "unit": "c. à soupe"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "8f6eb052fb8f47bcf71f8591caeb1928bdeda60cf76b993f2ca5a1e9620249ab",
+      "recipe": "sheet-pan-poulet-citron-haricots-verts",
+      "source_declared_total": "1 h 15 min",
+      "status": "diagnostic-built",
+      "target": 6,
+      "timers": [
+        {
+          "core_seconds": 1200,
+          "countdown_seconds": 1200,
+          "max_seconds": 1200,
+          "min_seconds": 1200,
+          "native_nominal_seconds": 1200,
+          "native_raw": "20 min",
+          "paragraph_index": 6,
+          "range_preserved": false,
+          "source_label": "20 min",
+          "step_id": "precuire-les-pommes-de-terre",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1500,
+          "native_nominal_seconds": 1500,
+          "native_raw": "25 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "25 min",
+          "step_id": "rotir-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 900,
+          "countdown_seconds": 900,
+          "max_seconds": 900,
+          "min_seconds": 900,
+          "native_nominal_seconds": 900,
+          "native_raw": "15 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "15 min",
+          "step_id": "ajouter-les-haricots-verts",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 32,
+            "label": "section_active:Précuire les pommes de terre"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Assaisonner le poulet"
+          },
+          {
+            "duration": 29,
+            "label": "section_active:Rôtir le poulet"
+          },
+          {
+            "duration": 23,
+            "label": "section_active:Ajouter les haricots verts"
+          }
+        ],
+        "activeTime": 86,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 16,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_pommes-de-terre"
+          },
+          {
+            "duration": 2,
+            "label": "prep_oignon"
+          },
+          {
+            "duration": 4,
+            "label": "prep_huile-d-olive"
+          },
+          {
+            "duration": 2,
+            "label": "prep_hauts-de-cuisse-de-poulet"
+          },
+          {
+            "duration": 2,
+            "label": "prep_beurre-doux"
+          },
+          {
+            "duration": 2,
+            "label": "prep_ail"
+          },
+          {
+            "duration": 2,
+            "label": "prep_haricots-verts"
+          },
+          {
+            "duration": 2,
+            "label": "prep_persil-frais"
+          }
+        ],
+        "preparationTime": 36,
+        "totalBreakdown": [
+          {
+            "duration": 32,
+            "label": "section_active:Précuire les pommes de terre"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Assaisonner le poulet"
+          },
+          {
+            "duration": 29,
+            "label": "section_active:Rôtir le poulet"
+          },
+          {
+            "duration": 23,
+            "label": "section_active:Ajouter les haricots verts"
+          }
+        ],
+        "totalTime": 122
+      },
+      "unmodified_native_schedule_total": 122
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "2",
+      "factor": "0.4",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lentilles vertes",
+          "qty": 150,
+          "unit": "g"
+        },
+        {
+          "name": "oignons",
+          "qty": 0.8,
+          "unit": "pièces"
+        },
+        {
+          "name": "carottes",
+          "qty": 0.8,
+          "unit": "pièces"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": null,
+          "unit": "un filet"
+        },
+        {
+          "name": "eau",
+          "qty": 0.48,
+          "unit": "l"
+        },
+        {
+          "name": "cube de bouillon de volaille",
+          "qty": 0.4,
+          "unit": "pièce"
+        },
+        {
+          "name": "filets de poulet",
+          "qty": 2,
+          "unit": "pièces"
+        },
+        {
+          "name": "moutarde",
+          "qty": 0.8,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "crème",
+          "qty": {
+            "range": {
+              "max": 2,
+              "min": 1.6
+            },
+            "type": "range",
+            "value": 1.8
+          },
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "selon le goût"
+        },
+        {
+          "name": "sel",
+          "qty": null,
+          "unit": "selon le goût"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "c28b96b61f1f860fbd7362c2179a7737540a886b8ca292d24219fc966fcc47da",
+      "recipe": "poulet-lentilles-moutarde",
+      "source_declared_total": "1 h 5 min",
+      "status": "diagnostic-built",
+      "target": 2,
+      "timers": [
+        {
+          "core_seconds": 300,
+          "countdown_seconds": 300,
+          "max_seconds": 300,
+          "min_seconds": 300,
+          "native_nominal_seconds": 300,
+          "native_raw": "5 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1200,
+          "native_nominal_seconds": 1350,
+          "native_raw": "20-25 min",
+          "paragraph_index": 5,
+          "range_preserved": true,
+          "source_label": "20 à 25 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 600,
+          "countdown_seconds": 600,
+          "max_seconds": 600,
+          "min_seconds": 420,
+          "native_nominal_seconds": 510,
+          "native_raw": "7-10 min",
+          "paragraph_index": 0,
+          "range_preserved": true,
+          "source_label": "7 à 10 min",
+          "step_id": "terminer-la-cuisson",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "activeTime": 72,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 11,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_lentilles-vertes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_carottes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_eau"
+          },
+          {
+            "duration": 2,
+            "label": "prep_filets-de-poulet"
+          }
+        ],
+        "preparationTime": 20,
+        "totalBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "totalTime": 92
+      },
+      "unmodified_native_schedule_total": 96
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "8",
+      "factor": "1.6",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "lentilles vertes",
+          "qty": 600,
+          "unit": "g"
+        },
+        {
+          "name": "oignons",
+          "qty": 3.2,
+          "unit": "pièces"
+        },
+        {
+          "name": "carottes",
+          "qty": 3.2,
+          "unit": "pièces"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": null,
+          "unit": "un filet"
+        },
+        {
+          "name": "eau",
+          "qty": 1.92,
+          "unit": "l"
+        },
+        {
+          "name": "cube de bouillon de volaille",
+          "qty": 1.6,
+          "unit": "pièce"
+        },
+        {
+          "name": "filets de poulet",
+          "qty": 8,
+          "unit": "pièces"
+        },
+        {
+          "name": "moutarde",
+          "qty": 3.2,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "crème",
+          "qty": {
+            "range": {
+              "max": 8,
+              "min": 6.4
+            },
+            "type": "range",
+            "value": 7.2
+          },
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": null,
+          "unit": "selon le goût"
+        },
+        {
+          "name": "sel",
+          "qty": null,
+          "unit": "selon le goût"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "2417ef33a0ce61421c8a6718eb1b408cff818c894ad31053efcf75c6fff93e76",
+      "recipe": "poulet-lentilles-moutarde",
+      "source_declared_total": "1 h 5 min",
+      "status": "diagnostic-built",
+      "target": 8,
+      "timers": [
+        {
+          "core_seconds": 300,
+          "countdown_seconds": 300,
+          "max_seconds": 300,
+          "min_seconds": 300,
+          "native_nominal_seconds": 300,
+          "native_raw": "5 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "5 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 1500,
+          "countdown_seconds": 1500,
+          "max_seconds": 1500,
+          "min_seconds": 1200,
+          "native_nominal_seconds": 1350,
+          "native_raw": "20-25 min",
+          "paragraph_index": 5,
+          "range_preserved": true,
+          "source_label": "20 à 25 min",
+          "step_id": "mijoter-les-lentilles-a-decouvert",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 120,
+          "countdown_seconds": 120,
+          "max_seconds": 120,
+          "min_seconds": 120,
+          "native_nominal_seconds": 120,
+          "native_raw": "2 min",
+          "paragraph_index": 2,
+          "range_preserved": false,
+          "source_label": "2 min",
+          "step_id": "dorer-le-poulet",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        },
+        {
+          "core_seconds": 600,
+          "countdown_seconds": 600,
+          "max_seconds": 600,
+          "min_seconds": 420,
+          "native_nominal_seconds": 510,
+          "native_raw": "7-10 min",
+          "paragraph_index": 0,
+          "range_preserved": true,
+          "source_label": "7 à 10 min",
+          "step_id": "terminer-la-cuisson",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "activeTime": 72,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 11,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_lentilles-vertes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_carottes"
+          },
+          {
+            "duration": 2,
+            "label": "prep_eau"
+          },
+          {
+            "duration": 2,
+            "label": "prep_filets-de-poulet"
+          }
+        ],
+        "preparationTime": 20,
+        "totalBreakdown": [
+          {
+            "duration": 6,
+            "label": "section_active:Préparer"
+          },
+          {
+            "duration": 37.5,
+            "label": "section_active:Mijoter les lentilles à découvert"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Dorer le poulet"
+          },
+          {
+            "duration": 12.5,
+            "label": "section_active:Terminer la cuisson"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Lier la sauce et servir"
+          }
+        ],
+        "totalTime": 92
+      },
+      "unmodified_native_schedule_total": 96
+    },
+    {
+      "activation_eligible": false,
+      "code": "outside-bounds",
+      "gram_calls": [],
+      "message": "requested 10; allowed 2–8",
+      "method": "default",
+      "recipe": "poulet-lentilles-moutarde",
+      "status": "pre-cli-rejected",
+      "target": 10
+    },
+    {
+      "activation_eligible": false,
+      "code": "outside-bounds",
+      "gram_calls": [],
+      "message": "requested 1; allowed 2–8",
+      "method": "default",
+      "recipe": "poulet-lentilles-moutarde",
+      "status": "pre-cli-rejected",
+      "target": 1
+    },
+    {
+      "activation_eligible": false,
+      "code": "scaling-disabled",
+      "gram_calls": [],
+      "message": "only base=4 is allowed",
+      "method": "thermomix-varoma",
+      "recipe": "roti-de-porc-sauce-echalote",
+      "status": "pre-cli-rejected",
+      "target": 8
+    },
+    {
+      "activation_eligible": false,
+      "code": "off-step",
+      "gram_calls": [],
+      "message": "requested 3; step 2 relative to base 4",
+      "method": "thermomix",
+      "recipe": "sauce-mayonnaise",
+      "status": "pre-cli-rejected",
+      "target": 3
+    },
+    {
+      "activation_eligible": false,
+      "code": "off-step",
+      "gram_calls": [],
+      "message": "requested 3; step 2 relative to base 4",
+      "method": "mixeur-plongeant",
+      "recipe": "sauce-mayonnaise",
+      "status": "pre-cli-rejected",
+      "target": 3
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "6",
+      "factor": "1.5",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "ailes de poulet",
+          "qty": 1.5,
+          "unit": "kg"
+        },
+        {
+          "name": "huile d'olive",
+          "qty": 1.5,
+          "unit": "c. à soupe"
+        },
+        {
+          "name": "sel",
+          "qty": 1.5,
+          "unit": "c. à café"
+        },
+        {
+          "name": "poivre moulu",
+          "qty": {
+            "type": "single",
+            "value": 0.75
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "ail en poudre",
+          "qty": 1.5,
+          "unit": "c. à café"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "96cf85f2c24aa2a5c4896f748ce87b1307a51d64934c59ce41d5eb1c8d21fe70",
+      "recipe": "air-fryer-ailes-poulet-croustillantes",
+      "source_declared_total": "40 min",
+      "status": "diagnostic-built",
+      "target": 6,
+      "timers": [
+        {
+          "core_seconds": 2100,
+          "countdown_seconds": 2100,
+          "max_seconds": 2100,
+          "min_seconds": 2100,
+          "native_nominal_seconds": 2100,
+          "native_raw": "35 min",
+          "paragraph_index": 1,
+          "range_preserved": false,
+          "source_label": "35 min",
+          "step_id": "cuire",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Assaisonner"
+          },
+          {
+            "duration": 41,
+            "label": "section_active:Cuire"
+          }
+        ],
+        "activeTime": 55,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 5,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          }
+        ],
+        "preparationTime": 6,
+        "totalBreakdown": [
+          {
+            "duration": 14,
+            "label": "section_active:Assaisonner"
+          },
+          {
+            "duration": 41,
+            "label": "section_active:Cuire"
+          }
+        ],
+        "totalTime": 61
+      },
+      "unmodified_native_schedule_total": 61
+    },
+    {
+      "activation_eligible": false,
+      "code": "outside-bounds",
+      "gram_calls": [],
+      "message": "requested 7; allowed 2–6",
+      "method": "default",
+      "recipe": "air-fryer-ailes-poulet-croustillantes",
+      "status": "pre-cli-rejected",
+      "target": 7
+    },
+    {
+      "activation_eligible": false,
+      "code": "missing-explicit-bounds",
+      "gram_calls": [],
+      "message": "unqualified scaling; base only",
+      "method": "default",
+      "recipe": "croquettes-de-poissons",
+      "status": "pre-cli-rejected",
+      "target": 5
+    },
+    {
+      "activation_eligible": false,
+      "code": "policy-and-native-check-passed",
+      "compiled_portions": "4",
+      "factor": "4",
+      "gram_calls": [
+        {
+          "command": "version",
+          "exit": 0
+        },
+        {
+          "command": "strict-check",
+          "exit": 0
+        },
+        {
+          "command": "build",
+          "exit": 0
+        }
+      ],
+      "ingredients": [
+        {
+          "name": "pomme",
+          "qty": 440,
+          "unit": "g"
+        },
+        {
+          "name": "flocons d'avoine",
+          "qty": 200,
+          "unit": "g"
+        },
+        {
+          "name": "graines de chia",
+          "qty": 40,
+          "unit": "g"
+        },
+        {
+          "name": "cannelle",
+          "qty": {
+            "type": "single",
+            "value": 2
+          },
+          "unit": "c. à café"
+        },
+        {
+          "name": "sel",
+          "qty": 4,
+          "unit": "pincée"
+        },
+        {
+          "name": "yaourt grec",
+          "qty": 680,
+          "unit": "g"
+        },
+        {
+          "name": "sirop d'érable",
+          "qty": 32,
+          "unit": "g"
+        },
+        {
+          "name": "noix",
+          "qty": 40,
+          "unit": "g"
+        }
+      ],
+      "method": "default",
+      "raw_compiled_sha256": "cf865b42ec5716645d56b264e4f5006f1dc1f9ca53ca0af2b9c76753c6e97f71",
+      "recipe": "overnight-oats-pomme-cannelle-chia",
+      "source_declared_total": "6 h 05 min",
+      "status": "diagnostic-built",
+      "target": 4,
+      "timers": [
+        {
+          "core_seconds": 21600,
+          "countdown_seconds": 21600,
+          "max_seconds": 21600,
+          "min_seconds": 21600,
+          "native_nominal_seconds": 21600,
+          "native_raw": "6 h",
+          "paragraph_index": 0,
+          "range_preserved": false,
+          "source_label": "6 h",
+          "step_id": "laisser-epaissir",
+          "timer_index": 0,
+          "version": "core-countdown-upper-bound-v1"
+        }
+      ],
+      "unmodified_native_metrics": {
+        "activeBreakdown": [
+          {
+            "duration": 2,
+            "label": "section_active:Préparer la pomme"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Ajouter les ingrédients secs"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Former la base crémeuse"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Mélanger"
+          },
+          {
+            "duration": 360,
+            "label": "section_active:Laisser épaissir"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Servir"
+          }
+        ],
+        "activeTime": 378,
+        "idleTime": 0,
+        "prepBreakdown": [
+          {
+            "duration": 8,
+            "label": "ingredients_overhead"
+          },
+          {
+            "duration": 1,
+            "label": "cookware_overhead"
+          },
+          {
+            "duration": 2,
+            "label": "prep_pomme"
+          },
+          {
+            "duration": 2,
+            "label": "prep_sirop-d-erable"
+          },
+          {
+            "duration": 2,
+            "label": "prep_noix"
+          }
+        ],
+        "preparationTime": 15,
+        "totalBreakdown": [
+          {
+            "duration": 2,
+            "label": "section_active:Préparer la pomme"
+          },
+          {
+            "duration": 8,
+            "label": "section_active:Ajouter les ingrédients secs"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Former la base crémeuse"
+          },
+          {
+            "duration": 2,
+            "label": "section_active:Mélanger"
+          },
+          {
+            "duration": 360,
+            "label": "section_active:Laisser épaissir"
+          },
+          {
+            "duration": 4,
+            "label": "section_active:Servir"
+          }
+        ],
+        "totalTime": 393
+      },
+      "unmodified_native_schedule_total": 393
+    },
+    {
+      "activation_eligible": false,
+      "code": "outside-bounds",
+      "gram_calls": [],
+      "message": "requested 5; allowed 1–4",
+      "method": "default",
+      "recipe": "overnight-oats-pomme-cannelle-chia",
+      "status": "pre-cli-rejected",
+      "target": 5
+    }
+  ],
+  "schema": "cookigram.gram-policy-pilot.evidence.v1",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "status_counts": {
+    "cli-refused": 2,
+    "diagnostic-built": 16,
+    "pre-cli-rejected": 8
+  },
+  "timer_policy": "core-countdown-upper-bound-v1",
+  "upstream": "1.7.2"
+}

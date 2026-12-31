@@ -1,0 +1,107 @@
+{
+  "activation_eligible": false,
+  "mode": "native-authoring-experiment-not-production",
+  "recipes": [
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/poulet-lentilles-moutarde.json",
+      "receipt_sha256": "8e3f1eaa00bd7046bc7217ced9b18155609888bf7db51bbd9fc167abbe6c229f",
+      "recipe_id": "poulet-lentilles-moutarde",
+      "source_path": "recipes/poulet-lentilles-moutarde.gram",
+      "source_sha256": "c1e1022862e2f1ab6e340f869e8b47a325a5d946d2837bc8bebc48ef922c5983"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/roti-de-porc-sauce-echalote.json",
+      "receipt_sha256": "eaaa8f788bdf7d3ba41cb48da0be42c9bca4782bea3d122a01bde5fcf53c95c8",
+      "recipe_id": "roti-de-porc-sauce-echalote",
+      "source_path": "recipes/roti-de-porc-sauce-echalote.gram",
+      "source_sha256": "f833a98e3bf9f7c52409a59e66d480b18184171679988341302ecc2d5f2f7699"
+    },
+    {
+      "native_methods": 2,
+      "receipt_path": "receipts/poulet-basquaise.json",
+      "receipt_sha256": "de96ca74f71f38cdb3c12b9b9723d57c3041c54237293d98dd618239700aefc0",
+      "recipe_id": "poulet-basquaise",
+      "source_path": "recipes/poulet-basquaise.gram",
+      "source_sha256": "62d6dc93c256116038219369f91bf12d114fe82d2a522a1f7e675fde1189b17b"
+    },
+    {
+      "native_methods": 2,
+      "receipt_path": "receipts/sauce-mayonnaise.json",
+      "receipt_sha256": "835503b07ba14b6690fb63c9c4ad4647ad57ed38a5fcc841c0708611dcd76868",
+      "recipe_id": "sauce-mayonnaise",
+      "source_path": "recipes/sauce-mayonnaise.gram",
+      "source_sha256": "f79320381cc686e026af03b23e3205d58a8bebe7dc09b936e39a28575f7e6114"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/risotto-champignons-thermomix.json",
+      "receipt_sha256": "50cd77cd7e50fad8c4c2f9889e83ab541fbd4ef408fd78fed86b7460bb45bb89",
+      "recipe_id": "risotto-champignons-thermomix",
+      "source_path": "recipes/risotto-champignons-thermomix.gram",
+      "source_sha256": "b7f96d626cebf24b552913ed430f0f750df496b0c50778087c1b6a27780bb859"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/air-fryer-ailes-poulet-croustillantes.json",
+      "receipt_sha256": "a41f5e2605c9be75a1b2919ef747ac0ed845e8b1a1a10a81d432107df698299d",
+      "recipe_id": "air-fryer-ailes-poulet-croustillantes",
+      "source_path": "recipes/air-fryer-ailes-poulet-croustillantes.gram",
+      "source_sha256": "0aa4348aab528b3f85b9041a84bb799656794440e03cf07e3d9af5d5957d7a78"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/sheet-pan-poulet-citron-haricots-verts.json",
+      "receipt_sha256": "c61326d59ac3bef81d9f84a2286d81ee7adc8fa1514f76e747c3caceeb916e7d",
+      "recipe_id": "sheet-pan-poulet-citron-haricots-verts",
+      "source_path": "recipes/sheet-pan-poulet-citron-haricots-verts.gram",
+      "source_sha256": "b4710a180f389abe463599f11b0ae573a5be2dcd61589214e007c5cbf7a0cbae"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/pulled-pork-fume-au-chene.json",
+      "receipt_sha256": "72fe755770fe488f6f9140dc5fb49f438ecd0b262616f7212bae03a711fd91ac",
+      "recipe_id": "pulled-pork-fume-au-chene",
+      "source_path": "recipes/pulled-pork-fume-au-chene.gram",
+      "source_sha256": "da974eb4bd31e1f930a771d2dee6c64c8a977ab536de74281cdccf9242798c6d"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/croquettes-de-poissons.json",
+      "receipt_sha256": "db2a2edb1fa024a4112a195be8a33c33eb5d4159b51cded3fade09d09b2381c1",
+      "recipe_id": "croquettes-de-poissons",
+      "source_path": "recipes/croquettes-de-poissons.gram",
+      "source_sha256": "d27da9beb0056a84dbb8f0ec8fae9b5b543c926cf2c931c9500e1ba54681fc36"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/overnight-oats-pomme-cannelle-chia.json",
+      "receipt_sha256": "47930fa6103c76fcc07a3fffca4877f160764b976c7dc6bede0b4e71f21f6ffa",
+      "recipe_id": "overnight-oats-pomme-cannelle-chia",
+      "source_path": "recipes/overnight-oats-pomme-cannelle-chia.gram",
+      "source_sha256": "f1f98aee93825f1914fad172a4305d7b098bde85dfd30c08891b47be35e05b81"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/salade-de-lentilles.json",
+      "receipt_sha256": "8203e2d9a548e397833fcb4c8bde7406160802cb75527128ad465e3aefd6aab0",
+      "recipe_id": "salade-de-lentilles",
+      "source_path": "recipes/salade-de-lentilles.gram",
+      "source_sha256": "3e53d305462ad218147487ec5ebbc753d6a492a592a59c91d05e37a2b46e0cff"
+    },
+    {
+      "native_methods": 1,
+      "receipt_path": "receipts/sauce-bolognaise-rapide.json",
+      "receipt_sha256": "f402041cad09d6c34059004b8648a059a7af6d7369f9e582a88a3451fa854a2d",
+      "recipe_id": "sauce-bolognaise-rapide",
+      "source_path": "recipes/sauce-bolognaise-rapide.gram",
+      "source_sha256": "dc7e3062645b31f704caa48b3c05a3d02408b26e6dada451209ddd0204f6f5f6"
+    }
+  ],
+  "roundtrip": "recover original from immutable Git blob and verify projected hashes; NOT inverse compilation",
+  "schema": "cookigram.gram-native-pilot.v1",
+  "source_content_sha": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_core_sha": "f86c6a197cb1450dcd26f971e67475ff33b476ce",
+  "upstream_gram": "1.7.2"
+}

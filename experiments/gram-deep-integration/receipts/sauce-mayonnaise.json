@@ -1,0 +1,721 @@
+{
+  "appliances_source": {
+    "thermomix": [
+      "TM31",
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "blocked_activation": true,
+  "body_sha256": "19cf09ecf5bbf349a60c8acc7d5c90b97a19f9586417308a73ab4821db7f8c99",
+  "context_fields_preserved_by_original_ref": [
+    "nutrition_profile",
+    "flavors",
+    "conservation",
+    "image",
+    "image_credit",
+    "image_generation",
+    "date_published",
+    "date_modified",
+    "spiciness"
+  ],
+  "frontmatter_sha256": "3d51eeddba62c052f3147620d5813048dad220ad6d84c1b272f992fbbd0373e4",
+  "fuel_requirements": null,
+  "help_receipt": null,
+  "ignored_prelude_receipts": [],
+  "metadata_keys": [
+    "appliances",
+    "author",
+    "conservation",
+    "date_modified",
+    "date_published",
+    "description",
+    "flavors",
+    "image",
+    "image_credit",
+    "image_generation",
+    "nutrition_profile",
+    "portions",
+    "prep_time",
+    "required_equipment",
+    "scaling",
+    "source",
+    "source_appliances",
+    "spiciness",
+    "tags",
+    "title",
+    "total_time",
+    "variants"
+  ],
+  "methods": [
+    {
+      "activation_eligible": false,
+      "appliances": {
+        "thermomix": [
+          "TM31",
+          "TM5",
+          "TM6",
+          "TM7"
+        ]
+      },
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "native-file-per-method-not-canonical-variant-selector"
+      ],
+      "default": true,
+      "metadata_flat": {
+        "author": "Cookidoo",
+        "cookigram_method": "Thermomix (Fouet, filet d'huile)",
+        "cookigram_method_context": "Méthode de référence Cookidoo r67172 : émulsion au fouet, huile versée en mince filet sur le couvercle.",
+        "cookigram_recipe_id": "sauce-mayonnaise",
+        "cookigram_source_blob": "6aad5c9ae0a6378cf016b54e027cb97d02fe358b",
+        "cookigram_variant_id": "thermomix",
+        "description": "Mayonnaise ferme aux jaunes d'œufs et à la moutarde. Thermomix au fouet par défaut ; variante au mixeur plongeant montée dans un pot de 500 ml.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "5 min",
+        "source": "https://cookidoo.fr/recipes/recipe/fr-FR/r67172",
+        "tags": [
+          "mayonnaise",
+          "sauce",
+          "thermomix",
+          "base",
+          "froid"
+        ],
+        "title": "Sauce mayonnaise",
+        "total_time": "10 min"
+      },
+      "native_bytes": 1353,
+      "native_file": "native/sauce-mayonnaise--thermomix.gram",
+      "native_lines": 44,
+      "native_sha256": "28354d90b3025685c995e3eaf0c9be872bdae22f3ab9430c0c5314c6361aa032",
+      "prep_time": "5 min",
+      "section_mapping": [
+        {
+          "action": "Émulsion",
+          "origin": {
+            "line": 93,
+            "origin": "recipes/sauce-mayonnaise.gram"
+          },
+          "section_index": 0,
+          "step_id": "emulsion",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 94,
+              "native_unit_sha256": "e0af80bf563cf0072f81f6a91b971f7990e71be6171b24adde4c64b856ffcd1f",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "e0af80bf563cf0072f81f6a91b971f7990e71be6171b24adde4c64b856ffcd1f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile de tournesol",
+                  "quantity": "200 g"
+                }
+              ],
+              "kind": "substep",
+              "line": 95,
+              "native_unit_sha256": "81be7677b768e75dac3e60b7db194c73f709f3fb2e38771827af7879a765b71b",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "81be7677b768e75dac3e60b7db194c73f709f3fb2e38771827af7879a765b71b",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 96,
+              "native_unit_sha256": "d94ecf46c58a3e2fc0c1dd7732da28e2bdf38589d4fc5491b28a4ca386f05892",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "d94ecf46c58a3e2fc0c1dd7732da28e2bdf38589d4fc5491b28a4ca386f05892",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [
+                "fouet"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 97,
+              "native_unit_sha256": "52fd46fcee69cc7f3c66ac5553dcb054139ebb70e76c1864e6cd336185fcb424",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 3,
+              "section_index": 0,
+              "source_unit_sha256": "52fd46fcee69cc7f3c66ac5553dcb054139ebb70e76c1864e6cd336185fcb424",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "jaunes d'œufs",
+                  "quantity": "2"
+                }
+              ],
+              "kind": "substep",
+              "line": 98,
+              "native_unit_sha256": "116ecf4d84047e696c0e06aadcc825a936807fbe2c4c095766193ccfa9619f0b",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 4,
+              "section_index": 0,
+              "source_unit_sha256": "116ecf4d84047e696c0e06aadcc825a936807fbe2c4c095766193ccfa9619f0b",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "moutarde de Dijon",
+                  "quantity": "1 à 2 c. à café, selon le goût"
+                }
+              ],
+              "kind": "substep",
+              "line": 99,
+              "native_unit_sha256": "be5cc5c6afb48957c0f624e7e9cadd84df8b5c03d64308bbbb82cfc50dd6e1a8",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 5,
+              "section_index": 0,
+              "source_unit_sha256": "dc974b2aa193d4feb008e0da906054507a9896714945bb4eb63530617950b21e",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "vinaigre de vin",
+                  "quantity": "1 c. à soupe, rouge"
+                }
+              ],
+              "kind": "substep",
+              "line": 100,
+              "native_unit_sha256": "1d76392e6bd8712383a49df5761e584a33fdb6caab83b7154ca6ca86af58db1d",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 6,
+              "section_index": 0,
+              "source_unit_sha256": "335b5545f3207ec42fcfa431c4c1c525a0fe3de38fea52febdb0e30c1dbf4c60",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "1 pincée"
+                }
+              ],
+              "kind": "substep",
+              "line": 101,
+              "native_unit_sha256": "7635b072448bacf57017545a4a1c5d5a25f4d95fb131dc42d1dd1cf5ea391cad",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 7,
+              "section_index": 0,
+              "source_unit_sha256": "7635b072448bacf57017545a4a1c5d5a25f4d95fb131dc42d1dd1cf5ea391cad",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "poivre",
+                  "quantity": "1 pincée moulue"
+                }
+              ],
+              "kind": "substep",
+              "line": 102,
+              "native_unit_sha256": "ce76317b4fa7f6ada4d14ffa83399a9f6db3aa2ce39d7eab8c67d6b3a7ef5f5c",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 8,
+              "section_index": 0,
+              "source_unit_sha256": "ce76317b4fa7f6ada4d14ffa83399a9f6db3aa2ce39d7eab8c67d6b3a7ef5f5c",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 103,
+              "native_unit_sha256": "b59d5ef53b4c1158b866b5d5fed62106e1163d0f2f849d4c934e69b2811733ab",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 9,
+              "section_index": 0,
+              "source_unit_sha256": "b59d5ef53b4c1158b866b5d5fed62106e1163d0f2f849d4c934e69b2811733ab",
+              "temperature": [],
+              "timers": [
+                "2 min"
+              ],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Repos",
+          "origin": {
+            "line": 105,
+            "origin": "recipes/sauce-mayonnaise.gram"
+          },
+          "section_index": 1,
+          "step_id": "repos",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 106,
+              "native_unit_sha256": "39729288ad135a842ac28c46e0cfbb9f2d86f7e6ddc34a875441a7c1d8f5cb4b",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "39729288ad135a842ac28c46e0cfbb9f2d86f7e6ddc34a875441a7c1d8f5cb4b",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 107,
+              "native_unit_sha256": "edf10f2009686b5a717d3da67d5e78da5f8b047a7d81200b5ac5e5ecdab699ac",
+              "origin": "recipes/sauce-mayonnaise.gram",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "edf10f2009686b5a717d3da67d5e78da5f8b047a7d81200b5ac5e5ecdab699ac",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "10 min",
+      "transforms": [
+        {
+          "after": "@moutarde de Dijon{1-2 c. à café}(selon le goût)",
+          "amount_after": "1-2 c. à café",
+          "amount_before": "1 à 2 c. à café",
+          "before": "@moutarde de Dijon{1 à 2 c. à café, selon le goût}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 99,
+          "note": "selon le goût",
+          "origin": "recipes/sauce-mayonnaise.gram",
+          "paragraph_index": 5,
+          "step_id": "emulsion"
+        },
+        {
+          "after": "@vinaigre de vin{1 c. à soupe}(rouge)",
+          "amount_after": "1 c. à soupe",
+          "amount_before": "1 c. à soupe",
+          "before": "@vinaigre de vin{1 c. à soupe, rouge}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 100,
+          "note": "rouge",
+          "origin": "recipes/sauce-mayonnaise.gram",
+          "paragraph_index": 6,
+          "step_id": "emulsion"
+        }
+      ],
+      "variant_context_as_recorded": "Méthode de référence Cookidoo r67172 : émulsion au fouet, huile versée en mince filet sur le couvercle.",
+      "variant_equipment_overlay": null,
+      "variant_id": "thermomix",
+      "variant_ingredients_overlay": null,
+      "variant_name": "Thermomix (Fouet, filet d'huile)",
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+    },
+    {
+      "activation_eligible": false,
+      "appliances": {},
+      "blockers": [
+        "authoring-projection-only",
+        "native-sections-do-not-preserve-interactive-checklist-state",
+        "declared-appliance/physical-capacity-policy-not-native",
+        "native-scaling-not-bounded-by-catalogue-policy",
+        "schedule-and-timing-not-equivalent-without-qualification",
+        "source-provenance-by-immutable-reference",
+        "native-file-per-method-not-canonical-variant-selector",
+        "variant-aggregate-equipment/ingredient-overlay-retained-not-reimplemented"
+      ],
+      "default": false,
+      "metadata_flat": {
+        "author": "Cookidoo",
+        "cookigram_method": "Mixeur plongeant — pot 500 ml",
+        "cookigram_method_context": "Seconde méthode sans Thermomix, adaptée de Christine Gallary (TheKitchn, contenu repris du commit 6927381) : montée directement dans un pot droit de 500 ml, rendement d'environ 400 ml soit quatre cinquièmes du pot. Préparation à l'œuf cru : réfrigérer immédiatement à 4 °C maximum et consommer sous 24 heures.",
+        "cookigram_recipe_id": "sauce-mayonnaise",
+        "cookigram_source_blob": "6aad5c9ae0a6378cf016b54e027cb97d02fe358b",
+        "cookigram_variant_id": "mixeur-plongeant",
+        "description": "Mayonnaise ferme aux jaunes d'œufs et à la moutarde. Thermomix au fouet par défaut ; variante au mixeur plongeant montée dans un pot de 500 ml.",
+        "language": "fr",
+        "portions": 4,
+        "prep_time": "5 min",
+        "source": "https://cookidoo.fr/recipes/recipe/fr-FR/r67172",
+        "tags": [
+          "mayonnaise",
+          "sauce",
+          "thermomix",
+          "base",
+          "froid"
+        ],
+        "title": "Sauce mayonnaise",
+        "total_time": "5 min"
+      },
+      "native_bytes": 1923,
+      "native_file": "native/sauce-mayonnaise--mixeur-plongeant.gram",
+      "native_lines": 48,
+      "native_sha256": "b746a5101f5d069261fd1e552ac59d1f438a1b2f5e08b89079b87ad64c6f663f",
+      "prep_time": "5 min",
+      "section_mapping": [
+        {
+          "action": "Mettre les ingrédients dans le pot",
+          "origin": {
+            "line": 1,
+            "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]"
+          },
+          "section_index": 0,
+          "step_id": "mettre-pot",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "38b9f887692eb4d99e5fc1f8c3a6f58cdd5fbf5ff480d141f0249841c683f037",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 0,
+              "section_index": 0,
+              "source_unit_sha256": "38b9f887692eb4d99e5fc1f8c3a6f58cdd5fbf5ff480d141f0249841c683f037",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "0c71399e04bba8834d439341f63330e5b5328222223101b272965b918bd549d5",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 1,
+              "section_index": 0,
+              "source_unit_sha256": "0c71399e04bba8834d439341f63330e5b5328222223101b272965b918bd549d5",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "œuf",
+                  "quantity": "67 g, entier pasteurisé ; équivalent redimensionné de 1⅓ gros œuf américain"
+                }
+              ],
+              "kind": "substep",
+              "line": 4,
+              "native_unit_sha256": "dd9ece9fe13a096c0acc75727a173dc599ca26705583942b051af4f33a1f8692",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 2,
+              "section_index": 0,
+              "source_unit_sha256": "0fedc789492cf6b5a172ad8e86bfc82a034f74249ec3a82013fc88691c98a4b9",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "jus de citron",
+                  "quantity": "13 ml"
+                }
+              ],
+              "kind": "substep",
+              "line": 5,
+              "native_unit_sha256": "d922b7a5481f81937d43abad582ef9a9600a2de6ddf1336cc79d64454541bca4",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 3,
+              "section_index": 0,
+              "source_unit_sha256": "d922b7a5481f81937d43abad582ef9a9600a2de6ddf1336cc79d64454541bca4",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "moutarde de Dijon",
+                  "quantity": "7 ml"
+                }
+              ],
+              "kind": "substep",
+              "line": 6,
+              "native_unit_sha256": "77c635ede002251851618d4aeb532e07db563e817d9b870a46208285bebce930",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 4,
+              "section_index": 0,
+              "source_unit_sha256": "77c635ede002251851618d4aeb532e07db563e817d9b870a46208285bebce930",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "sel",
+                  "quantity": "⅔ c. à café"
+                }
+              ],
+              "kind": "substep",
+              "line": 7,
+              "native_unit_sha256": "e3b24b6925f4bd40ca3438bbf98694988319f9383dde00642ec1b55908e5db4a",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 5,
+              "section_index": 0,
+              "source_unit_sha256": "e3b24b6925f4bd40ca3438bbf98694988319f9383dde00642ec1b55908e5db4a",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [
+                {
+                  "name": "huile végétale",
+                  "quantity": "320 ml, neutre"
+                }
+              ],
+              "kind": "substep",
+              "line": 8,
+              "native_unit_sha256": "f73d574f24857af8c27684f6bcb28bb5fbe9c7178d4579458b1c89c83f879c30",
+              "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+              "paragraph_index": 6,
+              "section_index": 0,
+              "source_unit_sha256": "4f01774be2ff0a0b7f7bcd08950e779e7bda8d01ad7a6ddb9a44610f0f0c2e87",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 1
+            }
+          ]
+        },
+        {
+          "action": "Monter l'émulsion",
+          "origin": {
+            "line": 1,
+            "origin": "variants.mixeur-plongeant.steps.replace.repos[0]"
+          },
+          "section_index": 1,
+          "step_id": "monter-emulsion",
+          "units": [
+            {
+              "equipment": [
+                "mixeur plongeant"
+              ],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "8a87bd56eb9454834816cebe470d89034f2bf0d38a1256e5b1244e7907c57baf",
+              "origin": "variants.mixeur-plongeant.steps.replace.repos[0]",
+              "paragraph_index": 0,
+              "section_index": 1,
+              "source_unit_sha256": "8a87bd56eb9454834816cebe470d89034f2bf0d38a1256e5b1244e7907c57baf",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "67a314de5a016ec8aece29b3081c883d5583bf9ee268983a1051a96cbde1bc9f",
+              "origin": "variants.mixeur-plongeant.steps.replace.repos[0]",
+              "paragraph_index": 1,
+              "section_index": 1,
+              "source_unit_sha256": "67a314de5a016ec8aece29b3081c883d5583bf9ee268983a1051a96cbde1bc9f",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 4,
+              "native_unit_sha256": "1bbf6bf3805f5fe77af400011b9d9ce1f7a70d3e1f3dcd90cd1f40938f0931cf",
+              "origin": "variants.mixeur-plongeant.steps.replace.repos[0]",
+              "paragraph_index": 2,
+              "section_index": 1,
+              "source_unit_sha256": "1bbf6bf3805f5fe77af400011b9d9ce1f7a70d3e1f3dcd90cd1f40938f0931cf",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        },
+        {
+          "action": "Fermer et conserver",
+          "origin": {
+            "line": 1,
+            "origin": "variants.mixeur-plongeant.steps.after.repos[0]"
+          },
+          "section_index": 2,
+          "step_id": "fermer-conserver",
+          "units": [
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 2,
+              "native_unit_sha256": "f245827a88628acad419cf7a7df7b413459a5be6001beea6e0c6fd53ec309df2",
+              "origin": "variants.mixeur-plongeant.steps.after.repos[0]",
+              "paragraph_index": 0,
+              "section_index": 2,
+              "source_unit_sha256": "f245827a88628acad419cf7a7df7b413459a5be6001beea6e0c6fd53ec309df2",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 3,
+              "native_unit_sha256": "84d21fddce4f687de7449ee3c0995f9991bca2aad51c1a7d91a5d315dc742d02",
+              "origin": "variants.mixeur-plongeant.steps.after.repos[0]",
+              "paragraph_index": 1,
+              "section_index": 2,
+              "source_unit_sha256": "84d21fddce4f687de7449ee3c0995f9991bca2aad51c1a7d91a5d315dc742d02",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            },
+            {
+              "equipment": [],
+              "ingredients": [],
+              "kind": "substep",
+              "line": 4,
+              "native_unit_sha256": "b62fd8c3668bcbe486fc0b92b613e0a4217b41ac5fe436e54ca9c8af2c8a7cd7",
+              "origin": "variants.mixeur-plongeant.steps.after.repos[0]",
+              "paragraph_index": 2,
+              "section_index": 2,
+              "source_unit_sha256": "b62fd8c3668bcbe486fc0b92b613e0a4217b41ac5fe436e54ca9c8af2c8a7cd7",
+              "temperature": [],
+              "timers": [],
+              "transformation_count": 0
+            }
+          ]
+        }
+      ],
+      "total_time": "5 min",
+      "transforms": [
+        {
+          "after": "@œuf{67 g}(entier pasteurisé ; équivalent redimensionné de 1⅓ gros œuf américain)",
+          "amount_after": "67 g",
+          "amount_before": "67 g",
+          "before": "@œuf{67 g, entier pasteurisé ; équivalent redimensionné de 1⅓ gros œuf américain}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 4,
+          "note": "entier pasteurisé ; équivalent redimensionné de 1⅓ gros œuf américain",
+          "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+          "paragraph_index": 2,
+          "step_id": "mettre-pot"
+        },
+        {
+          "after": "@huile végétale{320 ml}(neutre)",
+          "amount_after": "320 ml",
+          "amount_before": "320 ml",
+          "before": "@huile végétale{320 ml, neutre}",
+          "explicit_optional": false,
+          "kind": "ingredient-note/range",
+          "line": 8,
+          "note": "neutre",
+          "origin": "variants.mixeur-plongeant.steps.replace.emulsion[0]",
+          "paragraph_index": 6,
+          "step_id": "mettre-pot"
+        }
+      ],
+      "variant_context_as_recorded": "Seconde méthode sans Thermomix, adaptée de Christine Gallary (TheKitchn, contenu repris du commit 6927381) : montée directement dans un pot droit de 500 ml, rendement d'environ 400 ml soit quatre cinquièmes du pot. Préparation à l'œuf cru : réfrigérer immédiatement à 4 °C maximum et consommer sous 24 heures.",
+      "variant_equipment_overlay": {
+        "add": [
+          "Pot droit de 500 ml, assez étroit pour que sa paroi reste juste au-delà de la tête du mixeur"
+        ],
+        "remove": [
+          "fouet"
+        ]
+      },
+      "variant_id": "mixeur-plongeant",
+      "variant_ingredients_overlay": null,
+      "variant_name": "Mixeur plongeant — pot 500 ml",
+      "variant_skipped_receipts": [],
+      "variant_step_patch_sha256": "9a9ead06b690c148430f8bdf52bf965d6d93d7c8483f429a106714e5f9c8e68e"
+    }
+  ],
+  "original_bytes": 4581,
+  "recipe_id": "sauce-mayonnaise",
+  "required_equipment": [
+    "Thermomix TM31, TM5, TM6 ou TM7",
+    "Fouet",
+    "Récipient à bec verseur"
+  ],
+  "sample_reason": "two methods with replacements/insertion and equipment override, scaling step 2",
+  "scaling_source": {
+    "enabled": true,
+    "max_portions": 8,
+    "min_portions": 2,
+    "note": "Garder le ratio huile-jaunes ; verser toujours en mince filet, surtout en grande quantité.",
+    "step": 2
+  },
+  "source_appliances": {
+    "thermomix": [
+      "TM31",
+      "TM5",
+      "TM6",
+      "TM7"
+    ]
+  },
+  "source_as_recorded": "https://cookidoo.fr/recipes/recipe/fr-FR/r67172",
+  "source_author": "Cookidoo",
+  "source_blob": "6aad5c9ae0a6378cf016b54e027cb97d02fe358b",
+  "source_path": "recipes/sauce-mayonnaise.gram",
+  "source_revision": "35573b48e14bb79eecb74c3002720a0fcf7107b2",
+  "source_sha256": "f79320381cc686e026af03b23e3205d58a8bebe7dc09b936e39a28575f7e6114"
+}
