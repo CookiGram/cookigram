@@ -6,15 +6,10 @@ portions: 4
 prep_time: 10 min
 total_time: 45 min
 spiciness: 0
-description: "Bœuf saisi, champignons fondants et sauce crémeuse moutardée réunis dans une seule poêle généreuse."
+description: Bœuf saisi, champignons fondants et sauce crémeuse moutardée réunis dans une seule poêle généreuse.
 nutrition_profile: balanced
 tags: [boeuf, poêle, skillet, champignons, crémeux, rapide, réconfort]
-source: https://www.bbcgoodfood.com/recipes/beef-stroganoff
-author: Elena Silcock
-required_equipment:
-  - Grande poêle ou sauteuse
-  - Planche à découper
-  - Couteau de chef
+required_equipment: [Grande poêle ou sauteuse, Planche à découper, Couteau de chef]
 scaling:
   enabled: true
   min_portions: 2
@@ -24,12 +19,12 @@ scaling:
 flavors:
   pairing: [bœuf, champignons, moutarde, crème]
   notes: [crémeux, umami, acidulé, poivré]
-  harmony: "La crème adoucit la moutarde tandis que les champignons renforcent les sucs du bœuf saisi."
-  tips: "Ajouter la crème à feu doux et éviter l'ébullition prolongée pour garder une sauce lisse."
+  harmony: La crème adoucit la moutarde tandis que les champignons renforcent les sucs du bœuf saisi.
+  tips: Ajouter la crème à feu doux et éviter l'ébullition prolongée pour garder une sauce lisse.
 conservation:
   fridge_days: 2
   freezable: true
-  reheat: "Réchauffer doucement à la poêle avec un trait d'eau ou de bouillon."
+  reheat: Réchauffer doucement à la poêle avec un trait d'eau ou de bouillon.
 image: images/boeuf-stroganoff-poele.webp
 image_credit:
   author: CookiGram
@@ -40,29 +35,91 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/boeuf-stroganoff-poele.md
+source_format: gram-hybrid-v1
+author: Elena Silcock
+source: https://www.bbcgoodfood.com/recipes/beef-stroganoff
 ---
-[Attendrir les aromates]
+
+## Attendrir les aromates
+
+- [Attendrir les aromates] // cg:step=attendrir-les-aromates
+
 - Chauffer l'@huile d'olive{15 g} dans une #grande poêle{} à feu moyen.
-- Ajouter l'@oignon{1 pièce, émincé}.
+
+- Ajouter l'@oignon{}.
+
 - Cuire ~{10 min} jusqu'à ce qu'il soit tendre.
-- Ajouter @ail{1 gousse, hachée}.
+
+- Ajouter @ail{}.
+
 - Ajouter @beurre{15 g}.
+
 - Cuire ~{2 min}.
 
-[Cuire les champignons]
-- Ajouter les @champignons de Paris{250 g, émincés}.
+## Cuire les champignons
+
+- [Cuire les champignons] // cg:step=cuire-les-champignons
+
+- Ajouter les @champignons de Paris{}.
+
 - Cuire ~{5 min} à feu moyen-vif jusqu'à ce qu'ils soient fondants et légèrement dorés.
+
 - Réserver les légumes sur une assiette en gardant la même poêle.
 
-[Saisir le bœuf]
-- Assaisonner le @faux-filet de bœuf{500 g, émincé} avec le @sel{3 g} et le @poivre moulu{2 g}.
+## Saisir le bœuf
+
+- [Saisir le bœuf] // cg:step=saisir-le-buf
+
+- Assaisonner le @faux-filet de bœuf{} avec le @sel{3 g} et le @poivre moulu{2 g}.
+
 - Saisir dans la poêle très chaude pendant ~{4 min}, juste le temps de colorer la viande.
 
-[Lier la sauce]
+## Lier la sauce
+
+- [Lier la sauce] // cg:step=lier-la-sauce
+
 - Remettre les champignons et l'oignon dans la poêle.
+
 - Ajouter le @bouillon de boeuf{100 ml}, la @moutarde de Dijon{10 g} et la @crème fraîche{150 g}.
+
 - Mélanger.
+
 - Cuire doucement ~{5 min} sans forte ébullition.
-- Parsemer de @persil frais{10 g, haché} et servir immédiatement.
+
+- Parsemer de @persil frais{} et servir immédiatement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "attendrir-les-aromates",
+      "ingredient": "oignon",
+      "raw": "1 pièce, émincé"
+    },
+    {
+      "step": "attendrir-les-aromates",
+      "ingredient": "ail",
+      "raw": "1 gousse, hachée"
+    },
+    {
+      "step": "cuire-les-champignons",
+      "ingredient": "champignons de Paris",
+      "raw": "250 g, émincés"
+    },
+    {
+      "step": "saisir-le-buf",
+      "ingredient": "faux-filet de bœuf",
+      "raw": "500 g, émincé"
+    },
+    {
+      "step": "lier-la-sauce",
+      "ingredient": "persil frais",
+      "raw": "10 g, haché"
+    }
+  ]
+}
+```

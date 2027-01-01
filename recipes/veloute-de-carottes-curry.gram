@@ -2,22 +2,15 @@
 title: Velouté de carottes au curry
 date_published: 2026-09-01
 date_modified: 2026-09-15
-description: "Velouté soyeux de carottes délicatement parfumées au curry doux et à la muscade, adouci d'une touche de crème."
+description: Velouté soyeux de carottes délicatement parfumées au curry doux et à la muscade, adouci d'une touche de crème.
 nutrition_profile: vitality
 portions: 6
 prep_time: 10 min
 total_time: 35 min
 tags: [soupe, curry, thermomix, carotte, automne, réconfort]
-source: https://www.cookomix.com/recettes/veloute-de-carottes-curry-thermomix/
-author: bveia44
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Économe
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Spatule, Couteau de chef, Planche à découper, Économe]
 scaling:
   enabled: false
   reason: Quantités et volumes de mixage calibrés pour la capacité du bol du Thermomix.
@@ -31,35 +24,121 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/veloute-de-carottes-curry.md
+source_format: gram-hybrid-v1
+author: bveia44
+source: https://www.cookomix.com/recettes/veloute-de-carottes-curry-thermomix/
 ---
 
-[Hacher les aromates]
-- Mettre les @oignons{100 g, épluchés et coupés en deux} et la @gousse d'ail{1 pièce, épluchée} dans le #bol Thermomix{}.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre les @oignons{} et la @gousse d'ail{} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois du bol vers le bas avec la #spatule{}.
 
-[Rissoler les aromates]
-- Ajouter l'@huile d'olive{1 c. à café}.
+## Rissoler les aromates
+
+- [Rissoler les aromates] // cg:step=rissoler-les-aromates
+
+- Ajouter l'@huile d'olive{}.
+
 - Faire rissoler ~{5 min} à ^{110 C} et vitesse 1 sans le gobelet doseur.
 
-[Cuire le velouté]
-- Ajouter @carottes{750 g, épluchées et coupées en morceaux}.
-- Ajouter @curry{1 c. à café}.
-- Ajouter @noix de muscade{3 pincées}.
-- Ajouter @poivre{1 pincée}.
+## Cuire le velouté
+
+- [Cuire le velouté] // cg:step=cuire-le-veloute
+
+- Ajouter @carottes{}.
+
+- Ajouter @curry{}.
+
+- Ajouter @noix de muscade{}.
+
+- Ajouter @poivre{}.
+
 - Ajouter @cube de bouillon de volaille{1 pièce}.
+
 - Ajouter @eau{800 g}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Cuire ~{25 min} à ^{100 C} et vitesse 1.
 
-[Mixer et lier le velouté]
-- Ajouter @La Vache qui rit{4 portions}.
+## Mixer et lier le velouté
+
+- [Mixer et lier le velouté] // cg:step=mixer-et-lier-le-veloute
+
+- Ajouter @La Vache qui rit{}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Mixer ~{1 min} en augmentant progressivement la vitesse de 6 jusqu'à 10 pour obtenir une texture veloutée.
 
-[Dresser et servir]
+## Dresser et servir
+
+- [Dresser et servir] // cg:step=dresser-et-servir
+
 - Répartir le velouté chaud dans des assiettes creuses.
-- Parsemer avec la @coriandre fraîche{12 feuilles, ciselées} et servir aussitôt.
+
+- Parsemer avec la @coriandre fraîche{} et servir aussitôt.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "oignons",
+      "raw": "100 g, épluchés et coupés en deux"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "gousse d'ail",
+      "raw": "1 pièce, épluchée"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "carottes",
+      "raw": "750 g, épluchées et coupées en morceaux"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "curry",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "noix de muscade",
+      "raw": "3 pincées"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "mixer-et-lier-le-veloute",
+      "ingredient": "La Vache qui rit",
+      "raw": "4 portions"
+    },
+    {
+      "step": "dresser-et-servir",
+      "ingredient": "coriandre fraîche",
+      "raw": "12 feuilles, ciselées"
+    }
+  ]
+}
+```

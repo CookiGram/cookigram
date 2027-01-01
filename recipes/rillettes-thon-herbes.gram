@@ -6,26 +6,14 @@ portions: 6
 prep_time: 10 min
 total_time: 15 min
 spiciness: 0
-description: "Rillettes fraîches au thon émietté, échalotes croquantes et ciboulette, liées au fromage frais et aux câpres."
+description: Rillettes fraîches au thon émietté, échalotes croquantes et ciboulette, liées au fromage frais et aux câpres.
 nutrition_profile: balanced
 tags: [rillettes, thon, apéritif, thermomix, froid]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r586121
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Spatule
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Spatule]
 scaling:
   enabled: true
   min_portions: 2
@@ -35,12 +23,12 @@ scaling:
 flavors:
   pairing: [thon, citron, ciboulette, pain grillé]
   notes: [frais, iodé, crémeux]
-  harmony: "Le zeste de citron et les câpres au vinaigre réveillent la rondeur du thon et du fromage frais."
-  tips: "Mixer peu de temps : des rillettes trop lisses perdent leur mâche."
+  harmony: Le zeste de citron et les câpres au vinaigre réveillent la rondeur du thon et du fromage frais.
+  tips: 'Mixer peu de temps : des rillettes trop lisses perdent leur mâche.'
 conservation:
   fridge_days: 2
   freezable: false
-  reheat: "À servir frais ; ne pas réchauffer."
+  reheat: À servir frais ; ne pas réchauffer.
 image: images/rillettes-thon-herbes.webp
 image_credit:
   author: CookiGram
@@ -51,21 +39,87 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/rillettes-thon-herbes.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r586121
 ---
-[Hachage]
-- Mettre les @échalotes{2, en morceaux}, la @ciboulette{1 botte fraîche, en tronçons de 3 cm} et le @zeste de citron{1 bande, jaune non traité} dans le bol.
+
+## Hachage
+
+- [Hachage] // cg:step=hachage
+
+- Mettre les @échalotes{}, la @ciboulette{} et le @zeste de citron{} dans le bol.
+
 - Lancer le mode Turbo ~{1 s}, deux fois de suite.
+
 - Racler les parois à la #spatule{}.
 
-[Liaison]
-- Ajouter les @thon{280 g, en miettes au naturel et égouttées}.
-- Ajouter la @moutarde de Dijon{1 c. à café}.
-- Ajouter le @fromage frais{150 g, à tartiner}.
+## Liaison
+
+- [Liaison] // cg:step=liaison
+
+- Ajouter les @thon{}.
+
+- Ajouter la @moutarde de Dijon{}.
+
+- Ajouter le @fromage frais{}.
+
 - Saler et poivrer selon le goût.
+
 - Mélanger ~{10 s} à vitesse 3 : la préparation est homogène mais pas trop lisse.
+
 - Racler les parois.
 
-[Finition]
-- Ajouter les @câpres{1 c. à soupe, au vinaigre}.
+## Finition
+
+- [Finition] // cg:step=finition
+
+- Ajouter les @câpres{}.
+
 - Mélanger ~{10 s} à vitesse 3.
+
 - Garder au frais jusqu'au service.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hachage",
+      "ingredient": "échalotes",
+      "raw": "2, en morceaux"
+    },
+    {
+      "step": "hachage",
+      "ingredient": "ciboulette",
+      "raw": "1 botte fraîche, en tronçons de 3 cm"
+    },
+    {
+      "step": "hachage",
+      "ingredient": "zeste de citron",
+      "raw": "1 bande, jaune non traité"
+    },
+    {
+      "step": "liaison",
+      "ingredient": "thon",
+      "raw": "280 g, en miettes au naturel et égouttées"
+    },
+    {
+      "step": "liaison",
+      "ingredient": "moutarde de Dijon",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "liaison",
+      "ingredient": "fromage frais",
+      "raw": "150 g, à tartiner"
+    },
+    {
+      "step": "finition",
+      "ingredient": "câpres",
+      "raw": "1 c. à soupe, au vinaigre"
+    }
+  ]
+}
+```

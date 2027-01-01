@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 30 min
 spiciness: 1
-description: "Saucisses dorées mijotées avec haricots blancs et tomate, un plat généreux qui concentre les saveurs dans une cocotte."
+description: Saucisses dorées mijotées avec haricots blancs et tomate, un plat généreux qui concentre les saveurs dans une cocotte.
 nutrition_profile: balanced
 tags: [one-pot, saucisse, haricot, tomate]
-source: https://www.foodnetwork.com/recipes/white-beans-with-sausage-basil-and-tomato-recipe-1908629
-author: David Rosengarten
 image: images/one-pot-saucisses-haricots-tomate.webp
 image_credit:
   author: CookiGram
@@ -21,25 +19,97 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/one-pot-saucisses-haricots-tomate.md
-scaling: {enabled: true, min: 2, max: 6, step: 1}
-flavors: {pairing: [saucisse, haricot blanc, tomate, basilic], notes: [tomaté, généreux, herbacé], harmony: "Le jus de tomate enrobe les haricots et recueille les sucs des saucisses."}
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+flavors:
+  pairing: [saucisse, haricot blanc, tomate, basilic]
+  notes: [tomaté, généreux, herbacé]
+  harmony: Le jus de tomate enrobe les haricots et recueille les sucs des saucisses.
+source_format: gram-hybrid-v1
+author: David Rosengarten
+source: https://www.foodnetwork.com/recipes/white-beans-with-sausage-basil-and-tomato-recipe-1908629
 ---
-[Dorer les saucisses]
-- Chauffer l'@huile d'olive{1 c. à soupe} dans une #cocotte{}.
-- Faire dorer la @saucisse fumée{4 pièces, sans la peau et émiettée} ~{8 min}.
-- Ajouter l'@ail{1 c. à soupe, haché}.
+
+## Dorer les saucisses
+
+- [Dorer les saucisses] // cg:step=dorer-les-saucisses
+
+- Chauffer l'@huile d'olive{} dans une #cocotte{}.
+
+- Faire dorer la @saucisse fumée{} ~{8 min}.
+
+- Ajouter l'@ail{}.
+
 - Cuire ~{1 min} ; l'ail doit être odorant sans brunir.
-[Mijoter]
+
+## Mijoter
+
+- [Mijoter] // cg:step=mijoter
+
 - Ajouter les @tomates concassées{800 g}.
+
 - Ajouter la moitié du @basilic frais{10 g}.
+
 - Mélanger.
-- Incorporer les @haricots blancs{250 g, cuits}.
+
+- Incorporer les @haricots blancs{}.
+
 - Couvrir la cocotte.
+
 - Mijoter ~{10 min}.
-[Servir]
+
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Goûter la préparation.
-- Rectifier avec le @sel{1/2 c. à café}.
-- Ajouter le @poivre moulu{2 pincées}.
+
+- Rectifier avec le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Parsemer le reste du @basilic frais{10 g}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "dorer-les-saucisses",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "dorer-les-saucisses",
+      "ingredient": "saucisse fumée",
+      "raw": "4 pièces, sans la peau et émiettée"
+    },
+    {
+      "step": "dorer-les-saucisses",
+      "ingredient": "ail",
+      "raw": "1 c. à soupe, haché"
+    },
+    {
+      "step": "mijoter",
+      "ingredient": "haricots blancs",
+      "raw": "250 g, cuits"
+    },
+    {
+      "step": "servir",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "servir",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

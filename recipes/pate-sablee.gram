@@ -6,23 +6,14 @@ portions: 12
 prep_time: 25 min
 total_time: 1 h 25 min
 spiciness: 0
-description: "Pâte sablée fondante au beurre demi-sel, sucrée juste, reposée au frais pour des découpes bien nettes."
+description: Pâte sablée fondante au beurre demi-sel, sucrée juste, reposée au frais pour des découpes bien nettes.
 nutrition_profile: pleasure
 tags: [pâte sablée, robot pâtissier, base, biscuits, tarte]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r144542
-author: Cookidoo
 appliances:
-  stand_mixer:
-  - standard
+  stand_mixer: [standard]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Robot pâtissier
-- Feuille
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: [Robot pâtissier, Feuille]
 scaling:
   enabled: true
   min_portions: 6
@@ -32,12 +23,12 @@ scaling:
 flavors:
   pairing: [tarte aux fruits, sablés, confiture, chocolat]
   notes: [fondant, sucré, beurré]
-  harmony: "Le beurre demi-sel relève la douceur sucrée pour un sablé fondant au goût franc."
-  tips: "Exécution robot pâtissier adaptée d'une référence Thermomix : sablage puis liaison à la feuille."
+  harmony: Le beurre demi-sel relève la douceur sucrée pour un sablé fondant au goût franc.
+  tips: 'Exécution robot pâtissier adaptée d''une référence Thermomix : sablage puis liaison à la feuille.'
 conservation:
   fridge_days: 3
   freezable: true
-  reheat: "Laisser revenir à température avant usage ; ne pas réchauffer."
+  reheat: Laisser revenir à température avant usage ; ne pas réchauffer.
 image: images/pate-sablee.webp
 image_credit:
   author: CookiGram
@@ -48,16 +39,52 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/pate-sablee.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r144542
 ---
-[Sablage]
+
+## Sablage
+
+- [Sablage] // cg:step=sablage
+
 - Mettre la @farine de blé{250 g} dans la cuve du #robot pâtissier{}.
-- Ajouter le @beurre demi-sel{140 g, en morceaux} dans la cuve.
+
+- Ajouter le @beurre demi-sel{} dans la cuve.
+
 - Ajouter le @sucre en poudre{100 g} dans la cuve.
+
 - Sabler à la #feuille{} jusqu'à obtenir une texture de sable fin.
-- Ajouter l'@œuf{1}.
+
+- Ajouter l'@œuf{}.
+
 - Mélanger jusqu'à agglomération : la pâte forme une boule homogène.
 
-[Repos]
+## Repos
+
+- [Repos] // cg:step=repos
+
 - Aplatir légèrement la pâte.
+
 - Filmer la pâte.
+
 - Laisser reposer au frais ~{1 h} : la pâte est ferme et se découpe nettement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "sablage",
+      "ingredient": "beurre demi-sel",
+      "raw": "140 g, en morceaux"
+    },
+    {
+      "step": "sablage",
+      "ingredient": "œuf",
+      "raw": "1"
+    }
+  ]
+}
+```

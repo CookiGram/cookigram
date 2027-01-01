@@ -2,25 +2,15 @@
 title: Velouté de butternut aux lentilles corail et au curry
 date_published: 2026-09-01
 date_modified: 2026-09-01
-description: "Velouté doux et velouté de courge butternut et lentilles corail, subtilement relevé d'une pointe de curry."
+description: Velouté doux et velouté de courge butternut et lentilles corail, subtilement relevé d'une pointe de curry.
 nutrition_profile: vitality
 portions: 4
 prep_time: 15 min
 total_time: 45 min
 tags: [soupe, curry, thermomix, butternut, lentilles, automne, réconfort]
-source: https://www.cookomix.com/recettes/veloute-butternut-lentilles-corail-curry-thermomix/
-author: Mandy-62
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Économe
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Spatule, Couteau de chef, Planche à découper, Économe]
 scaling:
   enabled: false
   reason: Équilibre liquide et capacité du bol optimisés pour le Thermomix.
@@ -34,37 +24,130 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/veloute-butternut-lentilles-corail-curry.md
+source_format: gram-hybrid-v1
+author: Mandy-62
+source: https://www.cookomix.com/recettes/veloute-butternut-lentilles-corail-curry-thermomix/
 ---
 
-[Hacher les aromates]
-- Mettre les @oignons{80 g, coupés en deux} et les @gousses d'ail{2 pièces, épluchées} dans le #bol Thermomix{}.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre les @oignons{} et les @gousses d'ail{} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois du bol avec la #spatule{}.
 
-[Faire suer les oignons]
-- Ajouter l'@huile d'olive{1 c. à soupe}.
+## Faire suer les oignons
+
+- [Faire suer les oignons] // cg:step=faire-suer-les-oignons
+
+- Ajouter l'@huile d'olive{}.
+
 - Faire suer ~{3 min} à ^{120 C} et vitesse 1.
 
-[Cuire les légumes et lentilles]
-- Ajouter @butternut{500 g, coupée en morceaux}.
-- Ajouter @lentilles corail{100 g, rincées}.
-- Ajouter @pommes de terre{100 g, coupées en dés}.
-- Ajouter @curry{1 c. à café}.
+## Cuire les légumes et lentilles
+
+- [Cuire les légumes et lentilles] // cg:step=cuire-les-legumes-et-lentilles
+
+- Ajouter @butternut{}.
+
+- Ajouter @lentilles corail{}.
+
+- Ajouter @pommes de terre{}.
+
+- Ajouter @curry{}.
+
 - Ajouter @cube de bouillon de volaille{1 pièce}.
-- Ajouter @sel{1 pincée}.
-- Ajouter @poivre{1 pincée}.
+
+- Ajouter @sel{}.
+
+- Ajouter @poivre{}.
+
 - Ajouter @eau{600 g}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Cuire ~{25 min} à ^{100 C} et vitesse 1.
 
-[Mixer avec la crème]
+## Mixer avec la crème
+
+- [Mixer avec la crème] // cg:step=mixer-avec-la-creme
+
 - Ajouter la @crème fraîche liquide{100 g}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Mixer ~{1 min} en augmentant progressivement la vitesse de 6 jusqu'à 10 pour une texture bien onctueuse.
 
-[Dresser et servir]
+## Dresser et servir
+
+- [Dresser et servir] // cg:step=dresser-et-servir
+
 - Verser dans des bols bien chauds.
-- Décorer avec la @coriandre fraîche{8 feuilles, ciselées} et déguster.
+
+- Décorer avec la @coriandre fraîche{} et déguster.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "oignons",
+      "raw": "80 g, coupés en deux"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "gousses d'ail",
+      "raw": "2 pièces, épluchées"
+    },
+    {
+      "step": "faire-suer-les-oignons",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "butternut",
+      "raw": "500 g, coupée en morceaux"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "lentilles corail",
+      "raw": "100 g, rincées"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "pommes de terre",
+      "raw": "100 g, coupées en dés"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "curry",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "cuire-les-legumes-et-lentilles",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "dresser-et-servir",
+      "ingredient": "coriandre fraîche",
+      "raw": "8 feuilles, ciselées"
+    }
+  ]
+}
+```

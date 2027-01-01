@@ -7,31 +7,13 @@ total_time: 1 h 10 min
 spiciness: 0
 description: Galettes de blé souples et légèrement dorées, pétries au Thermomix puis cuites rapidement à la poêle sèche.
 nutrition_profile: balanced
-tags:
-- boulangerie
-- tortilla
-- thermomix
-- poêle
-- mexicain
+tags: [boulangerie, tortilla, thermomix, poêle, mexicain]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r115278
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Poêle épaisse d'environ 26 cm
-- Rouleau à pâtisserie
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Poêle épaisse d'environ 26 cm, Rouleau à pâtisserie]
 scaling:
   enabled: true
   min_portions: 8
@@ -50,36 +32,96 @@ image_generation:
   model: unknown
   generated_at: '2026-09-24'
   prompt_file: image-prompts/tortillas-de-ble-maison.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r115278
 ---
 
-## Tortillas de blé maison à la poêle
+## Mélanger les ingrédients secs
 
-[Mélanger les ingrédients secs]
+- [Mélanger les ingrédients secs] // cg:step=melanger-les-ingredients-secs
+
 - Verser la @farine{500 g} dans le bol du Thermomix.
-- Ajouter le @sel{1 c. à café}.
-- Ajouter la @levure chimique{1 c. à café}.
+
+- Ajouter le @sel{}.
+
+- Ajouter la @levure chimique{}.
+
 - Mélanger ~{10 s} à vitesse 3.
 
-[Pétrir la pâte]
+## Pétrir la pâte
+
+- [Pétrir la pâte] // cg:step=petrir-la-pate
+
 - Ajouter l'@huile d'olive{80 g}.
-- Ajouter l'@eau{250 g, tiède}.
+
+- Ajouter l'@eau{}.
+
 - Pétrir en mode pétrin ~{2 min}.
 
-[Laisser reposer la pâte]
+## Laisser reposer la pâte
+
+- [Laisser reposer la pâte] // cg:step=laisser-reposer-la-pate
+
 - Transvaser la pâte sur un tapis de pétrissage ou un plan fariné.
+
 - Former une boule.
+
 - Couvrir d'un linge.
+
 - Laisser reposer ~{15 min} à température ambiante.
 
-[Abaisser les tortillas]
-- Diviser la pâte en 16 portions égales.
-- Abaisser chaque portion en disque d'environ 25 cm sur un plan fariné.
-- Ajouter un peu de @farine{farinage} si la pâte colle.
+## Abaisser les tortillas
 
-[Cuire les tortillas]
+- [Abaisser les tortillas] // cg:step=abaisser-les-tortillas
+
+- Diviser la pâte en 16 portions égales.
+
+- Abaisser chaque portion en disque d'environ 25 cm sur un plan fariné.
+
+- Ajouter un peu de @farine{} si la pâte colle.
+
+## Cuire les tortillas
+
+- [Cuire les tortillas] // cg:step=cuire-les-tortillas
+
 - Chauffer une #poêle{} épaisse à feu moyen-vif.
+
 - Cuire chaque tortilla ~{1 min} sur la première face, jusqu'à ce que des bulles apparaissent et que la pâte commence à dorer.
+
 - Retourner la tortilla.
+
 - Cuire ~{30 s} sur l'autre face, prolonger jusqu'à 1 min si nécessaire, jusqu'à ce qu'elle soit tachetée.
+
 - Empiler les tortillas cuites dans un plat.
+
 - Couvrir le plat pour garder les tortillas chaudes.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "melanger-les-ingredients-secs",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "melanger-les-ingredients-secs",
+      "ingredient": "levure chimique",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "eau",
+      "raw": "250 g, tiède"
+    },
+    {
+      "step": "abaisser-les-tortillas",
+      "ingredient": "farine",
+      "raw": "farinage"
+    }
+  ]
+}
+```

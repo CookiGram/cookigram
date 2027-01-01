@@ -6,23 +6,12 @@ portions: 6
 prep_time: 20 min
 total_time: 1 h 20 min
 spiciness: 0
-description: "Bouillon limpide aux légumes du marché, gingembre frais et bouquet d'herbes, mijoté doucement en cocotte."
+description: Bouillon limpide aux légumes du marché, gingembre frais et bouquet d'herbes, mijoté doucement en cocotte.
 nutrition_profile: vitality
 tags: [bouillon, légumes, cocotte, faitout, base, végétarien]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r763933
-author: Cookidoo
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Grande cocotte ou faitout
-- Écumoire
-- Chinois ou passoire fine
-- Couteau de chef
-- Planche à découper
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: [Grande cocotte ou faitout, Écumoire, Chinois ou passoire fine, Couteau de chef, Planche à découper]
 scaling:
   enabled: true
   min_portions: 4
@@ -32,12 +21,12 @@ scaling:
 flavors:
   pairing: [carotte, poireau, fenouil, gingembre]
   notes: [limpide, végétal, réconfortant]
-  harmony: "Le gingembre frais et le bouquet d'herbes parfument sans couvrir la douceur de la carotte et du poireau."
-  tips: "Fiche adaptée en cocotte depuis une référence Thermomix : proportions et total source conservés, cuisson longue à couvert."
+  harmony: Le gingembre frais et le bouquet d'herbes parfument sans couvrir la douceur de la carotte et du poireau.
+  tips: 'Fiche adaptée en cocotte depuis une référence Thermomix : proportions et total source conservés, cuisson longue à couvert.'
 conservation:
   fridge_days: 3
   freezable: true
-  reheat: "Porter à frémissement sans forte ébullition pour garder un bouillon limpide."
+  reheat: Porter à frémissement sans forte ébullition pour garder un bouillon limpide.
 image: images/bouillon-de-legumes.webp
 image_credit:
   author: CookiGram
@@ -48,39 +37,143 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/bouillon-de-legumes.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r763933
 ---
-[Mise en place]
-- Tailler l'@oignon{1, en quartiers}.
-- Tailler l'@ail{1 gousse}.
-- Tailler les @carottes{150 g, en morceaux, avec leurs épluchures}.
-- Tailler le @fenouil{100 g, en morceaux}.
-- Émincer le @poireau{200 g de vert, en morceaux}.
-- Détailler le @gingembre frais{10 g, en lamelles}.
 
-[Marmite]
+## Mise en place
+
+- [Mise en place] // cg:step=mise-en-place
+
+- Tailler l'@oignon{}.
+
+- Tailler l'@ail{}.
+
+- Tailler les @carottes{}.
+
+- Tailler le @fenouil{}.
+
+- Émincer le @poireau{}.
+
+- Détailler le @gingembre frais{}.
+
+## Marmite
+
+- [Marmite] // cg:step=marmite
+
 - Déposer l'oignon dans une grande #cocotte{}.
-- Ajouter l'ail.
-- Ajouter les carottes.
-- Ajouter le fenouil.
-- Ajouter le poireau.
-- Ajouter le gingembre.
-- Ajouter le @bouquet garni{1}.
-- Ajouter le @laurier{1 feuille}.
-- Ajouter le @clou de girofle{1}.
-- Verser l'@eau{1200 g} froide à hauteur.
-- Assaisonner de @sel{selon le goût}.
-- Assaisonner de @poivre{selon le goût}.
 
-[Ébullition]
+- Ajouter l'ail.
+
+- Ajouter les carottes.
+
+- Ajouter le fenouil.
+
+- Ajouter le poireau.
+
+- Ajouter le gingembre.
+
+- Ajouter le @bouquet garni{}.
+
+- Ajouter le @laurier{}.
+
+- Ajouter le @clou de girofle{}.
+
+- Verser l'@eau{1200 g} froide à hauteur.
+
+- Assaisonner de @sel{}.
+
+- Assaisonner de @poivre{}.
+
+## Ébullition
+
+- [Ébullition] // cg:step=ebullition
+
 - Porter à franche ébullition sur feu vif.
+
 - Écumer soigneusement la surface à l'#écumoire{} : le liquide doit rester limpide.
 
-[Mijotage]
+## Mijotage
+
+- [Mijotage] // cg:step=mijotage
+
 - Baisser le feu jusqu'au frémissement.
+
 - Couvrir la cocotte.
+
 - Laisser mijoter ~{1 h} : les légumes ont cédé leurs sucs et le bouillon est limpide et parfumé.
 
-[Filtration]
+## Filtration
+
+- [Filtration] // cg:step=filtration
+
 - Passer au #chinois{} sans fouler les légumes : le bouillon est translucide.
+
 - Rectifier l'assaisonnement en sel et en poivre.
+
 - Servir aussitôt ou réserver au frais.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mise-en-place",
+      "ingredient": "oignon",
+      "raw": "1, en quartiers"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "ail",
+      "raw": "1 gousse"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "carottes",
+      "raw": "150 g, en morceaux, avec leurs épluchures"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "fenouil",
+      "raw": "100 g, en morceaux"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "poireau",
+      "raw": "200 g de vert, en morceaux"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "gingembre frais",
+      "raw": "10 g, en lamelles"
+    },
+    {
+      "step": "marmite",
+      "ingredient": "bouquet garni",
+      "raw": "1"
+    },
+    {
+      "step": "marmite",
+      "ingredient": "laurier",
+      "raw": "1 feuille"
+    },
+    {
+      "step": "marmite",
+      "ingredient": "clou de girofle",
+      "raw": "1"
+    },
+    {
+      "step": "marmite",
+      "ingredient": "sel",
+      "raw": "selon le goût"
+    },
+    {
+      "step": "marmite",
+      "ingredient": "poivre",
+      "raw": "selon le goût"
+    }
+  ]
+}
+```

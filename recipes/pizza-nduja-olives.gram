@@ -6,17 +6,13 @@ portions: 1
 prep_time: 10 min
 total_time: 20 min
 spiciness: 3
-description: "Une pizza pimentée à la nduja, tomate, mozzarella et olives, avec une garniture intense mais bien dosée."
+description: Une pizza pimentée à la nduja, tomate, mozzarella et olives, avec une garniture intense mais bien dosée.
 nutrition_profile: pleasure
 tags: [pizza, nduja, olives, épicé]
-source: https://ooni.com/blogs/recipes/belazu-vegan-nduja-pizza
-author: Grant Batty
 appliances:
   four: [standard, chaleur-tournante, convection]
   pizza_oven: [ooni, koda, fyra, karu, roccbox, gozney]
-required_equipment:
-  - Pierre réfractaire ou plaque épaisse
-  - Pelle à pizza ou plaque fine
+required_equipment: [Pierre réfractaire ou plaque épaisse, Pelle à pizza ou plaque fine]
 scaling:
   enabled: false
   reason: Les quantités sont calibrées pour une boule de pâte de 250 g et une pizza de 30 cm.
@@ -30,31 +26,73 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: gpt-image-1
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/pizza-nduja-olives.md
+source_format: gram-hybrid-v1
+author: Grant Batty
+source: https://ooni.com/blogs/recipes/belazu-vegan-nduja-pizza
 ---
 
-[Préchauffer le four]
+## Préchauffer le four
+
+- [Préchauffer le four] // cg:step=prechauffer-le-four
+
 - Pour un four à pizza extérieur (Ooni), chauffer la pierre réfractaire jusqu'à ^{450 C}; la chaleur doit être stable.
+
 - Pour un four traditionnel, préchauffer au maximum (^{250 C} à ^{275 C}) avec une pierre réfractaire ou une plaque épaisse; le support doit être brûlant.
 
-[Préparer la base]
+## Préparer la base
+
+- [Préparer la base] // cg:step=preparer-la-base
+
 - Fariner légèrement la #pelle à pizza{} et étirer l'@pâte à pizza{250 g} en disque de 30 cm, en gardant un bord plus épais.
+
 - Déposer la pâte sur la pelle.
+
 - Vérifier qu'elle glisse librement.
 
-[Garnir la pizza]
-- Répartir @sauce tomate{80 g} sur le centre en laissant 2 cm de bord.
-- Ajouter @nduja{35 g}.
-- Ajouter @mozzarella{90 g}.
-- Garnir avec l'@olives vertes{30 g}.
-- Garnir avec l'@basilic frais{6 feuilles}.
+## Garnir la pizza
 
-[Cuire et tourner]
+- [Garnir la pizza] // cg:step=garnir-la-pizza
+
+- Répartir @sauce tomate{80 g} sur le centre en laissant 2 cm de bord.
+
+- Ajouter @nduja{35 g}.
+
+- Ajouter @mozzarella{90 g}.
+
+- Garnir avec l'@olives vertes{30 g}.
+
+- Garnir avec l'@basilic frais{}.
+
+## Cuire et tourner
+
+- [Cuire et tourner] // cg:step=cuire-et-tourner
+
 - Méthode four à pizza extérieur (Ooni): faire glisser sur la pierre réfractaire et cuire ~{90 s}, en tournant toutes les ~{30 s}; le bord doit être gonflé, tacheté et doré.
+
 - Méthode four traditionnel: transférer sur la pierre ou plaque épaisse et cuire ~{6 min} à ~{8 min}; le bord doit être doré et le fromage fondu.
+
 - Retirer quand le bord est gonflé, tacheté et doré, et que le fromage est fondu.
 
-[Finaliser]
+## Finaliser
+
+- [Finaliser] // cg:step=finaliser
+
 - Laisser reposer ~{60 s} sur une #grille{}.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "garnir-la-pizza",
+      "ingredient": "basilic frais",
+      "raw": "6 feuilles"
+    }
+  ]
+}
+```

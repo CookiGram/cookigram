@@ -6,16 +6,12 @@ portions: 4
 prep_time: 5 min
 total_time: 35 min
 spiciness: 0
-description: "La méthode la plus simple pour un riz blanc régulier, avec le dosage adapté à un rice cooker classique."
+description: La méthode la plus simple pour un riz blanc régulier, avec le dosage adapté à un rice cooker classique.
 nutrition_profile: balanced
 tags: [riz, rice cooker, accompagnement, bases]
-source: https://www.zojirushi.com/grains/npnvc10.html
-author: Zojirushi America Corporation
 appliances:
   rice_cooker: [standard]
-required_equipment:
-  - Rice cooker
-  - Passoire fine
+required_equipment: [Rice cooker, Passoire fine]
 scaling:
   enabled: true
   min: 2
@@ -31,22 +27,49 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-rice-cooker.md
+source_format: gram-hybrid-v1
+author: Zojirushi America Corporation
+source: https://www.zojirushi.com/grains/npnvc10.html
 ---
 
-[Rincer et doser]
+## Rincer et doser
+
+- [Rincer et doser] // cg:step=rincer-et-doser
+
 - Rincer le @riz long blanc{300 g} dans une #passoire fine{} jusqu'à ce que l'eau soit presque claire.
+
 - Mettre le riz dans la cuve du #rice cooker{}.
+
 - Ajouter l'@eau{375 g}.
+
 - Ajouter le @sel{3 g}.
 
-[Lancer la cuisson]
+## Lancer la cuisson
+
+- [Lancer la cuisson] // cg:step=lancer-la-cuisson
+
 - Fermer le couvercle.
+
 - Lancer le programme **Riz blanc**.
+
 - Attendre la fin automatique du programme; les grains doivent être tendres et le liquide absorbé.
 
-[Laisser reposer]
+## Laisser reposer
+
+- [Laisser reposer] // cg:step=laisser-reposer
+
 - Laisser le riz fermé en maintien au chaud ~{10 min}.
+
 - Égrainer à la spatule à riz.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

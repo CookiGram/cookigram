@@ -6,11 +6,9 @@ portions: 4
 prep_time: 5 min
 total_time: 25 min
 spiciness: 0
-description: "Blancs de poulet tendres et dorés, parfumés au paprika et aux herbes, prêts rapidement à l’air fryer."
+description: Blancs de poulet tendres et dorés, parfumés au paprika et aux herbes, prêts rapidement à l’air fryer.
 nutrition_profile: vitality
 tags: [air-fryer, poulet, rapide, familial]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-chicken-breasts
-author: Samuel Goldsmith
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-poulet-paprika-herbes.webp
@@ -18,19 +16,83 @@ image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée pour CookiGram
-image_generation: {prompt_file: image-prompts/air-fryer-poulet-paprika-herbes.md}
-scaling: {enabled: true, min: 2, max: 4, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-poulet-paprika-herbes.md
+scaling:
+  enabled: true
+  min: 2
+  max: 4
+  step: 1
+source_format: gram-hybrid-v1
+author: Samuel Goldsmith
+source: https://www.bbcgoodfood.com/recipes/air-fryer-chicken-breasts
 ---
-[Assaisonner]
-- Enrober les @filets de poulet{600 g} avec l'@huile végétale{1/2 c. à soupe}.
-- Mettre le @sel{1 c. à café} dans un récipient.
-- Ajouter le @paprika fumé{1 c. à café}.
-- Ajouter l'@ail en poudre{1 c. à café}.
-- Ajouter les @herbes de Provence{2 c. à café}.
-- Ajouter le @poivre moulu{1/2 c. à café}.
+
+## Assaisonner
+
+- [Assaisonner] // cg:step=assaisonner
+
+- Enrober les @filets de poulet{600 g} avec l'@huile végétale{}.
+
+- Mettre le @sel{} dans un récipient.
+
+- Ajouter le @paprika fumé{}.
+
+- Ajouter l'@ail en poudre{}.
+
+- Ajouter les @herbes de Provence{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Mélanger les épices.
+
 - Rouler le poulet dans les épices.
-[Cuire]
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Déposer le poulet en une seule couche dans le #panier air fryer{}.
+
 - Cuire à ^{180 C} ~{18 min}, en retournant à mi-cuisson.
+
 - Vérifier ^{70 C à cœur} : le jus doit être clair et la chair opaque.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "assaisonner",
+      "ingredient": "huile végétale",
+      "raw": "1/2 c. à soupe"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "paprika fumé",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "ail en poudre",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "herbes de Provence",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "poivre moulu",
+      "raw": "1/2 c. à café"
+    }
+  ]
+}
+```

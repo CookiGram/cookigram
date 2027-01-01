@@ -8,14 +8,12 @@ total_time: 48 min
 description: Risotto crémeux et parfumé aux échalotes, poulet doré et champignons de Paris au Thermomix.
 nutrition_profile: balanced
 tags: [risotto, volaille, thermomix, champignons, fromage, italien, réconfort]
-source: https://www.cookomix.com/recettes/risotto-poulet-champignons-thermomix/
-author: Lisa
 spiciness: 0
 flavors:
   pairing: [poulet, champignons, parmesan, vin blanc]
   notes: [boisé, crémeux, umami, velouté]
-  harmony: "Le parfum sous-bois des champignons poêlés fusionne avec la richesse saline du parmesan et la texture mantecata du riz arborio."
-  tips: "Monter au beurre bien froid et parmesan hors du feu en remuant vivement pour obtenir la consistance crémeuse à l'onde parfaite."
+  harmony: Le parfum sous-bois des champignons poêlés fusionne avec la richesse saline du parmesan et la texture mantecata du riz arborio.
+  tips: Monter au beurre bien froid et parmesan hors du feu en remuant vivement pour obtenir la consistance crémeuse à l'onde parfaite.
 image: images/risotto-poulet-champignons.jpg
 image_credit:
   author: CookiGram
@@ -26,58 +24,150 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/risotto-poulet-champignons.md
 appliances:
   thermomix: [TM31, TM5, TM6]
-required_equipment:
-  - Thermomix TM31, TM5 ou TM6
-  - Panier cuisson
-  - Saladier
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
+required_equipment: ['Thermomix TM31, TM5 ou TM6', Panier cuisson, Saladier, Spatule, Couteau de chef, Planche à découper]
 scaling:
   enabled: false
   reason: Quantités et volumes de bouillon calibrés pour la capacité du bol Thermomix (250 g de riz pour 650 g de liquide) afin de garantir une texture onctueuse sans risque de débordement.
+source_format: gram-hybrid-v1
+author: Lisa
+source: https://www.cookomix.com/recettes/risotto-poulet-champignons-thermomix/
 ---
 
-## Risotto au poulet et champignons
+## Râper le parmesan
 
-[Râper le parmesan]
-- Mettre le @parmesan{60 g, coupé en morceaux} dans le #bol Thermomix{}.
+- [Râper le parmesan] // cg:step=raper-le-parmesan
+
+- Mettre le @parmesan{} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Pulvériser ~{10 s} à vitesse 10.
+
 - Transvaser le parmesan râpé dans un récipient et réserver.
 
-[Hacher les aromates]
-- Mettre les @échalotes{3, épluchées et coupées en deux} dans le bol.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre les @échalotes{} dans le bol.
+
 - Fermer avec le couvercle et le gobelet doseur.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois du bol vers le bas avec la #spatule{}.
 
-[Rissoler les échalotes]
-- Ajouter l'@huile d'olive{2 c. à soupe} dans le bol.
+## Rissoler les échalotes
+
+- [Rissoler les échalotes] // cg:step=rissoler-les-echalotes
+
+- Ajouter l'@huile d'olive{} dans le bol.
+
 - Faire revenir ~{4 min} à ^{100 C}, vitesse 1 sans le gobelet doseur.
 
-[Saisir la garniture poulet et champignons]
-- Ajouter les @escalopes de poulet{300 g, émincées en lanières fines}.
-- Ajouter les @champignons de Paris{250 g, coupés en morceaux}.
-- Assaisonner avec le @sel{1 pincée} et le @poivre{1 pincée}.
+## Saisir la garniture poulet et champignons
+
+- [Saisir la garniture poulet et champignons] // cg:step=saisir-la-garniture-poulet-et-champignons
+
+- Ajouter les @escalopes de poulet{}.
+
+- Ajouter les @champignons de Paris{}.
+
+- Assaisonner avec le @sel{} et le @poivre{}.
+
 - Cuire ~{10 min} à ^{100 C}, sens inverse, vitesse mijotage avec le gobelet doseur.
 
-[Nacrer le riz au vin blanc]
-- Ajouter le @riz à risotto{250 g, spécial risotto type Arborio}.
+## Nacrer le riz au vin blanc
+
+- [Nacrer le riz au vin blanc] // cg:step=nacrer-le-riz-au-vin-blanc
+
+- Ajouter le @riz à risotto{}.
+
 - Verser le @vin blanc{200 g}.
+
 - Cuire ~{5 min} à ^{100 C}, sens inverse, vitesse mijotage sans gobelet pour favoriser l'évaporation de l'alcool.
 
-[Cuire le risotto au bouillon]
-- Verser l'@eau{450 g} et ajouter le @cube de bouillon de volaille{1 pièce, émiettée}.
+## Cuire le risotto au bouillon
+
+- [Cuire le risotto au bouillon] // cg:step=cuire-le-risotto-au-bouillon
+
+- Verser l'@eau{450 g} et ajouter le @cube de bouillon de volaille{}.
+
 - Racler le fond du bol avec la spatule pour décoller les grains de riz.
+
 - Cuire ~{16 min} à ^{100 C}, sens inverse, vitesse mijotage en remplaçant le gobelet par le panier cuisson posé sur le couvercle pour éviter les éclaboussures.
 
-[Crémer et servir le risotto]
-- Ajouter le @mascarpone{2 c. à soupe} et le parmesan râpé réservé.
+## Crémer et servir le risotto
+
+- [Crémer et servir le risotto] // cg:step=cremer-et-servir-le-risotto
+
+- Ajouter le @mascarpone{} et le parmesan râpé réservé.
+
 - Mélanger ~{1 min} en sens inverse, vitesse mijotage.
+
 - Laisser reposer ~{5 min} dans le bol fermé.
+
 - Servir bien crémeux et chaud.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "raper-le-parmesan",
+      "ingredient": "parmesan",
+      "raw": "60 g, coupé en morceaux"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "échalotes",
+      "raw": "3, épluchées et coupées en deux"
+    },
+    {
+      "step": "rissoler-les-echalotes",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "saisir-la-garniture-poulet-et-champignons",
+      "ingredient": "escalopes de poulet",
+      "raw": "300 g, émincées en lanières fines"
+    },
+    {
+      "step": "saisir-la-garniture-poulet-et-champignons",
+      "ingredient": "champignons de Paris",
+      "raw": "250 g, coupés en morceaux"
+    },
+    {
+      "step": "saisir-la-garniture-poulet-et-champignons",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "saisir-la-garniture-poulet-et-champignons",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "nacrer-le-riz-au-vin-blanc",
+      "ingredient": "riz à risotto",
+      "raw": "250 g, spécial risotto type Arborio"
+    },
+    {
+      "step": "cuire-le-risotto-au-bouillon",
+      "ingredient": "cube de bouillon de volaille",
+      "raw": "1 pièce, émiettée"
+    },
+    {
+      "step": "cremer-et-servir-le-risotto",
+      "ingredient": "mascarpone",
+      "raw": "2 c. à soupe"
+    }
+  ]
+}
+```

@@ -6,11 +6,9 @@ portions: 4
 prep_time: 15 min
 total_time: 30 min
 spiciness: 0
-description: "Bâtonnets de courgette panés au parmesan, croustillants dehors et encore tendres dedans, cuits sans friture."
+description: Bâtonnets de courgette panés au parmesan, croustillants dehors et encore tendres dedans, cuits sans friture.
 nutrition_profile: balanced
 tags: [air-fryer, courgette, parmesan, végétarien]
-source: https://www.bbcgoodfood.com/recipes/collection/vegetarian-air-fryer-recipes
-author: Good Food team
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-courgettes-panees-parmesan.webp
@@ -20,19 +18,73 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/air-fryer-courgettes-panees-parmesan.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-courgettes-panees-parmesan.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/recipes/collection/vegetarian-air-fryer-recipes
 ---
-[Paner]
+
+## Paner
+
+- [Paner] // cg:step=paner
+
 - Couper les @courgettes{3 pièces} en bâtonnets.
-- Passer les bâtonnets dans les @œufs{2 pièces, battus}.
+
+- Passer les bâtonnets dans les @œufs{}.
+
 - Mettre la @chapelure{100 g} dans un récipient.
+
 - Ajouter le @parmesan{50 g}.
-- Ajouter l'@ail en poudre{1/2 c. à café}.
-- Ajouter le @sel{1/2 c. à café}.
+
+- Ajouter l'@ail en poudre{}.
+
+- Ajouter le @sel{}.
+
 - Mélanger la panure.
+
 - Enrober les courgettes.
-[Cuire]
-- Vaporiser l'@huile d'olive{1 c. à soupe}.
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
+- Vaporiser l'@huile d'olive{}.
+
 - Cuire dans le #panier air fryer{} à ^{200 C} ~{12 min}, en retournant à mi-cuisson.
+
 - La panure doit être dorée et la courgette tendre.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "paner",
+      "ingredient": "œufs",
+      "raw": "2 pièces, battus"
+    },
+    {
+      "step": "paner",
+      "ingredient": "ail en poudre",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "paner",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "cuire",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    }
+  ]
+}
+```

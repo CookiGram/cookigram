@@ -9,8 +9,6 @@ spiciness: 1
 description: Filets de colin moelleux cuits surgelés dans une sauce coco au curry, douce, crémeuse et parfumée à l'ail.
 nutrition_profile: balanced
 tags: [poisson, colin, surgelé, curry, lait-de-coco, rapide]
-source: https://www.cookandbe.com/recettes/recette-colin-au-lait-de-coco-2992/
-author: Cook&Be
 scaling:
   enabled: true
   min_portions: 2
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [colin d'Alaska, lait de coco, curry, ail]
   notes: [crémeux, doux, parfumé]
-  harmony: "Le lait de coco adoucit le curry et enveloppe la chair délicate du colin sans la masquer."
-  tips: "Retourner les filets avec précaution pour les garder entiers et vérifier que le centre est opaque."
+  harmony: Le lait de coco adoucit le curry et enveloppe la chair délicate du colin sans la masquer.
+  tips: Retourner les filets avec précaution pour les garder entiers et vérifier que le centre est opaque.
 conservation:
   fridge_days: 2
   freezable: false
@@ -35,29 +33,85 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/colin-alaska-coco-curry.md
+source_format: gram-hybrid-v1
+author: Cook&Be
+source: https://www.cookandbe.com/recettes/recette-colin-au-lait-de-coco-2992/
 ---
 
-## Colin d'Alaska au curry et lait de coco
+## Parfumer la poêle
 
-[Parfumer la poêle]
+- [Parfumer la poêle] // cg:step=parfumer-la-poele
+
 - Chauffer l'@huile d'olive{30 g} dans une #poêle{} à feu moyen.
-- Ajouter l'@ail{10 g, écrasé}.
+
+- Ajouter l'@ail{}.
+
 - Le faire revenir ~{1 min}, sans le laisser colorer.
 
-[Cuire le poisson]
-- Déposer les @filets de poisson{4 pièces, colin d'Alaska surgelé} dans la poêle.
+## Cuire le poisson
+
+- [Cuire le poisson] // cg:step=cuire-le-poisson
+
+- Déposer les @filets de poisson{} dans la poêle.
+
 - Cuire ~{4 min}.
+
 - Retourner délicatement les filets.
 
-[Former la sauce]
-- Verser le @lait de coco{200 ml} autour du poisson.
-- Ajouter le @curry en poudre{1 c. à café}.
-- Ajouter le @sel{6 pincées}.
-- Ajouter le @poivre moulu{2 pincées}.
+## Former la sauce
 
-[Terminer la cuisson]
+- [Former la sauce] // cg:step=former-la-sauce
+
+- Verser le @lait de coco{200 ml} autour du poisson.
+
+- Ajouter le @curry en poudre{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
+## Terminer la cuisson
+
+- [Terminer la cuisson] // cg:step=terminer-la-cuisson
+
 - Poursuivre la cuisson ~{4 min}, jusqu'à ce que le poisson soit opaque à cœur et que la sauce frémisse.
+
 - Mélanger doucement la sauce autour des filets.
+
 - Servir immédiatement avec du riz.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "parfumer-la-poele",
+      "ingredient": "ail",
+      "raw": "10 g, écrasé"
+    },
+    {
+      "step": "cuire-le-poisson",
+      "ingredient": "filets de poisson",
+      "raw": "4 pièces, colin d'Alaska surgelé"
+    },
+    {
+      "step": "former-la-sauce",
+      "ingredient": "curry en poudre",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "former-la-sauce",
+      "ingredient": "sel",
+      "raw": "6 pincées"
+    },
+    {
+      "step": "former-la-sauce",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

@@ -6,11 +6,9 @@ portions: 4
 prep_time: 20 min
 total_time: 12 h 30 min
 spiciness: 0
-description: "Paleron de bœuf longuement attendri sous vide, servi avec un jus au vin rouge et des échalotes confites."
+description: Paleron de bœuf longuement attendri sous vide, servi avec un jus au vin rouge et des échalotes confites.
 nutrition_profile: pleasure
 tags: [bœuf, paleron, sous-vide, vin-rouge]
-source: https://www.elivia-professionnels.fr/les-recettes-du-chef/paleron-de-boeuf-cuit-nature/
-author: Elivia Professionnels
 image: images/paleron-boeuf-vin-rouge-echalotes-sous-vide.webp
 image_credit:
   author: CookiGram
@@ -18,17 +16,73 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/paleron-boeuf-vin-rouge-echalotes-sous-vide.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
-flavors: {pairing: [bœuf, vin rouge, échalote, fond de viande], notes: [corsé, fondant, boisé], harmony: "Le jus réduit au vin rouge accompagne la texture gélatineuse du paleron."}
+image_generation:
+  prompt_file: image-prompts/paleron-boeuf-vin-rouge-echalotes-sous-vide.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+flavors:
+  pairing: [bœuf, vin rouge, échalote, fond de viande]
+  notes: [corsé, fondant, boisé]
+  harmony: Le jus réduit au vin rouge accompagne la texture gélatineuse du paleron.
+source_format: gram-hybrid-v1
+author: Elivia Professionnels
+source: https://www.elivia-professionnels.fr/les-recettes-du-chef/paleron-de-boeuf-cuit-nature/
 ---
-[Ensacher]
-- Saler le @paleron de boeuf{800 g} avec le @sel{1 c. à café} et le @poivre moulu{1/2 c. à café}.
-- Placer la viande, les @échalotes{4 pièces, émincées} et le @thym{2 brins} dans un #sac sous vide{}.
-[Cuire]
+
+## Ensacher
+
+- [Ensacher] // cg:step=ensacher
+
+- Saler le @paleron de boeuf{800 g} avec le @sel{} et le @poivre moulu{}.
+
+- Placer la viande, les @échalotes{} et le @thym{} dans un #sac sous vide{}.
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Régler le #thermoplongeur{} à ^{80 C}, immerger le sac et cuire ~{12 h}.
+
 - La viande doit être assez tendre pour se couper à la cuillère.
-[Réduire le jus]
+
+## Réduire le jus
+
+- [Réduire le jus] // cg:step=reduire-le-jus
+
 - Verser le jus du sac et le @vin rouge{500 ml} dans une #casserole{}.
+
 - Réduire ~{10 min} jusqu'à ce que la sauce nappe la cuillère.
+
 - Servir sur le paleron.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "ensacher",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "ensacher",
+      "ingredient": "poivre moulu",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "ensacher",
+      "ingredient": "échalotes",
+      "raw": "4 pièces, émincées"
+    },
+    {
+      "step": "ensacher",
+      "ingredient": "thym",
+      "raw": "2 brins"
+    }
+  ]
+}
+```

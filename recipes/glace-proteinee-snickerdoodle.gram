@@ -1,32 +1,20 @@
 ---
 title: Glace protéinée façon snickerdoodle
-date_published: "2026-12-30"
-date_modified: "2026-12-30"
+date_published: '2026-12-30'
+date_modified: '2026-12-30'
 portions: 4
 prep_time: 10 min
 total_time: 24 h 10 min
 spiciness: 0
 description: La cannelle et la vanille parfument cette glace au yaourt grec, avec la pointe acidulée typique du snickerdoodle.
-source: https://thesweetsimplethings.com/ninja-creami-cinnamon-ice-cream/
-author: Holly Lee
 tags: [dessert, dessert-glace, glace, vanille, cannelle]
 appliances:
   ice_cream_maker: [ninja_swirl_nc701eu]
   immersion_blender: [standard]
-required_equipment:
-  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
-  - Pot Swirl NC700 avec buse et couvercle de stockage
-  - Bol externe et couvercle de traitement
-  - Pale Swirl Creamerizer
-  - Congélateur à −18 °C
-  - Verre gradué
-  - Cuillères doseuses
-  - Cuillère
-  - Balance
-  - Mixeur plongeant
+required_equipment: [Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU, Pot Swirl NC700 avec buse et couvercle de stockage, Bol externe et couvercle de traitement, Pale Swirl Creamerizer, Congélateur à −18 °C, Verre gradué, Cuillères doseuses, Cuillère, Balance, Mixeur plongeant]
 scaling:
   enabled: false
-  reason: "Le pot de la recette source est partagé en quatre parts. Garder la charge fixe pour le brassage."
+  reason: Le pot de la recette source est partagé en quatre parts. Garder la charge fixe pour le brassage.
 image: images/glace-proteinee-snickerdoodle.webp
 image_credit:
   author: CookiGram
@@ -37,80 +25,196 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: unknown
-  generated_at: "2026-12-30"
+  generated_at: '2026-12-30'
   prompt_file: image-prompts/glace-proteinee-snickerdoodle.md
+source_format: gram-hybrid-v1
+author: Holly Lee
+source: https://thesweetsimplethings.com/ninja-creami-cinnamon-ice-cream/
 ---
 
-[Mixer la base vanille-cannelle]
+## Mixer la base vanille-cannelle
+
+- [Mixer la base vanille-cannelle] // cg:step=mixer-la-base-vanille-cannelle
+
 - Prévoir les cycles automatiques en plus de la durée indiquée.
+
 - Vérifier les étiquettes (lait, soja, glycosides de stéviol, traces éventuelles, données nutritionnelles partielles).
+
 - Respecter les restrictions de la poudre Decathlon, notamment pour les moins de 14 ans, pendant la grossesse et en cas d’insuffisance rénale ou hépatique.
-- Mesurer le @lait écrémé{236.6 ml, une tasse américaine, pasteurisé et froid} dans un grand #verre gradué{}.
-- Peser le @yaourt grec nature{100 g, au lait pasteurisé} avec la #balance{}.
+
+- Mesurer le @lait écrémé{} dans un grand #verre gradué{}.
+
+- Peser le @yaourt grec nature{} avec la #balance{}.
+
 - Ajouter le yaourt au lait.
-- Peser l’@isolat de whey vanille Decathlon{50 g, Pure Whey 100 % Isolate vanille, référence 8756411}.
+
+- Peser l’@isolat de whey vanille Decathlon{}.
+
 - Ajouter la poudre au mélange.
-- Mesurer la @pâte de vanille{1 c. à café} avec les #cuillères doseuses{}.
+
+- Mesurer la @pâte de vanille{} avec les #cuillères doseuses{}.
+
 - Ajouter la pâte de vanille dans le verre.
-- Ajouter la @cannelle en poudre{0.75 c. à café, trois quarts de cuillère rase} et la @crème de tartre{0.75 c. à café, trois quarts de cuillère rase, poudre alimentaire}.
+
+- Ajouter la @cannelle en poudre{} et la @crème de tartre{}.
+
 - Mixer au #mixeur plongeant{} jusqu’à obtenir une base lisse et homogène, sans grumeaux.
+
 - Attendre l’arrêt complet des lames.
+
 - Retirer le mixeur du verre.
 
-[Contrôler la charge]
+## Contrôler la charge
+
+- [Contrôler la charge] // cg:step=controler-la-charge
+
 - Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+
 - Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+
 - Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+
 - Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+
 - Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+
 - Fermer le pot avec le couvercle de stockage.
 
-[Congeler à plat]
+## Congeler à plat
+
+- [Congeler à plat] // cg:step=congeler-a-plat
+
 - Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+
 - Congeler au moins ~{24 h} sans déplacer le pot.
+
 - Vérifier que la base a pris uniformément et que le dessus est plat.
+
 - Écarter toute base au-dessus de MAX FILL, inclinée, irrégulière, partiellement décongelée ou anormalement dure.
 
-[Installer le pot]
+## Installer le pot
+
+- [Installer le pot] // cg:step=installer-le-pot
+
 - Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+
 - Sortir le pot du congélateur juste avant le brassage.
+
 - Retirer le couvercle de stockage.
+
 - Insérer le pot dans le bol externe.
+
 - Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+
 - Verrouiller le couvercle sur le bol dans le sens horaire.
+
 - Brancher la machine.
+
 - Engager le bol sur le socle, poignée centrée sous le panneau.
+
 - Tourner la poignée vers la droite jusqu’au déclic.
+
 - Allumer la machine.
+
 - Vérifier que le voyant READY est fixe.
 
-[Brasser en mode cuillère]
+## Brasser en mode cuillère
+
+- [Brasser en mode cuillère] // cg:step=brasser-en-mode-cuillere
+
 - Sélectionner SCOOP.
+
 - Sélectionner LITE ICE CREAM.
+
 - Attendre l’arrêt automatique du programme.
+
 - Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+
 - Retirer le bol du socle.
+
 - Ouvrir le couvercle de brassage.
+
 - Vérifier la texture à la cuillère, à distance de la pale.
+
 - Arrêter en cas d’erreur, de bloc dur ou de prise irrégulière.
 
-[Ajuster seulement si la glace est poudreuse]
+## Ajuster seulement si la glace est poudreuse
+
+- [Ajuster seulement si la glace est poudreuse] // cg:step=ajuster-seulement-si-la-glace-est-poudreuse
+
 - Si la glace est souple et homogène, passer directement au service.
+
 - Si elle est poudreuse ou friable, verrouiller le couvercle muni de la pale sur le bol externe.
+
 - Dans ce cas seulement, replacer le bol sur le socle, poignée centrée.
+
 - Tourner la poignée vers la droite jusqu’au déclic.
+
 - Vérifier que le voyant READY est fixe.
+
 - Sélectionner RE-SPIN.
+
 - Attendre l’arrêt automatique.
+
 - Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+
 - Retirer le bol du socle.
+
 - Ouvrir le couvercle de brassage.
+
 - Contrôler la texture à la cuillère, à distance de la pale.
+
 - Arrêter si la glace reste dure ou irrégulière.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Retirer le pot du bol externe.
+
 - Débrancher la machine.
+
 - Répartir la glace à la cuillère dans quatre coupes.
+
 - Servir aussitôt.
+
 - Nettoyer les pièces amovibles selon la notice.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "lait écrémé",
+      "raw": "236.6 ml, une tasse américaine, pasteurisé et froid"
+    },
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "yaourt grec nature",
+      "raw": "100 g, au lait pasteurisé"
+    },
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "isolat de whey vanille Decathlon",
+      "raw": "50 g, Pure Whey 100 % Isolate vanille, référence 8756411"
+    },
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "pâte de vanille",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "cannelle en poudre",
+      "raw": "0.75 c. à café, trois quarts de cuillère rase"
+    },
+    {
+      "step": "mixer-la-base-vanille-cannelle",
+      "ingredient": "crème de tartre",
+      "raw": "0.75 c. à café, trois quarts de cuillère rase, poudre alimentaire"
+    }
+  ]
+}
+```

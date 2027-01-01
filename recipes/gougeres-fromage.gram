@@ -6,29 +6,14 @@ portions: 8
 prep_time: 10 min
 total_time: 45 min
 spiciness: 0
-description: "Gougères dorées à la pâte à choux au gruyère râpé minute, soufflées au four pour un cœur bien moelleux."
+description: Gougères dorées à la pâte à choux au gruyère râpé minute, soufflées au four pour un cœur bien moelleux.
 nutrition_profile: pleasure
 tags: [gougères, apéritif, thermomix, fromage, four]
-source: https://cookidoo.fr/recipes/recipe/fr/r130647
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Four
-- Plaque de four
-- Papier cuisson
-- Poche à douille
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Four, Plaque de four, Papier cuisson, Poche à douille]
 scaling:
   enabled: true
   min_portions: 4
@@ -38,12 +23,12 @@ scaling:
 flavors:
   pairing: [gruyère, vin blanc, salade verte, champagne]
   notes: [doré, soufflé, fromager]
-  harmony: "Le gruyère râpé minute parfume la pâte sans l'alourdir, pour un soufflé doré au cœur moelleux."
-  tips: "Ne pas ouvrir le four pendant la cuisson : les gougères retomberaient."
+  harmony: Le gruyère râpé minute parfume la pâte sans l'alourdir, pour un soufflé doré au cœur moelleux.
+  tips: 'Ne pas ouvrir le four pendant la cuisson : les gougères retomberaient.'
 conservation:
   fridge_days: 2
   freezable: true
-  reheat: "Réchauffer 5 min au four à 180 °C pour retrouver le croustillant."
+  reheat: Réchauffer 5 min au four à 180 °C pour retrouver le croustillant.
 image: images/gougeres-fromage.webp
 image_credit:
   author: CookiGram
@@ -54,33 +39,96 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/gougeres-fromage.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr/r130647
 ---
-[Râpage]
-- Râper le @gruyère{130 g, en morceaux} ~{15 s} à vitesse 7 : le fromage est râpé fin.
+
+## Râpage
+
+- [Râpage] // cg:step=rapage
+
+- Râper le @gruyère{} ~{15 s} à vitesse 7 : le fromage est râpé fin.
+
 - Transvaser le gruyère râpé.
+
 - Réserver le gruyère râpé.
 
-[Panade]
+## Panade
+
+- [Panade] // cg:step=panade
+
 - Mettre le @beurre{80 g} dans le bol.
-- Ajouter le @sel{1 c. à café}.
-- Ajouter le @poivre{1 pincée}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre{}.
+
 - Ajouter l'@eau{150 g}.
+
 - Faire fondre ~{5 min} à ^{100 C} et vitesse 1.
+
 - Ajouter la @farine de blé{120 g}.
+
 - Mélanger ~{90 s} à vitesse 3 : la panade se détache des parois.
+
 - Retirer le couvercle.
+
 - Laisser refroidir la pâte ~{10 min}.
 
-[Appareil]
+## Appareil
+
+- [Appareil] // cg:step=appareil
+
 - Préchauffer le #four{} à ^{200 C}.
+
 - Préparer une plaque avec du papier cuisson.
-- Ajouter les @œufs{3} dans le bol.
+
+- Ajouter les @œufs{} dans le bol.
+
 - Mixer ~{90 s} à vitesse 5 : la pâte est lisse et souple.
+
 - Ajouter 100 g du gruyère râpé réservé.
+
 - Mélanger ~{30 s} à vitesse 2.
 
-[Pocher]
+## Pocher
+
+- [Pocher] // cg:step=pocher
+
 - Mettre la pâte dans une #poche à douille{}.
+
 - Former des choux espacés d'environ 5 cm sur la plaque.
+
 - Parsemer du reste du gruyère râpé.
+
 - Cuire ~{20 min} à ^{200 C} jusqu'à coloration dorée.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "rapage",
+      "ingredient": "gruyère",
+      "raw": "130 g, en morceaux"
+    },
+    {
+      "step": "panade",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "panade",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "appareil",
+      "ingredient": "œufs",
+      "raw": "3"
+    }
+  ]
+}
+```

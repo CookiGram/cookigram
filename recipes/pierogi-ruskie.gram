@@ -9,48 +9,121 @@ spiciness: 0
 description: Raviolis polonais farcis de pommes de terre, fromage frais et oignon, pochés puis servis au beurre.
 nutrition_profile: balanced
 tags: [plat, polonais, raviolis, thermomix]
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r693290
-author: Cookidoo
 image: images/pierogi-ruskie.webp
-image_credit: {author: CookiGram, source: https://github.com/PierreCsn/cookigram, license: Illustration générée par IA pour CookiGram, license_url: https://openai.com/policies/terms-of-use}
-image_generation: {provider: OpenAI, generated_at: "2026-09-24", prompt_file: image-prompts/pierogi-ruskie.md}
-appliances: {thermomix: [TM31, TM5, TM6, TM7]}
-source_appliances: {thermomix: [TM31, TM5, TM6, TM7]}
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use
+image_generation:
+  provider: OpenAI
+  generated_at: '2026-09-24'
+  prompt_file: image-prompts/pierogi-ruskie.md
+appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+source_appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
 required_equipment: [Thermomix TM31 ou plus récent, Varoma, grande casserole, rouleau à pâtisserie]
-scaling: {enabled: false, reason: "La farce et le façonnage d’environ 50 pièces sont calibrés et longs à ajuster."}
-flavors: {pairing: [pomme de terre, fromage frais, oignon, beurre], notes: [doux, crémeux, doré], harmony: "La farce douce et acidulée est relevée par l’oignon fondu et le beurre."}
+scaling:
+  enabled: false
+  reason: La farce et le façonnage d’environ 50 pièces sont calibrés et longs à ajuster.
+flavors:
+  pairing: [pomme de terre, fromage frais, oignon, beurre]
+  notes: [doux, crémeux, doré]
+  harmony: La farce douce et acidulée est relevée par l’oignon fondu et le beurre.
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r693290
 ---
-[Cuire les pommes de terre]
+
+## Cuire les pommes de terre
+
+- [Cuire les pommes de terre] // cg:step=cuire-les-pommes-de-terre
+
 - Verser l’@eau{500 g} dans le bol.
+
 - Placer les @pommes de terre{600 g} en morceaux de 3 cm dans le Varoma.
+
 - Installer le Varoma sur le bol.
+
 - Cuire ~{25 min} à ^{Varoma}, vitesse 1.
+
 - Laisser refroidir complètement au réfrigérateur ~{15 min}.
-[Préparer la farce]
+
+## Préparer la farce
+
+- [Préparer la farce] // cg:step=preparer-la-farce
+
 - Hacher l’@oignon{150 g} en quartiers ~{5 s} à vitesse 5.
+
 - Ajouter le @beurre{50 g}.
+
 - Faire revenir ~{4 min} à ^{Varoma}, vitesse 1.
+
 - Réserver l’oignon fondu.
+
 - Ajouter les pommes de terre refroidies dans le bol.
+
 - Ajouter la @ricotta{250 g}.
+
 - Ajouter le @fromage cottage{250 g}.
+
 - Ajouter l’oignon fondu.
+
 - Écraser les pommes de terre avec les ingrédients ajoutés.
+
 - Réserver la farce au frais.
-[Pétrir la pâte]
+
+## Pétrir la pâte
+
+- [Pétrir la pâte] // cg:step=petrir-la-pate
+
 - Mettre la @farine{560 g} dans le bol.
+
 - Ajouter l’@eau{250 g} chaude.
-- Ajouter l’@œuf{1}.
+
+- Ajouter l’@œuf{}.
+
 - Pétrir ~{2 min}.
+
 - Abaisser la pâte.
+
 - Découper environ 50 disques.
-[Façonner et pocher]
+
+## Façonner et pocher
+
+- [Façonner et pocher] // cg:step=faconner-et-pocher
+
 - Garnir chaque disque de farce.
+
 - Humidifier un bord de chaque disque.
+
 - Pincer pour fermer en demi-lune.
+
 - Pocher par lots dans une grande casserole d’eau frémissante ~{4 min}; ils sont cuits lorsqu’ils remontent.
-[Servir]
+
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Faire fondre le @beurre{120 g} à la poêle.
+
 - Ajouter l’@oignon{180 g} en dés à la #poêle{}.
+
 - Faire revenir jusqu’à blondissement.
+
 - Napper les pierogi de beurre à l’oignon.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "œuf",
+      "raw": "1"
+    }
+  ]
+}
+```

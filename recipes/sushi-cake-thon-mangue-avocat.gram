@@ -6,11 +6,9 @@ portions: 4
 prep_time: 20 min
 total_time: 35 min
 spiciness: 0
-description: "Sushi cake frais de thon cru, mangue, avocat et concombre, relevé de ponzu et de sauce soja sucrée."
+description: Sushi cake frais de thon cru, mangue, avocat et concombre, relevé de ponzu et de sauce soja sucrée.
 nutrition_profile: balanced
 tags: [sushi, thon, mangue, avocat, tartare, froid]
-source: https://www.epicetoutlacuisinededany.fr/sushi-cake-au-thon-mangue-et-avocat/
-author: Dany
 required_equipment: [Casserole, Cercles de dressage (1 par portion), Saladier, Planche à découper]
 scaling:
   enabled: true
@@ -21,12 +19,12 @@ scaling:
 flavors:
   pairing: [thon, mangue, avocat, ponzu]
   notes: [frais, acidulé, fondant, sucré-salé]
-  harmony: "Le ponzu et le citron réveillent le thon et l'avocat, tandis que la mangue apporte une douceur fruitée."
-  tips: "Tailler les dés régulièrement et tasser chaque couche juste assez pour faciliter le décerclage."
+  harmony: Le ponzu et le citron réveillent le thon et l'avocat, tandis que la mangue apporte une douceur fruitée.
+  tips: Tailler les dés régulièrement et tasser chaque couche juste assez pour faciliter le décerclage.
 conservation:
   fridge_days: 0
   freezable: false
-  reheat: "Aucun ; consommer dès le montage après la décongélation au réfrigérateur."
+  reheat: Aucun ; consommer dès le montage après la décongélation au réfrigérateur.
 image: images/sushi-cake-thon-mangue-avocat.webp
 image_credit:
   author: CookiGram
@@ -37,40 +35,171 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-20"
+  generated_at: '2026-09-20'
   prompt_file: image-prompts/sushi-cake-thon-mangue-avocat.md
+source_format: gram-hybrid-v1
+author: Dany
+source: https://www.epicetoutlacuisinededany.fr/sushi-cake-au-thon-mangue-et-avocat/
 ---
 
-[Congeler le thon la veille]
-- Congeler le @thon{400 g, très frais} la veille.
+## Congeler le thon la veille
+
+- [Congeler le thon la veille] // cg:step=congeler-le-thon-la-veille
+
+- Congeler le @thon{} la veille.
+
 - Le réserver au réfrigérateur le matin de la préparation comme l'indique la source.
 
-[Cuire le riz]
-- Cuire le @riz à sushi{200 g} dans de l'eau bouillante salée.
-- Égoutter et laisser tiédir.
-- Mélanger avec le @vinaigre de riz{2 c. à soupe}, la @mayonnaise{1 c. à soupe} et le @poivre moulu{selon goût}.
+## Cuire le riz
 
-[Assaisonner le thon]
-- Tailler le @thon{400 g, décongelé au réfrigérateur} en cubes.
-- Mélanger avec la @sauce ponzu{1,5 c. à café}, la @sauce soja sucrée{4 c. à café}, le @sel{légèrement} et le @poivre moulu{selon goût}.
+- [Cuire le riz] // cg:step=cuire-le-riz
+
+- Cuire le @riz à sushi{200 g} dans de l'eau bouillante salée.
+
+- Égoutter et laisser tiédir.
+
+- Mélanger avec le @vinaigre de riz{}, la @mayonnaise{} et le @poivre moulu{}.
+
+## Assaisonner le thon
+
+- [Assaisonner le thon] // cg:step=assaisonner-le-thon
+
+- Tailler le @thon{} en cubes.
+
+- Mélanger avec la @sauce ponzu{}, la @sauce soja sucrée{}, le @sel{} et le @poivre moulu{}.
+
 - Réserver au froid jusqu'au montage.
 
-[Préparer la mangue]
+## Préparer la mangue
+
+- [Préparer la mangue] // cg:step=preparer-la-mangue
+
 - Tailler la @mangue{1 pièce} en dés.
-- Tailler l'@échalote{1 belle pièce} en dés.
-- Arroser de @jus de citron{un filet}.
+
+- Tailler l'@échalote{} en dés.
+
+- Arroser de @jus de citron{}.
+
 - Mélanger sans écraser.
 
-[Préparer l'avocat et le concombre]
-- Tailler l'@avocat{1 pièce mûre} et le @concombre{1 petit} en dés.
-- Arroser de @jus de citron{1 c. à soupe}.
+## Préparer l'avocat et le concombre
+
+- [Préparer l'avocat et le concombre] // cg:step=preparer-l-avocat-et-le-concombre
+
+- Tailler l'@avocat{} et le @concombre{} en dés.
+
+- Arroser de @jus de citron{}.
+
 - Réserver au froid.
 
-[Former les cakes]
-- Placer quatre #cercles de dressage{} et répartir le @riz à sushi{préparé et assaisonné} en première couche ; tasser.
-- Ajouter le @thon{400 g, assaisonné}.
-- Ajouter le mélange @avocat{1 pièce} et @concombre{1 petit}, et terminer avec la @mangue{1 pièce} et l'@échalote{1 pièce}.
+## Former les cakes
 
-[Décercler et servir]
+- [Former les cakes] // cg:step=former-les-cakes
+
+- Placer quatre #cercles de dressage{} et répartir le @riz à sushi{} en première couche ; tasser.
+
+- Ajouter le @thon{}.
+
+- Ajouter le mélange @avocat{1 pièce} et @concombre{}, et terminer avec la @mangue{1 pièce} et l'@échalote{1 pièce}.
+
+## Décercler et servir
+
+- [Décercler et servir] // cg:step=decercler-et-servir
+
 - Tasser légèrement, soulever chaque cercle verticalement et vérifier que les couches restent nettes.
+
 - Servir de suite, le thon restant réfrigéré jusqu'au dernier geste.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "congeler-le-thon-la-veille",
+      "ingredient": "thon",
+      "raw": "400 g, très frais"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "vinaigre de riz",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "mayonnaise",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "assaisonner-le-thon",
+      "ingredient": "thon",
+      "raw": "400 g, décongelé au réfrigérateur"
+    },
+    {
+      "step": "assaisonner-le-thon",
+      "ingredient": "sauce ponzu",
+      "raw": "1,5 c. à café"
+    },
+    {
+      "step": "assaisonner-le-thon",
+      "ingredient": "sauce soja sucrée",
+      "raw": "4 c. à café"
+    },
+    {
+      "step": "assaisonner-le-thon",
+      "ingredient": "sel",
+      "raw": "légèrement"
+    },
+    {
+      "step": "assaisonner-le-thon",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "preparer-la-mangue",
+      "ingredient": "échalote",
+      "raw": "1 belle pièce"
+    },
+    {
+      "step": "preparer-la-mangue",
+      "ingredient": "jus de citron",
+      "raw": "un filet"
+    },
+    {
+      "step": "preparer-l-avocat-et-le-concombre",
+      "ingredient": "avocat",
+      "raw": "1 pièce mûre"
+    },
+    {
+      "step": "preparer-l-avocat-et-le-concombre",
+      "ingredient": "concombre",
+      "raw": "1 petit"
+    },
+    {
+      "step": "preparer-l-avocat-et-le-concombre",
+      "ingredient": "jus de citron",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "former-les-cakes",
+      "ingredient": "riz à sushi",
+      "raw": "préparé et assaisonné"
+    },
+    {
+      "step": "former-les-cakes",
+      "ingredient": "thon",
+      "raw": "400 g, assaisonné"
+    },
+    {
+      "step": "former-les-cakes",
+      "ingredient": "concombre",
+      "raw": "1 petit"
+    }
+  ]
+}
+```

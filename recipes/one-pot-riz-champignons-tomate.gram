@@ -6,11 +6,9 @@ portions: 4
 prep_time: 20 min
 total_time: 50 min
 spiciness: 0
-description: "Riz végétarien aux champignons et poivrons, mijoté dans la tomate et le bouillon pour un plat complet sans vaisselle."
+description: Riz végétarien aux champignons et poivrons, mijoté dans la tomate et le bouillon pour un plat complet sans vaisselle.
 nutrition_profile: vitality
 tags: [one-pot, végétarien, riz, champignons]
-source: https://www.bbcgoodfood.com/recipes/mushroom-rice-one-pot
-author: Mary Cadogan
 image: images/one-pot-riz-champignons-tomate.webp
 image_credit:
   author: CookiGram
@@ -21,28 +19,108 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/one-pot-riz-champignons-tomate.md
-scaling: {enabled: true, min: 2, max: 6, step: 1}
-flavors: {pairing: [riz, champignons, tomate, romarin], notes: [terreux, végétal, mijoté], harmony: "Les champignons donnent de la profondeur au riz tandis que la tomate apporte une acidité équilibrante."}
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+flavors:
+  pairing: [riz, champignons, tomate, romarin]
+  notes: [terreux, végétal, mijoté]
+  harmony: Les champignons donnent de la profondeur au riz tandis que la tomate apporte une acidité équilibrante.
+source_format: gram-hybrid-v1
+author: Mary Cadogan
+source: https://www.bbcgoodfood.com/recipes/mushroom-rice-one-pot
 ---
-[Préparer la base]
+
+## Préparer la base
+
+- [Préparer la base] // cg:step=preparer-la-base
+
 - Rincer le @riz basmati{200 g}.
+
 - Égoutter le riz.
-- Chauffer l'@huile d'olive{1 c. à soupe} dans une #cocotte{}.
-- Faire revenir l'@oignon{1 pièce, haché} ~{5 min}.
-- Ajouter le @romarin{2 c. à café}.
-- Ajouter les @champignons de Paris{250 g, en quartiers}.
+
+- Chauffer l'@huile d'olive{} dans une #cocotte{}.
+
+- Faire revenir l'@oignon{} ~{5 min}.
+
+- Ajouter le @romarin{}.
+
+- Ajouter les @champignons de Paris{}.
+
 - Cuire ~{3 min}.
-[Mijoter]
+
+## Mijoter
+
+- [Mijoter] // cg:step=mijoter
+
 - Ajouter le riz basmati.
-- Ajouter les @poivrons{2 pièces, émincés}.
+
+- Ajouter les @poivrons{}.
+
 - Ajouter les @tomates concassées{400 g}.
+
 - Ajouter le @bouillon de légumes{425 ml}.
-- Ajouter le @poivre moulu{2 pincées}.
+
+- Ajouter le @poivre moulu{}.
+
 - Porter à ébullition.
+
 - Couvrir la cocotte.
+
 - Cuire au #four{} à ^{190 C} ~{25 min}; le riz doit être tendre et le liquide absorbé.
-[Servir]
+
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Laisser reposer couvert ~{5 min}.
-- Incorporer le @persil frais{1 poignée, haché}.
+
+- Incorporer le @persil frais{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-base",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "oignon",
+      "raw": "1 pièce, haché"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "romarin",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "champignons de Paris",
+      "raw": "250 g, en quartiers"
+    },
+    {
+      "step": "mijoter",
+      "ingredient": "poivrons",
+      "raw": "2 pièces, émincés"
+    },
+    {
+      "step": "mijoter",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "servir",
+      "ingredient": "persil frais",
+      "raw": "1 poignée, haché"
+    }
+  ]
+}
+```

@@ -6,11 +6,9 @@ portions: 9
 prep_time: 15 min
 total_time: 40 min
 spiciness: 0
-description: "Ratatouille fondante de légumes d’été, mijotée doucement à l’huile d’olive et aux herbes de Provence."
+description: Ratatouille fondante de légumes d’été, mijotée doucement à l’huile d’olive et aux herbes de Provence.
 nutrition_profile: vitality
 tags: [ratatouille, légumes, provençal, végétarien, traditionnel, été]
-source: https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/1356-ratatouille
-author: Manger Bouger
 scaling:
   enabled: true
   min_portions: 3
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [aubergine, courgette, tomate, poivron]
   notes: [fondant, végétal, méditerranéen]
-  harmony: "La tomate lie les légumes d’été tandis que l’huile d’olive et les herbes de Provence prolongent leurs arômes."
-  tips: "Couper les légumes de taille régulière pour obtenir une cuisson homogène sans les réduire en purée."
+  harmony: La tomate lie les légumes d’été tandis que l’huile d’olive et les herbes de Provence prolongent leurs arômes.
+  tips: Couper les légumes de taille régulière pour obtenir une cuisson homogène sans les réduire en purée.
 image: images/ratatouille.webp
 image_credit:
   author: CookiGram
@@ -32,28 +30,68 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/ratatouille.md
+source_format: gram-hybrid-v1
+author: Manger Bouger
+source: https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/1356-ratatouille
 ---
 
-## Ratatouille
+## Préparer les légumes
 
-[Préparer les légumes]
+- [Préparer les légumes] // cg:step=preparer-les-legumes
+
 - Laver les @courgettes{2 pièces}.
+
 - Laver les @tomates{700 g}.
+
 - Laver l'@aubergine{1 pièce}.
+
 - Les couper respectivement en fines rondelles, en morceaux et en dés.
+
 - Éplucher et émincer les @oignons{2 pièces}.
+
 - Épépiner et tailler les @poivrons{2 pièces} en lanières.
 
-[Saisir les légumes]
-- Faire chauffer l'@huile d'olive{2 c. à soupe} dans une #cocotte{} ou une grande #sauteuse{}.
+## Saisir les légumes
+
+- [Saisir les légumes] // cg:step=saisir-les-legumes
+
+- Faire chauffer l'@huile d'olive{} dans une #cocotte{} ou une grande #sauteuse{}.
+
 - Ajouter les légumes préparés.
+
 - Cuire à feu vif ~{5 min} en remuant régulièrement pour amorcer leur coloration sans les laisser attacher.
 
-[Mijoter]
-- Ajouter les @herbes de Provence{2 pincées}.
+## Mijoter
+
+- [Mijoter] // cg:step=mijoter
+
+- Ajouter les @herbes de Provence{}.
+
 - Mélanger.
+
 - Baisser à feu doux.
+
 - Laisser mijoter ~{20 min}, en remuant de temps en temps, jusqu'à ce que les légumes soient bien fondants tout en gardant encore leur forme.
+
 - Goûter, rectifier l'assaisonnement selon votre préférence et servir chaud, tiède ou à température ambiante.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "saisir-les-legumes",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "mijoter",
+      "ingredient": "herbes de Provence",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

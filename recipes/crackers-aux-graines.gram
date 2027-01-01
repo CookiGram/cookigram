@@ -7,31 +7,13 @@ total_time: 35 min
 spiciness: 0
 description: Crackers fins et croustillants mêlant graines variées et huile d'olive, façonnés au rouleau puis dorés au four.
 nutrition_profile: balanced
-tags:
-- boulangerie
-- crackers
-- apéritif
-- thermomix
-- graines
+tags: [boulangerie, crackers, apéritif, thermomix, graines]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r419258
-author: Fabrice Besse (Larousse)
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Four et plaque de cuisson
-- Rouleau à pâtisserie
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Four et plaque de cuisson, Rouleau à pâtisserie]
 scaling:
   enabled: true
   min_portions: 15
@@ -50,31 +32,81 @@ image_generation:
   model: unknown
   generated_at: '2026-09-24'
   prompt_file: image-prompts/crackers-aux-graines.md
+source_format: gram-hybrid-v1
+author: Fabrice Besse (Larousse)
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r419258
 ---
 
-## Crackers maison aux graines
+## Préchauffer le four
 
-[Préchauffer le four]
+- [Préchauffer le four] // cg:step=prechauffer-le-four
+
 - Préchauffer le #four{} à ^{180 C}.
 
-[Mélanger la pâte]
-- Mettre les @graines variées{200 g}, la @farine{250 g} et la @levure chimique{2 c. à café} dans le bol du Thermomix.
+## Mélanger la pâte
+
+- [Mélanger la pâte] // cg:step=melanger-la-pate
+
+- Mettre les @graines variées{200 g}, la @farine{250 g} et la @levure chimique{} dans le bol du Thermomix.
+
 - Ajouter l'@huile d'olive{100 g}.
+
 - Ajouter l'@eau{120 g}.
-- Ajouter la @fleur de sel{selon le goût}.
+
+- Ajouter la @fleur de sel{}.
+
 - Mélanger ~{45 s} en sens inverse, vitesse 2.
 
-[Abaisser la pâte]
-- Fariner le plan de travail avec un peu de @farine{un peu pour le plan de travail}.
+## Abaisser la pâte
+
+- [Abaisser la pâte] // cg:step=abaisser-la-pate
+
+- Fariner le plan de travail avec un peu de @farine{}.
+
 - Abaisser la pâte finement au rouleau.
+
 - Découper la pâte en bandes d'environ 3 × 8 cm.
+
 - Déposer les bandes sur une plaque couverte de #papier sulfurisé{}.
 
-[Cuire les crackers]
+## Cuire les crackers
+
+- [Cuire les crackers] // cg:step=cuire-les-crackers
+
 - Cuire ~{20 min} à ^{180 C}, jusqu'à ce que les crackers soient bien dorés.
 
-[Refroidir les crackers]
+## Refroidir les crackers
+
+- [Refroidir les crackers] // cg:step=refroidir-les-crackers
+
 - Laisser refroidir complètement.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "melanger-la-pate",
+      "ingredient": "levure chimique",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "melanger-la-pate",
+      "ingredient": "fleur de sel",
+      "raw": "selon le goût"
+    },
+    {
+      "step": "abaisser-la-pate",
+      "ingredient": "farine",
+      "raw": "un peu pour le plan de travail"
+    }
+  ]
+}
+```

@@ -9,14 +9,7 @@ spiciness: 0
 description: Tomates mûres, concombre croquant, olives Kalamata et bloc de feta AOP arrosés d'huile d'olive et d'origan sauvage.
 nutrition_profile: vitality
 tags: [salade, méditerranéen, végétarien, rapide, été, fromage]
-source: https://www.marmiton.org/recettes/recette_salade-grecque-a-l-origan_29355.aspx
-author: lise_14056503
-required_equipment:
-  - Grand saladier
-  - Couteau de chef
-  - Couteau d'office
-  - Plat de service
-  - Planche à découper
+required_equipment: [Grand saladier, Couteau de chef, Couteau d'office, Plat de service, Planche à découper]
 scaling:
   enabled: true
   min_portions: 2
@@ -26,8 +19,8 @@ scaling:
 flavors:
   pairing: [tomate, concombre, feta, origan]
   notes: [frais, salin, herbacé]
-  harmony: "Le jus sucré des tomates mûres et la fraîcheur aqueuse du concombre équilibrent la salinité franche de la feta et des olives."
-  tips: "Déposer le bloc de feta entier arrosé d'un généreux filet d'huile d'olive crétoise pour une présentation authentique."
+  harmony: Le jus sucré des tomates mûres et la fraîcheur aqueuse du concombre équilibrent la salinité franche de la feta et des olives.
+  tips: Déposer le bloc de feta entier arrosé d'un généreux filet d'huile d'olive crétoise pour une présentation authentique.
 image: images/salade-grecque.jpg
 image_credit:
   author: CookiGram
@@ -38,34 +31,110 @@ image_credit:
 image_generation:
   provider: Google
   model: Antigravity image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/salade-grecque.md
+source_format: gram-hybrid-v1
+author: lise_14056503
+source: https://www.marmiton.org/recettes/recette_salade-grecque-a-l-origan_29355.aspx
 ---
 
-## Salade grecque traditionnelle à la feta & origan
+## Préparer et dégorger le concombre
 
-[Préparer et dégorger le concombre]
+- [Préparer et dégorger le concombre] // cg:step=preparer-et-degorger-le-concombre
+
 - Peler le @concombre{1 pièce} en laissant une bande de peau sur deux pour préserver du croquant.
-- Couper le concombre en deux dans la longueur.
-- Ôter le cœur de graines avec une cuillère.
-- Le trancher en demi-rondelles épaisses.
-- Saupoudrer du @sel{1 pincée} dans un #bol{} pour faire dégorger ~{10 min} légèrement l'excédent d'eau pendant la découpe des autres légumes.
 
-[Découper les tomates et l'oignon rouge]
-- Laver les @tomate{4 pièces, mûres et fermes}.
+- Couper le concombre en deux dans la longueur.
+
+- Ôter le cœur de graines avec une cuillère.
+
+- Le trancher en demi-rondelles épaisses.
+
+- Saupoudrer du @sel{} dans un #bol{} pour faire dégorger ~{10 min} légèrement l'excédent d'eau pendant la découpe des autres légumes.
+
+## Découper les tomates et l'oignon rouge
+
+- [Découper les tomates et l'oignon rouge] // cg:step=decouper-les-tomates-et-l-oignon-rouge
+
+- Laver les @tomate{}.
+
 - Couper les tomates en quartiers généreux.
-- Éplucher l'@oignon{1 pièce, oignon rouge}.
+
+- Éplucher l'@oignon{}.
+
 - Émincer l'oignon en fines rondelles en séparant délicatement les anneaux avec les doigts.
 
-[Dresser les légumes du soleil]
-- Égoutter les rondelles de concombre sur du papier absorbant.
-- Dans un grand plat de service creux en céramique, disposer les quartiers de tomates et les tranches de concombre.
-- Répartir les anneaux d'oignon rouge.
-- Ajouter les @olives noires{20 pièces, type Kalamata}.
+## Dresser les légumes du soleil
 
-[Assaisonner et poser la feta]
-- Déposer au centre le bloc de @feta{200 g, égoutté} entier (ou coupé en gros dés traditionnels).
-- Arroser généreusement l'ensemble de la salade avec l'@huile d'olive{4 c. à soupe}.
-- Parsemer de l'@origan{1 c. à soupe, séché}.
-- Ajouter le @poivre{1 pincée}.
+- [Dresser les légumes du soleil] // cg:step=dresser-les-legumes-du-soleil
+
+- Égoutter les rondelles de concombre sur du papier absorbant.
+
+- Dans un grand plat de service creux en céramique, disposer les quartiers de tomates et les tranches de concombre.
+
+- Répartir les anneaux d'oignon rouge.
+
+- Ajouter les @olives noires{}.
+
+## Assaisonner et poser la feta
+
+- [Assaisonner et poser la feta] // cg:step=assaisonner-et-poser-la-feta
+
+- Déposer au centre le bloc de @feta{} entier (ou coupé en gros dés traditionnels).
+
+- Arroser généreusement l'ensemble de la salade avec l'@huile d'olive{}.
+
+- Parsemer de l'@origan{}.
+
+- Ajouter le @poivre{}.
+
 - Servir immédiatement à température ambiante avec du pain de campagne croustillant.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-et-degorger-le-concombre",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "decouper-les-tomates-et-l-oignon-rouge",
+      "ingredient": "tomate",
+      "raw": "4 pièces, mûres et fermes"
+    },
+    {
+      "step": "decouper-les-tomates-et-l-oignon-rouge",
+      "ingredient": "oignon",
+      "raw": "1 pièce, oignon rouge"
+    },
+    {
+      "step": "dresser-les-legumes-du-soleil",
+      "ingredient": "olives noires",
+      "raw": "20 pièces, type Kalamata"
+    },
+    {
+      "step": "assaisonner-et-poser-la-feta",
+      "ingredient": "feta",
+      "raw": "200 g, égoutté"
+    },
+    {
+      "step": "assaisonner-et-poser-la-feta",
+      "ingredient": "huile d'olive",
+      "raw": "4 c. à soupe"
+    },
+    {
+      "step": "assaisonner-et-poser-la-feta",
+      "ingredient": "origan",
+      "raw": "1 c. à soupe, séché"
+    },
+    {
+      "step": "assaisonner-et-poser-la-feta",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    }
+  ]
+}
+```

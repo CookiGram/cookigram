@@ -9,50 +9,180 @@ spiciness: 0
 description: Galettes de maïs dorées, garnies d’une salade crémeuse de poulet effiloché, avocat et cheddar.
 nutrition_profile: balanced
 tags: [plat, venezuelien, poulet, thermomix]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r124320
-author: Cookidoo
 image: images/arepas-poulet-avocat.webp
-image_credit: {author: CookiGram, source: https://github.com/PierreCsn/cookigram, license: Illustration générée par IA pour CookiGram, license_url: https://openai.com/policies/terms-of-use}
-image_generation: {provider: OpenAI, generated_at: "2026-09-24", prompt_file: image-prompts/arepas-poulet-avocat.md}
-appliances: {thermomix: [TM31, TM5, TM6, TM7]}
-source_appliances: {thermomix: [TM31, TM5, TM6, TM7]}
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use
+image_generation:
+  provider: OpenAI
+  generated_at: '2026-09-24'
+  prompt_file: image-prompts/arepas-poulet-avocat.md
+appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+source_appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
 required_equipment: [Thermomix TM31 ou plus récent, panier cuisson, four, poêle]
-scaling: {enabled: false, reason: "Les galettes sont façonnées individuellement et finissent de cuire au four en une seule plaque."}
-flavors: {pairing: [maïs, poulet, avocat, cheddar], notes: [doux, crémeux, doré], harmony: "La galette toastée enveloppe une garniture fraîche et onctueuse."}
+scaling:
+  enabled: false
+  reason: Les galettes sont façonnées individuellement et finissent de cuire au four en une seule plaque.
+flavors:
+  pairing: [maïs, poulet, avocat, cheddar]
+  notes: [doux, crémeux, doré]
+  harmony: La galette toastée enveloppe une garniture fraîche et onctueuse.
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r124320
 ---
-[Préparer la pâte]
+
+## Préparer la pâte
+
+- [Préparer la pâte] // cg:step=preparer-la-pate
+
 - Mettre la @farine de maïs précuite{230 g} dans le bol.
+
 - Ajouter l’@eau{380 g}.
-- Ajouter le @sel{1 c. à café}.
+
+- Ajouter le @sel{}.
+
 - Mélanger ~{20 s} à vitesse 6.
+
 - Transférer la pâte dans un saladier.
+
 - Couvrir le saladier.
-[Cuire le poulet]
+
+## Cuire le poulet
+
+- [Cuire le poulet] // cg:step=cuire-le-poulet
+
 - Mettre l’@eau{1000 g} dans le bol.
-- Ajouter la @carotte{1}.
-- Ajouter la @pomme de terre{1}.
-- Ajouter le @poireau{1 morceau}.
-- Ajouter la @coriandre fraîche{3 brins}.
-- Ajouter le @cube de bouillon de volaille{1}.
+
+- Ajouter la @carotte{}.
+
+- Ajouter la @pomme de terre{}.
+
+- Ajouter le @poireau{}.
+
+- Ajouter la @coriandre fraîche{}.
+
+- Ajouter le @cube de bouillon de volaille{}.
+
 - Ajouter l’@huile d'olive{30 g}.
-- Mettre le @poulet{300 à 350 g} en morceaux dans le panier cuisson.
+
+- Mettre le @poulet{} en morceaux dans le panier cuisson.
+
 - Cuire ~{20 min} à ^{Varoma}, vitesse 1.
+
 - Effilocher le poulet ~{4 s} en sens inverse, vitesse 4.
+
 - Réserver le poulet effiloché.
-[Mélanger la garniture]
+
+## Mélanger la garniture
+
+- [Mélanger la garniture] // cg:step=melanger-la-garniture
+
 - Hacher l’@oignon rouge{50 g} ~{3 s} à vitesse 5.
-- Couper l’@avocat{1} en dés.
+
+- Couper l’@avocat{} en dés.
+
 - Ajouter l’avocat au poulet.
+
 - Ajouter l’oignon haché.
-- Ajouter la @mayonnaise{2 à 3 c. à soupe}.
-- Ajouter le @sel{1 pincée}.
-- Ajouter le @poivre{1 pincée}.
-[Cuire les galettes]
+
+- Ajouter la @mayonnaise{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre{}.
+
+## Cuire les galettes
+
+- [Cuire les galettes] // cg:step=cuire-les-galettes
+
 - Diviser la pâte en huit portions.
+
 - Façonner des disques de 9 cm.
+
 - Dorer les arepas sur les deux faces dans une #poêle{} à feu moyen.
+
 - Enfourner à ^{200 C} ~{15 min}.
+
 - Ouvrir chaque galette sans la séparer.
-[Garnir]
+
+## Garnir
+
+- [Garnir] // cg:step=garnir
+
 - Répartir la garniture dans les arepas chaudes.
-- Ajouter le @cheddar{70 à 80 g} râpé dans les arepas chaudes.
+
+- Ajouter le @cheddar{} râpé dans les arepas chaudes.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "carotte",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "pomme de terre",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "poireau",
+      "raw": "1 morceau"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "coriandre fraîche",
+      "raw": "3 brins"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "cube de bouillon de volaille",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "poulet",
+      "raw": "300 à 350 g"
+    },
+    {
+      "step": "melanger-la-garniture",
+      "ingredient": "avocat",
+      "raw": "1"
+    },
+    {
+      "step": "melanger-la-garniture",
+      "ingredient": "mayonnaise",
+      "raw": "2 à 3 c. à soupe"
+    },
+    {
+      "step": "melanger-la-garniture",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "melanger-la-garniture",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "garnir",
+      "ingredient": "cheddar",
+      "raw": "70 à 80 g"
+    }
+  ]
+}
+```

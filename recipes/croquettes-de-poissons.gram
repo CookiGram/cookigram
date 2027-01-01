@@ -2,23 +2,15 @@
 title: Croquettes de poisson
 date_published: 2026-09-01
 date_modified: 2026-09-01
-description: "Croquettes croustillantes de merlan aux herbes fraîches et à l'emmental, panées à l'anglaise et dorées à la poêle."
+description: Croquettes croustillantes de merlan aux herbes fraîches et à l'emmental, panées à l'anglaise et dorées à la poêle.
 nutrition_profile: pleasure
 portions: 4
 prep_time: 20 min
 total_time: 1 h 30 min
 tags: [poisson, thermomix, apéritif, réconfort, rapide]
-source: https://www.cookomix.com/recettes/croquettes-de-poissons-thermomix/
-author: Tatamix
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Poêle
-  - Saladier
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Poêle, Saladier, Spatule, Couteau de chef, Planche à découper]
 scaling:
   enabled: true
 image: images/croquettes-de-poissons.jpg
@@ -31,34 +23,109 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/croquettes-de-poissons.md
+source_format: gram-hybrid-v1
+author: Tatamix
+source: https://www.cookomix.com/recettes/croquettes-de-poissons-thermomix/
 ---
 
-[Hacher les aromates]
-- Mettre le @persil frais{30 feuilles}, les @gousses d'ail{2 pièces} et les @échalotes{30 g} dans le #bol Thermomix{}.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre le @persil frais{}, les @gousses d'ail{2 pièces} et les @échalotes{30 g} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Hacher ~{4 s} à vitesse 6.
+
 - Racler les parois du bol avec la #spatule{}.
 
-[Mixer la pâte de poisson et repos au frais]
-- Ajouter le @pain de mie{45 g, sans croûte et en morceaux}.
+## Mixer la pâte de poisson et repos au frais
+
+- [Mixer la pâte de poisson et repos au frais] // cg:step=mixer-la-pate-de-poisson-et-repos-au-frais
+
+- Ajouter le @pain de mie{}.
+
 - Ajouter le @lait demi-écrémé{100 g}.
-- Ajouter les @filets de merlan{400 g, en morceaux}.
+
+- Ajouter les @filets de merlan{}.
+
 - Ajouter l'@emmental râpé{50 g}.
-- Ajouter le @sel{0.5 c. à café}.
-- Ajouter le @piment d'Espelette{1 pincée}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @piment d'Espelette{}.
+
 - Mixer ~{15 s} à vitesse 4 pour obtenir une farce homogène sans la réduire en bouillie.
+
 - Transvaser la pâte dans un plat, filmer au contact et placer au réfrigérateur pendant ~{60 min}.
 
-[Façonnage et panure à l'anglaise]
+## Façonnage et panure à l'anglaise
+
+- [Façonnage et panure à l'anglaise] // cg:step=faconnage-et-panure-a-l-anglaise
+
 - Battre l'@oeuf{1 pièce} à la fourchette dans une assiette creuse.
+
 - Verser la @chapelure{200 g} dans une seconde assiette creuse.
+
 - Avec les mains ou une cuillère, prélever des portions de farce de poisson et façonner des galettes ovales de 2 cm d'épaisseur.
+
 - Tremper chaque croquette dans l'œuf battu.
+
 - L'enrober uniformément de chapelure en appuyant légèrement.
 
-[Cuisson à la poêle]
-- Faire chauffer l'@huile végétale{2 c. à soupe, pour la poêle} dans une #poêle{} antiadhésive à feu moyen-vif.
+## Cuisson à la poêle
+
+- [Cuisson à la poêle] // cg:step=cuisson-a-la-poele
+
+- Faire chauffer l'@huile végétale{} dans une #poêle{} antiadhésive à feu moyen-vif.
+
 - Cuire les croquettes ~{4 min} de chaque côté jusqu'à ce qu'elles soient bien croustillantes et dorées.
-- Égoutter sur du papier absorbant et servir immédiatement avec des quartiers de @citron{1 pièce, pour le service, facultatif} et une sauce tartare ou mayonnaise maison.
+
+- Égoutter sur du papier absorbant et servir immédiatement avec des quartiers de @citron{} et une sauce tartare ou mayonnaise maison.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "persil frais",
+      "raw": "30 feuilles"
+    },
+    {
+      "step": "mixer-la-pate-de-poisson-et-repos-au-frais",
+      "ingredient": "pain de mie",
+      "raw": "45 g, sans croûte et en morceaux"
+    },
+    {
+      "step": "mixer-la-pate-de-poisson-et-repos-au-frais",
+      "ingredient": "filets de merlan",
+      "raw": "400 g, en morceaux"
+    },
+    {
+      "step": "mixer-la-pate-de-poisson-et-repos-au-frais",
+      "ingredient": "sel",
+      "raw": "0.5 c. à café"
+    },
+    {
+      "step": "mixer-la-pate-de-poisson-et-repos-au-frais",
+      "ingredient": "piment d'Espelette",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "cuisson-a-la-poele",
+      "ingredient": "huile végétale",
+      "raw": "2 c. à soupe, pour la poêle"
+    },
+    {
+      "step": "cuisson-a-la-poele",
+      "ingredient": "citron",
+      "raw": "1 pièce, pour le service, facultatif"
+    }
+  ]
+}
+```

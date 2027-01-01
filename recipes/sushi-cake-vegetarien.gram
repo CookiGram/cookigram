@@ -6,11 +6,9 @@ portions: 1
 prep_time: 40 min
 total_time: 1 h
 spiciness: 2
-description: "Sushi cake végétarien aux crudités, tartare d'avocat sriracha-furikake, tamagoyaki et nori croustillant."
+description: Sushi cake végétarien aux crudités, tartare d'avocat sriracha-furikake, tamagoyaki et nori croustillant.
 nutrition_profile: balanced
 tags: [sushi, vegetarien, avocat, tamagoyaki, concombre, froid]
-source: https://zarskitchen.com/sushi-cake/
-author: Zarina
 required_equipment: [Cercle de dressage de 8 cm avec poussoir, Poêle antiadhésive, Planche à découper]
 scaling:
   enabled: false
@@ -18,12 +16,12 @@ scaling:
 flavors:
   pairing: [avocat, concombre, furikake, sriracha]
   notes: [frais, crémeux, croquant, relevé]
-  harmony: "L'avocat reçoit le soja, le sésame, la sriracha et le furikake, avec une finition nori croustillante."
-  tips: "Mélanger l'avocat délicatement afin de garder des dés visibles dans le tartare."
+  harmony: L'avocat reçoit le soja, le sésame, la sriracha et le furikake, avec une finition nori croustillante.
+  tips: Mélanger l'avocat délicatement afin de garder des dés visibles dans le tartare.
 conservation:
   fridge_days: 0
   freezable: false
-  reheat: "Servir immédiatement après le démoulage."
+  reheat: Servir immédiatement après le démoulage.
 image: images/sushi-cake-vegetarien.webp
 image_credit:
   author: CookiGram
@@ -34,39 +32,204 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-20"
+  generated_at: '2026-09-20'
   prompt_file: image-prompts/sushi-cake-vegetarien.md
+source_format: gram-hybrid-v1
+author: Zarina
+source: https://zarskitchen.com/sushi-cake/
 ---
 
-[Assaisonner le riz]
-- Mélanger le @riz à sushi{300 g, cuit} avec le @vinaigre de riz{un trait}, la @sauce soja salée{2 c. à café} et le @furikake{1 c. à café}.
+## Assaisonner le riz
+
+- [Assaisonner le riz] // cg:step=assaisonner-le-riz
+
+- Mélanger le @riz à sushi{} avec le @vinaigre de riz{}, la @sauce soja salée{} et le @furikake{}.
+
 - Couvrir d'un linge humide pour empêcher le riz de sécher.
 
-[Préparer le tamagoyaki]
-- Préparer l'@omelette tamagoyaki{selon la recette liée par la source, facultative} dans une #poêle{} ronde.
+## Préparer le tamagoyaki
+
+- [Préparer le tamagoyaki] // cg:step=preparer-le-tamagoyaki
+
+- Préparer l'@omelette tamagoyaki{} dans une #poêle{} ronde.
+
 - Découper un disque à la taille du cercle et le laisser refroidir.
 
-[Préparer le nori]
-- Réserver les @éclats de nori tempura{quelques éclats, facultatifs} ; la source indique de les préparer séparément ou de les omettre.
+## Préparer le nori
 
-[Préparer le tartare d'avocat]
+- [Préparer le nori] // cg:step=preparer-le-nori
+
+- Réserver les @éclats de nori tempura{} ; la source indique de les préparer séparément ou de les omettre.
+
+## Préparer le tartare d'avocat
+
+- [Préparer le tartare d'avocat] // cg:step=preparer-le-tartare-d-avocat
+
 - Tailler l'@avocat{1 pièce} en dés.
-- Mélanger délicatement avec la @sauce soja salée{2 c. à café}, l'@huile de sésame{1 c. à café}, la @sriracha{1 c. à café}, la @mayonnaise{1 c. à soupe}, le @furikake{1 c. à café} et la @ciboulette{1 c. à soupe, ciselée}.
 
-[Préparer la sauce]
-- Mélanger la @sriracha{1 c. à café} et la @mayonnaise{2 c. à soupe} pour la sauce de finition.
+- Mélanger délicatement avec la @sauce soja salée{}, l'@huile de sésame{}, la @sriracha{}, la @mayonnaise{}, le @furikake{} et la @ciboulette{}.
 
-[Former la base]
-- Huiler légèrement le #cercle de dressage{} et la planche avec l'@huile de sésame{un peu}.
-- Remplir le premier tiers du cercle avec une partie du @riz à sushi{préparé et assaisonné} et presser avec le poussoir.
+## Préparer la sauce
 
-[Empiler les garnitures]
-- Ajouter le @concombre{1 petit, en tranches fines}.
-- Ajouter le @radis{une poignée, en fines demi-lunes}.
-- Ajouter le tartare d'@avocat{1 pièce, assaisonné}.
-- Ajouter l'@omelette tamagoyaki{le disque préparé, facultatif}.
-- Compléter jusqu'en haut avec le reste du @riz à sushi{préparé et assaisonné} ; presser sans écraser.
+- [Préparer la sauce] // cg:step=preparer-la-sauce
 
-[Démouler et servir]
-- Soulever lentement le cercle et décorer avec des tranches de @concombre{réservées}, de @radis{réservées}, la sauce préparée et les @éclats de nori tempura{quelques éclats, facultatifs}.
+- Mélanger la @sriracha{} et la @mayonnaise{} pour la sauce de finition.
+
+## Former la base
+
+- [Former la base] // cg:step=former-la-base
+
+- Huiler légèrement le #cercle de dressage{} et la planche avec l'@huile de sésame{}.
+
+- Remplir le premier tiers du cercle avec une partie du @riz à sushi{} et presser avec le poussoir.
+
+## Empiler les garnitures
+
+- [Empiler les garnitures] // cg:step=empiler-les-garnitures
+
+- Ajouter le @concombre{}.
+
+- Ajouter le @radis{}.
+
+- Ajouter le tartare d'@avocat{}.
+
+- Ajouter l'@omelette tamagoyaki{}.
+
+- Compléter jusqu'en haut avec le reste du @riz à sushi{} ; presser sans écraser.
+
+## Démouler et servir
+
+- [Démouler et servir] // cg:step=demouler-et-servir
+
+- Soulever lentement le cercle et décorer avec des tranches de @concombre{}, de @radis{}, la sauce préparée et les @éclats de nori tempura{}.
+
 - Servir immédiatement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "assaisonner-le-riz",
+      "ingredient": "riz à sushi",
+      "raw": "300 g, cuit"
+    },
+    {
+      "step": "assaisonner-le-riz",
+      "ingredient": "vinaigre de riz",
+      "raw": "un trait"
+    },
+    {
+      "step": "assaisonner-le-riz",
+      "ingredient": "sauce soja salée",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "assaisonner-le-riz",
+      "ingredient": "furikake",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-tamagoyaki",
+      "ingredient": "omelette tamagoyaki",
+      "raw": "selon la recette liée par la source, facultative"
+    },
+    {
+      "step": "preparer-le-nori",
+      "ingredient": "éclats de nori tempura",
+      "raw": "quelques éclats, facultatifs"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "sauce soja salée",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "huile de sésame",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "sriracha",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "mayonnaise",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "furikake",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-tartare-d-avocat",
+      "ingredient": "ciboulette",
+      "raw": "1 c. à soupe, ciselée"
+    },
+    {
+      "step": "preparer-la-sauce",
+      "ingredient": "sriracha",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-la-sauce",
+      "ingredient": "mayonnaise",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "former-la-base",
+      "ingredient": "huile de sésame",
+      "raw": "un peu"
+    },
+    {
+      "step": "former-la-base",
+      "ingredient": "riz à sushi",
+      "raw": "préparé et assaisonné"
+    },
+    {
+      "step": "empiler-les-garnitures",
+      "ingredient": "concombre",
+      "raw": "1 petit, en tranches fines"
+    },
+    {
+      "step": "empiler-les-garnitures",
+      "ingredient": "radis",
+      "raw": "une poignée, en fines demi-lunes"
+    },
+    {
+      "step": "empiler-les-garnitures",
+      "ingredient": "avocat",
+      "raw": "1 pièce, assaisonné"
+    },
+    {
+      "step": "empiler-les-garnitures",
+      "ingredient": "omelette tamagoyaki",
+      "raw": "le disque préparé, facultatif"
+    },
+    {
+      "step": "empiler-les-garnitures",
+      "ingredient": "riz à sushi",
+      "raw": "préparé et assaisonné"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "concombre",
+      "raw": "réservées"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "radis",
+      "raw": "réservées"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "éclats de nori tempura",
+      "raw": "quelques éclats, facultatifs"
+    }
+  ]
+}
+```

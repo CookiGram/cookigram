@@ -22,14 +22,7 @@ image_generation:
   model: unknown
   generated_at: "2026-12-25"
   prompt_file: image-prompts/tortilla-pommes-de-terre-oignons.md
-required_equipment:
-  - Poêle antiadhésive de 24 à 26 cm pour 4 portions
-  - Assiette plate rigide un peu plus large que la poêle
-  - Deux saladiers
-  - Spatule
-  - Couvercle
-  - Maniques sèches
-  - Plat de service propre
+required_equipment: ["Poêle antiadhésive de 24 à 26 cm pour 4 portions", "Assiette plate rigide un peu plus large que la poêle", "Deux saladiers", "Spatule", "Couvercle", "Maniques sèches", "Plat de service propre"]
 scaling:
   enabled: true
   min_portions: 2
@@ -41,56 +34,118 @@ flavors:
   notes: [fondant, doux, doré]
   harmony: Les oignons doucement cuits donnent une note sucrée aux pommes de terre et aux œufs.
   tips: Bien attendrir les pommes de terre avant de les mêler aux œufs pour éviter un cœur dur sous la surface dorée. La tortilla peut se servir avec des légumes ou une salade à part, non inclus dans les quantités.
+source_format: gram-hybrid-v1
 ---
 
-## Tortilla aux pommes de terre et aux oignons
+## Choisir le nombre de tortillas
 
-[dimensionner | Choisir le nombre de tortillas]
+- [Choisir le nombre de tortillas] // cg:step=dimensionner
+
 - Choisir une #poêle antiadhésive{} de 24 à 26 cm environ pour quatre portions, ou de 20 cm environ pour deux.
+
 - Pour six ou huit portions, diviser tous les ingrédients proportionnellement entre plusieurs lots de quatre portions au maximum.
+
 - Pour chaque lot, utiliser seulement la part correspondante des quantités affichées.
+
 - Répéter les phases suivantes pour chaque lot, sans multiplier les durées de cuisson individuelles.
 
-[prepare-legumes | Préparer les pommes de terre et les oignons]
-- Éplucher les @pommes de terre{600 g, poids net épluché}.
+## Préparer les pommes de terre et les oignons
+
+- [Préparer les pommes de terre et les oignons] // cg:step=prepare-legumes
+
+- Éplucher les @pommes de terre{}.
+
 - Rincer les pommes de terre.
+
 - Sécher les pommes de terre.
+
 - Trancher les pommes de terre en rondelles fines de 3 à 4 mm.
+
 - Éplucher l'@oignon{120 g}.
+
 - Émincer finement l'oignon.
 
-[attendrir | Cuire doucement les légumes]
+## Cuire doucement les légumes
+
+- [Cuire doucement les légumes] // cg:step=attendrir
+
 - Chauffer l'@huile d'olive{40 ml} dans la poêle à feu moyen.
+
 - Ajouter les rondelles de pommes de terre.
+
 - Ajouter l'oignon émincé.
+
 - Couvrir la poêle.
+
 - Cuire à feu doux ~{18 min}, en remuant délicatement de temps à autre, jusqu'à ce qu'une fine lame traverse les pommes de terre sans résistance.
+
 - Réserver les légumes dans un #saladier{}.
+
 - Laisser tiédir ~{5 min}, pour que les légumes très chauds ne fassent pas coaguler aussitôt les œufs.
 
-[assemble | Préparer le mélange aux œufs]
+## Préparer le mélange aux œufs
+
+- [Préparer le mélange aux œufs] // cg:step=assemble
+
 - Battre les @œufs{6 pièces} avec le @sel{3 g} dans un second saladier.
+
 - Mélanger doucement les légumes tiédis aux œufs battus.
+
 - Se laver les mains au savon après manipulation des œufs crus.
+
 - Laver les ustensiles ayant touché les œufs crus.
 
-[premiere-face | Faire prendre la première face]
+## Faire prendre la première face
+
+- [Faire prendre la première face] // cg:step=premiere-face
+
 - Chauffer le reste d'@huile d'olive{10 ml} dans la poêle à feu moyen-doux.
+
 - Verser le mélange aux pommes de terre.
+
 - Cuire à feu doux ~{6 min}, jusqu'à ce que le bord soit bien pris et que la tortilla puisse glisser légèrement dans la poêle.
 
-[retourner | Retourner et finir la cuisson]
+## Retourner et finir la cuisson
+
+- [Retourner et finir la cuisson] // cg:step=retourner
+
 - Retirer la poêle du feu.
+
 - Poser une #assiette plate{} rigide un peu plus large que la poêle sur celle-ci.
+
 - Retourner prudemment la tortilla sur l'assiette, en protégeant les mains avec des maniques sèches.
+
 - Glisser la tortilla dans la poêle sur sa seconde face.
+
 - Cuire à feu doux ~{5 min}, jusqu'à ce que le centre soit pris.
+
 - Vérifier que les œufs sont entièrement pris, sans partie liquide au centre.
+
 - Si disponible, vérifier avec une #sonde thermométrique{} au moins ^{72 C} à cœur.
+
 - Prolonger doucement si nécessaire ou si un doute subsiste, sans chercher à brunir davantage la surface.
 
-[servir | Servir en parts]
+## Servir en parts
+
+- [Servir en parts] // cg:step=servir
+
 - Déposer la tortilla cuite sur un plat propre, distinct de l'assiette utilisée pour le retournement.
+
 - Laisser reposer ~{3 min}.
+
 - Couper en parts.
+
 - Servir aussitôt la tortilla cuite, sans attendre la cuisson des autres lots.
+
+## CookiGram
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "prepare-legumes",
+      "ingredient": "pommes de terre",
+      "raw": "600 g, poids net épluché"
+    }
+  ]
+}
+```

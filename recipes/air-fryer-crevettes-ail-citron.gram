@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 20 min
 spiciness: 1
-description: "Crevettes dorées et parfumées à l’ail, au citron et au paprika, prêtes en quelques minutes à l’air fryer."
+description: Crevettes dorées et parfumées à l’ail, au citron et au paprika, prêtes en quelques minutes à l’air fryer.
 nutrition_profile: vitality
 tags: [air-fryer, crevettes, citron, rapide]
-source: https://www.foodnetwork.com/recipes/orzo-risotto-recipe-1963863
-author: Michele Urvater
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-crevettes-ail-citron.webp
@@ -20,19 +18,88 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/air-fryer-crevettes-ail-citron.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-crevettes-ail-citron.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Michele Urvater
+source: https://www.foodnetwork.com/recipes/orzo-risotto-recipe-1963863
 ---
-[Assaisonner]
-- Mettre les @crevettes{500 g, décortiquées} dans un récipient.
-- Ajouter l'@huile d'olive{1 c. à soupe}.
-- Ajouter l'@ail{2 gousses, hachées}.
-- Ajouter le @paprika{1 c. à café}.
-- Ajouter le @sel{1/2 c. à café}.
+
+## Assaisonner
+
+- [Assaisonner] // cg:step=assaisonner
+
+- Mettre les @crevettes{} dans un récipient.
+
+- Ajouter l'@huile d'olive{}.
+
+- Ajouter l'@ail{}.
+
+- Ajouter le @paprika{}.
+
+- Ajouter le @sel{}.
+
 - Mélanger pour enrober les crevettes.
-[Cuire]
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Étaler les crevettes dans le #panier air fryer{}.
+
 - Cuire à ^{200 C} ~{8 min}, en secouant à mi-cuisson.
-- Ajouter le @jus de citron{1 citron}.
-- Ajouter le @persil frais{2 c. à soupe}.
+
+- Ajouter le @jus de citron{}.
+
+- Ajouter le @persil frais{}.
+
 - Servir quand les crevettes sont opaques et fermes.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "assaisonner",
+      "ingredient": "crevettes",
+      "raw": "500 g, décortiquées"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "ail",
+      "raw": "2 gousses, hachées"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "paprika",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "cuire",
+      "ingredient": "jus de citron",
+      "raw": "1 citron"
+    },
+    {
+      "step": "cuire",
+      "ingredient": "persil frais",
+      "raw": "2 c. à soupe"
+    }
+  ]
+}
+```

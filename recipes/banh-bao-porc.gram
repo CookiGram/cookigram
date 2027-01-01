@@ -9,56 +9,182 @@ spiciness: 0
 description: Brioches vietnamiennes moelleuses, farcies au porc assaisonné et à l’œuf de caille, cuites au Varoma.
 nutrition_profile: balanced
 tags: [plat, vietnamien, vapeur, thermomix]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r138003
-author: Cookidoo
 image: images/banh-bao-porc.webp
-image_credit: {author: CookiGram, source: https://github.com/PierreCsn/cookigram, license: Illustration générée par IA pour CookiGram, license_url: https://openai.com/policies/terms-of-use}
-image_generation: {provider: OpenAI, generated_at: "2026-09-24", prompt_file: image-prompts/banh-bao-porc.md}
-appliances: {thermomix: [TM31, TM5, TM6, TM7]}
-source_appliances: {thermomix: [TM31, TM5, TM6, TM7]}
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use
+image_generation:
+  provider: OpenAI
+  generated_at: '2026-09-24'
+  prompt_file: image-prompts/banh-bao-porc.md
+appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+source_appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
 required_equipment: [Thermomix TM31 ou plus récent, Varoma, rouleau à pâtisserie]
-scaling: {enabled: false, reason: "Les pousses de pâte et la cuisson vapeur se font en deux fournées au Varoma."}
-flavors: {pairing: [porc, shiitaké, ciboule, sauce huître], notes: [moelleux, savoureux, doux], harmony: "La brioche légèrement sucrée équilibre le porc umami et la ciboule."}
+scaling:
+  enabled: false
+  reason: Les pousses de pâte et la cuisson vapeur se font en deux fournées au Varoma.
+flavors:
+  pairing: [porc, shiitaké, ciboule, sauce huître]
+  notes: [moelleux, savoureux, doux]
+  harmony: La brioche légèrement sucrée équilibre le porc umami et la ciboule.
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r138003
 ---
-[Faire lever la pâte]
+
+## Faire lever la pâte
+
+- [Faire lever la pâte] // cg:step=faire-lever-la-pate
+
 - Verser le @lait{200 g} dans le bol.
-- Ajouter la @levure boulangère{2 c. à café}.
+
+- Ajouter la @levure boulangère{}.
+
 - Ajouter le @sucre{20 g}.
+
 - Chauffer ~{3 min} à ^{37 C}, vitesse 1.
+
 - Ajouter la @farine avec levure incorporée{350 g}.
-- Ajouter la @levure chimique{1 c. à café}.
+
+- Ajouter la @levure chimique{}.
+
 - Ajouter l’@huile végétale{30 g}.
+
 - Mélanger ~{6 s} à vitesse 6.
+
 - Pétrir ~{4 min}.
+
 - Former une boule.
+
 - Laisser pousser ~{1 h}, jusqu’à ce qu’elle double de volume.
-[Cuire les œufs]
+
+## Cuire les œufs
+
+- [Cuire les œufs] // cg:step=cuire-les-ufs
+
 - Faire bouillir l’@eau{1000 g} dans le bol ~{8 min} à ^{100 C}, vitesse 1.
-- Cuire les @œufs de caille{12} dans le panier cuisson ~{3 min} à ^{100 C}, vitesse 3.
+
+- Cuire les @œufs de caille{} dans le panier cuisson ~{3 min} à ^{100 C}, vitesse 3.
+
 - Refroidir les œufs dans de l’eau froide ~{15 min}.
+
 - Écaler les œufs.
-[Préparer la farce]
+
+## Préparer la farce
+
+- [Préparer la farce] // cg:step=preparer-la-farce
+
 - Réhydrater les champignons séchés dans de l’eau bouillante ~{10 min}; égoutter.
-- Mettre l’@oignon nouveau{2} (partie blanche) dans le bol.
-- Ajouter la @ciboulette{20 brins}.
-- Ajouter la @saucisse chinoise{2} en tronçons.
+
+- Mettre l’@oignon nouveau{} (partie blanche) dans le bol.
+
+- Ajouter la @ciboulette{}.
+
+- Ajouter la @saucisse chinoise{} en tronçons.
+
 - Ajouter les @shiitaké{10 g} séchés réhydratés.
+
 - Hacher ~{7 s} à vitesse 7.
+
 - Ajouter le @haché de porc{500 g}.
-- Ajouter le @vinaigre de riz{2 c. à café}.
-- Ajouter la @sauce huître{2 c. à soupe}.
-- Ajouter le @sel{1/4 c. à café}.
-- Ajouter le @poivre{1/4 c. à café}.
+
+- Ajouter le @vinaigre de riz{}.
+
+- Ajouter la @sauce huître{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre{}.
+
 - Mélanger ~{20 s} en sens inverse, vitesse 3.
+
 - Former 12 boulettes de farce autour des œufs de caille.
+
 - Verser l’@eau{1000 g} dans le bol.
+
 - Cuire les boulettes au Varoma ~{15 min} à ^{Varoma}, vitesse 1.
+
 - Réserver les boulettes.
-[Façonner les brioches]
+
+## Façonner les brioches
+
+- [Façonner les brioches] // cg:step=faconner-les-brioches
+
 - Dégazer la pâte et la diviser en 12 boules; abaisser chacune en disque.
+
 - Enfermer une boulette dans chaque disque en pinçant les bords.
+
 - Déposer chaque bun sur un carré de papier cuisson.
+
 - Laisser pousser ~{20 min}.
-[Cuire à la vapeur]
+
+## Cuire à la vapeur
+
+- [Cuire à la vapeur] // cg:step=cuire-a-la-vapeur
+
 - Chauffer l’@eau{1000 g} dans le bol ~{8 min} à ^{Varoma}, vitesse 1.
+
 - Cuire les brioches espacées dans le Varoma ~{12 min} à ^{Varoma}, vitesse 1, en deux fournées; la pâte doit être gonflée et cuite.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "faire-lever-la-pate",
+      "ingredient": "levure boulangère",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "faire-lever-la-pate",
+      "ingredient": "levure chimique",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-les-ufs",
+      "ingredient": "œufs de caille",
+      "raw": "12"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "oignon nouveau",
+      "raw": "2"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "ciboulette",
+      "raw": "20 brins"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "saucisse chinoise",
+      "raw": "2"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "vinaigre de riz",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "sauce huître",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "sel",
+      "raw": "1/4 c. à café"
+    },
+    {
+      "step": "preparer-la-farce",
+      "ingredient": "poivre",
+      "raw": "1/4 c. à café"
+    }
+  ]
+}
+```

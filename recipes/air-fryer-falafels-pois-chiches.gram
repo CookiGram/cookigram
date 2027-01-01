@@ -6,11 +6,9 @@ portions: 4
 prep_time: 20 min
 total_time: 40 min
 spiciness: 1
-description: "Falafels de pois chiches, cumin et coriandre, dorés et légèrement croustillants à l’air fryer, avec une mie tendre."
+description: Falafels de pois chiches, cumin et coriandre, dorés et légèrement croustillants à l’air fryer, avec une mie tendre.
 nutrition_profile: vitality
 tags: [air-fryer, végétarien, pois-chiches, falafels]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-falafel
-author: Good Food team
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-falafels-pois-chiches.webp
@@ -20,24 +18,108 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/air-fryer-falafels-pois-chiches.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-falafels-pois-chiches.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/recipes/air-fryer-falafel
 ---
-[Préparer la pâte]
-- Mettre les @pois chiches{400 g, cuits et égouttés} dans le bol du mixeur.
-- Ajouter l'@oignon{1 pièce, haché}.
-- Ajouter l'@ail{1 gousse}.
-- Ajouter le @cumin{1 c. à café}.
-- Ajouter la @coriandre moulue{1 c. à café}.
-- Ajouter le @persil frais{1 poignée}.
+
+## Préparer la pâte
+
+- [Préparer la pâte] // cg:step=preparer-la-pate
+
+- Mettre les @pois chiches{} dans le bol du mixeur.
+
+- Ajouter l'@oignon{}.
+
+- Ajouter l'@ail{}.
+
+- Ajouter le @cumin{}.
+
+- Ajouter la @coriandre moulue{}.
+
+- Ajouter le @persil frais{}.
+
 - Mixer les ingrédients réunis.
+
 - Ajouter l'@œuf{1 pièce}.
-- Ajouter le @sel{1/2 c. à café}.
-- Ajouter le @poivre moulu{2 pincées}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Mélanger pour incorporer les ingrédients.
+
 - Former 12 galettes.
-[Cuire]
-- Huiler les falafels avec l'@huile végétale{1 c. à soupe}.
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
+- Huiler les falafels avec l'@huile végétale{}.
+
 - Déposer les falafels dans le #panier air fryer{}.
+
 - Cuire à ^{190 C} ~{15 min}, en les retournant à mi-cuisson.
+
 - Les falafels doivent être dorés et fermes.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "pois chiches",
+      "raw": "400 g, cuits et égouttés"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "oignon",
+      "raw": "1 pièce, haché"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "ail",
+      "raw": "1 gousse"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "cumin",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "coriandre moulue",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "persil frais",
+      "raw": "1 poignée"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "cuire",
+      "ingredient": "huile végétale",
+      "raw": "1 c. à soupe"
+    }
+  ]
+}
+```

@@ -6,27 +6,20 @@ portions: 8
 prep_time: 25 min
 total_time: 2 h 45 min
 spiciness: 0
-description: "Brioche allemande ultra-moelleuse sans beurre, enrichie à la crème fraîche épaisse pour une mie filante irrésistible."
+description: Brioche allemande ultra-moelleuse sans beurre, enrichie à la crème fraîche épaisse pour une mie filante irrésistible.
 nutrition_profile: pleasure
 tags: [boulangerie, brioche, thermomix, petit-déjeuner, goûter, doux]
-source: https://cookidoo.fr
-author: Pierre Cousin
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Plat à gratin ou moule carré
-  - Pinceau de cuisine
-  - Spatule
-  - Four traditionnel
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Plat à gratin ou moule carré, Pinceau de cuisine, Spatule, Four traditionnel]
 scaling:
   enabled: false
   reason: La quantité de pâte correspond au volume de pétrissage optimal du bol et à un moule standard de 20x20 cm.
 flavors:
   pairing: [café noisette, thé noir Earl Grey, confiture de framboise]
   notes: [moelleux, lacté, beurré sans lourdeur, aérien, vanillé]
-  harmony: "La crème fraîche entière apporte l'émulsion lipidique idéale sans alourdir le réseau de gluten, donnant une mie cotonneuse incomparable."
-  tips: "Laisser lever la pâte à l'abri des courants d'air dans le four éteint avec un bol d'eau chaude au fond pour créer une étuve tiède et humide."
+  harmony: La crème fraîche entière apporte l'émulsion lipidique idéale sans alourdir le réseau de gluten, donnant une mie cotonneuse incomparable.
+  tips: Laisser lever la pâte à l'abri des courants d'air dans le four éteint avec un bol d'eau chaude au fond pour créer une étuve tiède et humide.
 image: images/brioche-butchy.jpg
 image_credit:
   author: CookiGram
@@ -37,33 +30,103 @@ image_credit:
 image_generation:
   provider: Google
   model: Antigravity image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/brioche-butchy.md
+source_format: gram-hybrid-v1
+author: Pierre Cousin
+source: https://cookidoo.fr
 ---
 
-## Brioche Butchy allemande à la mie filante
+## Activer la levure dans le lait tiède
 
-[activate-yeast | Activer la levure dans le lait tiède]
-- Mettre le @lait{100 g} et la @levure boulangère{20 g, fraîche émiettée} dans le bol du Thermomix.
+- [Activer la levure dans le lait tiède] // cg:step=activate-yeast
+
+- Mettre le @lait{100 g} et la @levure boulangère{} dans le bol du Thermomix.
+
 - Chauffer ~{3 min} à ^{37 C}, vitesse 2 pour réveiller les ferments vivants sans les brûler.
 
-[knead-dough | Pétrir avec la crème fraîche épaisse]
-- Ajouter les @œufs{2 pièces, à température ambiante}.
+## Pétrir avec la crème fraîche épaisse
+
+- [Pétrir avec la crème fraîche épaisse] // cg:step=knead-dough
+
+- Ajouter les @œufs{}.
+
 - Ajouter le @sucre{60 g}.
-- Ajouter la @farine de blé{500 g, type T45}.
-- Ajouter la @crème fraîche épaisse{200 g, entière 30% MG}.
-- Ajouter le @sel{1 c. à café}.
+
+- Ajouter la @farine de blé{}.
+
+- Ajouter la @crème fraîche épaisse{}.
+
+- Ajouter le @sel{}.
+
 - Pétrir en mode pétrin pendant ~{6 min} : la pâte doit devenir lisse, élastique et légèrement collante au toucher.
+
 - Transvaser la pâte dans un #saladier{} légèrement fariné, couvrir d'un torchon propre et laisser lever ~{1 h 30 min} dans un endroit tiède jusqu'à ce qu'elle double de volume.
 
-[shape-bake | Façonner en boules serrées et cuire]
+## Façonner en boules serrées et cuire
+
+- [Façonner en boules serrées et cuire] // cg:step=shape-bake
+
 - Dégazer délicatement la pâte sur un plan de travail légèrement fariné.
+
 - Diviser en 16 pâtons égaux d'environ 55 g et les façonner en boules bien rondes et lisses.
+
 - Beurrer un #plat à gratin{} ou moule carré (environ 22 × 22 cm) et déposer les 16 boules les unes à côté des autres en rangées de 4 × 4.
+
 - Couvrir et laisser lever à nouveau ~{45 min} : les boules vont gonfler et se coller harmonieusement.
+
 - Préchauffer le four à 160°C (chaleur tournante).
-- Badigeonner délicatement le dessus d'un peu de @lait{1 c. à soupe} à l'aide d'un #pinceau de cuisine{}.
+
+- Badigeonner délicatement le dessus d'un peu de @lait{} à l'aide d'un #pinceau de cuisine{}.
+
 - Enfourner et cuire pendant ~{25 min} à 160°C jusqu'à ce que la surface soit légèrement dorée et blonde.
+
 - Laisser tiédir.
+
 - Démouler.
-- Saupoudrer d'un voile de @sucre glace{1 c. à soupe} et détacher les boules à la main.
+
+- Saupoudrer d'un voile de @sucre glace{} et détacher les boules à la main.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "activate-yeast",
+      "ingredient": "levure boulangère",
+      "raw": "20 g, fraîche émiettée"
+    },
+    {
+      "step": "knead-dough",
+      "ingredient": "œufs",
+      "raw": "2 pièces, à température ambiante"
+    },
+    {
+      "step": "knead-dough",
+      "ingredient": "farine de blé",
+      "raw": "500 g, type T45"
+    },
+    {
+      "step": "knead-dough",
+      "ingredient": "crème fraîche épaisse",
+      "raw": "200 g, entière 30% MG"
+    },
+    {
+      "step": "knead-dough",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "shape-bake",
+      "ingredient": "lait",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "shape-bake",
+      "ingredient": "sucre glace",
+      "raw": "1 c. à soupe"
+    }
+  ]
+}
+```

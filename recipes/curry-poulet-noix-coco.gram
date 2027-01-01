@@ -8,8 +8,6 @@ total_time: 45 min
 description: Curry complet au Thermomix, avec riz basmati et légumes cuits au Varoma.
 nutrition_profile: vitality
 tags: [volaille, curry, rapide, thermomix, indien, quotidien]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r787793
-author: Vorwerk Home & Co. KmG
 image: images/curry-poulet-noix-coco.jpg
 image_credit:
   author: CookiGram
@@ -20,20 +18,13 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/curry-poulet-noix-coco.md
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM5, TM6, TM7]
 source_appliances:
   thermomix: [TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Varoma avec plateau vapeur
-  - Panier cuisson
-  - Spatule
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Varoma avec plateau vapeur, Panier cuisson, Spatule]
 appliance_validation:
   TM31:
     status: human-tested
@@ -42,53 +33,165 @@ appliance_validation:
 scaling:
   enabled: false
   reason: Cookidoo propose des variantes calibrées pour 4, 6 et 8 portions, avec des quantités et réglages qui ne suivent pas tous une règle linéaire. CookiGram conserve ici la version 4 portions jusqu'à la prise en charge de ces variantes.
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r787793
 ---
 
-## Curry de poulet à la noix de coco
+## Préparer le bol et le riz
 
-[Préparer le bol et le riz]
-- Verser l'@eau{800 g} et le @sel{1 c. à café, sur 1 1/2 c. à café au total} dans le #bol Thermomix{}.
+- [Préparer le bol et le riz] // cg:step=preparer-le-bol-et-le-riz
+
+- Verser l'@eau{800 g} et le @sel{} dans le #bol Thermomix{}.
+
 - Peser le @riz basmati{200 g} dans le #panier cuisson{}.
+
 - Le rincer à l'eau froide jusqu'à ce que l'eau s'écoule claire.
+
 - Insérer le panier cuisson dans le bol.
+
 - Fermer le bol avec son couvercle sans le gobelet doseur.
 
-[Préparer la volaille et les légumes au Varoma]
-- Déposer le @filet de poulet{400 g, sans peau, en morceaux de 2 cm} dans le #Varoma{} en veillant à ne pas obstruer toutes les fentes de vapeur.
-- Assaisonner le poulet avec le @poivre moulu{3 pincées, plus selon le goût}.
+## Préparer la volaille et les légumes au Varoma
+
+- [Préparer la volaille et les légumes au Varoma] // cg:step=preparer-la-volaille-et-les-legumes-au-varoma
+
+- Déposer le @filet de poulet{} dans le #Varoma{} en veillant à ne pas obstruer toutes les fentes de vapeur.
+
+- Assaisonner le poulet avec le @poivre moulu{}.
+
 - Poser le #plateau vapeur{} au-dessus de la viande.
-- Disposer le @poivron{130 g, épépiné et en lanières} et la @courgette{130 g, en rondelles de 1 cm}.
+
+- Disposer le @poivron{} et la @courgette{}.
+
 - Fermer avec le couvercle du Varoma.
 
-[Cuire à la vapeur]
+## Cuire à la vapeur
+
+- [Cuire à la vapeur] // cg:step=cuire-a-la-vapeur
+
 - Poser l'ensemble Varoma fermé sur le couvercle du bol.
+
 - Cuire ~{20 min} à ^{Varoma} et vitesse 4, jusqu'à ce que les grains de riz soient tendres et que la volaille soit cuite à cœur.
 
-[Débarrasser et réserver au chaud]
+## Débarrasser et réserver au chaud
+
+- [Débarrasser et réserver au chaud] // cg:step=debarrasser-et-reserver-au-chaud
+
 - Retirer prudemment l'ensemble Varoma et réserver la viande et les légumes au chaud sous le couvercle.
+
 - Extraire le panier cuisson à l'aide de la #spatule{} et garder le riz au chaud.
+
 - Vider le bouillon de cuisson restant dans le bol.
 
-[Hacher les aromates]
-- Mettre l'@oignon{80 g, coupé en deux} et l'@ail{1 gousse} dans le bol.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre l'@oignon{} et l'@ail{} dans le bol.
+
 - Ajouter @concentré de tomate{20 g}.
+
 - Ajouter @huile végétale{20 g}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Hacher ~{3 s} à vitesse 5 pour obtenir un hachis fin.
+
 - Racler les parois du bol à l'aide de la spatule pour recentrer les aromates vers le fond.
 
-[Faire revenir les aromates]
+## Faire revenir les aromates
+
+- [Faire revenir les aromates] // cg:step=faire-revenir-les-aromates
+
 - Faire revenir ~{3 min} à ^{120 C} et vitesse 1 sans le gobelet doseur, jusqu'à ce que les oignons soient translucides et que le mélange exhale ses parfums.
 
-[Mijoter la sauce curry avec le poulet]
+## Mijoter la sauce curry avec le poulet
+
+- [Mijoter la sauce curry avec le poulet] // cg:step=mijoter-la-sauce-curry-avec-le-poulet
+
 - Ajouter dans le bol les morceaux de poulet cuits à la vapeur.
+
 - Verser le @lait de coco{270 g}.
-- Ajouter le @curry en poudre{1 c. à soupe} et le @miel{20 g, facultatif}.
-- Ajouter le @sel{1/2 c. à café, sur 1 1/2 c. à café au total}.
+
+- Ajouter le @curry en poudre{} et le @miel{}.
+
+- Ajouter le @sel{}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Cuire ~{10 min} à ^{95 C}, sens inverse et vitesse mijotage, jusqu'à ce que la sauce devienne onctueuse et nappe délicatement les morceaux de volaille.
 
-[Dresser et servir]
+## Dresser et servir
+
+- [Dresser et servir] // cg:step=dresser-et-servir
+
 - Répartir le riz basmati et les légumes vapeur croquants dans des assiettes creuses.
+
 - Napper généreusement de sauce curry onctueuse et de morceaux de poulet tendres.
-- Parsemer de @coriandre fraîche{selon le goût, ciselée} et servir immédiatement bien chaud.
+
+- Parsemer de @coriandre fraîche{} et servir immédiatement bien chaud.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-bol-et-le-riz",
+      "ingredient": "sel",
+      "raw": "1 c. à café, sur 1 1/2 c. à café au total"
+    },
+    {
+      "step": "preparer-la-volaille-et-les-legumes-au-varoma",
+      "ingredient": "filet de poulet",
+      "raw": "400 g, sans peau, en morceaux de 2 cm"
+    },
+    {
+      "step": "preparer-la-volaille-et-les-legumes-au-varoma",
+      "ingredient": "poivre moulu",
+      "raw": "3 pincées, plus selon le goût"
+    },
+    {
+      "step": "preparer-la-volaille-et-les-legumes-au-varoma",
+      "ingredient": "poivron",
+      "raw": "130 g, épépiné et en lanières"
+    },
+    {
+      "step": "preparer-la-volaille-et-les-legumes-au-varoma",
+      "ingredient": "courgette",
+      "raw": "130 g, en rondelles de 1 cm"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "oignon",
+      "raw": "80 g, coupé en deux"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "ail",
+      "raw": "1 gousse"
+    },
+    {
+      "step": "mijoter-la-sauce-curry-avec-le-poulet",
+      "ingredient": "curry en poudre",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "mijoter-la-sauce-curry-avec-le-poulet",
+      "ingredient": "miel",
+      "raw": "20 g, facultatif"
+    },
+    {
+      "step": "mijoter-la-sauce-curry-avec-le-poulet",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café, sur 1 1/2 c. à café au total"
+    },
+    {
+      "step": "dresser-et-servir",
+      "ingredient": "coriandre fraîche",
+      "raw": "selon le goût, ciselée"
+    }
+  ]
+}
+```

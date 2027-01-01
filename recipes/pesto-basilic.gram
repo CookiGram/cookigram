@@ -6,25 +6,16 @@ portions: 6
 prep_time: 10 min
 total_time: 10 min
 spiciness: 0
-description: "Pesto vert intense au basilic frais, parmesan râpé minute et pignons, lié à l'huile d'olive extra vierge."
+description: Pesto vert intense au basilic frais, parmesan râpé minute et pignons, lié à l'huile d'olive extra vierge.
 nutrition_profile: pleasure
 tags: [pesto, basilic, thermomix, sauce, végétarien, cru]
 source: https://cookidoo.fr/recipes/recipe/fr-FR/r54109
 author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Pot hermétique
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Pot hermétique]
 scaling:
   enabled: true
   min_portions: 2
@@ -34,12 +25,12 @@ scaling:
 flavors:
   pairing: [basilic, parmesan, pignon, pâtes]
   notes: [vert, herbacé, fruité]
-  harmony: "Le basilic frais pilé à froid garde son vert franc face au fruité de l'huile d'olive."
-  tips: "TM31 déclaré par adaptation documentée : préparation à froid, vitesses standard, aucun mode exclusif."
+  harmony: Le basilic frais pilé à froid garde son vert franc face au fruité de l'huile d'olive.
+  tips: 'TM31 déclaré par adaptation documentée : préparation à froid, vitesses standard, aucun mode exclusif.'
 conservation:
   fridge_days: 7
   freezable: true
-  reheat: "À servir froid ou à température ; ne pas réchauffer."
+  reheat: À servir froid ou à température ; ne pas réchauffer.
 image: images/pesto-basilic.webp
 image_credit:
   author: CookiGram
@@ -50,16 +41,65 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/pesto-basilic.md
+source_format: gram-hybrid-v1
 ---
-[Râpage]
-- Râper le @parmesan{80 g, en morceaux} ~{15 s} à vitesse 10.
+
+## Râpage
+
+- [Râpage] // cg:step=rapage
+
+- Râper le @parmesan{} ~{15 s} à vitesse 10.
+
 - Réserver le parmesan râpé.
 
-[Mixage]
+## Mixage
+
+- [Mixage] // cg:step=mixage
+
 - Mettre les @pignons de pin{30 g} dans le bol.
-- Ajouter l'@ail{1 gousse, facultative} dans le bol.
-- Ajouter le @basilic{80 g de feuilles fraîches} dans le bol.
-- Ajouter l'@huile d'olive{150 g, extra vierge} dans le bol.
-- Ajouter le @sel{0,5 c. à café} dans le bol.
+
+- Ajouter l'@ail{} dans le bol.
+
+- Ajouter le @basilic{} dans le bol.
+
+- Ajouter l'@huile d'olive{} dans le bol.
+
+- Ajouter le @sel{} dans le bol.
+
 - Mixer ~{20 s} à vitesse 7 : le pesto est vert et homogène.
+
 - Servir comme sauce ou conserver au réfrigérateur en pot hermétique.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "rapage",
+      "ingredient": "parmesan",
+      "raw": "80 g, en morceaux"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "ail",
+      "raw": "1 gousse, facultative"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "basilic",
+      "raw": "80 g de feuilles fraîches"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "huile d'olive",
+      "raw": "150 g, extra vierge"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "sel",
+      "raw": "0,5 c. à café"
+    }
+  ]
+}
+```

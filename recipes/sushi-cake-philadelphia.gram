@@ -7,25 +7,18 @@ prep_time: 1 h 30 min
 total_time: 3 h 30 min
 timing_note: La préparation active est estimée à 1 h 30 ; le total inclut 1 h d'égouttage du riz et 2 h de réfrigération indiquées par la source.
 spiciness: 1
-description: "Cake de sushi au saumon frais et fumé, cream cheese Philadelphia, avocat et nori, raffermi au froid."
+description: Cake de sushi au saumon frais et fumé, cream cheese Philadelphia, avocat et nori, raffermi au froid.
 nutrition_profile: pleasure
 tags: [sushi, philadelphia, saumon-fumé, saumon, avocat, sans-cuisson]
-source: https://cookwithsousou.com/en/recipe/salmon-sushi-cake
-author: Cook with Sousou
-required_equipment:
-  - Moule rectangulaire de 25 cm
-  - Casserole avec couvercle
-  - Film alimentaire
-  - Couteau bien aiguisé
-  - Réfrigérateur
+required_equipment: [Moule rectangulaire de 25 cm, Casserole avec couvercle, Film alimentaire, Couteau bien aiguisé, Réfrigérateur]
 scaling:
   enabled: false
   reason: Le volume du plat et les couches sont calibrés pour 6 parts.
 flavors:
   pairing: [saumon frais, saumon fumé, fromage frais Philadelphia, avocat]
   notes: [fumé, crémeux, frais]
-  harmony: "Le saumon fumé et le saumon frais alternent avec le fromage frais et l'avocat."
-  tips: "Pressez sans écraser le riz afin de garder des couches nettes au démoulage."
+  harmony: Le saumon fumé et le saumon frais alternent avec le fromage frais et l'avocat.
+  tips: Pressez sans écraser le riz afin de garder des couches nettes au démoulage.
 image: images/sushi-cake-philadelphia.webp
 image_credit:
   author: CookiGram
@@ -36,42 +29,175 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-20"
+  generated_at: '2026-09-20'
   prompt_file: image-prompts/sushi-cake-philadelphia.md
+source_format: gram-hybrid-v1
+author: Cook with Sousou
+source: https://cookwithsousou.com/en/recipe/salmon-sushi-cake
 ---
 
-[Préparer le riz]
-- Mélanger le @vinaigre de riz{4 c. à soupe}, le @sel{1 c. à café} et le @sucre{1 c. à soupe} dans un #bol{}.
+## Préparer le riz
+
+- [Préparer le riz] // cg:step=preparer-le-riz
+
+- Mélanger le @vinaigre de riz{}, le @sel{} et le @sucre{} dans un #bol{}.
+
 - Réserver.
-- Rincer le @riz à sushi{1 tasse} dans une #passoire{} et le laisser s'égoutter ~{1 h}; les grains doivent être bien drainés.
-- Cuire le riz avec l'@eau{1 1/4 tasse} dans une #casserole{} couverte ; après ébullition, réduire le feu et cuire ~{12 min}.
+
+- Rincer le @riz à sushi{} dans une #passoire{} et le laisser s'égoutter ~{1 h}; les grains doivent être bien drainés.
+
+- Cuire le riz avec l'@eau{} dans une #casserole{} couverte ; après ébullition, réduire le feu et cuire ~{12 min}.
+
 - Couper le feu et laisser reposer couvert ~{10 min}.
+
 - Transférer le riz dans un plat non métallique.
+
 - Incorporer progressivement l'assaisonnement en l'éventant.
+
 - Laisser refroidir.
 
-[Préparer le moule]
+## Préparer le moule
+
+- [Préparer le moule] // cg:step=preparer-le-moule
+
 - Chemiser le #plat rectangulaire{} de film alimentaire, en laissant dépasser les bords pour le démoulage.
 
-[Préparer les garnitures]
-- Tailler l'@avocat{1, en fines lamelles}.
-- Ramollir le @fromage frais Philadelphia{1 boîte} dans un #bol{} pour pouvoir l'étaler régulièrement.
+## Préparer les garnitures
 
-[Poser le saumon]
-- Couvrir le fond du moule avec le @saumon fumé{1 paquet, en tranches}; aucune zone ne doit rester vide.
-- Ajouter la moitié du @riz à sushi{préparé et refroidi} et le tasser doucement avec le dos d'une cuillère.
+- [Préparer les garnitures] // cg:step=preparer-les-garnitures
 
-[Former le cœur du cake]
-- Poser le @nori{2 feuilles} sur le riz.
+- Tailler l'@avocat{}.
+
+- Ramollir le @fromage frais Philadelphia{} dans un #bol{} pour pouvoir l'étaler régulièrement.
+
+## Poser le saumon
+
+- [Poser le saumon] // cg:step=poser-le-saumon
+
+- Couvrir le fond du moule avec le @saumon fumé{}; aucune zone ne doit rester vide.
+
+- Ajouter la moitié du @riz à sushi{} et le tasser doucement avec le dos d'une cuillère.
+
+## Former le cœur du cake
+
+- [Former le cœur du cake] // cg:step=former-le-cur-du-cake
+
+- Poser le @nori{} sur le riz.
+
 - Étaler le fromage frais Philadelphia sur le nori.
-- Répartir le @saumon frais{1 paquet, en tranches épaisses}.
-- Ajouter l'@avocat{les lamelles}.
 
-[Fermer et raffermir]
-- Couvrir avec le @nori{1 feuille} restant.
-- Ajouter le reste du @riz à sushi{préparé et refroidi}.
+- Répartir le @saumon frais{}.
+
+- Ajouter l'@avocat{}.
+
+## Fermer et raffermir
+
+- [Fermer et raffermir] // cg:step=fermer-et-raffermir
+
+- Couvrir avec le @nori{} restant.
+
+- Ajouter le reste du @riz à sushi{}.
+
 - Presser avec la paume, couvrir et réfrigérer ~{2 h}; ce froid est indiqué par la source pour raffermir le cake.
 
-[Démouler et servir]
+## Démouler et servir
+
+- [Démouler et servir] // cg:step=demouler-et-servir
+
 - Passer un couteau sur les bords, retourner le moule sur un plat et retirer le film.
-- Servir avec la @sauce soja salée{pour servir}, le @wasabi{pour servir} et le @gingembre mariné{pour servir}.
+
+- Servir avec la @sauce soja salée{}, le @wasabi{} et le @gingembre mariné{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-riz",
+      "ingredient": "vinaigre de riz",
+      "raw": "4 c. à soupe"
+    },
+    {
+      "step": "preparer-le-riz",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-riz",
+      "ingredient": "sucre",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "preparer-le-riz",
+      "ingredient": "riz à sushi",
+      "raw": "1 tasse"
+    },
+    {
+      "step": "preparer-le-riz",
+      "ingredient": "eau",
+      "raw": "1 1/4 tasse"
+    },
+    {
+      "step": "preparer-les-garnitures",
+      "ingredient": "avocat",
+      "raw": "1, en fines lamelles"
+    },
+    {
+      "step": "preparer-les-garnitures",
+      "ingredient": "fromage frais Philadelphia",
+      "raw": "1 boîte"
+    },
+    {
+      "step": "poser-le-saumon",
+      "ingredient": "saumon fumé",
+      "raw": "1 paquet, en tranches"
+    },
+    {
+      "step": "poser-le-saumon",
+      "ingredient": "riz à sushi",
+      "raw": "préparé et refroidi"
+    },
+    {
+      "step": "former-le-cur-du-cake",
+      "ingredient": "nori",
+      "raw": "2 feuilles"
+    },
+    {
+      "step": "former-le-cur-du-cake",
+      "ingredient": "saumon frais",
+      "raw": "1 paquet, en tranches épaisses"
+    },
+    {
+      "step": "former-le-cur-du-cake",
+      "ingredient": "avocat",
+      "raw": "les lamelles"
+    },
+    {
+      "step": "fermer-et-raffermir",
+      "ingredient": "nori",
+      "raw": "1 feuille"
+    },
+    {
+      "step": "fermer-et-raffermir",
+      "ingredient": "riz à sushi",
+      "raw": "préparé et refroidi"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "sauce soja salée",
+      "raw": "pour servir"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "wasabi",
+      "raw": "pour servir"
+    },
+    {
+      "step": "demouler-et-servir",
+      "ingredient": "gingembre mariné",
+      "raw": "pour servir"
+    }
+  ]
+}
+```

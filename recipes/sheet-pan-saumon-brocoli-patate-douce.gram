@@ -6,11 +6,9 @@ portions: 4
 prep_time: 15 min
 total_time: 48 min
 spiciness: 0
-description: "Saumon glacé miel-moutarde, brocoli rôti et patate douce fondante, cuits ensemble sur une seule plaque."
+description: Saumon glacé miel-moutarde, brocoli rôti et patate douce fondante, cuits ensemble sur une seule plaque.
 nutrition_profile: balanced
 tags: [sheet-pan, one-pan, saumon, brocoli, patate douce, miel, four]
-source: https://katieleekitchen.com/honey-mustard-glazed-salmon/
-author: Katie Lee Biegel
 scaling:
   enabled: true
   min_portions: 2
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [saumon, moutarde, miel, brocoli]
   notes: [sucré-salé, rôti, fondant]
-  harmony: "La moutarde apporte du relief au miel tandis que le brocoli et la patate douce absorbent le glaçage du saumon."
-  tips: "Surveiller attentivement le passage sous le gril : le miel colore très vite."
+  harmony: La moutarde apporte du relief au miel tandis que le brocoli et la patate douce absorbent le glaçage du saumon.
+  tips: 'Surveiller attentivement le passage sous le gril : le miel colore très vite.'
 image: images/sheet-pan-saumon-brocoli-patate-douce.jpg
 image_credit:
   author: CookiGram
@@ -29,27 +27,113 @@ image_credit:
   license: Illustration générée pour CookiGram
 image_generation:
   prompt_file: image-prompts/sheet-pan-saumon-brocoli-patate-douce.md
+source_format: gram-hybrid-v1
+author: Katie Lee Biegel
+source: https://katieleekitchen.com/honey-mustard-glazed-salmon/
 ---
 
-## Saumon miel-moutarde, brocoli & patate douce sur une plaque
+## Préparer la plaque
 
-[Préparer la plaque]
+- [Préparer la plaque] // cg:step=preparer-la-plaque
+
 - Préchauffer le #four{} à ^{220 C}.
-- Couvrir une #plaque de cuisson{} de papier cuisson.
-- Poser le @saumon{450 g, filet entier sans peau} au centre de la plaque.
-- Ajouter le @sel{selon goût}.
-- Ajouter le @poivre moulu{selon goût}.
 
-[Assaisonner les légumes]
-- Mélanger le @brocoli{1 tête, en fleurettes}, la @patate douce{1 pièce moyenne, en bâtonnets}, l'@ail{4 gousses, entières}, l'@huile d'olive{2 c. à café}, le @sel{selon goût} et le @poivre moulu{selon goût}.
+- Couvrir une #plaque de cuisson{} de papier cuisson.
+
+- Poser le @saumon{} au centre de la plaque.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
+## Assaisonner les légumes
+
+- [Assaisonner les légumes] // cg:step=assaisonner-les-legumes
+
+- Mélanger le @brocoli{}, la @patate douce{}, l'@ail{}, l'@huile d'olive{}, le @sel{} et le @poivre moulu{}.
+
 - Répartir les légumes tout autour du saumon en une seule couche.
 
-[Glacer et rôtir]
-- Mélanger la @moutarde à l'ancienne{3 c. à café} et le @miel{2 c. à café}.
+## Glacer et rôtir
+
+- [Glacer et rôtir] // cg:step=glacer-et-rotir
+
+- Mélanger la @moutarde à l'ancienne{} et le @miel{}.
+
 - Napper le saumon avec ce glaçage.
+
 - Enfourner ~{30 min}, jusqu'à ce que la patate douce soit tendre et que le saumon s'effeuille facilement.
 
-[Caraméliser]
+## Caraméliser
+
+- [Caraméliser] // cg:step=carameliser
+
 - Passer sous le gril du #four{} pendant ~{3 min} en restant devant le four pour caraméliser le dessus sans brûler le miel.
+
 - Mélanger délicatement les légumes avec le glaçage tombé sur la plaque.
+
 - Servir aussitôt.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-plaque",
+      "ingredient": "saumon",
+      "raw": "450 g, filet entier sans peau"
+    },
+    {
+      "step": "preparer-la-plaque",
+      "ingredient": "sel",
+      "raw": "selon goût"
+    },
+    {
+      "step": "preparer-la-plaque",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "brocoli",
+      "raw": "1 tête, en fleurettes"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "patate douce",
+      "raw": "1 pièce moyenne, en bâtonnets"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "ail",
+      "raw": "4 gousses, entières"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "sel",
+      "raw": "selon goût"
+    },
+    {
+      "step": "assaisonner-les-legumes",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "glacer-et-rotir",
+      "ingredient": "moutarde à l'ancienne",
+      "raw": "3 c. à café"
+    },
+    {
+      "step": "glacer-et-rotir",
+      "ingredient": "miel",
+      "raw": "2 c. à café"
+    }
+  ]
+}
+```

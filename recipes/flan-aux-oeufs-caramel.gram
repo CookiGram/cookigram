@@ -9,8 +9,6 @@ spiciness: 0
 description: Flan aux œufs fondant nappé de caramel ambré, cuit doucement au bain-marie puis servi bien frais.
 nutrition_profile: pleasure
 tags: [dessert, flan, œufs, caramel, classique]
-source: https://cuisine.journaldesfemmes.fr/recette/344305-flan-aux-oeufs
-author: Mathilde Domergue
 scaling:
   enabled: true
   min_portions: 4
@@ -20,15 +18,12 @@ scaling:
 flavors:
   pairing: [œufs, lait, sucre, caramel]
   notes: [fondant, lacté, caramélisé]
-  harmony: "Le caramel amer équilibre la douceur lactée de la crème aux œufs et prolonge sa texture fondante."
-  tips: "Pour un démoulage net, laisser refroidir puis réfrigérer complètement avant de retourner le flan."
+  harmony: Le caramel amer équilibre la douceur lactée de la crème aux œufs et prolonge sa texture fondante.
+  tips: Pour un démoulage net, laisser refroidir puis réfrigérer complètement avant de retourner le flan.
 conservation:
   fridge_days: 3
   freezable: false
-required_equipment:
-  - Moule à flan allant au four
-  - Plat profond pour bain-marie
-  - Casserole à fond épais
+required_equipment: [Moule à flan allant au four, Plat profond pour bain-marie, Casserole à fond épais]
 image: images/flan-aux-oeufs-caramel.png
 image_credit:
   author: CookiGram
@@ -39,36 +34,104 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/flan-aux-oeufs-caramel.md
+source_format: gram-hybrid-v1
+author: Mathilde Domergue
+source: https://cuisine.journaldesfemmes.fr/recette/344305-flan-aux-oeufs
 ---
 
-## Flan aux œufs au caramel
+## Préchauffer le four
 
-[Préchauffer le four]
+- [Préchauffer le four] // cg:step=prechauffer-le-four
+
 - Préchauffer le #four{} à ^{180 C}.
 
-[Préparer le caramel]
-- Verser le @sucre{100 g, pour le caramel} dans une #casserole{} à fond épais.
+## Préparer le caramel
+
+- [Préparer le caramel] // cg:step=preparer-le-caramel
+
+- Verser le @sucre{} dans une #casserole{} à fond épais.
+
 - Chauffer doucement sans remuer ; faire tourner la casserole de temps en temps jusqu'à obtenir une teinte dorée.
+
 - Verser aussitôt le caramel dans le moule et l'incliner pour couvrir le fond.
 
-[Chauffer le lait]
-- Faire chauffer le @lait{1 l} sans le faire bouillir.
+## Chauffer le lait
+
+- [Chauffer le lait] // cg:step=chauffer-le-lait
+
+- Faire chauffer le @lait{} sans le faire bouillir.
+
 - Réserver le lait chaud quelques instants.
 
-[Préparer l'appareil]
-- Battre les @œufs{6 pièces} avec le @sucre{100 g, pour l'appareil}.
-- Ajouter le @lait{1 l, chaud} progressivement en fouettant.
-- Parfumer avec l'@eau de fleur d'oranger{facultatif, quantité non précisée} si désiré.
+## Préparer l'appareil
 
-[Cuire au bain-marie]
+- [Préparer l'appareil] // cg:step=preparer-l-appareil
+
+- Battre les @œufs{6 pièces} avec le @sucre{}.
+
+- Ajouter le @lait{} progressivement en fouettant.
+
+- Parfumer avec l'@eau de fleur d'oranger{} si désiré.
+
+## Cuire au bain-marie
+
+- [Cuire au bain-marie] // cg:step=cuire-au-bain-marie
+
 - Verser l'appareil dans le moule caramélisé.
+
 - Placer le moule dans un #plat profond{}.
-- Verser de l'@eau{quantité suffisante, chaude} autour pour le bain-marie.
+
+- Verser de l'@eau{} autour pour le bain-marie.
+
 - Cuire au four ~{30-40 min} à ^{180 C} : le centre doit rester légèrement tremblotant.
 
-[Refroidir et démouler]
+## Refroidir et démouler
+
+- [Refroidir et démouler] // cg:step=refroidir-et-demouler
+
 - Laisser refroidir à température ambiante.
+
 - Placer au réfrigérateur jusqu'à complet refroidissement.
+
 - Retourner le flan sur un plat de service pour laisser le caramel napper les parts.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-caramel",
+      "ingredient": "sucre",
+      "raw": "100 g, pour le caramel"
+    },
+    {
+      "step": "chauffer-le-lait",
+      "ingredient": "lait",
+      "raw": "1 l"
+    },
+    {
+      "step": "preparer-l-appareil",
+      "ingredient": "sucre",
+      "raw": "100 g, pour l'appareil"
+    },
+    {
+      "step": "preparer-l-appareil",
+      "ingredient": "lait",
+      "raw": "1 l, chaud"
+    },
+    {
+      "step": "preparer-l-appareil",
+      "ingredient": "eau de fleur d'oranger",
+      "raw": "facultatif, quantité non précisée"
+    },
+    {
+      "step": "cuire-au-bain-marie",
+      "ingredient": "eau",
+      "raw": "quantité suffisante, chaude"
+    }
+  ]
+}
+```

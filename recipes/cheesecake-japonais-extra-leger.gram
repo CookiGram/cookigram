@@ -9,21 +9,15 @@ spiciness: 0
 description: Cheesecake aérien au fromage frais, meringue légère et cuisson douce au bain-marie pour une texture nuageuse.
 nutrition_profile: pleasure
 tags: [dessert, pâtisserie, cheesecake, fromage frais, four]
-source: https://www.meilleurduchef.com/fr/recette/tarte-au-fromage-blanc.html
-author: Chef Philippe
 scaling:
   enabled: false
   reason: Quantités calibrées pour un moule à charnière de 16 cm ; la hauteur et la cuisson au bain-marie ne sont pas validées à une autre échelle.
 flavors:
   pairing: [fromage frais, œufs, sucre, sucre glace]
   notes: [aérien, crémeux, délicatement sucré]
-  harmony: "La légère acidité du fromage frais équilibre la douceur de la meringue et la richesse des jaunes."
-  tips: "Pour préserver le volume, incorporez la meringue sans la casser et laissez le gâteau refroidir dans le four éteint."
-required_equipment:
-  - Moule à charnière de 16 cm
-  - Plat à rôtir ou plat à gratin profond
-  - Batteur avec fouet
-  - Papier aluminium et papier sulfurisé
+  harmony: La légère acidité du fromage frais équilibre la douceur de la meringue et la richesse des jaunes.
+  tips: Pour préserver le volume, incorporez la meringue sans la casser et laissez le gâteau refroidir dans le four éteint.
+required_equipment: [Moule à charnière de 16 cm, Plat à rôtir ou plat à gratin profond, Batteur avec fouet, Papier aluminium et papier sulfurisé]
 image: images/cheesecake-japonais-extra-leger.png
 image_credit:
   author: CookiGram
@@ -34,57 +28,151 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/cheesecake-japonais-extra-leger.md
+source_format: gram-hybrid-v1
+author: Chef Philippe
+source: https://www.meilleurduchef.com/fr/recette/tarte-au-fromage-blanc.html
 ---
 
-## Cheesecake japonais extra léger
+## Chauffer le fromage frais
 
-[Chauffer le fromage frais]
-- Réunir le @fromage frais Philadelphia{150 g}, le @lait{50 g} et le @beurre doux{25 g, fondu puis tiédi} dans une #casserole{}.
+- [Chauffer le fromage frais] // cg:step=chauffer-le-fromage-frais
+
+- Réunir le @fromage frais Philadelphia{150 g}, le @lait{50 g} et le @beurre doux{} dans une #casserole{}.
+
 - Chauffer à feu très doux en fouettant jusqu'à obtenir une préparation liquide et homogène, sans dépasser ^{35 C}.
 
-[Préparer la base aux jaunes]
+## Préparer la base aux jaunes
+
+- [Préparer la base aux jaunes] // cg:step=preparer-la-base-aux-jaunes
+
 - Tamiser la @farine{40 g} dans un #cul-de-poule{}.
-- Ajouter les @jaunes d'œufs{72 g, soit environ 3 gros jaunes}.
+
+- Ajouter les @jaunes d'œufs{}.
+
 - Fouetter pour former une pâte.
+
 - Verser la préparation tiède au fromage frais.
+
 - Fouetter jusqu'à homogénéité.
+
 - Filtrer au tamis.
 
-[Monter la meringue]
-- Fouetter les @blancs d'œufs{120 g, soit environ 4 blancs} au #batteur{} jusqu'à ce qu'ils deviennent mousseux.
+## Monter la meringue
+
+- [Monter la meringue] // cg:step=monter-la-meringue
+
+- Fouetter les @blancs d'œufs{} au #batteur{} jusqu'à ce qu'ils deviennent mousseux.
+
 - Ajouter le @vinaigre blanc{7 g}.
+
 - Incorporer progressivement le @sucre{50 g} en trois fois.
+
 - Arrêter quand la meringue forme un bec d'oiseau souple, sans la monter trop ferme.
 
-[Incorporer la meringue]
+## Incorporer la meringue
+
+- [Incorporer la meringue] // cg:step=incorporer-la-meringue
+
 - Ajouter la moitié de la meringue à la base au fromage frais.
+
 - Mélanger au fouet.
+
 - Incorporer le reste délicatement à la #maryse{} jusqu'à obtenir un appareil lisse et homogène.
 
-[Préparer le moule]
-- Étanchéifier un #moule à charnière{} de 16 cm avec deux feuilles de @papier aluminium{2 feuilles} superposées sous le fond.
-- Découper un disque de @papier sulfurisé{1 feuille} légèrement plus petit que le fond.
-- Beurrer le fond et les parois avec une partie du @beurre doux{25 g, fondu puis tiédi}.
+## Préparer le moule
+
+- [Préparer le moule] // cg:step=preparer-le-moule
+
+- Étanchéifier un #moule à charnière{} de 16 cm avec deux feuilles de @papier aluminium{} superposées sous le fond.
+
+- Découper un disque de @papier sulfurisé{} légèrement plus petit que le fond.
+
+- Beurrer le fond et les parois avec une partie du @beurre doux{}.
+
 - Placer le disque au fond.
 
-[Remplir le bain-marie]
-- Verser l'appareil dans le moule et passer doucement une #maryse{} à la verticale pour chasser les bulles.
-- Placer le moule dans un #plat à rôtir{} profond.
-- Verser de l'@eau{quantité suffisante, bouillante} autour du moule.
+## Remplir le bain-marie
 
-[Cuire le cheesecake]
+- [Remplir le bain-marie] // cg:step=remplir-le-bain-marie
+
+- Verser l'appareil dans le moule et passer doucement une #maryse{} à la verticale pour chasser les bulles.
+
+- Placer le moule dans un #plat à rôtir{} profond.
+
+- Verser de l'@eau{} autour du moule.
+
+## Cuire le cheesecake
+
+- [Cuire le cheesecake] // cg:step=cuire-le-cheesecake
+
 - Préchauffer le #four{} ventilé à ^{200 C}.
+
 - Cuire ~{20 min} à mi-hauteur, jusqu'à ce que le dessus soit doré et légèrement bombé.
+
 - Descendre le moule sur la grille basse, baisser à ^{160 C} et poursuivre ~{30 min}.
+
 - Éteindre le four et laisser reposer le cheesecake dedans ~{15 min}.
 
-[Démouler et servir]
+## Démouler et servir
+
+- [Démouler et servir] // cg:step=demouler-et-servir
+
 - Sortir le moule du bain-marie.
+
 - Démouler le gâteau encore chaud sur un torchon sec.
+
 - Retourner le gâteau pour retirer le fond, l'aluminium et le papier sulfurisé.
+
 - Le retourner sur le plat de service.
+
 - Laisser refroidir à température ambiante.
+
 - Saupoudrer de @sucre glace{20 g}.
+
 - Servir froid.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "chauffer-le-fromage-frais",
+      "ingredient": "beurre doux",
+      "raw": "25 g, fondu puis tiédi"
+    },
+    {
+      "step": "preparer-la-base-aux-jaunes",
+      "ingredient": "jaunes d'œufs",
+      "raw": "72 g, soit environ 3 gros jaunes"
+    },
+    {
+      "step": "monter-la-meringue",
+      "ingredient": "blancs d'œufs",
+      "raw": "120 g, soit environ 4 blancs"
+    },
+    {
+      "step": "preparer-le-moule",
+      "ingredient": "papier aluminium",
+      "raw": "2 feuilles"
+    },
+    {
+      "step": "preparer-le-moule",
+      "ingredient": "papier sulfurisé",
+      "raw": "1 feuille"
+    },
+    {
+      "step": "preparer-le-moule",
+      "ingredient": "beurre doux",
+      "raw": "25 g, fondu puis tiédi"
+    },
+    {
+      "step": "remplir-le-bain-marie",
+      "ingredient": "eau",
+      "raw": "quantité suffisante, bouillante"
+    }
+  ]
+}
+```

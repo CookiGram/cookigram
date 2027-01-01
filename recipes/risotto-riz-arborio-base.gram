@@ -11,10 +11,7 @@ nutrition_profile: balanced
 tags: [riz, risotto, arborio, italien, bases]
 source: https://www.bbcgoodfood.com/videos/techniques/how-make-risotto-video
 author: Good Food team
-required_equipment:
-  - Casserole
-  - Casserole pour le bouillon
-  - Cuillère en bois
+required_equipment: [Casserole, Casserole pour le bouillon, Cuillère en bois]
 scaling:
   enabled: true
   min: 2
@@ -27,6 +24,7 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://policies.google.com/terms
   modifications: Illustration originale générée pour la fiche recette.
+source_format: gram-hybrid-v1
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
@@ -34,17 +32,51 @@ image_generation:
   prompt_file: image-prompts/risotto-riz-arborio-base.md
 ---
 
-[Chauffer le bouillon]
-- Porter le @bouillon-de-legumes{1 l} à frémissement dans une #casserole{} et le maintenir chaud.
+## Chauffer le bouillon
 
-[Nacrer le riz]
+- [Chauffer le bouillon] // cg:step=chauffer-le-bouillon
+
+- Porter le @bouillon-de-legumes{} à frémissement dans une #casserole{} et le maintenir chaud.
+
+## Nacrer le riz
+
+- [Nacrer le riz] // cg:step=nacrer-le-riz
+
 - Faire fondre le @beurre{30 g} dans une seconde #casserole{}.
-- Ajouter l'@oignon{100 g, finement ciselé}.
+
+- Ajouter l'@oignon{}.
+
 - Le faire suer ~{5 min}, jusqu'à ce qu'il soit translucide.
+
 - Ajouter le @riz arborio{300 g} et remuer ~{2 min}, jusqu'à ce que les grains deviennent nacrés.
 
-[Mouiller progressivement]
+## Mouiller progressivement
+
+- [Mouiller progressivement] // cg:step=mouiller-progressivement
+
 - Verser une première louche de bouillon chaud et remuer jusqu'à absorption presque complète.
+
 - Ajouter progressivement le reste du bouillon, une louche à la fois, en remuant régulièrement ~{18 min}.
+
 - Arrêter quand le riz est crémeux avec un léger cœur ferme.
+
 - Saler avec le @sel{3 g}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "chauffer-le-bouillon",
+      "ingredient": "bouillon-de-legumes",
+      "raw": "1 l"
+    },
+    {
+      "step": "nacrer-le-riz",
+      "ingredient": "oignon",
+      "raw": "100 g, finement ciselé"
+    }
+  ]
+}
+```

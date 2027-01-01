@@ -6,11 +6,9 @@ portions: 4
 prep_time: 15 min
 total_time: 30 min
 spiciness: 0
-description: "Bouchées de tofu croustillantes et dorées, panées à l’ail et au paprika pour un repas végétarien riche en protéines."
+description: Bouchées de tofu croustillantes et dorées, panées à l’ail et au paprika pour un repas végétarien riche en protéines.
 nutrition_profile: vitality
 tags: [air-fryer, tofu, végétarien, croustillant]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-popcorn-tofu-nuggets/
-author: Samuel Goldsmith
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-tofu-croustillant.webp
@@ -18,22 +16,76 @@ image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée pour CookiGram
-image_generation: {prompt_file: image-prompts/air-fryer-tofu-croustillant.md}
-scaling: {enabled: true, min: 2, max: 4, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-tofu-croustillant.md
+scaling:
+  enabled: true
+  min: 2
+  max: 4
+  step: 1
+source_format: gram-hybrid-v1
+author: Samuel Goldsmith
+source: https://www.bbcgoodfood.com/recipes/air-fryer-popcorn-tofu-nuggets/
 ---
-[Préparer le tofu]
+
+## Préparer le tofu
+
+- [Préparer le tofu] // cg:step=preparer-le-tofu
+
 - Presser le @tofu ferme{400 g} sous un poids ~{30 min}.
+
 - Le couper en bouchées.
+
 - Mettre la @farine{40 g} dans un récipient.
-- Ajouter la @moutarde de Dijon{1 c. à café}.
+
+- Ajouter la @moutarde de Dijon{}.
+
 - Ajouter le @lait demi-écrémé{125 ml}.
+
 - Mélanger pour obtenir la préparation liquide.
+
 - Dans un autre récipient, verser la @chapelure{75 g}.
-- Ajouter l'@ail en poudre{1/2 c. à café}.
-- Ajouter le @paprika{1/2 c. à café}.
+
+- Ajouter l'@ail en poudre{}.
+
+- Ajouter le @paprika{}.
+
 - Mélanger la panure.
-[Paner]
+
+## Paner
+
+- [Paner] // cg:step=paner
+
 - Enrober chaque bouchée de tofu dans le mélange liquide.
+
 - Les passer dans la chapelure.
-[Cuire]
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Cuire en une couche dans le #panier air fryer{} à ^{190 C} ~{15 min}, jusqu'à obtenir une croûte dorée.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-tofu",
+      "ingredient": "moutarde de Dijon",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-tofu",
+      "ingredient": "ail en poudre",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "preparer-le-tofu",
+      "ingredient": "paprika",
+      "raw": "1/2 c. à café"
+    }
+  ]
+}
+```

@@ -7,31 +7,13 @@ total_time: 2 h 40 min
 spiciness: 0
 description: Naans dorés à la poêle, garnis de fromage fondant et d'une pâte souple au yaourt, levée au chaud avant cuisson.
 nutrition_profile: balanced
-tags:
-- boulangerie
-- pain
-- thermomix
-- indien
-- fromage
+tags: [boulangerie, pain, thermomix, indien, fromage]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r780408
-author: Fabrice Besse (Larousse)
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Poêle
-- Rouleau à pâtisserie
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Poêle, Rouleau à pâtisserie]
 scaling:
   enabled: false
   reason: Les naans cuisent par fournées à la poêle et le fromage doit rester réparti dans huit pâtons.
@@ -47,39 +29,107 @@ image_generation:
   model: unknown
   generated_at: '2026-09-24'
   prompt_file: image-prompts/cheese-naan-indien.md
+source_format: gram-hybrid-v1
+author: Fabrice Besse (Larousse)
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r780408
 ---
 
-## Cheese naan indien à la poêle
+## Faire fondre le beurre
 
-[Faire fondre le beurre]
+- [Faire fondre le beurre] // cg:step=faire-fondre-le-beurre
+
 - Mettre le @beurre doux{40 g} dans le bol du Thermomix.
+
 - Faire fondre ~{2 min} à ^{70 C}, vitesse 1.
 
-[Pétrir la pâte]
+## Pétrir la pâte
+
+- [Pétrir la pâte] // cg:step=petrir-la-pate
+
 - Ajouter le @lait demi-écrémé{130 g}.
-- Ajouter la @levure boulangère{3 g, sèche}.
+
+- Ajouter la @levure boulangère{}.
+
 - Ajouter la @farine{320 g}.
-- Ajouter le @yaourt nature{1 pot}.
-- Ajouter le @sel{2 pincées}.
-- Verser l'@huile d'olive{1 c. à soupe}.
+
+- Ajouter le @yaourt nature{}.
+
+- Ajouter le @sel{}.
+
+- Verser l'@huile d'olive{}.
+
 - Pétrir en mode pétrin ~{5 min}, jusqu'à obtenir une pâte homogène.
 
-[Laisser lever]
+## Laisser lever
+
+- [Laisser lever] // cg:step=laisser-lever
+
 - Transvaser la pâte dans un saladier légèrement fariné.
+
 - Couvrir d'un linge.
+
 - Laisser lever ~{2 h} au tiède, jusqu'au doublement du volume.
 
-[Diviser la pâte]
+## Diviser la pâte
+
+- [Diviser la pâte] // cg:step=diviser-la-pate
+
 - Diviser la pâte en 8 portions égales.
+
 - Bouler chaque portion.
 
-[Garnir les naans]
+## Garnir les naans
+
+- [Garnir les naans] // cg:step=garnir-les-naans
+
 - Abaisser chaque boule en ovale sur un plan de travail fariné.
-- Déposer 2 portions de @La Vache qui rit{16 portions au total} sur une moitié de chaque ovale.
+
+- Déposer 2 portions de @La Vache qui rit{} sur une moitié de chaque ovale.
+
 - Replier l'ovale sur lui-même.
+
 - Sceller les bords au rouleau.
 
-[Cuire les naans]
+## Cuire les naans
+
+- [Cuire les naans] // cg:step=cuire-les-naans
+
 - Chauffer une #poêle{} à feu moyen, sans matière grasse.
+
 - Cuire les naans par deux ~{2 min} sur chaque face, jusqu'à ce que la pâte soit tachetée de brun et le fromage fondu.
+
 - Servir chaud le jour même.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "levure boulangère",
+      "raw": "3 g, sèche"
+    },
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "yaourt nature",
+      "raw": "1 pot"
+    },
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "sel",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "garnir-les-naans",
+      "ingredient": "La Vache qui rit",
+      "raw": "16 portions au total"
+    }
+  ]
+}
+```

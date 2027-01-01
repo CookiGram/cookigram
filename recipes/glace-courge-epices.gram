@@ -1,31 +1,20 @@
 ---
 title: Glace à la courge et aux épices
-date_published: "2026-12-30"
-date_modified: "2026-12-30"
+date_published: '2026-12-30'
+date_modified: '2026-12-30'
 portions: 1
 prep_time: 10 min
 total_time: 24 h 10 min
 spiciness: 0
 description: La purée de courge se mêle au fromage cottage, au sirop d’érable et aux épices dans une glace douce et veloutée.
-source: https://www.jaroflemons.com/pumpkin-ice-cream/
-author: Christine McMichael
 tags: [dessert, dessert-glace, glace, courge, épices]
 appliances:
   ice_cream_maker: [ninja_swirl_nc701eu]
   blender: [standard]
-required_equipment:
-  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
-  - Pot Swirl NC700 avec buse et couvercle de stockage
-  - Bol externe et couvercle de traitement
-  - Pale Swirl Creamerizer
-  - Congélateur à −18 °C
-  - Blender
-  - Verre gradué
-  - Cuillères doseuses
-  - Cuillère
+required_equipment: [Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU, Pot Swirl NC700 avec buse et couvercle de stockage, Bol externe et couvercle de traitement, Pale Swirl Creamerizer, Congélateur à −18 °C, Blender, Verre gradué, Cuillères doseuses, Cuillère]
 scaling:
   enabled: false
-  reason: "Un seul pot Swirl. Le volume après mixage et la limite MAX FILL empêchent de multiplier les quantités."
+  reason: Un seul pot Swirl. Le volume après mixage et la limite MAX FILL empêchent de multiplier les quantités.
 image: images/glace-courge-epices.webp
 image_credit:
   author: CookiGram
@@ -36,60 +25,151 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: unknown
-  generated_at: "2026-12-30"
+  generated_at: '2026-12-30'
   prompt_file: image-prompts/glace-courge-epices.md
+source_format: gram-hybrid-v1
+author: Christine McMichael
+source: https://www.jaroflemons.com/pumpkin-ice-cream/
 ---
 
-[Préparer la base]
+## Préparer la base
+
+- [Préparer la base] // cg:step=preparer-la-base
+
 - Prévoir la durée des cycles automatiques en plus du temps minimum indiqué.
+
 - Vérifier les étiquettes des produits utilisés (lait présent, données nutritionnelles partielles).
-- Verser le @fromage cottage{177.5 ml, nature au lait entier pasteurisé} et la @purée de courge nature{29.6 ml, 100 % citrouille, cuite, lisse et froide} dans le #blender{}.
-- Ajouter le @sirop d'érable{29.6 ml} et l'@extrait naturel de vanille{0.25 c. à café}.
-- Ajouter les @épices pour tarte à la citrouille{0.25 c. à café, mélange sec pumpkin pie spice}.
+
+- Verser le @fromage cottage{} et la @purée de courge nature{} dans le #blender{}.
+
+- Ajouter le @sirop d'érable{} et l'@extrait naturel de vanille{}.
+
+- Ajouter les @épices pour tarte à la citrouille{}.
+
 - Fermer le blender.
+
 - Mixer ~{30 s} jusqu'à obtenir une crème lisse sans grains de fromage.
 
-[Contrôler la charge]
+## Contrôler la charge
+
+- [Contrôler la charge] // cg:step=controler-la-charge
+
 - Attendre l’arrêt complet des lames.
+
 - Ouvrir le blender.
+
 - Mesurer la base homogène au #verre gradué{} après dissipation de la mousse.
+
 - Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+
 - Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+
 - Si le lot entier ne tient pas sous le repère, arrêter la préparation.
+
 - Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+
 - Fermer le pot avec le couvercle de stockage.
 
-[Congeler à plat]
+## Congeler à plat
+
+- [Congeler à plat] // cg:step=congeler-a-plat
+
 - Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+
 - Congeler au moins ~{24 h} sans déplacer le pot.
+
 - Vérifier que la base a pris uniformément et que le dessus est plat.
+
 - Écarter toute base inclinée, irrégulière, partiellement décongelée ou anormalement dure.
 
-[Installer le pot]
+## Installer le pot
+
+- [Installer le pot] // cg:step=installer-le-pot
+
 - Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+
 - Retirer le couvercle de stockage.
+
 - Insérer le pot dans le bol externe.
+
 - Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+
 - Verrouiller le couvercle sur le bol dans le sens horaire.
+
 - Brancher la machine.
+
 - Engager le bol sur le socle, poignée centrée sous le panneau.
+
 - Tourner la poignée vers la droite jusqu’au déclic.
+
 - Allumer la machine.
+
 - Vérifier que le voyant READY est fixe.
 
-[Brasser en mode cuillère]
+## Brasser en mode cuillère
+
+- [Brasser en mode cuillère] // cg:step=brasser-en-mode-cuillere
+
 - Sélectionner SCOOP.
+
 - Sélectionner ICE CREAM.
+
 - Attendre l’arrêt automatique du programme.
+
 - Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+
 - Retirer le bol du socle.
+
 - Ouvrir le couvercle de brassage.
+
 - Vérifier la texture à la cuillère, à distance de la pale.
+
 - Arrêter en cas d’erreur, de bloc dur ou de mélange irrégulier.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Retirer le pot du bol externe.
+
 - Débrancher la machine.
+
 - Dresser la glace à la cuillère dans une coupe.
+
 - Servir aussitôt.
+
 - Nettoyer les pièces amovibles selon la notice.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-base",
+      "ingredient": "fromage cottage",
+      "raw": "177.5 ml, nature au lait entier pasteurisé"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "purée de courge nature",
+      "raw": "29.6 ml, 100 % citrouille, cuite, lisse et froide"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "sirop d'érable",
+      "raw": "29.6 ml"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "extrait naturel de vanille",
+      "raw": "0.25 c. à café"
+    },
+    {
+      "step": "preparer-la-base",
+      "ingredient": "épices pour tarte à la citrouille",
+      "raw": "0.25 c. à café, mélange sec pumpkin pie spice"
+    }
+  ]
+}
+```

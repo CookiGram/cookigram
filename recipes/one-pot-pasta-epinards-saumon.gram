@@ -2,45 +2,25 @@
 title: One pot pasta épinards et saumon fumé
 date_published: 2026-09-01
 date_modified: 2026-09-01
-description: "Penne express cuites par absorption avec épinards frais et crème, garnies de lanières de saumon fumé et parmesan."
+description: Penne express cuites par absorption avec épinards frais et crème, garnies de lanières de saumon fumé et parmesan.
 nutrition_profile: balanced
 portions: 4
 prep_time: 10 min
 total_time: 35 min
-tags:
-- pâtes
-- one-pot
-- rapide
-- thermomix
-- épinards
-- saumon
-- italien
-- quotidien
-source: https://www.cookomix.com/recettes/one-pot-pasta-epinards-saumon-thermomix/
-author: Minou
+tags: [pâtes, one-pot, rapide, thermomix, épinards, saumon, italien, quotidien]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Fouet
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Fouet, Spatule, Couteau de chef, Planche à découper]
 scaling:
   enabled: false
-  reason: Absorption d'eau et capacité du bol calculées spécifiquement pour 4 portions
-    de pâtes.
+  reason: Absorption d'eau et capacité du bol calculées spécifiquement pour 4 portions de pâtes.
 image: images/one-pot-pasta-epinards-saumon.jpg
 image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use/
-  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en
-    JPEG 1280 × 720.
+  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en JPEG 1280 × 720.
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
@@ -48,50 +28,111 @@ image_generation:
   prompt_file: image-prompts/one-pot-pasta-epinards-saumon.md
 spiciness: 0
 flavors:
-  pairing:
-  - saumon fumé
-  - épinards
-  - parmesan
-  - crème
-  notes:
-  - fumé
-  - salin
-  - onctueux
-  harmony: La note boisée et salée du saumon fumé pénètre les pennes à la cuisson
-    et se marie à la fraîcheur végétale des jeunes pousses d'épinards.
-  tips: Ajouter le saumon fumé hors du feu dans les pâtes brûlantes pour préserver
-    son moelleux sans le dessécher à la cuisson.
+  pairing: [saumon fumé, épinards, parmesan, crème]
+  notes: [fumé, salin, onctueux]
+  harmony: La note boisée et salée du saumon fumé pénètre les pennes à la cuisson et se marie à la fraîcheur végétale des jeunes pousses d'épinards.
+  tips: Ajouter le saumon fumé hors du feu dans les pâtes brûlantes pour préserver son moelleux sans le dessécher à la cuisson.
+source_format: gram-hybrid-v1
+author: Minou
+source: https://www.cookomix.com/recettes/one-pot-pasta-epinards-saumon-thermomix/
 ---
 
-[Râper le parmesan]
-- Mettre le @parmesan{70 g, coupé en dés} dans le #bol Thermomix{}.
+## Râper le parmesan
+
+- [Râper le parmesan] // cg:step=raper-le-parmesan
+
+- Mettre le @parmesan{} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Pulvériser ~{10 s} à vitesse 10.
+
 - Transvaser dans un récipient et réserver.
 
-[Hacher et rissoler les aromates]
+## Hacher et rissoler les aromates
+
+- [Hacher et rissoler les aromates] // cg:step=hacher-et-rissoler-les-aromates
+
 - Mettre les @gousses d'ail{2 pièces} et les @échalotes{2 pièces} dans le bol.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois du bol avec la #spatule{}.
-- Ajouter l'@huile d'olive{2 c. à soupe}.
+
+- Ajouter l'@huile d'olive{}.
+
 - Faire rissoler ~{4 min} à ^{120 C}, sens inverse et vitesse cuillère.
 
-[Cuire les pennes et épinards]
+## Cuire les pennes et épinards
+
+- [Cuire les pennes et épinards] // cg:step=cuire-les-pennes-et-epinards
+
 - Insérer le #fouet papillon{} sur les couteaux.
+
 - Ajouter @pennes{350 g}.
+
 - Ajouter @épinards frais{125 g}.
+
 - Ajouter @crème fraîche épaisse{200 g}.
-- Ajouter @sel{0.5 c. à café}.
-- Ajouter @poivre{2 pincées}.
+
+- Ajouter @sel{}.
+
+- Ajouter @poivre{}.
+
 - Ajouter @eau{760 g}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Cuire ~{10 min} à ^{100 C}, sens inverse et vitesse cuillère.
 
-[Ajouter le saumon fumé]
-- Ajouter le @saumon fumé{200 g, découpé en lanières}.
+## Ajouter le saumon fumé
+
+- [Ajouter le saumon fumé] // cg:step=ajouter-le-saumon-fume
+
+- Ajouter le @saumon fumé{}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Poursuivre la cuisson ~{5 min} à ^{100 C}, sens inverse et vitesse cuillère.
 
-[Dresser et servir]
+## Dresser et servir
+
+- [Dresser et servir] // cg:step=dresser-et-servir
+
 - Retirer le fouet et remuer délicatement avec la spatule.
+
 - Dresser dans des assiettes creuses et saupoudrer généreusement de parmesan râpé réservé.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "raper-le-parmesan",
+      "ingredient": "parmesan",
+      "raw": "70 g, coupé en dés"
+    },
+    {
+      "step": "hacher-et-rissoler-les-aromates",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "cuire-les-pennes-et-epinards",
+      "ingredient": "sel",
+      "raw": "0.5 c. à café"
+    },
+    {
+      "step": "cuire-les-pennes-et-epinards",
+      "ingredient": "poivre",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "ajouter-le-saumon-fume",
+      "ingredient": "saumon fumé",
+      "raw": "200 g, découpé en lanières"
+    }
+  ]
+}
+```

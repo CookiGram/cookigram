@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 30 min
 spiciness: 1
-description: "Saucisses dorées accompagnées de poivrons et d’oignons fondants, rôtis ensemble à l’air fryer sans poêle."
+description: Saucisses dorées accompagnées de poivrons et d’oignons fondants, rôtis ensemble à l’air fryer sans poêle.
 nutrition_profile: pleasure
 tags: [air-fryer, saucisse, poivron, rapide]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-recipes
-author: Good Food team
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-saucisses-poivrons-oignons.webp
@@ -18,13 +16,66 @@ image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée pour CookiGram
-image_generation: {prompt_file: image-prompts/air-fryer-saucisses-poivrons-oignons.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-saucisses-poivrons-oignons.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/recipes/air-fryer-recipes
 ---
-[Préparer]
-- Mélanger les @poivrons{3 pièces, en lanières}, l'@oignon{1 pièce, émincé}, l'@huile d'olive{1 c. à soupe}, le @paprika{1 c. à café} et le @sel{1/2 c. à café}.
+
+## Préparer
+
+- [Préparer] // cg:step=preparer
+
+- Mélanger les @poivrons{}, l'@oignon{}, l'@huile d'olive{}, le @paprika{} et le @sel{}.
+
 - Ajouter la @saucisse fumée{4 pièces}.
+
 - Répartir dans le #panier air fryer{}.
-[Rôtir]
+
+## Rôtir
+
+- [Rôtir] // cg:step=rotir
+
 - Cuire à ^{190 C} ~{20 min}, en secouant le panier à mi-cuisson.
+
 - Les saucisses doivent être dorées à cœur et les légumes légèrement caramélisés.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer",
+      "ingredient": "poivrons",
+      "raw": "3 pièces, en lanières"
+    },
+    {
+      "step": "preparer",
+      "ingredient": "oignon",
+      "raw": "1 pièce, émincé"
+    },
+    {
+      "step": "preparer",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "preparer",
+      "ingredient": "paprika",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    }
+  ]
+}
+```

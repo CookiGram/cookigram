@@ -9,13 +9,7 @@ spiciness: 0
 description: Pâtes penne enrobées d'un pesto maison à la ricotta, garnies de billes de mozzarella, tomates cerises et jambon cru.
 nutrition_profile: balanced
 tags: [salade, pâtes, italien, rapide, quotidien, fromage]
-source: https://www.cookomix.com/recettes/salade-penne-italienne-thermomix/
-author: CookiGram (Inspiré de Cookomix)
-required_equipment:
-  - Casserole
-  - Saladier
-  - Planche à découper
-  - Couteau de chef
+required_equipment: [Casserole, Saladier, Planche à découper, Couteau de chef]
 scaling:
   enabled: true
   min_portions: 2
@@ -25,8 +19,8 @@ scaling:
 flavors:
   pairing: [penne, basilic, mozzarella, jambon cru]
   notes: [herbacé, lacté, salin]
-  harmony: "Le parfum intense du basilic frais et des pignons est adouci par la ricotta et relevé par la salinité du jambon cru."
-  tips: "Passer rapidement les penne cuites sous un filet d'eau froide pour stopper la cuisson et préserver une parfaite texture al dente."
+  harmony: Le parfum intense du basilic frais et des pignons est adouci par la ricotta et relevé par la salinité du jambon cru.
+  tips: Passer rapidement les penne cuites sous un filet d'eau froide pour stopper la cuisson et préserver une parfaite texture al dente.
 image: images/salade-de-penne-italienne.jpg
 image_credit:
   author: CookiGram
@@ -37,38 +31,138 @@ image_credit:
 image_generation:
   provider: Google
   model: Antigravity image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/salade-de-penne-italienne.md
+source_format: gram-hybrid-v1
+author: CookiGram (Inspiré de Cookomix)
+source: https://www.cookomix.com/recettes/salade-penne-italienne-thermomix/
 ---
 
-## Salade de penne à l'italienne au pesto & mozzarella
+## Cuire les penne al dente
 
-[Cuire les penne al dente]
-- Porter à ébullition un grand volume d'@eau{2000 g} avec le @sel{1 c. à café} dans une grande #casserole{}.
+- [Cuire les penne al dente] // cg:step=cuire-les-penne-al-dente
+
+- Porter à ébullition un grand volume d'@eau{2000 g} avec le @sel{} dans une grande #casserole{}.
+
 - Plonger les @penne{300 g} dans l'eau bouillante et cuire ~{10 min} (selon l'indication du paquet) jusqu'à ce qu'elles soient parfaitement al dente.
+
 - Égoutter les pâtes dans une passoire et les passer 5 secondes sous un filet d'eau froide pour stopper la cuisson nette sans les refroidir complètement.
+
 - Verser un léger filet d'huile d'olive pour éviter qu'elles ne collent et laisser tiédir.
 
-[Préparer le pesto minute à la ricotta au saladier]
-- Sur une #planche à découper{}, hacher très finement la @gousse d'ail{1 pièce, épluchée}.
-- Ciseler le @basilic frais{30 g, feuilles}.
-- Concasser très finement au #couteau de chef{} les @pignons de pin{20 g, préalablement toastés à sec 2 min}.
+## Préparer le pesto minute à la ricotta au saladier
+
+- [Préparer le pesto minute à la ricotta au saladier] // cg:step=preparer-le-pesto-minute-a-la-ricotta-au-saladier
+
+- Sur une #planche à découper{}, hacher très finement la @gousse d'ail{}.
+
+- Ciseler le @basilic frais{}.
+
+- Concasser très finement au #couteau de chef{} les @pignons de pin{}.
+
 - Transvaser ce hachis aromatique dans le fond d'un grand #saladier{}.
-- Incorporer le @parmesan{30 g, râpé}.
+
+- Incorporer le @parmesan{}.
+
 - Ajouter l'@huile d'olive{40 g}.
+
 - Ajouter la @ricotta{50 g}.
-- Ajouter le @jus de citron{1 c. à soupe}.
-- Ajouter le @sel{1 pincée}.
-- Ajouter le @poivre{1 pincée}.
+
+- Ajouter le @jus de citron{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre{}.
+
 - Fouetter ~{30 s} à la fourchette pour émulsionner une sauce crémeuse et parfumée.
 
-[Assembler la salade méditerranéenne]
+## Assembler la salade méditerranéenne
+
+- [Assembler la salade méditerranéenne] // cg:step=assembler-la-salade-mediterraneenne
+
 - Verser les penne tiédies directement dans le saladier sur la sauce pesto à la ricotta.
+
 - Mélanger pour bien napper chaque pâte.
-- Ajouter les @tomates cerises{150 g, lavées et coupées en deux}.
-- Ajouter les @mozzarella{120 g, billes de mozzarella} égouttées.
+
+- Ajouter les @tomates cerises{}.
+
+- Ajouter les @mozzarella{} égouttées.
+
 - Ajouter les @olives noires{12 pièces}.
-- Déchirer le @jambon cru{4 tranches, en chiffonnade} en fines lanières et les parsemer sur le plat.
-- Terminer par les feuilles de @mâche{50 g, lavée et essorée}.
+
+- Déchirer le @jambon cru{} en fines lanières et les parsemer sur le plat.
+
+- Terminer par les feuilles de @mâche{}.
+
 - Mélanger.
+
 - Servir frais.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "cuire-les-penne-al-dente",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "gousse d'ail",
+      "raw": "1 pièce, épluchée"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "basilic frais",
+      "raw": "30 g, feuilles"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "pignons de pin",
+      "raw": "20 g, préalablement toastés à sec 2 min"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "parmesan",
+      "raw": "30 g, râpé"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "jus de citron",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "preparer-le-pesto-minute-a-la-ricotta-au-saladier",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "assembler-la-salade-mediterraneenne",
+      "ingredient": "tomates cerises",
+      "raw": "150 g, lavées et coupées en deux"
+    },
+    {
+      "step": "assembler-la-salade-mediterraneenne",
+      "ingredient": "mozzarella",
+      "raw": "120 g, billes de mozzarella"
+    },
+    {
+      "step": "assembler-la-salade-mediterraneenne",
+      "ingredient": "jambon cru",
+      "raw": "4 tranches, en chiffonnade"
+    },
+    {
+      "step": "assembler-la-salade-mediterraneenne",
+      "ingredient": "mâche",
+      "raw": "50 g, lavée et essorée"
+    }
+  ]
+}
+```

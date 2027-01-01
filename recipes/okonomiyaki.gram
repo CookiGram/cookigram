@@ -9,43 +9,144 @@ spiciness: 0
 description: Galettes japonaises au chou fondant et au porc doré, nappées d’une sauce aigre-douce au soja.
 nutrition_profile: balanced
 tags: [plat, japonais, chou, thermomix]
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r748163
-author: Cookidoo
 image: images/okonomiyaki.webp
-image_credit: {author: CookiGram, source: https://github.com/PierreCsn/cookigram, license: Illustration générée par IA pour CookiGram, license_url: https://openai.com/policies/terms-of-use}
-image_generation: {provider: OpenAI, generated_at: "2026-09-24", prompt_file: image-prompts/okonomiyaki.md}
-appliances: {thermomix: [TM31, TM5, TM6, TM7]}
-source_appliances: {thermomix: [TM31, TM5, TM6, TM7]}
+image_credit:
+  author: CookiGram
+  source: https://github.com/PierreCsn/cookigram
+  license: Illustration générée par IA pour CookiGram
+  license_url: https://openai.com/policies/terms-of-use
+image_generation:
+  provider: OpenAI
+  generated_at: '2026-09-24'
+  prompt_file: image-prompts/okonomiyaki.md
+appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
+source_appliances:
+  thermomix: [TM31, TM5, TM6, TM7]
 required_equipment: [Thermomix TM31 ou plus récent, poêle antiadhésive]
-scaling: {enabled: false, reason: "Le volume des galettes et la chauffe à la poêle sont calibrés pour quatre portions."}
-flavors: {pairing: [chou, porc, sauce soja, gingembre mariné], notes: [umami, doux, acidulé], harmony: "Le chou moelleux et le porc grillé s’équilibrent avec une sauce douce et salée."}
+scaling:
+  enabled: false
+  reason: Le volume des galettes et la chauffe à la poêle sont calibrés pour quatre portions.
+flavors:
+  pairing: [chou, porc, sauce soja, gingembre mariné]
+  notes: [umami, doux, acidulé]
+  harmony: Le chou moelleux et le porc grillé s’équilibrent avec une sauce douce et salée.
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r748163
 ---
-[Préparer la sauce]
+
+## Préparer la sauce
+
+- [Préparer la sauce] // cg:step=preparer-la-sauce
+
 - Mettre le @miel{20 g} dans le bol.
+
 - Ajouter la @sauce soja salée{30 g}.
+
 - Ajouter le @ketchup{60 g}.
+
 - Ajouter la @sauce Worcestershire{40 g} dans le #bol Thermomix{}.
+
 - Cuire ~{8 min} à ^{100 C}, vitesse 1.
+
 - Réserver la sauce.
-[Préparer la pâte]
+
+## Préparer la pâte
+
+- [Préparer la pâte] // cg:step=preparer-la-pate
+
 - Hacher l’@oignon nouveau{2 pièces} ~{2 s} à vitesse 5.
+
 - Ajouter l’@eau{200 g}.
-- Ajouter le @dashi en poudre{1 c. à café}.
-- Ajouter les @œufs{4}.
+
+- Ajouter le @dashi en poudre{}.
+
+- Ajouter les @œufs{}.
+
 - Ajouter la @farine{160 g}.
-- Ajouter le @sel{1/4 c. à café}.
-- Ajouter le @sucre{1/4 c. à café}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @sucre{}.
+
 - Mélanger ~{5 s} à vitesse 4.
+
 - Ajouter le @chou blanc{400 g} finement émincé.
+
 - Ajouter le @gingembre mariné{40 g}.
+
 - Mélanger ~{30 s} en sens inverse, vitesse 3.
-[Cuire les galettes]
-- Chauffer l’@huile de sésame{1 c. à café} dans une #poêle{} à feu moyen.
+
+## Cuire les galettes
+
+- [Cuire les galettes] // cg:step=cuire-les-galettes
+
+- Chauffer l’@huile de sésame{} dans une #poêle{} à feu moyen.
+
 - Verser une portion de pâte dans la poêle pour former une galette.
+
 - Répartir la @poitrine de porc{120 g} en fines tranches sur les galettes.
+
 - Cuire les galettes environ 3 min par face jusqu’à coloration et tenue.
-[Servir]
+
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Napper les galettes de sauce.
-- Ajouter la @mayonnaise japonaise{au goût}.
-- Ajouter les @flocons de bonite{au goût}.
-- Ajouter la @ciboulette{au goût}.
+
+- Ajouter la @mayonnaise japonaise{}.
+
+- Ajouter les @flocons de bonite{}.
+
+- Ajouter la @ciboulette{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "dashi en poudre",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "œufs",
+      "raw": "4"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "sel",
+      "raw": "1/4 c. à café"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "sucre",
+      "raw": "1/4 c. à café"
+    },
+    {
+      "step": "cuire-les-galettes",
+      "ingredient": "huile de sésame",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "servir",
+      "ingredient": "mayonnaise japonaise",
+      "raw": "au goût"
+    },
+    {
+      "step": "servir",
+      "ingredient": "flocons de bonite",
+      "raw": "au goût"
+    },
+    {
+      "step": "servir",
+      "ingredient": "ciboulette",
+      "raw": "au goût"
+    }
+  ]
+}
+```

@@ -6,43 +6,19 @@ prep_time: 20 min
 total_time: 25 min
 spiciness: 0
 description: Légumes enrobés d'une pâte légère et croustillante, servis avec une sauce salée au dashi et au saké.
-tags:
-- légumes
-- friture
-- cuisine-japonaise
-- thermomix
+tags: [légumes, friture, cuisine-japonaise, thermomix]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r122299
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Casserole profonde pour friture
-- Papier absorbant
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Casserole profonde pour friture, Papier absorbant]
 scaling:
   enabled: false
   reason: La friture se fait par fournées et le volume de pâte est calibré pour six portions.
 flavors:
-  pairing:
-  - courgette
-  - aubergine
-  - sauce soja salée
-  - gingembre
-  notes:
-  - croustillant
-  - salé
-  - végétal
+  pairing: [courgette, aubergine, sauce soja salée, gingembre]
+  notes: [croustillant, salé, végétal]
   harmony: La pâte légère et les légumes dorés s'équilibrent avec la sauce umami et le radis frais.
   tips: Utiliser la pâte dès qu'elle est mélangée et la garder bien froide.
 image: images/tempura-de-legumes.webp
@@ -58,57 +34,183 @@ image_generation:
   generated_at: '2026-09-24'
   prompt_file: image-prompts/tempura-de-legumes.md
 nutrition_profile: pleasure
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r122299
 ---
 
-## Tempura de légumes et sauce au dashi
+## Mélanger la sauce
 
-[Mélanger la sauce]
+- [Mélanger la sauce] // cg:step=melanger-la-sauce
+
 - Verser la @sauce soja salée{100 g} dans un bol.
+
 - Ajouter le @bouillon dashi{30 g}.
+
 - Ajouter le @saké{30 g}.
+
 - Mélanger à la spatule jusqu'à homogénéité.
+
 - Réserver le bol de sauce jusqu'au service.
 
-[Chauffer l'huile]
-- Verser l'@huile végétale{quantité suffisante pour frire} dans une casserole profonde.
+## Chauffer l'huile
+
+- [Chauffer l'huile] // cg:step=chauffer-l-huile
+
+- Verser l'@huile végétale{} dans une casserole profonde.
+
 - Chauffer l'huile jusqu'à ce qu'une goutte de pâte grésille à la surface.
 
-[Refroidir l'eau]
+## Refroidir l'eau
+
+- [Refroidir l'eau] // cg:step=refroidir-l-eau
+
 - Mettre l'@eau{150 g} très froide dans le bol Thermomix.
+
 - Ajouter les @glaçons{50 g} dans le #bol Thermomix{}.
+
 - Hacher ~{10 s} à vitesse 5, jusqu'à ce que les glaçons soient broyés.
 
-[Mélanger la pâte]
-- Ajouter le @jaune d'œuf{1} dans le #bol Thermomix{}.
+## Mélanger la pâte
+
+- [Mélanger la pâte] // cg:step=melanger-la-pate
+
+- Ajouter le @jaune d'œuf{} dans le #bol Thermomix{}.
+
 - Mélanger ~{4 s} à vitesse 3.
+
 - Ajouter le @sel{5 g} dans le bol.
+
 - Ajouter le @sucre{5 g} dans le bol.
+
 - Ajouter la @farine{100 g} dans le bol.
+
 - Ajouter la @farine de riz{50 g}.
-- Ajouter la @levure chimique{½ c. à café}.
+
+- Ajouter la @levure chimique{}.
+
 - Mélanger ~{3 s} à vitesse 6, jusqu'à obtenir une pâte homogène sans grumeaux.
+
 - Transvaser aussitôt la pâte dans un grand bol.
 
-[Préparer les légumes]
-- Préparer la @courgette{6 tranches de 5 mm}.
-- Préparer l'@aubergine{6 tranches de 5 mm}.
-- Couper le @poivron vert{6 tranches}.
-- Couper le @poivron rouge{6 tranches}.
-- Préparer les @pois gourmands{6}.
-- Préparer les @asperges vertes{6}.
-- Préparer les @carottes{6 petites}.
-- Couper l'@oignon{1, en tranches de 5 mm}.
-- Râper le @radis blanc{200 g, daikon} pour l'accompagnement.
-- Râper le @gingembre frais{petit morceau} pour l'accompagnement.
+## Préparer les légumes
 
-[Frire les légumes]
+- [Préparer les légumes] // cg:step=preparer-les-legumes
+
+- Préparer la @courgette{}.
+
+- Préparer l'@aubergine{}.
+
+- Couper le @poivron vert{}.
+
+- Couper le @poivron rouge{}.
+
+- Préparer les @pois gourmands{}.
+
+- Préparer les @asperges vertes{}.
+
+- Préparer les @carottes{}.
+
+- Couper l'@oignon{}.
+
+- Râper le @radis blanc{} pour l'accompagnement.
+
+- Râper le @gingembre frais{} pour l'accompagnement.
+
+## Frire les légumes
+
+- [Frire les légumes] // cg:step=frire-les-legumes
+
 - Tremper une petite fournée de légumes dans la pâte pour les enrober.
+
 - Frire cette première fournée dans l'huile chaude environ ~{3 min}.
+
 - Vérifier la dorure de la première fournée : la pâte doit être dorée sans brunir.
+
 - Réduire la chaleur si la pâte colore trop vite.
+
 - Enrober les légumes restants de pâte.
+
 - Frire les fournées suivantes environ ~{3 min} chacune, jusqu'à ce que la pâte soit dorée.
+
 - Égoutter les beignets sur du papier absorbant.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Servir aussitôt les tempura avec la sauce réservée, le daikon râpé et le gingembre.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "chauffer-l-huile",
+      "ingredient": "huile végétale",
+      "raw": "quantité suffisante pour frire"
+    },
+    {
+      "step": "melanger-la-pate",
+      "ingredient": "jaune d'œuf",
+      "raw": "1"
+    },
+    {
+      "step": "melanger-la-pate",
+      "ingredient": "levure chimique",
+      "raw": "½ c. à café"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "courgette",
+      "raw": "6 tranches de 5 mm"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "aubergine",
+      "raw": "6 tranches de 5 mm"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "poivron vert",
+      "raw": "6 tranches"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "poivron rouge",
+      "raw": "6 tranches"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "pois gourmands",
+      "raw": "6"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "asperges vertes",
+      "raw": "6"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "carottes",
+      "raw": "6 petites"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "oignon",
+      "raw": "1, en tranches de 5 mm"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "radis blanc",
+      "raw": "200 g, daikon"
+    },
+    {
+      "step": "preparer-les-legumes",
+      "ingredient": "gingembre frais",
+      "raw": "petit morceau"
+    }
+  ]
+}
+```

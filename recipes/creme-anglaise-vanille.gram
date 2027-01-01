@@ -6,25 +6,14 @@ portions: 4
 prep_time: 5 min
 total_time: 10 min
 spiciness: 0
-description: "Crème anglaise fluide à la gousse de vanille, cuite à 80 °C en sens inverse pour napper sans trancher."
+description: Crème anglaise fluide à la gousse de vanille, cuite à 80 °C en sens inverse pour napper sans trancher.
 nutrition_profile: pleasure
 tags: [crème anglaise, vanille, thermomix, base, dessert]
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r54143
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Fouet
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Fouet]
 scaling:
   enabled: true
   min_portions: 2
@@ -34,12 +23,12 @@ scaling:
 flavors:
   pairing: [vanille, lait, chocolat, fruits rouges]
   notes: [fluide, vanillé, délicat]
-  harmony: "La cuisson douce à 80 °C en sens inverse préserve le fondant sans faire trancher les jaunes."
-  tips: "TM31 déclaré par adaptation documentée : 80 °C, sens inverse et fouet, tous supportés par le TM31."
+  harmony: La cuisson douce à 80 °C en sens inverse préserve le fondant sans faire trancher les jaunes.
+  tips: 'TM31 déclaré par adaptation documentée : 80 °C, sens inverse et fouet, tous supportés par le TM31.'
 conservation:
   fridge_days: 2
   freezable: false
-  reheat: "À servir tiède ou froide ; ne jamais porter à ébullition."
+  reheat: À servir tiède ou froide ; ne jamais porter à ébullition.
 image: images/creme-anglaise-vanille.webp
 image_credit:
   author: CookiGram
@@ -50,22 +39,64 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/creme-anglaise-vanille.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r54143
 ---
-[Mise en place]
-- Fendre la @gousse de vanille{1 demie} dans la longueur.
+
+## Mise en place
+
+- [Mise en place] // cg:step=mise-en-place
+
+- Fendre la @gousse de vanille{} dans la longueur.
+
 - En prélever les graines.
 
-[Cuisson]
+## Cuisson
+
+- [Cuisson] // cg:step=cuisson
+
 - Insérer le #fouet{} dans le bol.
-- Mettre les @jaunes d'œufs{4} dans le bol.
+
+- Mettre les @jaunes d'œufs{} dans le bol.
+
 - Ajouter le @sucre en poudre{50 g}.
+
 - Ajouter le @lait{300 g}.
+
 - Ajouter les graines de vanille.
+
 - Ajouter la gousse de vanille.
+
 - Chauffer ~{9 min} à ^{80 C}, en sens inverse et vitesse 2 : la crème nappe la cuillère.
 
-[Finition]
+## Finition
+
+- [Finition] // cg:step=finition
+
 - Retirer le fouet.
+
 - Transvaser la crème.
+
 - Ôter la gousse de vanille.
+
 - Servir tiède ou froid.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mise-en-place",
+      "ingredient": "gousse de vanille",
+      "raw": "1 demie"
+    },
+    {
+      "step": "cuisson",
+      "ingredient": "jaunes d'œufs",
+      "raw": "4"
+    }
+  ]
+}
+```

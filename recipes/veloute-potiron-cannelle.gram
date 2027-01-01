@@ -7,36 +7,20 @@ prep_time: 20 min
 total_time: 45 min
 description: Velouté de potiron à la cannelle, à la crème et aux épices douces.
 nutrition_profile: vitality
-tags:
-- soupe
-- velouté
-- potiron
-- thermomix
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r62661
-author: Vorwerk Home & Co. KmG
+tags: [soupe, velouté, potiron, thermomix]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Économe
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Spatule, Couteau de chef, Planche à découper, Économe]
 scaling:
   enabled: false
-  reason: Les quantités et paramètres de chauffe sont calibrés pour 4 portions dans
-    le bol Thermomix.
+  reason: Les quantités et paramètres de chauffe sont calibrés pour 4 portions dans le bol Thermomix.
 image: images/veloute-potiron-cannelle.jpg
 image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée par IA pour CookiGram
   license_url: https://policies.google.com/terms
-  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en
-    JPEG 1280 × 720.
+  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en JPEG 1280 × 720.
 image_generation:
   provider: Google
   model: Antigravity image generation
@@ -44,39 +28,99 @@ image_generation:
   prompt_file: image-prompts/veloute-potiron-cannelle.md
 spiciness: 0
 flavors:
-  pairing:
-  - potiron
-  - cannelle
-  - crème
-  - beurre
-  notes:
-  - doux
-  - boisé
-  - velouté
-  harmony: Les notes chaudes et boisées de la cannelle s'harmonisent avec le sucre
-    naturel du potiron, liées par le soyeux de la crème fraîche.
-  tips: Parsemer de graines de courge toastées et d'un filet d'huile de noisette pour
-    apporter un contraste croquant sous la cuillère.
+  pairing: [potiron, cannelle, crème, beurre]
+  notes: [doux, boisé, velouté]
+  harmony: Les notes chaudes et boisées de la cannelle s'harmonisent avec le sucre naturel du potiron, liées par le soyeux de la crème fraîche.
+  tips: Parsemer de graines de courge toastées et d'un filet d'huile de noisette pour apporter un contraste croquant sous la cuillère.
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r62661
 ---
 
-[Hacher le potiron]
-- Mettre les @oignons{130 g, coupés en deux} et la @chair de potiron{700 g, en cubes d'environ 2,5 cm} dans le #bol Thermomix{}.
+## Hacher le potiron
+
+- [Hacher le potiron] // cg:step=hacher-le-potiron
+
+- Mettre les @oignons{} et la @chair de potiron{} dans le #bol Thermomix{}.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
 
-[Faire revenir]
+## Faire revenir
+
+- [Faire revenir] // cg:step=faire-revenir
+
 - Ajouter le @beurre doux{30 g}.
+
 - Faire revenir ~{5 min} à ^{120 C}, vitesse cuillère, sans gobelet doseur.
 
-[Cuire le velouté]
-- Ajouter le @cube de bouillon de volaille{1}.
+## Cuire le velouté
+
+- [Cuire le velouté] // cg:step=cuire-le-veloute
+
+- Ajouter le @cube de bouillon de volaille{}.
+
 - Ajouter l'@eau{500 g}.
-- Ajouter la @cannelle en poudre{3 pincées}.
+
+- Ajouter la @cannelle en poudre{}.
+
 - Cuire ~{20 min} à ^{100 C}, vitesse cuillère.
 
-[Mixer et servir]
-- Ajouter la @crème fraîche liquide{200 g, 35 % M.G.}.
-- Ajouter le @sel{2 pincées}.
-- Ajouter le @poivre blanc moulu{2 pincées}.
+## Mixer et servir
+
+- [Mixer et servir] // cg:step=mixer-et-servir
+
+- Ajouter la @crème fraîche liquide{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre blanc moulu{}.
+
 - Mixer ~{30 s} de la vitesse 5 à 10 en augmentant progressivement.
+
 - Servir aussitôt.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-le-potiron",
+      "ingredient": "oignons",
+      "raw": "130 g, coupés en deux"
+    },
+    {
+      "step": "hacher-le-potiron",
+      "ingredient": "chair de potiron",
+      "raw": "700 g, en cubes d'environ 2,5 cm"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "cube de bouillon de volaille",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "cannelle en poudre",
+      "raw": "3 pincées"
+    },
+    {
+      "step": "mixer-et-servir",
+      "ingredient": "crème fraîche liquide",
+      "raw": "200 g, 35 % M.G."
+    },
+    {
+      "step": "mixer-et-servir",
+      "ingredient": "sel",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "mixer-et-servir",
+      "ingredient": "poivre blanc moulu",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

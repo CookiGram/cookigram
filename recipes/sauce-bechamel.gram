@@ -6,25 +6,14 @@ portions: 6
 prep_time: 3 min
 total_time: 15 min
 spiciness: 0
-description: "Sauce béchamel lisse et nappante au beurre fondant, liée à la farine et parfumée à la muscade fraîche."
+description: Sauce béchamel lisse et nappante au beurre fondant, liée à la farine et parfumée à la muscade fraîche.
 nutrition_profile: pleasure
 tags: [béchamel, sauce, thermomix, base, végétarien]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r4398
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7']
 scaling:
   enabled: true
   min_portions: 2
@@ -34,12 +23,12 @@ scaling:
 flavors:
   pairing: [muscade, poivre, lait, gratin]
   notes: [lisse, lacté, nappant]
-  harmony: "La muscade fraîche relève la douceur lactée sans troubler le lisse de la liaison."
-  tips: "Servir immédiatement : la béchamel fige en refroidissant."
+  harmony: La muscade fraîche relève la douceur lactée sans troubler le lisse de la liaison.
+  tips: 'Servir immédiatement : la béchamel fige en refroidissant.'
 conservation:
   fridge_days: 2
   freezable: false
-  reheat: "Réchauffer doucement en fouettant avec un trait de lait pour retrouver le lisse."
+  reheat: Réchauffer doucement en fouettant avec un trait de lait pour retrouver le lisse.
 image: images/sauce-bechamel.webp
 image_credit:
   author: CookiGram
@@ -50,18 +39,61 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/sauce-bechamel.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r4398
 ---
-[Fondation]
+
+## Fondation
+
+- [Fondation] // cg:step=fondation
+
 - Faire fondre le @beurre{40 g} dans le bol ~{3 min} à ^{100 C} et vitesse 1.
 
-[Liaison]
+## Liaison
+
+- [Liaison] // cg:step=liaison
+
 - Ajouter la @farine de blé{40 g}.
+
 - Faire revenir ~{3 min} à ^{100 C} et vitesse 1 : le roux est blond et mousseux.
 
-[Cuisson]
+## Cuisson
+
+- [Cuisson] // cg:step=cuisson
+
 - Ajouter le @lait{500 g}.
-- Ajouter le @sel{0,5 c. à café}.
-- Ajouter le @poivre{2 pincées}.
-- Ajouter la @noix de muscade{2 pincées}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre{}.
+
+- Ajouter la @noix de muscade{}.
+
 - Cuire ~{6 min} à ^{90 C} et vitesse 4 : la sauce est lisse et nappe la cuillère.
+
 - Servir immédiatement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "cuisson",
+      "ingredient": "sel",
+      "raw": "0,5 c. à café"
+    },
+    {
+      "step": "cuisson",
+      "ingredient": "poivre",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "cuisson",
+      "ingredient": "noix de muscade",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

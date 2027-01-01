@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 35 min
 spiciness: 1
-description: "Riz basmati pilaf aux petits pois, oignons fondants et épices entières, une garniture parfumée dans une seule cocotte."
+description: Riz basmati pilaf aux petits pois, oignons fondants et épices entières, une garniture parfumée dans une seule cocotte.
 nutrition_profile: vitality
 tags: [one-pot, végétarien, riz, petits-pois]
-source: https://www.bbcgoodfood.com/recipes/pilau-peas
-author: Roopa Gulati
 image: images/one-pot-pilaf-pois.webp
 image_credit:
   author: CookiGram
@@ -21,29 +19,100 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/one-pot-pilaf-pois.md
-scaling: {enabled: true, min: 2, max: 8, step: 1}
-flavors: {pairing: [riz basmati, petits pois, cumin, oignon], notes: [parfumé, épicé, léger], harmony: "Les épices parfument l’huile et le riz cuit ensuite par absorption, grain par grain."}
+scaling:
+  enabled: true
+  min: 2
+  max: 8
+  step: 1
+flavors:
+  pairing: [riz basmati, petits pois, cumin, oignon]
+  notes: [parfumé, épicé, léger]
+  harmony: Les épices parfument l’huile et le riz cuit ensuite par absorption, grain par grain.
+source_format: gram-hybrid-v1
+author: Roopa Gulati
+source: https://www.bbcgoodfood.com/recipes/pilau-peas
 ---
-[Parfumer l’huile]
-- Chauffer l'@huile végétale{6 c. à soupe} dans une #cocotte{}.
-- Ajouter le @cumin{2 c. à café}.
+
+## Parfumer l’huile
+
+- [Parfumer l’huile] // cg:step=parfumer-lhuile
+
+- Chauffer l'@huile végétale{} dans une #cocotte{}.
+
+- Ajouter le @cumin{}.
+
 - Ajouter les @clous de girofle{8 pièces}.
+
 - Laisser chauffer ~{1 min}.
-- Ajouter les @oignons{3 pièces, hachés}.
+
+- Ajouter les @oignons{}.
+
 - Cuire couvert ~{10 min} jusqu'à ce qu'ils soient tendres et dorés.
-[Cuire le riz]
-- Ajouter les @piments verts{3 pièces, fendus}.
-- Ajouter le @laurier{3 feuilles}.
+
+## Cuire le riz
+
+- [Cuire le riz] // cg:step=cuire-le-riz
+
+- Ajouter les @piments verts{}.
+
+- Ajouter le @laurier{}.
+
 - Ajouter le @riz basmati{500 g}.
+
 - Mélanger pour enrober les grains.
+
 - Verser le @bouillon de légumes{700 ml}.
+
 - Ajouter les @petits pois{250 g}.
+
 - Couvrir la cocotte.
+
 - Cuire ~{15 min} à feu doux.
-[Laisser reposer]
+
+## Laisser reposer
+
+- [Laisser reposer] // cg:step=laisser-reposer
+
 - Couper le feu.
+
 - Laisser reposer couvert ~{5 min}.
+
 - Égrener à la fourchette.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "parfumer-lhuile",
+      "ingredient": "huile végétale",
+      "raw": "6 c. à soupe"
+    },
+    {
+      "step": "parfumer-lhuile",
+      "ingredient": "cumin",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "parfumer-lhuile",
+      "ingredient": "oignons",
+      "raw": "3 pièces, hachés"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "piments verts",
+      "raw": "3 pièces, fendus"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "laurier",
+      "raw": "3 feuilles"
+    }
+  ]
+}
+```

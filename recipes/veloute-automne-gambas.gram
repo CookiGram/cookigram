@@ -5,39 +5,22 @@ date_modified: 2026-09-02
 portions: 4
 prep_time: 10 min
 total_time: 40 min
-description: Velouté de châtaignes au jus de canneberge, servi avec pois gourmands
-  et gambas vapeur.
+description: Velouté de châtaignes au jus de canneberge, servi avec pois gourmands et gambas vapeur.
 nutrition_profile: vitality
-tags:
-- soupe
-- velouté
-- gambas
-- thermomix
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r58690
-author: Vorwerk Home & Co. KmG
+tags: [soupe, velouté, gambas, thermomix]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM5, TM6 ou TM7
-  - Varoma avec plateau vapeur
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM5, TM6 ou TM7', Varoma avec plateau vapeur, Spatule, Couteau de chef, Planche à découper]
 scaling:
   enabled: false
-  reason: La cuisson vapeur et le volume du velouté sont calibrés pour 4 portions
-    dans le bol Thermomix.
+  reason: La cuisson vapeur et le volume du velouté sont calibrés pour 4 portions dans le bol Thermomix.
 image: images/veloute-automne-gambas.jpg
 image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée par IA pour CookiGram
   license_url: https://policies.google.com/terms
-  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en
-    JPEG 1280 × 720.
+  modifications: Illustration sélectionnée par un humain, recadrée et optimisée en JPEG 1280 × 720.
 image_generation:
   provider: Google
   model: Antigravity image generation
@@ -45,49 +28,109 @@ image_generation:
   prompt_file: image-prompts/veloute-automne-gambas.md
 spiciness: 0
 flavors:
-  pairing:
-  - châtaignes
-  - canneberge
-  - gambas
-  - sauge
-  notes:
-  - terre-mer
-  - boisé
-  - acidulé
-  harmony: La rondeur douce et farineuse de la châtaigne est réveillée par le jus
-    acidulé de canneberge, créant un contraste saisissant avec l'iode des gambas.
-  tips: Faire revenir les têtes de gambas dans une noix de beurre pour parfumer encore
-    plus intensément le bouillon de cuisson.
+  pairing: [châtaignes, canneberge, gambas, sauge]
+  notes: [terre-mer, boisé, acidulé]
+  harmony: La rondeur douce et farineuse de la châtaigne est réveillée par le jus acidulé de canneberge, créant un contraste saisissant avec l'iode des gambas.
+  tips: Faire revenir les têtes de gambas dans une noix de beurre pour parfumer encore plus intensément le bouillon de cuisson.
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r58690
 ---
 
-[Préparer la sauge]
-- Effeuiller 3 branches de @sauge fraîche{4 branches} dans le bol et mixer ~{10 s} à vitesse 6.
+## Préparer la sauge
+
+- [Préparer la sauge] // cg:step=preparer-la-sauge
+
+- Effeuiller 3 branches de @sauge fraîche{} dans le bol et mixer ~{10 s} à vitesse 6.
+
 - Transvaser et réserver.
 
-[Faire revenir l'oignon]
-- Mettre l'@oignon{110 g, coupé en deux} dans le bol.
+## Faire revenir l'oignon
+
+- [Faire revenir l'oignon] // cg:step=faire-revenir-l-oignon
+
+- Mettre l'@oignon{} dans le bol.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Ajouter le @beurre doux{10 g}.
+
 - Rissoler ~{5 min} à ^{120 C}, vitesse 1, sans gobelet doseur.
 
-[Cuire le velouté]
-- Ajouter @châtaignes{250 g, cuites et pelées}.
+## Cuire le velouté
+
+- [Cuire le velouté] // cg:step=cuire-le-veloute
+
+- Ajouter @châtaignes{}.
+
 - Ajouter @jus de canneberge{200 g}.
+
 - Ajouter @eau{700 g}.
-- Ajouter @cube de bouillon de volaille{1}.
+
+- Ajouter @cube de bouillon de volaille{}.
+
 - Cuire ~{15 min} à ^{100 C}, vitesse 1.
 
-[Cuire les pois gourmands]
+## Cuire les pois gourmands
+
+- [Cuire les pois gourmands] // cg:step=cuire-les-pois-gourmands
+
 - Installer le #Varoma{} avec les @pois gourmands{250 g} et cuire ~{5 min} à ^{Varoma}, vitesse 1.
 
-[Cuire les gambas]
-- Couper les @crevettes{200 g, gambas crues décortiquées} en deux dans la longueur et retirer le boyau.
+## Cuire les gambas
+
+- [Cuire les gambas] // cg:step=cuire-les-gambas
+
+- Couper les @crevettes{} en deux dans la longueur et retirer le boyau.
+
 - Les poser sur le plateau vapeur, l'insérer dans le Varoma et cuire ~{4 min} à ^{Varoma}, vitesse 1.
+
 - Retirer le Varoma et réserver les pois gourmands et gambas.
 
-[Mixer et servir]
+## Mixer et servir
+
+- [Mixer et servir] // cg:step=mixer-et-servir
+
 - Mixer le velouté ~{30 s} de la vitesse 5 à 10 en augmentant progressivement.
+
 - Ajouter la @crème fraîche liquide{100 g}.
+
 - Mixer ~{10 s} à vitesse 4.
+
 - Rectifier l'assaisonnement, répartir le velouté et déposer les pois gourmands et gambas dessus.
+
 - Parsemer de sauge réservée.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-sauge",
+      "ingredient": "sauge fraîche",
+      "raw": "4 branches"
+    },
+    {
+      "step": "faire-revenir-l-oignon",
+      "ingredient": "oignon",
+      "raw": "110 g, coupé en deux"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "châtaignes",
+      "raw": "250 g, cuites et pelées"
+    },
+    {
+      "step": "cuire-le-veloute",
+      "ingredient": "cube de bouillon de volaille",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-les-gambas",
+      "ingredient": "crevettes",
+      "raw": "200 g, gambas crues décortiquées"
+    }
+  ]
+}
+```

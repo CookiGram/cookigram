@@ -9,8 +9,6 @@ spiciness: 0
 description: Colin d'Alaska doré sous une chapelure aux échalotes, persil, citron et vin blanc, simple et croustillant.
 nutrition_profile: vitality
 tags: [poisson, colin, bordelaise, four, économique, familial]
-source: https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/1223-poisson-a-la-bordelaise
-author: Manger Bouger
 scaling:
   enabled: true
   min_portions: 2
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [colin d'Alaska, chapelure, échalote, citron]
   notes: [croustillant, citronné, herbacé]
-  harmony: "Le vin blanc et le citron allègent la chapelure tandis que l'échalote et le persil parfument le poisson."
-  tips: "Répartir la chapelure en couche fine pour qu'elle dore sans masquer la chair délicate du colin."
+  harmony: Le vin blanc et le citron allègent la chapelure tandis que l'échalote et le persil parfument le poisson.
+  tips: Répartir la chapelure en couche fine pour qu'elle dore sans masquer la chair délicate du colin.
 conservation:
   fridge_days: 2
   freezable: false
@@ -35,26 +33,69 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/colin-alaska-bordelaise.md
+source_format: gram-hybrid-v1
+author: Manger Bouger
+source: https://www.mangerbouger.fr/manger-mieux/la-fabrique-a-menus/recettes/1223-poisson-a-la-bordelaise
 ---
 
-## Colin d'Alaska à la bordelaise
+## Préchauffer le four
 
-[Préchauffer le four]
+- [Préchauffer le four] // cg:step=prechauffer-le-four
+
 - Préchauffer le #four{} à ^{180 C}.
 
-[Préparer la garniture]
-- Faire revenir les @échalotes{2 pièces, finement hachées} dans l'@huile d'olive{15 ml} jusqu'à ce qu'elles soient translucides.
-- Ajouter le @vin blanc sec{100 ml}.
-- Ajouter le @jus de citron{15 ml}.
-- Cuire ~{5 min}.
-- Incorporer la @chapelure{40 g} et le @persil frais{1 c. à soupe, haché} hors du feu.
+## Préparer la garniture
 
-[Napper le poisson]
-- Déposer les @filets de poisson{4 pièces, colin d'Alaska surgelé décongelé} dans un #plat à four{}.
+- [Préparer la garniture] // cg:step=preparer-la-garniture
+
+- Faire revenir les @échalotes{} dans l'@huile d'olive{15 ml} jusqu'à ce qu'elles soient translucides.
+
+- Ajouter le @vin blanc sec{100 ml}.
+
+- Ajouter le @jus de citron{15 ml}.
+
+- Cuire ~{5 min}.
+
+- Incorporer la @chapelure{40 g} et le @persil frais{} hors du feu.
+
+## Napper le poisson
+
+- [Napper le poisson] // cg:step=napper-le-poisson
+
+- Déposer les @filets de poisson{} dans un #plat à four{}.
+
 - Répartir la garniture sur les filets en couche régulière.
 
-[Cuire et servir]
+## Cuire et servir
+
+- [Cuire et servir] // cg:step=cuire-et-servir
+
 - Enfourner ~{20 min}, jusqu'à ce que le poisson soit opaque et la chapelure dorée.
+
 - Servir immédiatement avec une salade ou des légumes cuits.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-garniture",
+      "ingredient": "échalotes",
+      "raw": "2 pièces, finement hachées"
+    },
+    {
+      "step": "preparer-la-garniture",
+      "ingredient": "persil frais",
+      "raw": "1 c. à soupe, haché"
+    },
+    {
+      "step": "napper-le-poisson",
+      "ingredient": "filets de poisson",
+      "raw": "4 pièces, colin d'Alaska surgelé décongelé"
+    }
+  ]
+}
+```

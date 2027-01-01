@@ -6,14 +6,10 @@ portions: 4
 prep_time: 5 min
 total_time: 55 min
 spiciness: 0
-description: "Une cuisson généreuse du riz sauvage ou d'un mélange de grains pour une garniture rustique, tendre et croquante."
+description: Une cuisson généreuse du riz sauvage ou d'un mélange de grains pour une garniture rustique, tendre et croquante.
 nutrition_profile: balanced
 tags: [riz, riz sauvage, mélange, accompagnement]
-source: https://www.zojirushi.com/grains/npnvc10.html
-author: Zojirushi America Corporation
-required_equipment:
-  - Casserole avec couvercle
-  - Passoire fine
+required_equipment: [Casserole avec couvercle, Passoire fine]
 scaling:
   enabled: true
   min: 2
@@ -29,27 +25,59 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-sauvage-cuisson.md
+source_format: gram-hybrid-v1
+author: Zojirushi America Corporation
+source: https://www.zojirushi.com/grains/npnvc10.html
 ---
 
-[Rincer les grains]
+## Rincer les grains
+
+- [Rincer les grains] // cg:step=rincer-les-grains
+
 - Rincer le @riz-sauvage{300 g} dans une #passoire fine{}.
+
 - Égoutter le riz.
+
 - Verser le riz dans la #casserole{}.
+
 - Ajouter l'@eau{750 g}.
+
 - Ajouter le @sel{4 g}.
 
-[Cuire]
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Porter à ébullition.
+
 - Couvrir la casserole.
+
 - Cuire à feu doux ~{40 min}.
+
 - Vérifier que les grains sont ouverts et tendres.
+
 - Prolonger la cuisson si le centre reste dur.
 
-[Reposer]
+## Reposer
+
+- [Reposer] // cg:step=reposer
+
 - Couper le feu.
+
 - Laisser reposer à couvert ~{10 min}.
+
 - Égoutter l'excédent éventuel.
+
 - Égrainer.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

@@ -5,40 +5,21 @@ date_modified: 2026-09-15
 portions: 6
 prep_time: 15 min
 total_time: 40 min
-description: Ballotines de poulet aux fruits secs, tagliatelles de carotte et panais,
-  velouté et sauce au riesling.
+description: Ballotines de poulet aux fruits secs, tagliatelles de carotte et panais, velouté et sauce au riesling.
 nutrition_profile: balanced
-tags:
-- poulet
-- ballotines
-- légumes
-- riesling
-- thermomix
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r237556
-author: Vorwerk Home & Co. KmG
+tags: [poulet, ballotines, légumes, riesling, thermomix]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM5, TM6 ou TM7
-  - Varoma avec plateau vapeur
-  - Panier cuisson
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Économe
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM5, TM6 ou TM7', Varoma avec plateau vapeur, Panier cuisson, Spatule, Couteau de chef, Planche à découper, Économe]
 scaling:
   enabled: false
-  reason: La cuisson simultanée au Varoma et au panier est calibrée pour le bol Thermomix
-    ; une autre échelle n'est pas validée.
+  reason: La cuisson simultanée au Varoma et au panier est calibrée pour le bol Thermomix ; une autre échelle n'est pas validée.
 spiciness: 0
 flavors:
   pairing: [poulet, riesling, carotte, crème fraîche]
   notes: [doux, soyeux, vineux, beurré]
-  harmony: "La minéralité fruitée du Riesling d'Alsace réveille la tendreté du blanc de poulet vapeur et la douceur des carottes fondantes."
-  tips: "Réduire le jus de cuisson au Riesling avant d'incorporer la crème pour concentrer les arômes sans masquer la volaille."
+  harmony: La minéralité fruitée du Riesling d'Alsace réveille la tendreté du blanc de poulet vapeur et la douceur des carottes fondantes.
+  tips: Réduire le jus de cuisson au Riesling avant d'incorporer la crème pour concentrer les arômes sans masquer la volaille.
 image: images/ballotines-poulet-legumes-riesling.jpg
 image_credit:
   author: CookiGram
@@ -49,80 +30,251 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/ballotines-poulet-legumes-riesling.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r237556
 ---
 
-[Préparer les tagliatelles]
+## Préparer les tagliatelles
+
+- [Préparer les tagliatelles] // cg:step=preparer-les-tagliatelles
+
 - À l'aide d'un #économe{}, détailler les @carottes{4 pièces} en tagliatelles dans le #Varoma{}, en s'arrêtant au cœur.
-- À l'aide d'un économe, détailler les @panais{4 pièces, env. 100 g chacun} en tagliatelles dans le Varoma, en s'arrêtant au cœur.
+
+- À l'aide d'un économe, détailler les @panais{} en tagliatelles dans le Varoma, en s'arrêtant au cœur.
+
 - Réserver les cœurs de légumes pour la farce.
 
-[Hacher la farce]
+## Hacher la farce
+
+- [Hacher la farce] // cg:step=hacher-la-farce
+
 - Mettre les @fruits secs variés{50 g} dans le bol.
-- Ajouter les @champignons de Paris{50 g, en morceaux}.
-- Ajouter la moitié de l'@oignon{80 g, coupé en deux}.
-- Ajouter le @persil frais{5 brins}.
-- Ajouter les @carottes{cœurs issus des 4 pièces déjà annotées}.
-- Ajouter les @panais{cœurs issus des 4 pièces déjà annotées}.
-- Ajouter le @sel{6 pincées au total}.
-- Ajouter le @poivre moulu{4 pincées au total}.
+
+- Ajouter les @champignons de Paris{}.
+
+- Ajouter la moitié de l'@oignon{}.
+
+- Ajouter le @persil frais{}.
+
+- Ajouter les @carottes{}.
+
+- Ajouter les @panais{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Mixer ~{5 s} à vitesse 7.
 
-[Cuire la farce]
-- Réserver 20 g du @beurre doux{35 g au total} pour le velouté.
+## Cuire la farce
+
+- [Cuire la farce] // cg:step=cuire-la-farce
+
+- Réserver 20 g du @beurre doux{} pour le velouté.
+
 - Ajouter les 15 g restants dans le bol.
+
 - Faire revenir ~{6 min} à ^{120 C} et vitesse 1, sans gobelet doseur.
-- Ouvrir chaque @filet de poulet{6 pièces, sans peau} en portefeuille.
+
+- Ouvrir chaque @filet de poulet{} en portefeuille.
+
 - Aplatir chaque filet entre deux feuilles de papier cuisson avec un rouleau à pâtisserie.
-- Poser une tranche de @lard{6 tranches fines} sur du film alimentaire résistant à la chaleur.
+
+- Poser une tranche de @lard{} sur du film alimentaire résistant à la chaleur.
+
 - Déposer un filet aplati sur chaque tranche de lard.
+
 - Tartiner chaque filet de farce.
+
 - Rouler serré dans le lard à l'aide du film.
+
 - Rouler chaque ballotine d'avant en arrière pour l'homogénéiser.
+
 - Nouer les extrémités de chaque ballotine.
+
 - Poser les six ballotines sur le plateau vapeur.
+
 - Réserver le plateau au réfrigérateur.
+
 - Réserver 2 c. à soupe de farce.
+
 - Transvaser le reste de farce dans le #panier cuisson{}.
+
 - Nettoyer le bol.
 
-[Préparer la base du velouté]
-- Mettre l'@oignon{80 g, coupé en deux} dans le bol.
-- Ajouter le @poireau{100 g, en tronçons}.
-- Ajouter la @pomme de terre{100 g, en morceaux}.
+## Préparer la base du velouté
+
+- [Préparer la base du velouté] // cg:step=preparer-la-base-du-veloute
+
+- Mettre l'@oignon{} dans le bol.
+
+- Ajouter le @poireau{}.
+
+- Ajouter la @pomme de terre{}.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
+
 - Ajouter le beurre restant.
+
 - Faire revenir ~{4 min} à ^{120 C} et vitesse 2, sans gobelet doseur.
 
-[Cuire au Varoma]
+## Cuire au Varoma
+
+- [Cuire au Varoma] // cg:step=cuire-au-varoma
+
 - Ajouter l'@eau{200 g}.
+
 - Ajouter le @cube de bouillon{1 pièce}.
+
 - Ajouter le @riesling{200 g}.
+
 - Insérer le panier cuisson avec le reste de farce.
+
 - Mettre en place le Varoma avec les tagliatelles et les ballotines.
+
 - Cuire à la vapeur ~{30 min} à ^{Varoma} et vitesse 1.
+
 - Retirer le Varoma.
+
 - Retirer le panier cuisson.
+
 - Maintenir les préparations au chaud.
 
-[Mixer velouté et sauce]
+## Mixer velouté et sauce
+
+- [Mixer velouté et sauce] // cg:step=mixer-veloute-et-sauce
+
 - Ajouter le @lait{100 g}.
-- Ajouter la @crème fraîche épaisse{100 g, 40 % M.G. min.}.
-- Ajouter le @sel{reste des 6 pincées déjà déclarées}.
-- Ajouter le @poivre moulu{reste des 4 pincées déjà déclarées}.
+
+- Ajouter la @crème fraîche épaisse{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Activer le mode Mixage à vitesse 10.
+
 - Transvaser le velouté en gardant un fond dans le bol, à hauteur du couteau le plus bas.
+
 - Ajouter les 2 c. à soupe de farce réservées.
+
 - Mixer ~{20 s} à vitesse 10 pour obtenir la sauce.
 
-[Dresser]
+## Dresser
+
+- [Dresser] // cg:step=dresser
+
 - Servir le velouté au riesling en entrée.
+
 - Former de jolis nids avec les tagliatelles de carotte et de panais.
+
 - Façonner une quenelle de farce.
+
 - Déposer la quenelle de farce dans l'assiette.
+
 - Couper une ballotine en deux en biseau.
+
 - Ajouter les morceaux de ballotine.
+
 - Napper d'un cordon de sauce.
+
 - Servir aussitôt.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-les-tagliatelles",
+      "ingredient": "panais",
+      "raw": "4 pièces, env. 100 g chacun"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "champignons de Paris",
+      "raw": "50 g, en morceaux"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "oignon",
+      "raw": "80 g, coupé en deux"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "persil frais",
+      "raw": "5 brins"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "carottes",
+      "raw": "cœurs issus des 4 pièces déjà annotées"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "panais",
+      "raw": "cœurs issus des 4 pièces déjà annotées"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "sel",
+      "raw": "6 pincées au total"
+    },
+    {
+      "step": "hacher-la-farce",
+      "ingredient": "poivre moulu",
+      "raw": "4 pincées au total"
+    },
+    {
+      "step": "cuire-la-farce",
+      "ingredient": "beurre doux",
+      "raw": "35 g au total"
+    },
+    {
+      "step": "cuire-la-farce",
+      "ingredient": "filet de poulet",
+      "raw": "6 pièces, sans peau"
+    },
+    {
+      "step": "cuire-la-farce",
+      "ingredient": "lard",
+      "raw": "6 tranches fines"
+    },
+    {
+      "step": "preparer-la-base-du-veloute",
+      "ingredient": "oignon",
+      "raw": "80 g, coupé en deux"
+    },
+    {
+      "step": "preparer-la-base-du-veloute",
+      "ingredient": "poireau",
+      "raw": "100 g, en tronçons"
+    },
+    {
+      "step": "preparer-la-base-du-veloute",
+      "ingredient": "pomme de terre",
+      "raw": "100 g, en morceaux"
+    },
+    {
+      "step": "mixer-veloute-et-sauce",
+      "ingredient": "crème fraîche épaisse",
+      "raw": "100 g, 40 % M.G. min."
+    },
+    {
+      "step": "mixer-veloute-et-sauce",
+      "ingredient": "sel",
+      "raw": "reste des 6 pincées déjà déclarées"
+    },
+    {
+      "step": "mixer-veloute-et-sauce",
+      "ingredient": "poivre moulu",
+      "raw": "reste des 4 pincées déjà déclarées"
+    }
+  ]
+}
+```

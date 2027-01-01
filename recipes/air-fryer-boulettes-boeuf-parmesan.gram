@@ -6,11 +6,9 @@ portions: 4
 prep_time: 20 min
 total_time: 45 min
 spiciness: 0
-description: "Boulettes de bœuf moelleuses au parmesan, dorées uniformément à l’air fryer pour un repas simple et convivial."
+description: Boulettes de bœuf moelleuses au parmesan, dorées uniformément à l’air fryer pour un repas simple et convivial.
 nutrition_profile: balanced
 tags: [air-fryer, bœuf, boulettes, familial]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-meatballs
-author: Samuel Goldsmith
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-boulettes-boeuf-parmesan.webp
@@ -20,14 +18,68 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/air-fryer-boulettes-boeuf-parmesan.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-boulettes-boeuf-parmesan.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Samuel Goldsmith
+source: https://www.bbcgoodfood.com/recipes/air-fryer-meatballs
 ---
-[Former les boulettes]
-- Mélanger la @viande hachée{500 g}, la @saucisse fumée{4 pièces, chair sortie du boyau}, l'@oignon{1/2 pièce, ciselé}, le @parmesan{50 g}, la @chapelure{50 g}, le @persil frais{1 poignée} et l'@œuf{1 pièce}.
-- Saler avec le @sel{1/2 c. à café}.
-- Poivrer avec le @poivre moulu{1/2 c. à café}.
+
+## Former les boulettes
+
+- [Former les boulettes] // cg:step=former-les-boulettes
+
+- Mélanger la @viande hachée{500 g}, la @saucisse fumée{}, l'@oignon{}, le @parmesan{50 g}, la @chapelure{50 g}, le @persil frais{} et l'@œuf{1 pièce}.
+
+- Saler avec le @sel{}.
+
+- Poivrer avec le @poivre moulu{}.
+
 - Former 20 à 25 boulettes.
-[Cuire]
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Placer les boulettes en une couche dans le #panier air fryer{} et cuire à ^{180 C} ~{12 min}, en les retournant à mi-cuisson.
+
 - Elles doivent être dorées et cuites à cœur.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "former-les-boulettes",
+      "ingredient": "saucisse fumée",
+      "raw": "4 pièces, chair sortie du boyau"
+    },
+    {
+      "step": "former-les-boulettes",
+      "ingredient": "oignon",
+      "raw": "1/2 pièce, ciselé"
+    },
+    {
+      "step": "former-les-boulettes",
+      "ingredient": "persil frais",
+      "raw": "1 poignée"
+    },
+    {
+      "step": "former-les-boulettes",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "former-les-boulettes",
+      "ingredient": "poivre moulu",
+      "raw": "1/2 c. à café"
+    }
+  ]
+}
+```

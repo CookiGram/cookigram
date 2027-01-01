@@ -5,40 +5,21 @@ date_modified: 2026-09-02
 portions: 4
 prep_time: 5 min
 total_time: 30 min
-description: Poulet mariné cuit à la vapeur, sauce tomate au lait de coco et riz basmati
-  en accompagnement.
+description: Poulet mariné cuit à la vapeur, sauce tomate au lait de coco et riz basmati en accompagnement.
 nutrition_profile: vitality
-tags:
-- volaille
-- curry
-- thermomix
-- rapide
-- riz
-source: https://cookidoo.fr/recipes/recipe/fr-Fr/r793102
-author: Vorwerk Home & Co. KmG
+tags: [volaille, curry, thermomix, rapide, riz]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM5, TM6 ou TM7
-  - Varoma avec plateau vapeur
-  - Casserole
-  - Saladier
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM5, TM6 ou TM7', Varoma avec plateau vapeur, Casserole, Saladier, Spatule, Couteau de chef, Planche à découper]
 scaling:
   enabled: false
-  reason: Quantités et enchaînement calibrés pour 4 portions avec cuisson simultanée
-    au Varoma et au panier cuisson.
+  reason: Quantités et enchaînement calibrés pour 4 portions avec cuisson simultanée au Varoma et au panier cuisson.
 spiciness: 2
 flavors:
   pairing: [poulet, curry, lait de coco, coriandre]
   notes: [épicé, lacté, chaud, aromatique]
-  harmony: "La rondeur enveloppante du lait de coco tempère le piquant des épices de curry et met en valeur le moelleux du poulet."
-  tips: "Ajouter la coriandre fraîche ciselée hors du feu au moment de servir pour préserver ses notes anisées vives."
+  harmony: La rondeur enveloppante du lait de coco tempère le piquant des épices de curry et met en valeur le moelleux du poulet.
+  tips: Ajouter la coriandre fraîche ciselée hors du feu au moment de servir pour préserver ses notes anisées vives.
 image: images/curry-poulet-express.jpg
 image_credit:
   author: CookiGram
@@ -49,38 +30,108 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/curry-poulet-express.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-Fr/r793102
 ---
 
-## Curry de poulet express
+## Mariner le poulet
 
-[Mariner le poulet]
-- Mélanger l'@huile d'olive{40 g}, 2 pincées du @sel{3 pincées au total}, le @poivre moulu{2 pincées} et 2 c. à café du @curry en poudre{3 c. à café au total} dans un récipient.
-- Ajouter les @filets de poulet{4, taillés en lanières}, enrober et laisser mariner ~{20 min} minimum.
+- [Mariner le poulet] // cg:step=mariner-le-poulet
 
-[Hacher les aromates]
-- Mettre l'@oignon{45 g} et le @gingembre{15 g, frais, facultatif} dans le #bol Thermomix{}.
+- Mélanger l'@huile d'olive{40 g}, 2 pincées du @sel{}, le @poivre moulu{} et 2 c. à café du @curry en poudre{} dans un récipient.
+
+- Ajouter les @filets de poulet{}, enrober et laisser mariner ~{20 min} minimum.
+
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre l'@oignon{45 g} et le @gingembre{} dans le #bol Thermomix{}.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
 
-[Faire revenir l'oignon]
+## Faire revenir l'oignon
+
+- [Faire revenir l'oignon] // cg:step=faire-revenir-l-oignon
+
 - Ajouter l'huile de la marinade dans le bol.
+
 - Faire revenir ~{4 min 50 s} à ^{120 C}, vitesse cuillère, sans gobelet doseur.
+
 - Pendant ce temps, répartir le poulet mariné dans le #Varoma{} et sur le #plateau vapeur{}.
 
-[Cuire la sauce et le poulet]
+## Cuire la sauce et le poulet
+
+- [Cuire la sauce et le poulet] // cg:step=cuire-la-sauce-et-le-poulet
+
 - Ajouter la @pulpe de tomate{270 g} dans le bol.
+
 - Ajouter l'@eau{160 g}.
+
 - Ajouter le reste du sel et du curry.
+
 - Installer l'ensemble Varoma et cuire ~{15 min} à ^{Varoma}, vitesse 1.
+
 - En parallèle, cuire le @riz basmati{240 g} dans une casserole comme indiqué sur son paquet.
 
-[Terminer la sauce]
+## Terminer la sauce
+
+- [Terminer la sauce] // cg:step=terminer-la-sauce
+
 - Retirer le Varoma et réserver le poulet.
+
 - Ajouter le @lait de coco{130 g} dans le bol.
+
 - Cuire ~{5 min} à ^{100 C}, vitesse 1.
 
-[Dresser et servir]
+## Dresser et servir
+
+- [Dresser et servir] // cg:step=dresser-et-servir
+
 - Napper le poulet de sauce au curry.
-- Servir avec le riz basmati et parsemer de @coriandre fraîche{1 branche, hachée}.
+
+- Servir avec le riz basmati et parsemer de @coriandre fraîche{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mariner-le-poulet",
+      "ingredient": "sel",
+      "raw": "3 pincées au total"
+    },
+    {
+      "step": "mariner-le-poulet",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "mariner-le-poulet",
+      "ingredient": "curry en poudre",
+      "raw": "3 c. à café au total"
+    },
+    {
+      "step": "mariner-le-poulet",
+      "ingredient": "filets de poulet",
+      "raw": "4, taillés en lanières"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "gingembre",
+      "raw": "15 g, frais, facultatif"
+    },
+    {
+      "step": "dresser-et-servir",
+      "ingredient": "coriandre fraîche",
+      "raw": "1 branche, hachée"
+    }
+  ]
+}
+```

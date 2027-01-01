@@ -29,24 +29,96 @@ image_generation:
   provider: OpenAI
   generated_at: "2026-12-06"
   prompt_file: image-prompts/gratin-dauphinois.md
+source_format: gram-hybrid-v1
 ---
-[Préparer le plat]
-- Préchauffer le #four{} à ^{180 C}.
-- Éplucher et laver les @pommes de terre{1,2 kg}.
-- Trancher les pommes de terre à 3 mm sans les rincer de nouveau.
-- Frotter le fond du #plat à gratin{} avec l'@ail{2 gousses, coupées}.
 
-[Précuire les pommes de terre]
-- Porter le @lait demi-écrémé{900 ml} à frémissement avec le @thym{1 branche} et le @laurier{1 feuille}.
-- Ajouter le @sel{6 pincées} et le @poivre moulu{6 tours}.
+## Préparer le plat
+
+- [Préparer le plat] // cg:step=preparer-le-plat
+
+- Préchauffer le #four{} à ^{180 C}.
+
+- Éplucher et laver les @pommes de terre{}.
+
+- Trancher les pommes de terre à 3 mm sans les rincer de nouveau.
+
+- Frotter le fond du #plat à gratin{} avec l'@ail{}.
+
+## Précuire les pommes de terre
+
+- [Précuire les pommes de terre] // cg:step=precuire-les-pommes-de-terre
+
+- Porter le @lait demi-écrémé{} à frémissement avec le @thym{} et le @laurier{}.
+
+- Ajouter le @sel{} et le @poivre moulu{}.
+
 - Ajouter les pommes de terre au lait chaud.
+
 - Cuire doucement ~{20 min}, jusqu'à ce que les tranches soient encore légèrement fermes.
 
-[Gratiner]
+## Gratiner
+
+- [Gratiner] // cg:step=gratiner
+
 - Disposer les pommes de terre dans le plat.
+
 - Retirer les aromates du lait.
-- Verser la @crème fraîche liquide{100 ml} sur les pommes de terre.
+
+- Verser la @crème fraîche liquide{} sur les pommes de terre.
+
 - Compléter avec le lait de cuisson jusqu'à affleurer la dernière couche.
+
 - Enfourner ~{35 min}, jusqu'à pommes tendres et dessus bien doré.
+
 - Laisser reposer ~{45 min}.
+
 - Servir chaud.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-plat",
+      "ingredient": "pommes de terre",
+      "raw": "1,2 kg"
+    },
+    {
+      "step": "preparer-le-plat",
+      "ingredient": "ail",
+      "raw": "2 gousses, coupées"
+    },
+    {
+      "step": "precuire-les-pommes-de-terre",
+      "ingredient": "lait demi-écrémé",
+      "raw": "900 ml"
+    },
+    {
+      "step": "precuire-les-pommes-de-terre",
+      "ingredient": "thym",
+      "raw": "1 branche"
+    },
+    {
+      "step": "precuire-les-pommes-de-terre",
+      "ingredient": "laurier",
+      "raw": "1 feuille"
+    },
+    {
+      "step": "precuire-les-pommes-de-terre",
+      "ingredient": "sel",
+      "raw": "6 pincées"
+    },
+    {
+      "step": "precuire-les-pommes-de-terre",
+      "ingredient": "poivre moulu",
+      "raw": "6 tours"
+    },
+    {
+      "step": "gratiner",
+      "ingredient": "crème fraîche liquide",
+      "raw": "100 ml"
+    }
+  ]
+}
+```

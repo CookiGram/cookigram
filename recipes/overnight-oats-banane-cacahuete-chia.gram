@@ -9,11 +9,7 @@ spiciness: 0
 description: Avoine fondante au yaourt grec, banane mûre et beurre de cacahuète, épaissie par le chia après une nuit au frais.
 nutrition_profile: vitality
 tags: [petit-déjeuner, sans cuisson, végétarien, rapide]
-source: https://cleananddelicious.com/peanut-butter-banana-overnight-oats/
-author: Dani Spies
-required_equipment:
-  - Bol
-  - Pot hermétique individuel
+required_equipment: [Bol, Pot hermétique individuel]
 scaling:
   enabled: true
   min_portions: 1
@@ -23,8 +19,8 @@ scaling:
 flavors:
   pairing: [banane, beurre de cacahuète, yaourt grec, graines de chia]
   notes: [crémeux, doux, toasté]
-  harmony: "La banane mûre hydrate et adoucit l'avoine, tandis que le beurre de cacahuète souligne la rondeur du yaourt grec."
-  tips: "Écraser la banane dans la base pour obtenir une texture crémeuse sans ajouter de lait."
+  harmony: La banane mûre hydrate et adoucit l'avoine, tandis que le beurre de cacahuète souligne la rondeur du yaourt grec.
+  tips: Écraser la banane dans la base pour obtenir une texture crémeuse sans ajouter de lait.
 conservation:
   fridge_days: 3
   freezable: false
@@ -38,30 +34,82 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: Image Generation
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/overnight-oats-banane-cacahuete-chia.md
+source_format: gram-hybrid-v1
+author: Dani Spies
+source: https://cleananddelicious.com/peanut-butter-banana-overnight-oats/
 ---
 
-## Overnight oats banane, cacahuète & chia
+## Écraser la banane
 
-[Écraser la banane]
-- Écraser la @banane{90 g, très mûre et sans peau} à la fourchette dans un #bol{} jusqu'à obtenir une purée légèrement grumeleuse.
+- [Écraser la banane] // cg:step=ecraser-la-banane
 
-[Former la base crémeuse]
+- Écraser la @banane{} à la fourchette dans un #bol{} jusqu'à obtenir une purée légèrement grumeleuse.
+
+## Former la base crémeuse
+
+- [Former la base crémeuse] // cg:step=former-la-base-cremeuse
+
 - Ajouter @yaourt grec{150 g}.
+
 - Ajouter @beurre de cacahuète{15 g}.
-- Ajouter @cannelle{1/2 c. à café}.
-- Ajouter @sel{1 pincée}.
+
+- Ajouter @cannelle{}.
+
+- Ajouter @sel{}.
+
 - Mélanger jusqu'à homogénéité.
 
-[Hydrater l'avoine et le chia]
+## Hydrater l'avoine et le chia
+
+- [Hydrater l'avoine et le chia] // cg:step=hydrater-l-avoine-et-le-chia
+
 - Incorporer les @flocons d'avoine{50 g} et les @graines de chia{9 g}; remuer jusqu'à ce qu'il ne reste plus de flocons secs.
 
-[Mettre en pot]
+## Mettre en pot
+
+- [Mettre en pot] // cg:step=mettre-en-pot
+
 - Transvaser la préparation dans un #pot hermétique{} individuel et fermer soigneusement.
 
-[Laisser épaissir au frais]
+## Laisser épaissir au frais
+
+- [Laisser épaissir au frais] // cg:step=laisser-epaissir-au-frais
+
 - Réfrigérer ~{6 h} minimum ; l'avoine doit être souple et le chia doit avoir épaissi la crème avant le service.
 
-[Ajouter le topping facultatif]
-- Ajouter la @banane{10 g, fraîche et en rondelles, facultatif} au moment de manger.
+## Ajouter le topping facultatif
+
+- [Ajouter le topping facultatif] // cg:step=ajouter-le-topping-facultatif
+
+- Ajouter la @banane{} au moment de manger.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "ecraser-la-banane",
+      "ingredient": "banane",
+      "raw": "90 g, très mûre et sans peau"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "cannelle",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "ajouter-le-topping-facultatif",
+      "ingredient": "banane",
+      "raw": "10 g, fraîche et en rondelles, facultatif"
+    }
+  ]
+}
+```

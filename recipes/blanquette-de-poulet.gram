@@ -2,23 +2,15 @@
 title: Blanquette de poulet
 date_published: 2026-09-01
 date_modified: 2026-09-15
-description: "Émincés de poulet fondants mijotés aux carottes et champignons, nappés d'une sauce veloutée à la crème et au citron."
+description: Émincés de poulet fondants mijotés aux carottes et champignons, nappés d'une sauce veloutée à la crème et au citron.
 nutrition_profile: balanced
 portions: 4
 prep_time: 15 min
 total_time: 45 min
 tags: [volaille, mijoté, traditionnel, thermomix, réconfort, carotte, champignons]
-source: https://www.cookomix.com/recettes/blanquette-de-poulet-thermomix/
-author: Pierrette
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Panier cuisson
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Plat de service
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Panier cuisson, Spatule, Couteau de chef, Planche à découper, Plat de service]
 scaling:
   enabled: false
   reason: Émulsion de la sauce et volume du bol calibrés pour 4 portions au Thermomix.
@@ -32,42 +24,131 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/blanquette-de-poulet.md
+source_format: gram-hybrid-v1
+author: Pierrette
+source: https://www.cookomix.com/recettes/blanquette-de-poulet-thermomix/
 ---
 
-## Blanquette de poulet
+## Hacher les échalotes
 
-[Hacher les échalotes]
-- Mettre les @échalotes{2 pièces, épluchées et coupées en deux} dans le #bol Thermomix{}.
+- [Hacher les échalotes] // cg:step=hacher-les-echalotes
+
+- Mettre les @échalotes{} dans le #bol Thermomix{}.
+
 - Poser le couvercle avec le #gobelet doseur{}.
+
 - Hacher ~{5 s} à vitesse 5 pour obtenir un émincé fin.
+
 - Racler les parois du bol à l'aide de la #spatule{} pour recentrer les échalotes au fond.
 
-[Faire suer les carottes]
-- Ajouter @carottes{3 pièces, épluchées et en rondelles de 5 mm}.
-- Ajouter @huile d'olive{1 c. à soupe}.
+## Faire suer les carottes
+
+- [Faire suer les carottes] // cg:step=faire-suer-les-carottes
+
+- Ajouter @carottes{}.
+
+- Ajouter @huile d'olive{}.
+
 - Faire suer ~{5 min} à ^{Varoma}, sens inverse et vitesse 1 sans le gobelet doseur, jusqu'à ce que les carottes s'assouplissent et que les échalotes soient bien translucides.
 
-[Cuire le poulet et les légumes]
-- Ajouter les @escalopes de poulet{500 g, coupées en dés de 3 cm} et les @champignons de Paris{200 g, en lamelles}.
+## Cuire le poulet et les légumes
+
+- [Cuire le poulet et les légumes] // cg:step=cuire-le-poulet-et-les-legumes
+
+- Ajouter les @escalopes de poulet{} et les @champignons de Paris{}.
+
 - Verser l'@eau{380 g} et le @vin blanc{100 g}.
+
 - Émietter les @cubes de bouillon de volaille{2 pièces} et déposer le @bouquet garni{1 pièce}.
-- Ajouter le @sel{1 pincée} et le @poivre{1 pincée}.
+
+- Ajouter le @sel{} et le @poivre{}.
+
 - Poser le #panier cuisson{} sur le couvercle à la place du gobelet doseur pour favoriser l'évaporation sans risquer de projections.
+
 - Cuire ~{20 min} à ^{100 C}, sens inverse et vitesse cuillère, jusqu'à ce que la viande soit tendre et le bouillon parfumé.
 
-[Épaissir la sauce veloutée]
+## Épaissir la sauce veloutée
+
+- [Épaissir la sauce veloutée] // cg:step=epaissir-la-sauce-veloutee
+
 - Retirer le bouquet garni.
+
 - Filtrer le bouillon à l'aide du panier cuisson et réserver la viande, les carottes et les champignons au chaud dans un plat de service.
+
 - Verser 300 g du bouillon réservé dans le bol.
-- Ajouter le @beurre doux{40 g, coupé en morceaux} et la @farine{40 g}.
+
+- Ajouter le @beurre doux{} et la @farine{40 g}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Cuire ~{5 min} à ^{90 C} et vitesse 4, jusqu'à ce que la sauce épaississe en un velouté bien lisse et sans grumeaux.
 
-[Crémer et napper]
-- Ajouter la @crème fraîche épaisse{1 c. à soupe}.
+## Crémer et napper
+
+- [Crémer et napper] // cg:step=cremer-et-napper
+
+- Ajouter la @crème fraîche épaisse{}.
+
 - Poser le couvercle avec le gobelet doseur.
+
 - Mélanger ~{1 min} à vitesse 3 pour lier la sauce et lui donner une texture satinée.
+
 - Napper généreusement le poulet et les légumes réservés avec la sauce veloutée.
+
 - Servir bien chaud, accompagné d'un riz blanc ou de tagliatelles fraîches.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-les-echalotes",
+      "ingredient": "échalotes",
+      "raw": "2 pièces, épluchées et coupées en deux"
+    },
+    {
+      "step": "faire-suer-les-carottes",
+      "ingredient": "carottes",
+      "raw": "3 pièces, épluchées et en rondelles de 5 mm"
+    },
+    {
+      "step": "faire-suer-les-carottes",
+      "ingredient": "huile d'olive",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "cuire-le-poulet-et-les-legumes",
+      "ingredient": "escalopes de poulet",
+      "raw": "500 g, coupées en dés de 3 cm"
+    },
+    {
+      "step": "cuire-le-poulet-et-les-legumes",
+      "ingredient": "champignons de Paris",
+      "raw": "200 g, en lamelles"
+    },
+    {
+      "step": "cuire-le-poulet-et-les-legumes",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "cuire-le-poulet-et-les-legumes",
+      "ingredient": "poivre",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "epaissir-la-sauce-veloutee",
+      "ingredient": "beurre doux",
+      "raw": "40 g, coupé en morceaux"
+    },
+    {
+      "step": "cremer-et-napper",
+      "ingredient": "crème fraîche épaisse",
+      "raw": "1 c. à soupe"
+    }
+  ]
+}
+```

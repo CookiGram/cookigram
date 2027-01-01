@@ -6,14 +6,10 @@ portions: 4
 prep_time: 5 min
 total_time: 25 min
 spiciness: 0
-description: "Une méthode fiable par absorption pour obtenir un riz blanc long léger, séparé et prêt à accompagner tous les plats."
+description: Une méthode fiable par absorption pour obtenir un riz blanc long léger, séparé et prêt à accompagner tous les plats.
 nutrition_profile: balanced
 tags: [riz, accompagnement, casserole, bases]
-source: https://www.bbcgoodfood.com/howto/guide/how-make-sticky-rice
-author: Good Food team
-required_equipment:
-  - Casserole avec couvercle
-  - Passoire fine
+required_equipment: [Casserole avec couvercle, Passoire fine]
 scaling:
   enabled: true
   min: 2
@@ -32,22 +28,49 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-blanc-long-casserole.md
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/howto/guide/how-make-sticky-rice
 ---
 
-[Rincer et mesurer]
+## Rincer et mesurer
+
+- [Rincer et mesurer] // cg:step=rincer-et-mesurer
+
 - Rincer le @riz-long-blanc{300 g} dans une #passoire fine{} jusqu'à ce que l'eau soit presque claire.
+
 - Égoutter le riz.
+
 - Verser le riz dans la #casserole{}.
+
 - Ajouter l'@eau{600 g}.
+
 - Ajouter le @sel{4 g}.
 
-[Cuire par absorption]
+## Cuire par absorption
+
+- [Cuire par absorption] // cg:step=cuire-par-absorption
+
 - Porter l'eau à frémissement.
+
 - Couvrir la casserole.
+
 - Cuire à feu très doux ~{10 min} sans soulever le couvercle.
+
 - Couper le feu.
+
 - Laisser reposer à couvert ~{10 min}; l'eau doit être absorbée et les grains tendres.
+
 - Égrainer le riz à la fourchette.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

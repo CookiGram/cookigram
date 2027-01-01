@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 50 min
 spiciness: 0
-description: "Poulet doré et riz moelleux cuits dans une seule poêle, avec poireaux et légumes pour un dîner familial complet."
+description: Poulet doré et riz moelleux cuits dans une seule poêle, avec poireaux et légumes pour un dîner familial complet.
 nutrition_profile: balanced
 tags: [one-pot, poulet, riz, familial]
-source: https://www.bbcgoodfood.com/recipes/one-pot-chicken-rice
-author: Sara Buenfeld
 image: images/one-pot-poulet-riz-legumes.webp
 image_credit:
   author: CookiGram
@@ -21,35 +19,129 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/one-pot-poulet-riz-legumes.md
-scaling: {enabled: true, min: 2, max: 6, step: 1}
-flavors: {pairing: [poulet, riz, poireau, paprika fumé], notes: [réconfortant, parfumé, familial], harmony: "Le riz absorbe les sucs du poulet et le bouillon arrondit les légumes."}
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+flavors:
+  pairing: [poulet, riz, poireau, paprika fumé]
+  notes: [réconfortant, parfumé, familial]
+  harmony: Le riz absorbe les sucs du poulet et le bouillon arrondit les légumes.
+source_format: gram-hybrid-v1
+author: Sara Buenfeld
+source: https://www.bbcgoodfood.com/recipes/one-pot-chicken-rice
 ---
-[Assaisonner le poulet]
-- Mettre le @paprika fumé{1 c. à soupe} dans un récipient.
-- Ajouter la @coriandre moulue{1 c. à soupe}.
-- Ajouter l'@ail{2 gousses, râpées}.
-- Ajouter l'@huile végétale{2 c. à café}.
+
+## Assaisonner le poulet
+
+- [Assaisonner le poulet] // cg:step=assaisonner-le-poulet
+
+- Mettre le @paprika fumé{} dans un récipient.
+
+- Ajouter la @coriandre moulue{}.
+
+- Ajouter l'@ail{}.
+
+- Ajouter l'@huile végétale{}.
+
 - Mélanger.
-- Enrober les @cuisses de poulet{600 g, désossées et sans peau}.
-[Dorer]
+
+- Enrober les @cuisses de poulet{}.
+
+## Dorer
+
+- [Dorer] // cg:step=dorer
+
 - Chauffer une #poêle profonde{}.
+
 - Dorer le poulet ~{5 min}.
+
 - Réserver.
-[Cuire le riz]
+
+## Cuire le riz
+
+- [Cuire le riz] // cg:step=cuire-le-riz
+
 - Verser le @bouillon de légumes{700 ml}.
+
 - Ajouter le @riz brun{250 g}.
-- Ajouter les @poireaux{320 g, émincés}.
-- Ajouter l'@origan{1 c. à café}.
-- Ajouter le @laurier{2 feuilles}.
+
+- Ajouter les @poireaux{}.
+
+- Ajouter l'@origan{}.
+
+- Ajouter le @laurier{}.
+
 - Déposer le poulet dessus.
+
 - Couvrir.
+
 - Mijoter ~{20 min}; le riz doit être tendre et le poulet cuit à cœur.
-[Ajouter les légumes]
+
+## Ajouter les légumes
+
+- [Ajouter les légumes] // cg:step=ajouter-les-legumes
+
 - Ajouter les @légumes surgelés{320 g}.
+
 - Couvrir.
+
 - Poursuivre la cuisson ~{5 min}.
+
 - Couper le feu.
+
 - Laisser reposer ~{5 min}.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "assaisonner-le-poulet",
+      "ingredient": "paprika fumé",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "assaisonner-le-poulet",
+      "ingredient": "coriandre moulue",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "assaisonner-le-poulet",
+      "ingredient": "ail",
+      "raw": "2 gousses, râpées"
+    },
+    {
+      "step": "assaisonner-le-poulet",
+      "ingredient": "huile végétale",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "assaisonner-le-poulet",
+      "ingredient": "cuisses de poulet",
+      "raw": "600 g, désossées et sans peau"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "poireaux",
+      "raw": "320 g, émincés"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "origan",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-le-riz",
+      "ingredient": "laurier",
+      "raw": "2 feuilles"
+    }
+  ]
+}
+```

@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 40 min
 spiciness: 0
-description: "Pommes de terre dorées et croustillantes à l’extérieur, fondantes au centre, parfumées au romarin frais."
+description: Pommes de terre dorées et croustillantes à l’extérieur, fondantes au centre, parfumées au romarin frais.
 nutrition_profile: vitality
 tags: [air-fryer, pomme-de-terre, accompagnement, romarin]
-source: https://www.bbcgoodfood.com/recipes/air-fryer-roast-potatoes
-author: Good Food team
 appliances:
   air_fryer: [standard]
 image: images/air-fryer-pommes-terre-romarin.webp
@@ -18,15 +16,65 @@ image_credit:
   author: CookiGram
   source: https://github.com/PierreCsn/cookigram
   license: Illustration générée pour CookiGram
-image_generation: {prompt_file: image-prompts/air-fryer-pommes-terre-romarin.md}
-scaling: {enabled: true, min: 2, max: 6, step: 1}
+image_generation:
+  prompt_file: image-prompts/air-fryer-pommes-terre-romarin.md
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/recipes/air-fryer-roast-potatoes
 ---
-[Assaisonner]
-- Mettre les @pommes de terre{800 g, en quartiers} dans un récipient.
-- Ajouter l'@huile d'olive{2 c. à soupe}.
-- Ajouter le @romarin{2 brins}.
-- Ajouter le @sel{1 c. à café}.
+
+## Assaisonner
+
+- [Assaisonner] // cg:step=assaisonner
+
+- Mettre les @pommes de terre{} dans un récipient.
+
+- Ajouter l'@huile d'olive{}.
+
+- Ajouter le @romarin{}.
+
+- Ajouter le @sel{}.
+
 - Mélanger pour enrober les pommes de terre.
-[Cuire]
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Étaler dans le #panier air fryer{} et cuire à ^{200 C} ~{30 min}, en secouant à plusieurs reprises.
+
 - Les pommes de terre doivent être croustillantes et traversées facilement par la pointe d'un couteau.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "assaisonner",
+      "ingredient": "pommes de terre",
+      "raw": "800 g, en quartiers"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "romarin",
+      "raw": "2 brins"
+    },
+    {
+      "step": "assaisonner",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    }
+  ]
+}
+```

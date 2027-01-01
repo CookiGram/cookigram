@@ -9,27 +9,18 @@ spiciness: 0
 description: Génoise légère au cacao, chantilly vanillée, cerises et sirop au kirsch montés en un gâteau généreux.
 nutrition_profile: pleasure
 tags: [dessert, gâteau, chocolat, cerises, pâtisserie, fête]
-source: https://www.mesinspirationsculinaires.com/article-recette-foret-noire-de-cyril-lignac.html
-author: Samar
 scaling:
   enabled: false
   reason: Les quantités sont calibrées pour une génoise à découper en trois disques ; adapter le diamètre du moule et la cuisson demande un recalibrage.
 flavors:
   pairing: [chocolat, cerises, crème, kirsch]
   notes: [chocolaté, fruité, aérien]
-  harmony: "Le cacao amer et le kirsch donnent de la profondeur aux cerises acidulées, tandis que la chantilly apporte une finition légère."
-  tips: "Refroidir complètement la génoise avant de la trancher et garder la crème ainsi que les fouets très froids pour réussir la chantilly."
+  harmony: Le cacao amer et le kirsch donnent de la profondeur aux cerises acidulées, tandis que la chantilly apporte une finition légère.
+  tips: Refroidir complètement la génoise avant de la trancher et garder la crème ainsi que les fouets très froids pour réussir la chantilly.
 conservation:
   fridge_days: 2
   freezable: false
-required_equipment:
-  - Moule à gâteau de 20 cm
-  - Saladier résistant à la chaleur pour bain-marie
-  - Batteur électrique
-  - Spatule souple
-  - Fouet
-  - Poche à douille
-  - Grille de refroidissement
+required_equipment: [Moule à gâteau de 20 cm, Saladier résistant à la chaleur pour bain-marie, Batteur électrique, Spatule souple, Fouet, Poche à douille, Grille de refroidissement]
 image: images/foret-noire-cyril-lignac.jpg
 image_credit:
   author: CookiGram
@@ -40,51 +31,129 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/foret-noire-cyril-lignac.md
+source_format: gram-hybrid-v1
+author: Samar
+source: https://www.mesinspirationsculinaires.com/article-recette-foret-noire-de-cyril-lignac.html
 ---
 
-## Forêt-noire façon Cyril Lignac
+## Préparer la génoise au cacao
 
-[Préparer la génoise au cacao]
+- [Préparer la génoise au cacao] // cg:step=preparer-la-genoise-au-cacao
+
 - Préchauffer le #four{} à ^{180 C}.
+
 - Fouetter les @œufs{6 pièces} avec le @sucre{170 g} au-dessus d'un #bain-marie{} pendant ~{5 min}, jusqu'à ce que le mélange triple de volume.
+
 - Retirer du bain-marie et continuer à fouetter ~{5 min} pour obtenir une mousse légère.
-- Faire fondre le @beurre doux{30 g, fondu puis tiédi}.
+
+- Faire fondre le @beurre doux{}.
+
 - Le laisser tiédir.
-- Tamiser la @farine{130 g}, le @cacao amer{40 g} et le @sel{1 pincée}.
+
+- Tamiser la @farine{130 g}, le @cacao amer{40 g} et le @sel{}.
+
 - Les incorporer délicatement à la spatule avec le beurre fondu.
 
-[Cuire et refroidir la génoise]
+## Cuire et refroidir la génoise
+
+- [Cuire et refroidir la génoise] // cg:step=cuire-et-refroidir-la-genoise
+
 - Beurrer et fariner un #moule à gâteau{} de 20 cm.
+
 - Y verser la pâte.
+
 - Cuire ~{30 min} à ^{180 C}, jusqu'à ce qu'une lame ressorte sèche.
+
 - Laisser refroidir complètement sur une #grille de refroidissement{}.
+
 - Démouler.
 
-[Refroidir le matériel de la chantilly]
+## Refroidir le matériel de la chantilly
+
+- [Refroidir le matériel de la chantilly] // cg:step=refroidir-le-materiel-de-la-chantilly
+
 - Placer la @crème liquide{500 ml} et les fouets du #batteur{} au congélateur ~{15 min}.
 
-[Monter la chantilly vanillée]
+## Monter la chantilly vanillée
+
+- [Monter la chantilly vanillée] // cg:step=monter-la-chantilly-vanillee
+
 - Fendre la @gousse de vanille{1 pièce} et gratter les graines.
+
 - Fouetter la crème froide avec le @sucre glace{100 g} et les graines de vanille jusqu'à obtenir une chantilly ferme, sans la faire grainer.
 
-[Préparer le sirop]
-- Porter à ébullition le @sucre{100 g} et l'@eau{150 ml} dans une #casserole{}.
-- Retirer du feu et laisser refroidir.
-- Ajouter le @kirsch{20 ml, ou sirop de cerise sans alcool}.
+## Préparer le sirop
 
-[Découper et imbiber]
+- [Préparer le sirop] // cg:step=preparer-le-sirop
+
+- Porter à ébullition le @sucre{100 g} et l'@eau{150 ml} dans une #casserole{}.
+
+- Retirer du feu et laisser refroidir.
+
+- Ajouter le @kirsch{}.
+
+## Découper et imbiber
+
+- [Découper et imbiber] // cg:step=decouper-et-imbiber
+
 - Découper la génoise refroidie en trois disques réguliers.
+
 - Poser le premier disque sur le plat de service et l'imbiber de sirop au pinceau.
 
-[Garnir les étages]
+## Garnir les étages
+
+- [Garnir les étages] // cg:step=garnir-les-etages
+
 - Étaler une couche de chantilly à la #spatule{} ou à la #poche à douille{}.
-- Répartir les @cerises{80 g, dénoyautées et coupées en deux}.
+
+- Répartir les @cerises{}.
+
 - Poser le deuxième disque, l'imbiber et recommencer avec la chantilly et les cerises.
+
 - Poser le dernier disque côté imbibé contre la garniture.
 
-[Recouvrir et réserver]
+## Recouvrir et réserver
+
+- [Recouvrir et réserver] // cg:step=recouvrir-et-reserver
+
 - Recouvrir entièrement le gâteau avec le reste de chantilly et lisser le dessus ainsi que les côtés.
-- Décorer avec des @copeaux de chocolat{quantité suffisante} et quelques cerises.
+
+- Décorer avec des @copeaux de chocolat{} et quelques cerises.
+
 - Réserver au réfrigérateur jusqu'au moment de servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-genoise-au-cacao",
+      "ingredient": "beurre doux",
+      "raw": "30 g, fondu puis tiédi"
+    },
+    {
+      "step": "preparer-la-genoise-au-cacao",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "preparer-le-sirop",
+      "ingredient": "kirsch",
+      "raw": "20 ml, ou sirop de cerise sans alcool"
+    },
+    {
+      "step": "garnir-les-etages",
+      "ingredient": "cerises",
+      "raw": "80 g, dénoyautées et coupées en deux"
+    },
+    {
+      "step": "recouvrir-et-reserver",
+      "ingredient": "copeaux de chocolat",
+      "raw": "quantité suffisante"
+    }
+  ]
+}
+```

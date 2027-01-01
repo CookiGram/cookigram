@@ -6,16 +6,12 @@ portions: 4
 prep_time: 5 min
 total_time: 45 min
 spiciness: 0
-description: "Une cuisson au four simple et régulière pour un riz basmati gonflé, parfumé et parfaitement séparé des grains."
+description: Une cuisson au four simple et régulière pour un riz basmati gonflé, parfumé et parfaitement séparé des grains.
 nutrition_profile: balanced
 tags: [riz, basmati, four, accompagnement]
-source: https://www.bbcgoodfood.com/howto/guide/how-make-sticky-rice
-author: Good Food team
 appliances:
   four: [standard, convection, chaleur-tournante]
-required_equipment:
-  - Plat allant au four avec couvercle
-  - Passoire fine
+required_equipment: [Plat allant au four avec couvercle, Passoire fine]
 scaling:
   enabled: true
   min: 2
@@ -31,24 +27,53 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-basmati-au-four.md
+source_format: gram-hybrid-v1
+author: Good Food team
+source: https://www.bbcgoodfood.com/howto/guide/how-make-sticky-rice
 ---
 
-[Préchauffer et rincer]
+## Préchauffer et rincer
+
+- [Préchauffer et rincer] // cg:step=prechauffer-et-rincer
+
 - Préchauffer le #four{} à ^{180 C}.
+
 - Rincer le @riz basmati{300 g} dans une #passoire fine{}.
+
 - Égoutter le riz.
 
-[Enfourner]
+## Enfourner
+
+- [Enfourner] // cg:step=enfourner
+
 - Déposer le riz dans le #plat allant au four{}.
+
 - Ajouter l'@eau{600 g}.
+
 - Ajouter le @sel{4 g}.
+
 - Couvrir hermétiquement.
+
 - Cuire ~{35 min}; le liquide doit être absorbé.
 
-[Reposer et égrainer]
+## Reposer et égrainer
+
+- [Reposer et égrainer] // cg:step=reposer-et-egrainer
+
 - Sortir le plat.
+
 - Laisser reposer fermé ~{5 min}.
+
 - Égrainer le riz à la fourchette.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

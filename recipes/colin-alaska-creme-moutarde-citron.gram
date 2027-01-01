@@ -9,8 +9,6 @@ spiciness: 0
 description: Filets de colin au four nappés d'une crème citronnée à la moutarde, avec oignon fondant et persil frais.
 nutrition_profile: balanced
 tags: [poisson, colin, citron, moutarde, four, rapide]
-source: https://www.mesrecettes.leclerc/sites/default/files/leclerc-recettes/pdf/filets-de-colin-et-crme-lgre-au-citron.pdf
-author: E.Leclerc
 scaling:
   enabled: true
   min_portions: 2
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [colin d'Alaska, citron, moutarde, crème]
   notes: [crémeux, acidulé, doux]
-  harmony: "La moutarde soutient la douceur de la crème et le citron apporte la vivacité nécessaire au poisson blanc."
-  tips: "Verser la crème chaude juste avant le service pour conserver une sauce lisse et bien brillante."
+  harmony: La moutarde soutient la douceur de la crème et le citron apporte la vivacité nécessaire au poisson blanc.
+  tips: Verser la crème chaude juste avant le service pour conserver une sauce lisse et bien brillante.
 conservation:
   fridge_days: 2
   freezable: false
@@ -35,34 +33,90 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/colin-alaska-creme-moutarde-citron.md
+source_format: gram-hybrid-v1
+author: E.Leclerc
+source: https://www.mesrecettes.leclerc/sites/default/files/leclerc-recettes/pdf/filets-de-colin-et-crme-lgre-au-citron.pdf
 ---
 
-## Colin d'Alaska à la crème de moutarde et citron
+## Préparer le four
 
-[Préparer le four]
+- [Préparer le four] // cg:step=preparer-le-four
+
 - Préchauffer le #four{} à ^{180 C}.
+
 - Huiler légèrement un #plat à four{} avec l'@huile d'olive{15 ml}.
 
-[Installer le poisson]
-- Déposer les @filets de poisson{4 pièces, colin d'Alaska surgelé décongelé} dans le plat.
+## Installer le poisson
+
+- [Installer le poisson] // cg:step=installer-le-poisson
+
+- Déposer les @filets de poisson{} dans le plat.
+
 - Émincer l'@oignon{100 g}.
-- Le répartir sur les filets avec le @persil frais{1 c. à soupe, haché}.
+
+- Le répartir sur les filets avec le @persil frais{}.
+
 - Déposer les rondelles de @citron{1 pièce} sur le poisson.
 
-[Cuire les filets]
+## Cuire les filets
+
+- [Cuire les filets] // cg:step=cuire-les-filets
+
 - Enfourner ~{20 min}, jusqu'à ce que la chair soit opaque et se détache facilement.
 
-[Préparer la crème]
+## Préparer la crème
+
+- [Préparer la crème] // cg:step=preparer-la-creme
+
 - Faire fondre le @beurre doux{15 g} dans une #casserole{}.
+
 - Ajouter le jus du @citron{1 pièce}.
+
 - Ajouter la @crème fraîche liquide{100 ml}.
+
 - Ajouter la @moutarde de Dijon{15 g}.
-- Ajouter le @sel{1/2 c. à café}.
-- Ajouter le @poivre moulu{2 pincées}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Mélanger doucement jusqu'à obtenir une sauce chaude et homogène.
 
-[Napper et servir]
+## Napper et servir
+
+- [Napper et servir] // cg:step=napper-et-servir
+
 - Retirer les rondelles de citron si elles sont trop amères.
+
 - Napper les filets avec la crème et servir aussitôt.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "installer-le-poisson",
+      "ingredient": "filets de poisson",
+      "raw": "4 pièces, colin d'Alaska surgelé décongelé"
+    },
+    {
+      "step": "installer-le-poisson",
+      "ingredient": "persil frais",
+      "raw": "1 c. à soupe, haché"
+    },
+    {
+      "step": "preparer-la-creme",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "preparer-la-creme",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

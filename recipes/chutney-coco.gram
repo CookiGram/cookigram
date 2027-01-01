@@ -6,26 +6,16 @@ portions: 8
 prep_time: 5 min
 total_time: 10 min
 spiciness: 2
-description: "Chutney crémeux à la noix de coco fraîche et aux cacahuètes, couronné d'un tadka croustillant à la poêle."
+description: Chutney crémeux à la noix de coco fraîche et aux cacahuètes, couronné d'un tadka croustillant à la poêle.
 nutrition_profile: pleasure
 tags: [chutney, noix de coco, thermomix, inde, condiment, végétarien]
 source: https://cookidoo.fr/recipes/recipe/fr-fr/r132144
 author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Petite poêle
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Petite poêle]
 scaling:
   enabled: true
   min_portions: 4
@@ -35,12 +25,12 @@ scaling:
 flavors:
   pairing: [noix de coco, cacahuète, curry, cumin]
   notes: [crémeux, grillé, parfumé]
-  harmony: "Le tadka chaud aux épices torréfiées réveille la douceur crémeuse de la coco et de la cacahuète."
-  tips: "Le tadka source demande 120 °C au bol, incompatible TM31 : il est adapté à la petite poêle, durées équivalentes."
+  harmony: Le tadka chaud aux épices torréfiées réveille la douceur crémeuse de la coco et de la cacahuète.
+  tips: 'Le tadka source demande 120 °C au bol, incompatible TM31 : il est adapté à la petite poêle, durées équivalentes.'
 conservation:
   fridge_days: 3
   freezable: false
-  reheat: "À servir frais ; ne pas réchauffer."
+  reheat: À servir frais ; ne pas réchauffer.
 image: images/chutney-coco.webp
 image_credit:
   author: CookiGram
@@ -51,28 +41,114 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/chutney-coco.md
+source_format: gram-hybrid-v1
 ---
-[Mise en place]
-- Parer les @piments verts{3 longs frais, en deux}.
-- Couper les piments en deux.
-- Effeuiller la @coriandre fraîche{5 brins de tiges et feuilles}.
 
-[Mixage]
-- Mettre la @noix de coco{115 g de chair fraîche} dans le bol.
+## Mise en place
+
+- [Mise en place] // cg:step=mise-en-place
+
+- Parer les @piments verts{}.
+
+- Couper les piments en deux.
+
+- Effeuiller la @coriandre fraîche{}.
+
+## Mixage
+
+- [Mixage] // cg:step=mixage
+
+- Mettre la @noix de coco{} dans le bol.
+
 - Ajouter la @farine de pois chiches{50 g}.
-- Ajouter les @cacahuètes{50 g crues non salées}.
+
+- Ajouter les @cacahuètes{}.
+
 - Ajouter les piments parés.
-- Ajouter la @pâte d'ail{0,5 c. à café}.
+
+- Ajouter la @pâte d'ail{}.
+
 - Ajouter la coriandre effeuillée.
-- Ajouter le @sel{0,5 c. à café}.
+
+- Ajouter le @sel{}.
+
 - Mixer ~{1 min} à vitesse 8 : la pâte est homogène.
 
-[Tadka]
-- Chauffer le @ghee{1 c. à soupe} dans une petite #poêle{} sur feu moyen.
-- Ajouter la @moutarde noire{0,5 c. à café de graines}.
-- Ajouter le @cumin{1 c. à café de graines}.
+## Tadka
+
+- [Tadka] // cg:step=tadka
+
+- Chauffer le @ghee{} dans une petite #poêle{} sur feu moyen.
+
+- Ajouter la @moutarde noire{}.
+
+- Ajouter le @cumin{}.
+
 - Laisser crépiter ~{30 s} : les graines éclatent et embaument.
-- Ajouter les @feuilles de curry{15 fraîches} et poursuivre ~{30 s} : elles sont croustillantes.
+
+- Ajouter les @feuilles de curry{} et poursuivre ~{30 s} : elles sont croustillantes.
+
 - Verser le tadka brûlant sur la pâte de coco.
+
 - Mélanger.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mise-en-place",
+      "ingredient": "piments verts",
+      "raw": "3 longs frais, en deux"
+    },
+    {
+      "step": "mise-en-place",
+      "ingredient": "coriandre fraîche",
+      "raw": "5 brins de tiges et feuilles"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "noix de coco",
+      "raw": "115 g de chair fraîche"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "cacahuètes",
+      "raw": "50 g crues non salées"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "pâte d'ail",
+      "raw": "0,5 c. à café"
+    },
+    {
+      "step": "mixage",
+      "ingredient": "sel",
+      "raw": "0,5 c. à café"
+    },
+    {
+      "step": "tadka",
+      "ingredient": "ghee",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "tadka",
+      "ingredient": "moutarde noire",
+      "raw": "0,5 c. à café de graines"
+    },
+    {
+      "step": "tadka",
+      "ingredient": "cumin",
+      "raw": "1 c. à café de graines"
+    },
+    {
+      "step": "tadka",
+      "ingredient": "feuilles de curry",
+      "raw": "15 fraîches"
+    }
+  ]
+}
+```

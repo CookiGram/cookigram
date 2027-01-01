@@ -9,16 +9,14 @@ spiciness: 2
 description: Colin d'Alaska nappé d'un curry thaï coco relevé, servi avec pois gourmands croquants et riz parfumé.
 nutrition_profile: balanced
 tags: [poisson, colin, curry-thaï, lait-de-coco, pois-gourmands, riz]
-source: https://www.delhaize.lu/fr/recettes/single/curry-thai-au-poisson-et-pois-gourmands
-author: Non spécifié
 scaling:
   enabled: false
   reason: Les proportions de curry, de liquide et de pois gourmands sont calibrées pour un wok de quatre portions.
 flavors:
   pairing: [colin d'Alaska, curry vert, lait de coco, pois gourmands]
   notes: [épicé, coco, croquant]
-  harmony: "Le curry vert et la sauce de poisson donnent du relief au coco, tandis que les pois gourmands gardent leur croquant."
-  tips: "Décongeler le poisson et les pois gourmands au réfrigérateur avant de commencer pour une cuisson régulière."
+  harmony: Le curry vert et la sauce de poisson donnent du relief au coco, tandis que les pois gourmands gardent leur croquant.
+  tips: Décongeler le poisson et les pois gourmands au réfrigérateur avant de commencer pour une cuisson régulière.
 conservation:
   fridge_days: 2
   freezable: false
@@ -32,34 +30,90 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/colin-alaska-curry-thai-pois-gourmands.md
+source_format: gram-hybrid-v1
+author: Non spécifié
+source: https://www.delhaize.lu/fr/recettes/single/curry-thai-au-poisson-et-pois-gourmands
 ---
 
-## Curry thaï de colin d'Alaska et pois gourmands
+## Préparer les éléments
 
-[Préparer les éléments]
-- Décongeler les @filets de poisson{600 g, colin d'Alaska surgelé} et les @pois gourmands{300 g, surgelés} au réfrigérateur.
+- [Préparer les éléments] // cg:step=preparer-les-elements
+
+- Décongeler les @filets de poisson{} et les @pois gourmands{} au réfrigérateur.
+
 - Cuire le @riz long blanc{200 g} selon les indications du paquet.
+
 - Le maintenir couvert au chaud.
 
-[Lancer le curry]
+## Lancer le curry
+
+- [Lancer le curry] // cg:step=lancer-le-curry
+
 - Chauffer la @crème de coco{45 g} avec la @pâte de curry vert{45 g} dans un #wok{}.
+
 - Faire frémir ~{5 min}, jusqu'à ce que le curry libère ses parfums.
 
-[Former la sauce]
+## Former la sauce
+
+- [Former la sauce] // cg:step=former-la-sauce
+
 - Ajouter la @sauce de poisson{30 ml}.
-- Ajouter les @feuilles de combava{6 feuilles}.
+
+- Ajouter les @feuilles de combava{}.
+
 - Ajouter le @lait de coco{300 ml}.
-- Incorporer le @piment rouge{15 g, émincé}.
+
+- Incorporer le @piment rouge{}.
+
 - Laisser frémir ~{5 min}.
 
-[Cuire le poisson]
+## Cuire le poisson
+
+- [Cuire le poisson] // cg:step=cuire-le-poisson
+
 - Déposer les filets dans la sauce.
+
 - Cuire ~{10 min}, en les retournant une fois.
+
 - Vérifier que la chair est opaque et se détache facilement à la fourchette.
 
-[Ajouter les légumes]
+## Ajouter les légumes
+
+- [Ajouter les légumes] // cg:step=ajouter-les-legumes
+
 - Incorporer les pois gourmands déjà décongelés.
+
 - Cuire ~{5 min}, jusqu'à ce qu'ils soient tendres mais encore croquants.
+
 - Servir le curry avec le riz long blanc déjà cuit.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-les-elements",
+      "ingredient": "filets de poisson",
+      "raw": "600 g, colin d'Alaska surgelé"
+    },
+    {
+      "step": "preparer-les-elements",
+      "ingredient": "pois gourmands",
+      "raw": "300 g, surgelés"
+    },
+    {
+      "step": "former-la-sauce",
+      "ingredient": "feuilles de combava",
+      "raw": "6 feuilles"
+    },
+    {
+      "step": "former-la-sauce",
+      "ingredient": "piment rouge",
+      "raw": "15 g, émincé"
+    }
+  ]
+}
+```

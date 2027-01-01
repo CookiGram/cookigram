@@ -6,24 +6,14 @@ portions: 4
 prep_time: 8 min
 total_time: 30 min
 spiciness: 0
-description: "Purée soyeuse aux pommes de terre fondantes, liée au lait chaud, au beurre et au parmesan fraîchement râpé."
+description: Purée soyeuse aux pommes de terre fondantes, liée au lait chaud, au beurre et au parmesan fraîchement râpé.
 nutrition_profile: pleasure
 tags: [purée, pommes de terre, thermomix, base, accompagnement, végétarien]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r4394
-author: Cookidoo
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Fouet
-- Spatule
+  thermomix: [TM31]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Fouet, Spatule]
 scaling:
   enabled: true
   min_portions: 2
@@ -33,12 +23,12 @@ scaling:
 flavors:
   pairing: [parmesan, beurre, muscade, crème]
   notes: [soyeux, lacté, réconfortant]
-  harmony: "Le parmesan fraîchement râpé relève la douceur lactée sans alourdir la texture soyeuse."
-  tips: "Servir aussitôt : la purée se raffermit vite en refroidissant."
+  harmony: Le parmesan fraîchement râpé relève la douceur lactée sans alourdir la texture soyeuse.
+  tips: 'Servir aussitôt : la purée se raffermit vite en refroidissant.'
 conservation:
   fridge_days: 2
   freezable: true
-  reheat: "Réchauffer doucement avec un trait de lait en fouettant pour retrouver le soyeux."
+  reheat: Réchauffer doucement avec un trait de lait en fouettant pour retrouver le soyeux.
 image: images/puree-pommes-de-terre.webp
 image_credit:
   author: CookiGram
@@ -49,21 +39,67 @@ image_generation:
   model: unknown
   generated_at: '2026-09-25'
   prompt_file: image-prompts/puree-pommes-de-terre.md
+source_format: gram-hybrid-v1
+author: Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r4394
 ---
-[Mise en place]
-- Éplucher les pommes de terre.
-- Couper les @pommes de terre{1000 g, en morceaux}.
 
-[Cuisson]
+## Mise en place
+
+- [Mise en place] // cg:step=mise-en-place
+
+- Éplucher les pommes de terre.
+
+- Couper les @pommes de terre{}.
+
+## Cuisson
+
+- [Cuisson] // cg:step=cuisson
+
 - Insérer le #fouet{} dans le bol.
+
 - Mettre les pommes de terre dans le bol.
+
 - Verser le @lait{350 g} dans le bol.
-- Saler avec le @sel{selon le goût}.
+
+- Saler avec le @sel{}.
+
 - Cuire ~{25 min} à ^{100 C} et vitesse 1 : les pommes de terre sont fondantes.
 
-[Liaison]
+## Liaison
+
+- [Liaison] // cg:step=liaison
+
 - Ajouter le @beurre{30 g}.
-- Ajouter le @parmesan{30 g, râpé}.
+
+- Ajouter le @parmesan{}.
+
 - Fouetter ~{30 s} à vitesse 3 : la purée est lisse et homogène.
+
 - Retirer le fouet.
+
 - Servir chaud.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "mise-en-place",
+      "ingredient": "pommes de terre",
+      "raw": "1000 g, en morceaux"
+    },
+    {
+      "step": "cuisson",
+      "ingredient": "sel",
+      "raw": "selon le goût"
+    },
+    {
+      "step": "liaison",
+      "ingredient": "parmesan",
+      "raw": "30 g, râpé"
+    }
+  ]
+}
+```

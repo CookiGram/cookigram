@@ -8,8 +8,6 @@ total_time: 15 min
 description: Tranches de briochettes dorées à la poêle et nappées de sirop d'érable.
 nutrition_profile: pleasure
 tags: [dessert, brioche, thermomix, sirop d'érable, rapide]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r119709
-author: Vorwerk Home & Co. KmG
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
 scaling:
@@ -26,22 +24,55 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/briochettes-perdues-erable.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r119709
 ---
 
-[Préparer l'appareil]
+## Préparer l'appareil
+
+- [Préparer l'appareil] // cg:step=preparer-l-appareil
+
 - Mettre le @lait{150 g} dans le bol.
+
 - Ajouter les @œufs{3 pièces}.
+
 - Ajouter le @sucre{50 g}.
+
 - Mélanger ~{30 s} à vitesse 4.
+
 - Ajouter le @sirop d'érable{60 g}.
+
 - Mélanger ~{10 s} à vitesse 4.
+
 - Transvaser dans une assiette creuse.
 
-[Dorer les briochettes]
+## Dorer les briochettes
+
+- [Dorer les briochettes] // cg:step=dorer-les-briochettes
+
 - Faire fondre le @beurre doux{20 g} dans une #poêle{}.
-- Tremper les @briochettes{4 pièces, coupées en tranches de 1,5 cm} dans l'appareil.
+
+- Tremper les @briochettes{} dans l'appareil.
+
 - Faire dorer environ ~{3 min} de chaque côté.
+
 - Égoutter sur du papier absorbant.
+
 - Arroser avec les 4 c. à soupe de sirop d'érable restantes et servir sans tarder.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "dorer-les-briochettes",
+      "ingredient": "briochettes",
+      "raw": "4 pièces, coupées en tranches de 1,5 cm"
+    }
+  ]
+}
+```

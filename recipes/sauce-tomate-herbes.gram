@@ -6,31 +6,13 @@ prep_time: 10 min
 total_time: 55 min
 description: Sauce de tomates longuement réduite et parfumée au thym et au romarin, souple et généreuse pour les pâtes.
 nutrition_profile: vitality
-tags:
-- sauce-tomate
-- tomate
-- thermomix
-- végétalien
-- condiment
+tags: [sauce-tomate, tomate, thermomix, végétalien, condiment]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r766060
-author: Fabrice Besse
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Poêle
-- Varoma
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Poêle, Varoma]
 scaling:
   enabled: false
   reason: La réduction est calibrée pour environ deux bocaux.
@@ -50,26 +32,105 @@ image_generation:
   model: unknown
   generated_at: '2026-09-24'
   prompt_file: image-prompts/sauce-tomate-herbes.md
+source_format: gram-hybrid-v1
+author: Fabrice Besse
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r766060
 ---
 
-[Hacher les aromates]
-- Mettre l'@oignon{100 g, coupé en quatre} dans le #bol Thermomix{}.
-- Ajouter l'@ail{1 gousse}.
+## Hacher les aromates
+
+- [Hacher les aromates] // cg:step=hacher-les-aromates
+
+- Mettre l'@oignon{} dans le #bol Thermomix{}.
+
+- Ajouter l'@ail{}.
+
 - Mixer ~{5 s} à vitesse 5.
 
-[Faire revenir]
+## Faire revenir
+
+- [Faire revenir] // cg:step=faire-revenir
+
 - Transvaser l'oignon et l'ail hachés dans une #poêle{}.
-- Ajouter l'@huile d'olive{2 c. à soupe}.
+
+- Ajouter l'@huile d'olive{}.
+
 - Faire revenir à feu moyen ~{3 min}, jusqu'à ce que l'oignon soit translucide.
 
-[Réduire la sauce]
+## Réduire la sauce
+
+- [Réduire la sauce] // cg:step=reduire-la-sauce
+
 - Remettre l'oignon et l'ail revenus dans le bol du Thermomix.
-- Ajouter les @tomates{800 g, en morceaux}.
-- Ajouter le @thym frais{2 branches}.
-- Ajouter le @romarin frais{1 brin}.
-- Ajouter le @sucre{1 c. à soupe}.
-- Assaisonner avec le @sel{au goût}.
-- Ajouter le @poivre moulu{au goût}.
+
+- Ajouter les @tomates{}.
+
+- Ajouter le @thym frais{}.
+
+- Ajouter le @romarin frais{}.
+
+- Ajouter le @sucre{}.
+
+- Assaisonner avec le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Cuire ~{40 min} à ^{100 C}, vitesse cuillère, en remplaçant le gobelet par le #Varoma{} sans couvercle pour limiter les projections.
+
 - Vérifier que la sauce a réduit et nappe la cuillère.
+
 - Si une texture lisse est souhaitée, mixer brièvement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "oignon",
+      "raw": "100 g, coupé en quatre"
+    },
+    {
+      "step": "hacher-les-aromates",
+      "ingredient": "ail",
+      "raw": "1 gousse"
+    },
+    {
+      "step": "faire-revenir",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "tomates",
+      "raw": "800 g, en morceaux"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "thym frais",
+      "raw": "2 branches"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "romarin frais",
+      "raw": "1 brin"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "sucre",
+      "raw": "1 c. à soupe"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "sel",
+      "raw": "au goût"
+    },
+    {
+      "step": "reduire-la-sauce",
+      "ingredient": "poivre moulu",
+      "raw": "au goût"
+    }
+  ]
+}
+```

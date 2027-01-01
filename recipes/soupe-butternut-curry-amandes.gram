@@ -5,40 +5,21 @@ date_modified: 2026-09-02
 portions: 4
 prep_time: 10 min
 total_time: 35 min
-description: Soupe veloutée de butternut au curry, enrichie d'amandes et garnie d'amandes
-  effilées grillées.
+description: Soupe veloutée de butternut au curry, enrichie d'amandes et garnie d'amandes effilées grillées.
 nutrition_profile: vitality
-tags:
-- soupe
-- velouté
-- butternut
-- curry
-- amandes
-- thermomix
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r35812
-author: Vorwerk Home & Co. KmG
+tags: [soupe, velouté, butternut, curry, amandes, thermomix]
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix TM5, TM6 ou TM7
-  - Poêle
-  - Spatule
-  - Couteau de chef
-  - Planche à découper
-  - Économe
+  thermomix: [TM5, TM6, TM7]
+required_equipment: ['Thermomix TM5, TM6 ou TM7', Poêle, Spatule, Couteau de chef, Planche à découper, Économe]
 scaling:
   enabled: false
-  reason: Le volume et les paramètres de chauffe du bol Thermomix ne sont pas validés
-    à une autre échelle.
+  reason: Le volume et les paramètres de chauffe du bol Thermomix ne sont pas validés à une autre échelle.
 spiciness: 1
 flavors:
   pairing: [butternut, curry doux, amandes, crème]
   notes: [doux, noisetté, velouté, toasté]
-  harmony: "La sucrosité automnale de la butternut est réveillée par une pointe de curry doux et contrastée par le croquant grillé des amandes."
-  tips: "Toaster les amandes effilées à sec dans une petite poêle jusqu'à coloration dorée et les parsemer au dernier moment sur le bol chaud."
+  harmony: La sucrosité automnale de la butternut est réveillée par une pointe de curry doux et contrastée par le croquant grillé des amandes.
+  tips: Toaster les amandes effilées à sec dans une petite poêle jusqu'à coloration dorée et les parsemer au dernier moment sur le bol chaud.
 image: images/soupe-butternut-curry-amandes.jpg
 image_credit:
   author: CookiGram
@@ -49,29 +30,99 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-02"
+  generated_at: '2026-09-02'
   prompt_file: image-prompts/soupe-butternut-curry-amandes.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r35812
 ---
 
-[Hacher le poireau]
-- Mettre le @poireau{150 g, coupé en morceaux} dans le #bol Thermomix{}.
+## Hacher le poireau
+
+- [Hacher le poireau] // cg:step=hacher-le-poireau
+
+- Mettre le @poireau{} dans le #bol Thermomix{}.
+
 - Hacher ~{10 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
 
-[Torréfier les aromates]
+## Torréfier les aromates
+
+- [Torréfier les aromates] // cg:step=torrefier-les-aromates
+
 - Ajouter l'@huile d'olive{15 g}.
-- Ajouter le @curry en poudre{1 c. à café}.
+
+- Ajouter le @curry en poudre{}.
+
 - Ajouter les @amandes en poudre{30 g}.
+
 - Chauffer ~{3 min} à ^{100 C} et vitesse 1.
 
-[Cuire et mixer la soupe]
-- Ajouter la chair de @butternut{300 g, en morceaux de 3-4 cm}.
-- Ajouter le @cube de bouillon de boeuf{500 g de bouillon reconstitué}.
-- Ajouter le @sel{2 pincées}.
-- Ajouter le @poivre blanc moulu{1 pincée}.
+## Cuire et mixer la soupe
+
+- [Cuire et mixer la soupe] // cg:step=cuire-et-mixer-la-soupe
+
+- Ajouter la chair de @butternut{}.
+
+- Ajouter le @cube de bouillon de boeuf{}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @poivre blanc moulu{}.
+
 - Cuire ~{20 min} à ^{90 C}, en sens inverse et à vitesse cuillère.
+
 - Mixer ~{20 s} de la vitesse 5 à 10 en augmentant progressivement la vitesse.
 
-[Griller les amandes et servir]
+## Griller les amandes et servir
+
+- [Griller les amandes et servir] // cg:step=griller-les-amandes-et-servir
+
 - Griller les @amandes effilées{30 g} à sec dans une #poêle{} jusqu'à légère coloration.
-- Rectifier l'assaisonnement, verser la soupe dans les bols et parsemer d'amandes grillées et de @persil frais{3 brins, facultatif}.
+
+- Rectifier l'assaisonnement, verser la soupe dans les bols et parsemer d'amandes grillées et de @persil frais{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-le-poireau",
+      "ingredient": "poireau",
+      "raw": "150 g, coupé en morceaux"
+    },
+    {
+      "step": "torrefier-les-aromates",
+      "ingredient": "curry en poudre",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "cuire-et-mixer-la-soupe",
+      "ingredient": "butternut",
+      "raw": "300 g, en morceaux de 3-4 cm"
+    },
+    {
+      "step": "cuire-et-mixer-la-soupe",
+      "ingredient": "cube de bouillon de boeuf",
+      "raw": "500 g de bouillon reconstitué"
+    },
+    {
+      "step": "cuire-et-mixer-la-soupe",
+      "ingredient": "sel",
+      "raw": "2 pincées"
+    },
+    {
+      "step": "cuire-et-mixer-la-soupe",
+      "ingredient": "poivre blanc moulu",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "griller-les-amandes-et-servir",
+      "ingredient": "persil frais",
+      "raw": "3 brins, facultatif"
+    }
+  ]
+}
+```

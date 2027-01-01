@@ -1,34 +1,20 @@
 ---
 title: Glace protéinée chocolat-banane
-date_published: "2026-12-30"
-date_modified: "2026-12-30"
+date_published: '2026-12-30'
+date_modified: '2026-12-30'
 portions: 3
 prep_time: 5 min
 total_time: 24 h 05 min
 spiciness: 0
 description: Le cacao et la banane mûre parfument cette glace à la whey nature, servie avec quelques rondelles de banane fraîche.
-source: https://laraclevenger.com/ninja-creami-chocolate-banana-protein-ice-cream/
-author: Lara Clevenger
 tags: [dessert, dessert-glace, glace, banane, chocolat]
 appliances:
   ice_cream_maker: [ninja_swirl_nc701eu]
   blender: [standard]
-required_equipment:
-  - Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU
-  - Pot Swirl NC700 avec buse et couvercle de stockage
-  - Bol externe et couvercle de traitement
-  - Pale Swirl Creamerizer
-  - Congélateur à −18 °C
-  - Verre gradué
-  - Cuillères doseuses
-  - Cuillère
-  - Blender
-  - Balance
-  - Couteau
-  - Planche à découper
+required_equipment: [Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU, Pot Swirl NC700 avec buse et couvercle de stockage, Bol externe et couvercle de traitement, Pale Swirl Creamerizer, Congélateur à −18 °C, Verre gradué, Cuillères doseuses, Cuillère, Blender, Balance, Couteau, Planche à découper]
 scaling:
   enabled: false
-  reason: "Trois parts pour un seul pot. La demi-banane de garniture reste hors du pot."
+  reason: Trois parts pour un seul pot. La demi-banane de garniture reste hors du pot.
 image: images/glace-proteinee-chocolat-banane.webp
 image_credit:
   author: CookiGram
@@ -39,84 +25,199 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: unknown
-  generated_at: "2026-12-30"
+  generated_at: '2026-12-30'
   prompt_file: image-prompts/glace-proteinee-chocolat-banane.md
+source_format: gram-hybrid-v1
+author: Lara Clevenger
+source: https://laraclevenger.com/ninja-creami-chocolate-banana-protein-ice-cream/
 ---
 
-[Préparer la base chocolat-banane]
+## Préparer la base chocolat-banane
+
+- [Préparer la base chocolat-banane] // cg:step=preparer-la-base-chocolat-banane
+
 - Prévoir le temps des cycles automatiques en plus de la durée indiquée.
+
 - Vérifier les étiquettes et les précautions d’emploi de la whey (lait, traces éventuelles, données nutritionnelles partielles).
-- Prévoir la @banane{1.5, mûre, dont une demi-banane pour le service}.
+
+- Prévoir la @banane{}.
+
 - Peler une banane entière.
+
 - Déposer la chair en morceaux dans le #blender{}.
-- Mesurer le @lait demi-écrémé{236.6 ml, une tasse américaine, pasteurisé et froid} au #verre gradué{}.
+
+- Mesurer le @lait demi-écrémé{} au #verre gradué{}.
+
 - Verser le lait dans le blender.
-- Peser le @concentré de whey bio nature Alter Nutrition{30 g, lactosérum seul} sur la #balance{}.
-- Ajouter la whey et le @cacao en poudre non sucré{2 c. à soupe, rases} dans le blender.
-- Ajouter l’@extrait naturel de vanille{0.5 c. à café} avec les #cuillères doseuses{}.
+
+- Peser le @concentré de whey bio nature Alter Nutrition{} sur la #balance{}.
+
+- Ajouter la whey et le @cacao en poudre non sucré{} dans le blender.
+
+- Ajouter l’@extrait naturel de vanille{} avec les #cuillères doseuses{}.
+
 - Fermer le blender.
+
 - Mixer jusqu’à obtenir une base parfaitement lisse, sans morceaux ni grumeaux.
+
 - Attendre l’arrêt des lames.
+
 - Ouvrir le blender.
+
 - Transvaser la préparation dans le verre gradué.
 
-[Contrôler la charge]
+## Contrôler la charge
+
+- [Contrôler la charge] // cg:step=controler-la-charge
+
 - Lire le volume de la base homogène sur le verre gradué après dissipation de la mousse.
+
 - Vérifier la fermeture de la buse du #pot Swirl NC700 avec buse{}.
+
 - Verser la préparation sans dépasser le repère MAX FILL du pot (473 ml).
+
 - Si le lot entier ne tient pas sous le repère, arrêter la préparation sans forcer.
+
 - Contrôler la hauteur de la base. Pour une bonne texture, Ninja recommande au moins la moitié de la hauteur jusqu’au repère.
+
 - Fermer le pot avec le couvercle de stockage.
 
-[Congeler à plat]
+## Congeler à plat
+
+- [Congeler à plat] // cg:step=congeler-a-plat
+
 - Poser le pot bien à plat dans le #congélateur{} réglé à ^{-18 C}.
+
 - Congeler au moins ~{24 h} sans déplacer le pot.
+
 - Vérifier que la base a pris uniformément et que le dessus est plat.
+
 - Écarter toute base au-dessus de MAX FILL, inclinée, irrégulière, partiellement décongelée ou anormalement dure.
 
-[Installer le pot]
+## Installer le pot
+
+- [Installer le pot] // cg:step=installer-le-pot
+
 - Poser la #Ninja CREAMi Scoop & Swirl NC701EU ou NC702EU{} sur un plan stable et sec.
+
 - Sortir le pot du congélateur juste avant le brassage.
+
 - Retirer le couvercle de stockage.
+
 - Insérer le pot dans le bol externe.
+
 - Fixer la pale au couvercle de brassage à l’aide du loquet blanc.
+
 - Verrouiller le couvercle sur le bol dans le sens horaire.
+
 - Brancher la machine.
+
 - Engager le bol sur le socle, poignée centrée sous le panneau.
+
 - Tourner la poignée vers la droite jusqu’au déclic.
+
 - Allumer la machine.
+
 - Vérifier que le voyant READY est fixe.
 
-[Brasser en mode cuillère]
+## Brasser en mode cuillère
+
+- [Brasser en mode cuillère] // cg:step=brasser-en-mode-cuillere
+
 - Sélectionner SCOOP.
+
 - Sélectionner LITE ICE CREAM.
+
 - Attendre l’arrêt automatique du programme.
+
 - Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+
 - Retirer le bol du socle.
+
 - Ouvrir le couvercle de brassage.
+
 - Vérifier la texture à la cuillère, à distance de la pale.
+
 - Arrêter en cas d’erreur, de bloc dur ou de prise irrégulière.
 
-[Ajuster seulement si la glace est poudreuse]
+## Ajuster seulement si la glace est poudreuse
+
+- [Ajuster seulement si la glace est poudreuse] // cg:step=ajuster-seulement-si-la-glace-est-poudreuse
+
 - Si la glace est souple et homogène, passer directement au service.
+
 - Si elle est poudreuse ou friable, verrouiller le couvercle muni de la pale sur le bol externe.
+
 - Dans ce cas seulement, replacer le bol sur le socle, poignée centrée.
+
 - Tourner la poignée vers la droite jusqu’au déclic.
+
 - Vérifier que le voyant READY est fixe.
+
 - Sélectionner RE-SPIN.
+
 - Attendre l’arrêt automatique.
+
 - Ramener la poignée vers le centre en maintenant le bouton de déverrouillage.
+
 - Retirer le bol du socle.
+
 - Ouvrir le couvercle de brassage.
+
 - Contrôler la texture à la cuillère, à distance de la pale.
+
 - Arrêter si la glace reste dure ou irrégulière.
 
-[Servir avec la banane fraîche]
+## Servir avec la banane fraîche
+
+- [Servir avec la banane fraîche] // cg:step=servir-avec-la-banane-fraiche
+
 - Retirer le pot du bol externe.
+
 - Débrancher la machine.
+
 - Peler la demi-banane de garniture juste avant le service.
+
 - La couper en rondelles au #couteau{} sur une #planche à découper{}.
+
 - Répartir la glace dans trois coupes.
+
 - Déposer les rondelles sur les coupes, hors de la machine.
+
 - Servir aussitôt.
+
 - Nettoyer les pièces amovibles selon la notice.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-base-chocolat-banane",
+      "ingredient": "banane",
+      "raw": "1.5, mûre, dont une demi-banane pour le service"
+    },
+    {
+      "step": "preparer-la-base-chocolat-banane",
+      "ingredient": "lait demi-écrémé",
+      "raw": "236.6 ml, une tasse américaine, pasteurisé et froid"
+    },
+    {
+      "step": "preparer-la-base-chocolat-banane",
+      "ingredient": "concentré de whey bio nature Alter Nutrition",
+      "raw": "30 g, lactosérum seul"
+    },
+    {
+      "step": "preparer-la-base-chocolat-banane",
+      "ingredient": "cacao en poudre non sucré",
+      "raw": "2 c. à soupe, rases"
+    },
+    {
+      "step": "preparer-la-base-chocolat-banane",
+      "ingredient": "extrait naturel de vanille",
+      "raw": "0.5 c. à café"
+    }
+  ]
+}
+```

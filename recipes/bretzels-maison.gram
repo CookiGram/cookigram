@@ -7,31 +7,13 @@ total_time: 1 h 55 min
 spiciness: 0
 description: Bretzels bruns et souples, à la croûte brillante, façonnés après une pousse lente puis pochés avant le four.
 nutrition_profile: balanced
-tags:
-- boulangerie
-- pain
-- thermomix
-- four
-- bretzel
+tags: [boulangerie, pain, thermomix, four, bretzel]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr-Fr/r595302
-author: Isabelle Guerre (Larousse)
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Casserole et écumoire
-- Four et plaque de cuisson
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Casserole et écumoire, Four et plaque de cuisson]
 scaling:
   enabled: false
   reason: Le bain de bicarbonate, la surface de plaque et le nombre de fournées dépendent de la quantité façonnée.
@@ -47,50 +29,129 @@ image_generation:
   model: unknown
   generated_at: '2026-09-24'
   prompt_file: image-prompts/bretzels-maison.md
+source_format: gram-hybrid-v1
+author: Isabelle Guerre (Larousse)
+source: https://cookidoo.fr/recipes/recipe/fr-Fr/r595302
 ---
 
-## Bretzels maison au bain alcalin
+## Activer la levure
 
-[Activer la levure]
+- [Activer la levure] // cg:step=activer-la-levure
+
 - Verser l'@eau{150 g} dans le bol du Thermomix.
+
 - Ajouter le @lait demi-écrémé{150 g}.
-- Ajouter la @levure boulangère{2 sachets, sèche}.
+
+- Ajouter la @levure boulangère{}.
+
 - Chauffer ~{2 min} à ^{37 C}, vitesse 2.
 
-[Pétrir la pâte]
+## Pétrir la pâte
+
+- [Pétrir la pâte] // cg:step=petrir-la-pate
+
 - Ajouter la @farine{500 g}.
+
 - Ajouter le @sel{10 g}.
+
 - Pétrir en mode pétrin ~{3 min}.
-- Ajouter le @beurre doux{35 g, mou}.
+
+- Ajouter le @beurre doux{}.
+
 - Pétrir en mode pétrin ~{3 min}, jusqu'à incorporation complète.
 
-[Laisser pousser]
+## Laisser pousser
+
+- [Laisser pousser] // cg:step=laisser-pousser
+
 - Transvaser la pâte dans un saladier.
+
 - Couvrir le saladier de film alimentaire.
+
 - Laisser lever ~{1 h} à température ambiante.
 
-[Préparer le bain]
+## Préparer le bain
+
+- [Préparer le bain] // cg:step=preparer-le-bain
+
 - Verser l'@eau{1000 g} dans une casserole.
-- Ajouter le @sel{2 c. à café}.
+
+- Ajouter le @sel{}.
+
 - Ajouter le @bicarbonate de sodium{100 g}.
+
 - Porter le bain à ébullition.
 
-[Façonner les bretzels]
+## Façonner les bretzels
+
+- [Façonner les bretzels] // cg:step=faconner-les-bretzels
+
 - Préchauffer le #four{} à ^{200 C}.
+
 - Diviser la pâte en 12 portions égales.
+
 - Rouler chaque portion en un boudin plus épais au centre et effilé aux extrémités.
+
 - Croiser deux fois les extrémités.
+
 - Pincer les deux bouts sur la partie supérieure du bretzel.
 
-[Pocher les bretzels]
+## Pocher les bretzels
+
+- [Pocher les bretzels] // cg:step=pocher-les-bretzels
+
 - Plonger les bretzels dans le bain bouillant ~{30 s} chacun.
+
 - Retourner chaque bretzel à mi-cuisson.
+
 - Retirer chaque bretzel avec une écumoire.
+
 - Déposer les bretzels sur une plaque couverte de #papier sulfurisé{} légèrement farinée.
 
-[Finir les bretzels]
-- Badigeonner les bretzels avec l'@œuf{1, battu}.
-- Parsemer de @sel{quelques grains de gros sel}.
+## Finir les bretzels
 
-[Cuire les bretzels]
+- [Finir les bretzels] // cg:step=finir-les-bretzels
+
+- Badigeonner les bretzels avec l'@œuf{}.
+
+- Parsemer de @sel{}.
+
+## Cuire les bretzels
+
+- [Cuire les bretzels] // cg:step=cuire-les-bretzels
+
 - Cuire ~{15 min} à ^{200 C}, jusqu'à ce que les bretzels soient brun-doré.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "activer-la-levure",
+      "ingredient": "levure boulangère",
+      "raw": "2 sachets, sèche"
+    },
+    {
+      "step": "petrir-la-pate",
+      "ingredient": "beurre doux",
+      "raw": "35 g, mou"
+    },
+    {
+      "step": "preparer-le-bain",
+      "ingredient": "sel",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "finir-les-bretzels",
+      "ingredient": "œuf",
+      "raw": "1, battu"
+    },
+    {
+      "step": "finir-les-bretzels",
+      "ingredient": "sel",
+      "raw": "quelques grains de gros sel"
+    }
+  ]
+}
+```

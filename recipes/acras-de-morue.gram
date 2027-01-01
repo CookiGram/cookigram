@@ -6,20 +6,12 @@ prep_time: 30 min
 total_time: 24 h
 spiciness: 2
 description: Acras antillais dorés et croustillants, à la morue, au citron vert et au piment, servis chauds dès la friture.
-tags:
-- entrée
-- antillais
-- morue
-- friture
+tags: [entrée, antillais, morue, friture]
 date_modified: 2026-09-24
-source: https://cookidoo.fr/recipes/recipe/fr/r594482
-author: Isabelle Guerre
 appliances:
-  thermomix:
-  - TM31
+  thermomix: [TM31]
 source_appliances:
-  thermomix:
-  - TM31
+  thermomix: [TM31]
 scaling:
   enabled: false
   reason: La pâte donne 30 pièces ; toute adaptation du rendement et des fournées n'est pas vérifiée.
@@ -36,40 +28,119 @@ image_credit:
   license_url: https://openai.com/policies/terms-of-use/
   modifications: Illustration générée, puis optimisée en WebP 1280 × 720.
 nutrition_profile: pleasure
+source_format: gram-hybrid-v1
+author: Isabelle Guerre
+source: https://cookidoo.fr/recipes/recipe/fr/r594482
 ---
 
-## Acras de morue
+## Dessaler la morue
 
-[Dessaler la morue]
+- [Dessaler la morue] // cg:step=dessaler-la-morue
+
 - Plonger la @morue salée{300 g} dans un grand volume d'eau froide.
+
 - Laisser dessaler ~{24 h} en changeant l'eau 2 à 3 fois.
+
 - Égoutter soigneusement la morue.
 
-[Préparer la pâte]
+## Préparer la pâte
+
+- [Préparer la pâte] // cg:step=preparer-la-pate
+
 - Effeuiller la morue dessalée.
+
 - Retirer les arêtes éventuelles.
-- Mettre les @cives{4 tiges, parties vertes seulement} dans le bol.
-- Ajouter la @coriandre fraîche{4 brins} dans le bol.
-- Ajouter l'@ail{3 gousses} dans le bol.
+
+- Mettre les @cives{} dans le bol.
+
+- Ajouter la @coriandre fraîche{} dans le bol.
+
+- Ajouter l'@ail{} dans le bol.
+
 - Hacher les aromates ensemble.
+
 - Prélever 3 bandes de zeste sur le @citron vert non traité{1 pièce}.
+
 - Ajouter le zeste.
-- Ajouter le @piment antillais{1/2 pièce} épépiné.
-- Ajouter du @poivre moulu{selon goût}.
+
+- Ajouter le @piment antillais{} épépiné.
+
+- Ajouter du @poivre moulu{}.
+
 - Incorporer la @farine{200 g}.
+
 - Incorporer le @lait demi-écrémé{250 g}.
-- Incorporer la @levure chimique{1 c. à café}.
+
+- Incorporer la @levure chimique{}.
+
 - Mélanger jusqu'à obtenir une pâte homogène et épaisse.
+
 - Incorporer la morue effeuillée sans la réduire en purée.
 
-[Laisser reposer]
+## Laisser reposer
+
+- [Laisser reposer] // cg:step=laisser-reposer
+
 - Couvrir la pâte.
+
 - Placer la pâte au frais ~{1 h}.
 
-[Frire les acras]
-- Faire chauffer une @huile végétale{quantité suffisante pour immerger les acras} dans une friteuse ou une casserole profonde à ^{170 C}.
+## Frire les acras
+
+- [Frire les acras] // cg:step=frire-les-acras
+
+- Faire chauffer une @huile végétale{} dans une friteuse ou une casserole profonde à ^{170 C}.
+
 - Prélever de petites portions de pâte.
+
 - Les déposer avec précaution dans l'huile chaude.
+
 - Frire en plusieurs fournées jusqu'à ce que les acras soient uniformément dorés et cuits à cœur.
+
 - Égoutter les acras sur du papier absorbant.
+
 - Servir chaud.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "cives",
+      "raw": "4 tiges, parties vertes seulement"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "coriandre fraîche",
+      "raw": "4 brins"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "ail",
+      "raw": "3 gousses"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "piment antillais",
+      "raw": "1/2 pièce"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "preparer-la-pate",
+      "ingredient": "levure chimique",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "frire-les-acras",
+      "ingredient": "huile végétale",
+      "raw": "quantité suffisante pour immerger les acras"
+    }
+  ]
+}
+```

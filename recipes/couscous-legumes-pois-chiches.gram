@@ -6,18 +6,16 @@ portions: 6
 prep_time: 15 min
 total_time: 45 min
 spiciness: 0
-description: "Légumes tendres et pois chiches épicés servis sur une semoule légère, avec un bouillon parfumé à la tomate."
+description: Légumes tendres et pois chiches épicés servis sur une semoule légère, avec un bouillon parfumé à la tomate.
 nutrition_profile: balanced
 tags: [végétarien, légumes, pois-chiches, semoule]
-source: https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/couscous-vegetables.html
-author: Emily Richards
 scaling:
   enabled: false
-  reason: "Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson."
+  reason: Quantités, taille du récipient et cuisson calibrées pour la méthode source; multiplier les portions modifierait capacité et cuisson.
 flavors:
   pairing: [semoule, pois chiches, légumes, épices à couscous]
   notes: [végétal, épicé, nourrissant]
-  harmony: "Les épices parfument le bouillon de tomate où cuisent les légumes et les pois chiches."
+  harmony: Les épices parfument le bouillon de tomate où cuisent les légumes et les pois chiches.
 image: images/couscous-legumes-pois-chiches.webp
 image_credit:
   author: CookiGram
@@ -27,28 +25,114 @@ image_credit:
   modifications: Illustration originale générée pour CookiGram, convertie en WebP.
 image_generation:
   provider: OpenAI
-  generated_at: "2026-12-06"
+  generated_at: '2026-12-06'
   prompt_file: image-prompts/couscous-legumes-pois-chiches.md
+source_format: gram-hybrid-v1
+author: Emily Richards
+source: https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/couscous-vegetables.html
 ---
-[Préparer la semoule]
+
+## Préparer la semoule
+
+- [Préparer la semoule] // cg:step=preparer-la-semoule
+
 - Porter l'@eau{375 ml} à ébullition.
+
 - Retirer la casserole du feu.
-- Ajouter le @semoule de blé{375 ml, grains entiers, non cuite}.
+
+- Ajouter le @semoule de blé{}.
+
 - Couvrir ~{5 min}.
+
 - Égrainer à la fourchette.
 
-[Cuire les légumes]
-- Mettre le @rutabaga{1 pièce, en cubes de 2,5 cm}, les @carottes{4 pièces, en cubes} et les @panais{4 pièces, en cubes} dans une #grande casserole{}.
-- Ajouter le @céleri{2 branches, tranchées} et les @pois chiches{540 ml, égouttés et rincés}.
-- Réduire les @tomates concassées{796 ml, en dés sans sel ajouté} au #mélangeur{}.
+## Cuire les légumes
+
+- [Cuire les légumes] // cg:step=cuire-les-legumes
+
+- Mettre le @rutabaga{}, les @carottes{} et les @panais{} dans une #grande casserole{}.
+
+- Ajouter le @céleri{} et les @pois chiches{}.
+
+- Réduire les @tomates concassées{} au #mélangeur{}.
+
 - Ajouter les tomates concassées dans la casserole.
+
 - Ajouter le @cumin{6 ml}, la @coriandre moulue{6 ml} et le @curcuma{3 ml}.
-- Ajouter le @laurier{2 feuilles} et l'@eau{environ 400 ml, pour couvrir les légumes}.
+
+- Ajouter le @laurier{} et l'@eau{}.
+
 - Porter à ébullition.
+
 - Réduire le feu et mijoter ~{20 min}, jusqu'à ce que les légumes soient tendres.
-- Ajouter les @courgettes{3 pièces, en rondelles épaisses}.
+
+- Ajouter les @courgettes{}.
+
 - Cuire ~{10 min}, jusqu'à tendreté.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Retirer les feuilles de laurier.
+
 - Servir les légumes et leur bouillon sur la semoule.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-semoule",
+      "ingredient": "semoule de blé",
+      "raw": "375 ml, grains entiers, non cuite"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "rutabaga",
+      "raw": "1 pièce, en cubes de 2,5 cm"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "carottes",
+      "raw": "4 pièces, en cubes"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "panais",
+      "raw": "4 pièces, en cubes"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "céleri",
+      "raw": "2 branches, tranchées"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "pois chiches",
+      "raw": "540 ml, égouttés et rincés"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "tomates concassées",
+      "raw": "796 ml, en dés sans sel ajouté"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "laurier",
+      "raw": "2 feuilles"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "eau",
+      "raw": "environ 400 ml, pour couvrir les légumes"
+    },
+    {
+      "step": "cuire-les-legumes",
+      "ingredient": "courgettes",
+      "raw": "3 pièces, en rondelles épaisses"
+    }
+  ]
+}
+```

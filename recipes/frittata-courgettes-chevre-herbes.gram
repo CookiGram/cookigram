@@ -8,8 +8,6 @@ total_time: 50 min
 spiciness: 0
 description: Courgettes fondantes, œufs moelleux bien pris, chèvre légèrement doré et herbes fraîches dans une frittata au four.
 tags: [œuf, courgette, chèvre, italien, four, familial]
-source: https://github.com/CookiGram/cookigram/issues/686
-author: CookiGram (création originale proposée, non testée)
 image: images/frittata-courgettes-chevre-herbes.webp
 image_credit:
   author: CookiGram
@@ -20,15 +18,11 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: unknown
-  generated_at: "2026-12-25"
+  generated_at: '2026-12-25'
   prompt_file: image-prompts/frittata-courgettes-chevre-herbes.md
-appliances: {four: [standard]}
-required_equipment:
-  - Four
-  - Poêle
-  - Plat à four rond peu profond de 24 cm environ pour 4 portions
-  - Saladier
-  - Fouet
+appliances:
+  four: [standard]
+required_equipment: [Four, Poêle, Plat à four rond peu profond de 24 cm environ pour 4 portions, Saladier, Fouet]
 scaling:
   enabled: true
   min_portions: 2
@@ -40,52 +34,113 @@ flavors:
   notes: [moelleux, lacté, herbacé]
   harmony: Le chèvre apporte une note acidulée et les herbes réveillent le mélange doux de courgettes et d'œufs.
   tips: Faire évaporer l'excès d'eau des courgettes à la poêle pour garder une frittata moelleuse mais non détrempée. Un féculent à part peut compléter le repas, selon l'envie ; il n'est pas inclus dans les quantités.
+source_format: gram-hybrid-v1
+author: CookiGram (création originale proposée, non testée)
+source: https://github.com/CookiGram/cookigram/issues/686
 ---
 
-## Frittata aux courgettes, chèvre et herbes
+## Choisir le plat et préchauffer
 
-[dimensionner | Choisir le plat et préchauffer]
+- [Choisir le plat et préchauffer] // cg:step=dimensionner
+
 - Choisir un #plat à four{} rond peu profond de 24 cm environ pour quatre portions, ou de 17 à 18 cm environ pour deux.
+
 - Pour six portions, prévoir un plat de quatre portions et un de deux.
+
 - Pour huit portions, prévoir deux plats de quatre portions.
+
 - Préchauffer le #four{} à ^{180 C} en chaleur traditionnelle.
 
-[prepare-courgettes | Préparer les légumes]
+## Préparer les légumes
+
+- [Préparer les légumes] // cg:step=prepare-courgettes
+
 - Rincer les @courgettes{500 g}.
+
 - Couper les courgettes en demi-rondelles de 5 mm environ.
 
-[cuire-courgettes | Attendrir les courgettes]
+## Attendrir les courgettes
+
+- [Attendrir les courgettes] // cg:step=cuire-courgettes
+
 - Si les quantités dépassent la capacité de la poêle, répartir les courgettes et l'huile entre plusieurs fournées.
+
 - Chauffer l'@huile d'olive{15 ml} dans une #poêle{} à feu moyen, en utilisant seulement la part du lot en cours.
+
 - Ajouter les courgettes.
+
 - Faire revenir à découvert ~{10 min}, en remuant de temps en temps, jusqu'à ce que les courgettes soient tendres et que l'eau rendue se soit évaporée.
+
 - Réserver les courgettes cuites.
+
 - Répéter cette étape pour les autres lots de courgettes et d'huile, si nécessaire.
 
-[prepare-appareil | Préparer les œufs aux herbes]
+## Préparer les œufs aux herbes
+
+- [Préparer les œufs aux herbes] // cg:step=prepare-appareil
+
 - Rincer le @persil frais{10 g} et la @ciboulette{8 g}.
+
 - Sécher les herbes.
+
 - Ciseler les herbes.
+
 - Battre les @œufs{8 pièces} dans un #saladier{}.
+
 - Incorporer les herbes ciselées, le @sel{2 g} et le @poivre moulu{1 g}.
+
 - Se laver les mains au savon après manipulation des œufs crus.
+
 - Laver les ustensiles ayant touché les œufs crus.
 
-[monter | Garnir le plat]
-- En cas de deux plats, partager proportionnellement les ingrédients entre les plats selon leur nombre de portions.
-- Graisser chaque plat avec sa part de l'@huile d'olive{5 ml}.
-- Répartir les courgettes cuites entre les plats dans la proportion retenue.
-- Verser dans chaque plat la part correspondante d'œufs aux herbes.
-- Émietter le @crottin de chèvre{120 g, au lait pasteurisé} sur chaque préparation en respectant la proportion retenue.
+## Garnir le plat
 
-[cuire | Cuire et servir chaque frittata]
+- [Garnir le plat] // cg:step=monter
+
+- En cas de deux plats, partager proportionnellement les ingrédients entre les plats selon leur nombre de portions.
+
+- Graisser chaque plat avec sa part de l'@huile d'olive{5 ml}.
+
+- Répartir les courgettes cuites entre les plats dans la proportion retenue.
+
+- Verser dans chaque plat la part correspondante d'œufs aux herbes.
+
+- Émietter le @crottin de chèvre{} sur chaque préparation en respectant la proportion retenue.
+
+## Cuire et servir chaque frittata
+
+- [Cuire et servir chaque frittata] // cg:step=cuire
+
 - Enfourner le ou les plats qui tiennent dans le four en laissant circuler la chaleur.
+
 - Si un second plat attend, le garder au réfrigérateur, couvert, jusqu'à sa cuisson.
+
 - Cuire à ^{180 C} pendant ~{20 min}, jusqu'à ce que les bords soient dorés et le centre de chaque plat entièrement pris.
+
 - Si disponible, vérifier avec une #sonde thermométrique{} au moins ^{72 C} à cœur dans chaque plat.
+
 - Prolonger doucement si nécessaire ou si un doute subsiste.
+
 - Sortir chaque frittata cuite du four dès que sa cuisson est terminée.
+
 - Laisser reposer ~{5 min} chaque plat.
+
 - Couper en parts sur un plat propre.
+
 - Servir encore chaud, au fur et à mesure des fournées.
+
 - Si un plat attend au réfrigérateur, répéter cette phase pour ce plat, en vérifiant sa cuisson individuellement.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "monter",
+      "ingredient": "crottin de chèvre",
+      "raw": "120 g, au lait pasteurisé"
+    }
+  ]
+}
+```

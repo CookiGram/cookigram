@@ -8,17 +8,12 @@ total_time: 15 min
 spiciness: 0
 description: Pré-nettoyage du bol TM31 et méthode douce au bicarbonate pour décoller les résidus brûlés sans abrasif.
 tags: [thermomix, tm31, entretien, nettoyage, astuce]
-source: https://www.vorwerk.com/fr/fr/c/vorwerk/produits/thermomix/multifonction/comment-nettoyer
-author: Vorwerk
 appliances:
   thermomix: [TM31]
 scaling:
   enabled: false
   reason: Ce protocole concerne un seul bol Thermomix et ne se dimensionne pas comme une recette alimentaire.
-required_equipment:
-  - Thermomix TM31
-  - Liquide vaisselle doux
-  - Éponge douce non abrasive
+required_equipment: [Thermomix TM31, Liquide vaisselle doux, Éponge douce non abrasive]
 image: images/nettoyage-bol-thermomix-tm31.webp
 image_credit:
   author: CookiGram
@@ -29,31 +24,74 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/nettoyage-bol-thermomix-tm31.md
+source_format: gram-hybrid-v1
+author: Vorwerk
+source: https://www.vorwerk.com/fr/fr/c/vorwerk/produits/thermomix/multifonction/comment-nettoyer
 ---
 
-## Nettoyage du bol Thermomix TM31 — fond accroché
+## Préparer le bol
 
-[Préparer le bol]
+- [Préparer le bol] // cg:step=preparer-le-bol
+
 - Verrouiller correctement le #bol Thermomix{} sur son socle.
-- Verser de l'@eau{quantité suffisante, chaude et savonneuse} dans le bol et ajouter quelques gouttes de liquide vaisselle doux.
+
+- Verser de l'@eau{} dans le bol et ajouter quelques gouttes de liquide vaisselle doux.
+
 - Fermer le couvercle et mettre le #gobelet doseur{} en place.
 
-[Lancer le pré-nettoyage]
+## Lancer le pré-nettoyage
+
+- [Lancer le pré-nettoyage] // cg:step=lancer-le-pre-nettoyage
+
 - Mixer ~{40 s} à vitesse 5.
+
 - Vider l'eau savonneuse et rincer le bol à l'eau claire.
+
 - Passer une #éponge douce non abrasive{}.
+
 - Vérifier le fond du bol : si les résidus sont partis, rincer et sécher.
 
-[Traiter un fond encore accroché]
+## Traiter un fond encore accroché
+
+- [Traiter un fond encore accroché] // cg:step=traiter-un-fond-encore-accroche
+
 - Si une couche légèrement brûlée reste visible, vider et refroidir le bol.
-- Tapisser le fond avec l'@bicarbonate de sodium{2 c. à soupe, environ}.
+
+- Tapisser le fond avec l'@bicarbonate de sodium{}.
+
 - Ajouter un peu d'eau pour obtenir une pâte.
+
 - Laisser agir ~{15 min}.
+
 - Frotter doucement avec une #éponge douce non abrasive{}.
+
 - Rincer soigneusement.
 
-[Protéger le Thermomix]
+## Protéger le Thermomix
+
+- [Protéger le Thermomix] // cg:step=proteger-le-thermomix
+
 - Ne jamais verser d'eau ou de liquide directement sur la base du TM31.
+
 - Ne pas utiliser de détergent agressif ni de produit abrasif sur le bol ou les accessoires.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-bol",
+      "ingredient": "eau",
+      "raw": "quantité suffisante, chaude et savonneuse"
+    },
+    {
+      "step": "traiter-un-fond-encore-accroche",
+      "ingredient": "bicarbonate de sodium",
+      "raw": "2 c. à soupe, environ"
+    }
+  ]
+}
+```

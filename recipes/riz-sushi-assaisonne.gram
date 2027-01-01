@@ -6,15 +6,10 @@ portions: 4
 prep_time: 35 min
 total_time: 65 min
 spiciness: 0
-description: "Un riz japonais à grain court brillant et légèrement vinaigré, base idéale des sushis et bols garnis."
+description: Un riz japonais à grain court brillant et légèrement vinaigré, base idéale des sushis et bols garnis.
 nutrition_profile: balanced
 tags: [riz, sushi, japonais, accompagnement]
-source: https://www.justonecookbook.com/how-to-make-sushi-rice/
-author: Namiko Hirasawa Chen
-required_equipment:
-  - Casserole avec couvercle
-  - Passoire fine
-  - Grand plat peu profond
+required_equipment: [Casserole avec couvercle, Passoire fine, Grand plat peu profond]
 scaling:
   enabled: false
   reason: Les mesures sont calibrées pour le gobelet à riz japonais et ne se multiplient pas directement.
@@ -28,29 +23,63 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-sushi-assaisonne.md
+source_format: gram-hybrid-v1
+author: Namiko Hirasawa Chen
+source: https://www.justonecookbook.com/how-to-make-sushi-rice/
 ---
 
-[Laver et hydrater]
+## Laver et hydrater
+
+- [Laver et hydrater] // cg:step=laver-et-hydrater
+
 - Rincer le @riz à sushi{300 g} dans une #passoire fine{} jusqu'à ce que l'eau soit presque claire.
+
 - Laisser le riz s'égoutter ~{10 min}.
+
 - Le mettre dans la #casserole{} avec l'@eau{330 g}.
+
 - Laisser tremper le riz ~{30 min} avant la cuisson.
 
-[Cuire le riz]
+## Cuire le riz
+
+- [Cuire le riz] // cg:step=cuire-le-riz
+
 - Couvrir la casserole.
+
 - Porter à ébullition.
+
 - Cuire à feu très doux ~{13 min} ; le liquide doit être absorbé.
+
 - Couper le feu.
+
 - Laisser reposer à couvert ~{10 min}.
 
-[Assaisonner]
+## Assaisonner
+
+- [Assaisonner] // cg:step=assaisonner
+
 - Verser le @vinaigre de riz{60 g} dans un récipient.
+
 - Ajouter le @sucre{15 g}.
+
 - Ajouter le @sel{6 g}.
+
 - Mélanger jusqu'à dissolution.
+
 - Transférer le riz dans le #grand plat{}.
+
 - Incorporer l'assaisonnement avec une spatule, en soulevant les grains.
+
 - Refroidir jusqu'à température ambiante.
+
 - Façonner les sushis.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

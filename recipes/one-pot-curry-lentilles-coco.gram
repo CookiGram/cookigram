@@ -6,11 +6,9 @@ portions: 4
 prep_time: 10 min
 total_time: 50 min
 spiciness: 1
-description: "Curry végétal de lentilles corail, tomate et coco, mijoté dans une seule casserole jusqu'à devenir crémeux et parfumé."
+description: Curry végétal de lentilles corail, tomate et coco, mijoté dans une seule casserole jusqu'à devenir crémeux et parfumé.
 nutrition_profile: vitality
 tags: [one-pot, végétarien, vegan, lentilles, curry]
-source: https://www.youtube.com/watch?v=0LrXnxhH5I0
-author: The Cooking Foodie
 image: images/one-pot-curry-lentilles-coco.webp
 image_credit:
   author: CookiGram
@@ -21,29 +19,120 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/one-pot-curry-lentilles-coco.md
-scaling: {enabled: true, min: 2, max: 6, step: 1}
-flavors: {pairing: [lentilles corail, coco, tomate, curry], notes: [crémeux, épicé, végétal], harmony: "La coco adoucit les épices et donne aux lentilles une texture veloutée."}
+scaling:
+  enabled: true
+  min: 2
+  max: 6
+  step: 1
+flavors:
+  pairing: [lentilles corail, coco, tomate, curry]
+  notes: [crémeux, épicé, végétal]
+  harmony: La coco adoucit les épices et donne aux lentilles une texture veloutée.
+source_format: gram-hybrid-v1
+author: The Cooking Foodie
+source: https://www.youtube.com/watch?v=0LrXnxhH5I0
 ---
-[Rissoler les aromates]
-- Chauffer l'@huile végétale{2 c. à soupe} dans une #casserole{}.
-- Faire revenir l'@oignon{1 pièce, haché} ~{5 min}.
-- Ajouter l'@ail{4 gousses, écrasées}.
-- Ajouter le @gingembre{20 g, râpé}.
-- Ajouter le @curry en poudre{2 c. à café}.
-- Ajouter le @cumin{1/2 c. à café}.
-- Ajouter le @curcuma{1/2 c. à café}.
+
+## Rissoler les aromates
+
+- [Rissoler les aromates] // cg:step=rissoler-les-aromates
+
+- Chauffer l'@huile végétale{} dans une #casserole{}.
+
+- Faire revenir l'@oignon{} ~{5 min}.
+
+- Ajouter l'@ail{}.
+
+- Ajouter le @gingembre{}.
+
+- Ajouter le @curry en poudre{}.
+
+- Ajouter le @cumin{}.
+
+- Ajouter le @curcuma{}.
+
 - Cuire ~{2 min} jusqu'à ce que les épices soient odorantes.
-[Mijoter]
+
+## Mijoter
+
+- [Mijoter] // cg:step=mijoter
+
 - Ajouter les @tomates concassées{400 g}.
+
 - Ajouter l'@eau{720 ml}.
+
 - Ajouter le @lait de coco{400 ml}.
+
 - Ajouter les @lentilles corail{190 g}.
+
 - Porter à frémissement.
+
 - Couvrir la casserole.
+
 - Mijoter ~{35 min}; les lentilles doivent être tendres et la sauce crémeuse.
-[Rectifier]
-- Assaisonner avec le @sel{1 c. à café}.
-- Ajouter le @poivre moulu{2 pincées}.
+
+## Rectifier
+
+- [Rectifier] // cg:step=rectifier
+
+- Assaisonner avec le @sel{}.
+
+- Ajouter le @poivre moulu{}.
+
 - Ajouter un peu d'eau si le curry épaissit trop.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "huile végétale",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "oignon",
+      "raw": "1 pièce, haché"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "ail",
+      "raw": "4 gousses, écrasées"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "gingembre",
+      "raw": "20 g, râpé"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "curry en poudre",
+      "raw": "2 c. à café"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "cumin",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "rissoler-les-aromates",
+      "ingredient": "curcuma",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "rectifier",
+      "ingredient": "sel",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "rectifier",
+      "ingredient": "poivre moulu",
+      "raw": "2 pincées"
+    }
+  ]
+}
+```

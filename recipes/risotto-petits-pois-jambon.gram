@@ -8,8 +8,6 @@ total_time: 25 min
 description: Risotto crémeux aux petits pois, jambon, ricotta et persil.
 nutrition_profile: balanced
 tags: [risotto, thermomix, petits-pois, jambon, rapide]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r768261
-author: Vorwerk Home & Co. KmG
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
 scaling:
@@ -26,33 +24,107 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/risotto-petits-pois-jambon.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r768261
 ---
 
-[Hacher l'oignon]
-- Mettre l'@oignon{100 g, en quartiers} dans le bol.
+## Hacher l'oignon
+
+- [Hacher l'oignon] // cg:step=hacher-l-oignon
+
+- Mettre l'@oignon{} dans le bol.
+
 - Mixer ~{5 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
-- Ajouter l'@huile d'olive{2 c. à soupe}.
+
+- Ajouter l'@huile d'olive{}.
+
 - Faire revenir ~{3 min} à ^{120 C}, vitesse 1.
 
-[Nacrer le riz]
+## Nacrer le riz
+
+- [Nacrer le riz] // cg:step=nacrer-le-riz
+
 - Ajouter le @riz spécial risotto{250 g}.
+
 - Cuire ~{2 min} à ^{120 C}, vitesse 1.
 
-[Cuire le risotto]
+## Cuire le risotto
+
+- [Cuire le risotto] // cg:step=cuire-le-risotto
+
 - Ajouter l'@eau{600 g}.
+
 - Ajouter le @cube de bouillon de légumes{1 pièce}.
+
 - Ajouter les @petits pois{150 g}.
-- Saler avec le @sel{selon goût}.
-- Poivrer avec le @poivre moulu{selon goût}.
+
+- Saler avec le @sel{}.
+
+- Poivrer avec le @poivre moulu{}.
+
 - Cuire ~{15 min} à ^{100 C}, sens inverse, vitesse cuillère.
 
-[Finir et servir]
-- Ajouter le @jambon{150 g, en dés}.
-- Ajouter la @ricotta{100 g, émiettée}.
+## Finir et servir
+
+- [Finir et servir] // cg:step=finir-et-servir
+
+- Ajouter le @jambon{}.
+
+- Ajouter la @ricotta{}.
+
 - Arroser d'un filet d'huile d'olive.
-- Parsemer de @persil frais{quelques feuilles, ciselé}.
+
+- Parsemer de @persil frais{}.
+
 - Rectifier l'assaisonnement.
+
 - Servir sans attendre.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "hacher-l-oignon",
+      "ingredient": "oignon",
+      "raw": "100 g, en quartiers"
+    },
+    {
+      "step": "hacher-l-oignon",
+      "ingredient": "huile d'olive",
+      "raw": "2 c. à soupe"
+    },
+    {
+      "step": "cuire-le-risotto",
+      "ingredient": "sel",
+      "raw": "selon goût"
+    },
+    {
+      "step": "cuire-le-risotto",
+      "ingredient": "poivre moulu",
+      "raw": "selon goût"
+    },
+    {
+      "step": "finir-et-servir",
+      "ingredient": "jambon",
+      "raw": "150 g, en dés"
+    },
+    {
+      "step": "finir-et-servir",
+      "ingredient": "ricotta",
+      "raw": "100 g, émiettée"
+    },
+    {
+      "step": "finir-et-servir",
+      "ingredient": "persil frais",
+      "raw": "quelques feuilles, ciselé"
+    }
+  ]
+}
+```

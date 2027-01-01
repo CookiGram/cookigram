@@ -9,16 +9,14 @@ spiciness: 0
 description: Filets de colin fondants sous des tomates mijotées à l'estragon, avec une sauce légère à napper généreusement.
 nutrition_profile: vitality
 tags: [poisson, colin, tomate, estragon, four, économique]
-source: https://www.colruyt.be/fr/recettes/colin-dalaska-a-la-tomate-et-a-lestragon
-author: Colruyt
 scaling:
   enabled: false
   reason: Le volume de tomates et la réduction de sauce sont calibrés pour un plat de quatre portions.
 flavors:
   pairing: [colin d'Alaska, tomate, estragon, riz]
   notes: [léger, herbacé, fondant]
-  harmony: "La tomate acidulée réveille le colin tandis que l'estragon apporte une finale fraîche et anisée."
-  tips: "Réduire le jus jusqu'à ce qu'il nappe la cuillère avant de le verser sur le poisson."
+  harmony: La tomate acidulée réveille le colin tandis que l'estragon apporte une finale fraîche et anisée.
+  tips: Réduire le jus jusqu'à ce qu'il nappe la cuillère avant de le verser sur le poisson.
 conservation:
   fridge_days: 2
   freezable: false
@@ -32,28 +30,78 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/colin-alaska-tomate-estragon.md
+source_format: gram-hybrid-v1
+author: Colruyt
+source: https://www.colruyt.be/fr/recettes/colin-dalaska-a-la-tomate-et-a-lestragon
 ---
 
-## Colin d'Alaska à la tomate et à l'estragon
+## Préparer le four
 
-[Préparer le four]
+- [Préparer le four] // cg:step=preparer-le-four
+
 - Préchauffer le #four{} à ^{200 C}.
-- Déposer les @filets de poisson{4 pièces, colin d'Alaska surgelé} dans un #plat à four{}.
 
-[Cuire avec la tomate]
-- Recouvrir le poisson avec les @tomates concassées{400 g, surgelées}.
+- Déposer les @filets de poisson{} dans un #plat à four{}.
+
+## Cuire avec la tomate
+
+- [Cuire avec la tomate] // cg:step=cuire-avec-la-tomate
+
+- Recouvrir le poisson avec les @tomates concassées{}.
+
 - Émietter le @cube de bouillon de volaille{1 pièce} sur les tomates.
+
 - Couvrir le plat et enfourner ~{30 min}, jusqu'à ce que le poisson soit opaque à cœur.
 
-[Réduire le jus]
-- Retirer les filets et les réserver au chaud.
-- Verser le jus dans une #poêle{} large et le réduire ~{5 min}.
-- Délayer la @fécule de maïs{1 c. à café} dans une cuillère de jus froid.
-- L'incorporer.
-- Ajouter l'@estragon{1 c. à soupe} et réduire jusqu'à ce que la sauce nappe la cuillère.
+## Réduire le jus
 
-[Servir]
+- [Réduire le jus] // cg:step=reduire-le-jus
+
+- Retirer les filets et les réserver au chaud.
+
+- Verser le jus dans une #poêle{} large et le réduire ~{5 min}.
+
+- Délayer la @fécule de maïs{} dans une cuillère de jus froid.
+
+- L'incorporer.
+
+- Ajouter l'@estragon{} et réduire jusqu'à ce que la sauce nappe la cuillère.
+
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Napper les filets avec la sauce.
+
 - Servir avec du riz ou des pâtes fraîches.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-le-four",
+      "ingredient": "filets de poisson",
+      "raw": "4 pièces, colin d'Alaska surgelé"
+    },
+    {
+      "step": "cuire-avec-la-tomate",
+      "ingredient": "tomates concassées",
+      "raw": "400 g, surgelées"
+    },
+    {
+      "step": "reduire-le-jus",
+      "ingredient": "fécule de maïs",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "reduire-le-jus",
+      "ingredient": "estragon",
+      "raw": "1 c. à soupe"
+    }
+  ]
+}
+```

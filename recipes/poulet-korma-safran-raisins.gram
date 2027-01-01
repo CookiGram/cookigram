@@ -9,15 +9,11 @@ nutrition_profile: balanced
 description: Poulet tendre dans une sauce crémeuse au safran, curry vert et raisins secs, fini aux amandes et oignons frits.
 tags: [poulet, korma, curry, safran, thermomix]
 date_modified: 2026-10-25
-source: https://cookidoo.fr/recipes/recipe/fr-fr/r257627
-author: Olivier Ploton
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
   thermomix: [TM31, TM5, TM6, TM7]
-required_equipment:
-  - Thermomix TM31, TM5, TM6 ou TM7
-  - Poêle
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Poêle]
 scaling:
   enabled: false
   reason: La quantité de sauce et de poulet est prévue pour quatre portions.
@@ -36,40 +32,132 @@ image_credit:
 image_generation:
   provider: OpenAI image generation
   model: unknown
-  generated_at: "2026-09-24"
+  generated_at: '2026-09-24'
   prompt_file: image-prompts/poulet-korma-safran-raisins.md
+source_format: gram-hybrid-v1
+author: Olivier Ploton
+source: https://cookidoo.fr/recipes/recipe/fr-fr/r257627
 ---
 
-## Poulet korma au safran et aux raisins
+## Infuser le safran
 
-[Infuser le safran]
-- Verser la @crème fraîche liquide{100 g, entière} dans le #bol Thermomix{}.
+- [Infuser le safran] // cg:step=infuser-le-safran
+
+- Verser la @crème fraîche liquide{} dans le #bol Thermomix{}.
+
 - Chauffer ~{4 min} à ^{60 C} et vitesse 1.
-- Ajouter le @safran{1 dose} dans le bol.
+
+- Ajouter le @safran{} dans le bol.
+
 - Transvaser la crème au safran dans un petit bol et réserver.
 
-[Faire revenir les aromates à la poêle]
-- Mettre les @oignons{200 g, en quartiers} dans la poêle.
-- Ajouter les @gousses d'ail{3, coupées en deux}.
-- Ajouter le @gingembre frais{1,5 cm, pelé et en quartiers} dans la #poêle{}.
-- Ajouter la @cardamome{3 pincées, en poudre}.
+## Faire revenir les aromates à la poêle
+
+- [Faire revenir les aromates à la poêle] // cg:step=faire-revenir-les-aromates-a-la-poele
+
+- Mettre les @oignons{} dans la poêle.
+
+- Ajouter les @gousses d'ail{}.
+
+- Ajouter le @gingembre frais{} dans la #poêle{}.
+
+- Ajouter la @cardamome{}.
+
 - Ajouter le @beurre doux{40 g}.
-- Ajouter la @pâte de curry vert{40 g, variante korma de préférence}.
+
+- Ajouter la @pâte de curry vert{}.
+
 - Faire revenir à feu moyen ~{15 min}, en remuant régulièrement, jusqu'à ce que les oignons soient fondants et que les épices dégagent leur parfum.
+
 - Transvaser les aromates dans le bol Thermomix non lavé.
 
-[Mixer la sauce]
+## Mixer la sauce
+
+- [Mixer la sauce] // cg:step=mixer-la-sauce
+
 - Ajouter le @yaourt grec{250 g} dans le bol.
+
 - Mixer ~{40 s} à vitesse 6.
 
-[Cuire le poulet]
-- Ajouter les @filets de poulet{700 g, blanc en cubes de 3 cm}.
+## Cuire le poulet
+
+- [Cuire le poulet] // cg:step=cuire-le-poulet
+
+- Ajouter les @filets de poulet{}.
+
 - Ajouter les @raisins secs{50 g}.
-- Ajouter le @sel{au goût}.
+
+- Ajouter le @sel{}.
+
 - Cuire ~{16 min} à ^{100 C}, en sens inverse et vitesse cuillère, sans le gobelet doseur.
 
-[Finir le korma]
+## Finir le korma
+
+- [Finir le korma] // cg:step=finir-le-korma
+
 - Verser la crème au safran réservée dans le bol.
+
 - Mélanger ~{1 min} à vitesse 2.
+
 - Parsemer les @amandes effilées{30 g} au moment de servir.
-- Ajouter les @oignons frits{30 g, déshydratés} au moment de servir.
+
+- Ajouter les @oignons frits{} au moment de servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "infuser-le-safran",
+      "ingredient": "crème fraîche liquide",
+      "raw": "100 g, entière"
+    },
+    {
+      "step": "infuser-le-safran",
+      "ingredient": "safran",
+      "raw": "1 dose"
+    },
+    {
+      "step": "faire-revenir-les-aromates-a-la-poele",
+      "ingredient": "oignons",
+      "raw": "200 g, en quartiers"
+    },
+    {
+      "step": "faire-revenir-les-aromates-a-la-poele",
+      "ingredient": "gousses d'ail",
+      "raw": "3, coupées en deux"
+    },
+    {
+      "step": "faire-revenir-les-aromates-a-la-poele",
+      "ingredient": "gingembre frais",
+      "raw": "1,5 cm, pelé et en quartiers"
+    },
+    {
+      "step": "faire-revenir-les-aromates-a-la-poele",
+      "ingredient": "cardamome",
+      "raw": "3 pincées, en poudre"
+    },
+    {
+      "step": "faire-revenir-les-aromates-a-la-poele",
+      "ingredient": "pâte de curry vert",
+      "raw": "40 g, variante korma de préférence"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "filets de poulet",
+      "raw": "700 g, blanc en cubes de 3 cm"
+    },
+    {
+      "step": "cuire-le-poulet",
+      "ingredient": "sel",
+      "raw": "au goût"
+    },
+    {
+      "step": "finir-le-korma",
+      "ingredient": "oignons frits",
+      "raw": "30 g, déshydratés"
+    }
+  ]
+}
+```

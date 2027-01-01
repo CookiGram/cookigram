@@ -6,11 +6,9 @@ portions: 4
 prep_time: 5 min
 total_time: 20 min
 spiciness: 0
-description: "Asperges vertes tendres et lumineuses, infusées au beurre et à l'ail puis couvertes de parmesan fondant."
+description: Asperges vertes tendres et lumineuses, infusées au beurre et à l'ail puis couvertes de parmesan fondant.
 nutrition_profile: balanced
 tags: [légumes, asperges, sous-vide, parmesan]
-source: https://recipes.anovaculinary.com/recipe/sous-vide-garlic-parmesan-asparagus
-author: Carey Copeling
 image: images/asperges-beurre-ail-parmesan-sous-vide.webp
 image_credit:
   author: CookiGram
@@ -18,15 +16,69 @@ image_credit:
   license: Illustration générée par IA pour CookiGram
   license_url: https://openai.com/policies/terms-of-use
   modifications: Illustration sélectionnée et intégrée par un humain.
-image_generation: {prompt_file: image-prompts/asperges-beurre-ail-parmesan-sous-vide.md}
-scaling: {enabled: true, min: 2, max: 8, step: 1}
-flavors: {pairing: [asperge, beurre, ail, parmesan], notes: [végétal, beurré, umami], harmony: "Le parmesan renforce la douceur végétale des asperges et le beurre arrondit leur texture."}
+image_generation:
+  prompt_file: image-prompts/asperges-beurre-ail-parmesan-sous-vide.md
+scaling:
+  enabled: true
+  min: 2
+  max: 8
+  step: 1
+flavors:
+  pairing: [asperge, beurre, ail, parmesan]
+  notes: [végétal, beurré, umami]
+  harmony: Le parmesan renforce la douceur végétale des asperges et le beurre arrondit leur texture.
+source_format: gram-hybrid-v1
+author: Carey Copeling
+source: https://recipes.anovaculinary.com/recipe/sous-vide-garlic-parmesan-asparagus
 ---
-[Ensacher]
-- Disposer les @asperges vertes{1 botte, parées} en une seule couche dans un #sac sous vide{}.
-- Ajouter le @beurre{55 g}, l'@ail{1 gousse, hachée} et le @sel{1/2 c. à café}; sceller.
-[Cuire]
+
+## Ensacher
+
+- [Ensacher] // cg:step=ensacher
+
+- Disposer les @asperges vertes{} en une seule couche dans un #sac sous vide{}.
+
+- Ajouter le @beurre{55 g}, l'@ail{} et le @sel{}; sceller.
+
+## Cuire
+
+- [Cuire] // cg:step=cuire
+
 - Régler le #thermoplongeur{} à ^{85 C}, immerger et cuire ~{14 min}.
+
 - Les asperges doivent être tendres mais conserver une légère résistance.
-[Terminer]
-- Dresser les asperges avec leur beurre de cuisson et parsemer le @parmesan{25 g, en copeaux}.
+
+## Terminer
+
+- [Terminer] // cg:step=terminer
+
+- Dresser les asperges avec leur beurre de cuisson et parsemer le @parmesan{}.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "ensacher",
+      "ingredient": "asperges vertes",
+      "raw": "1 botte, parées"
+    },
+    {
+      "step": "ensacher",
+      "ingredient": "ail",
+      "raw": "1 gousse, hachée"
+    },
+    {
+      "step": "ensacher",
+      "ingredient": "sel",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "terminer",
+      "ingredient": "parmesan",
+      "raw": "25 g, en copeaux"
+    }
+  ]
+}
+```

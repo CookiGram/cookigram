@@ -7,12 +7,7 @@ total_time: 25 min
 spiciness: 0
 nutrition_profile: balanced
 description: Polenta crémeuse au bouillon, mêlée de poireau fondant et de bleu d'Auvergne, à servir aussitôt bien chaude.
-tags:
-- polenta
-- poireau
-- bleu d'Auvergne
-- accompagnement
-- thermomix
+tags: [polenta, poireau, bleu d'Auvergne, accompagnement, thermomix]
 date_modified: 2026-10-25
 source: https://cookidoo.fr/recipes/recipe/fr-fr/r808469
 author: Isabelle Guerre
@@ -29,58 +24,101 @@ image_generation:
   generated_at: '2026-09-24'
   prompt_file: image-prompts/polenta-poireau-bleu-auvergne.md
 appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
+  thermomix: [TM31, TM5, TM6, TM7]
 source_appliances:
-  thermomix:
-  - TM31
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-- Thermomix TM31, TM5, TM6 ou TM7
-- Casserole
+  thermomix: [TM31, TM5, TM6, TM7]
+required_equipment: ['Thermomix TM31, TM5, TM6 ou TM7', Casserole]
 scaling:
   enabled: false
   reason: Quantités calibrées pour le bol Thermomix et un service immédiat à 4 portions.
 flavors:
-  pairing:
-  - poireau
-  - polenta
-  - bleu d'Auvergne
-  - crème
-  notes:
-  - crémeux
-  - doux
-  - corsé
+  pairing: [poireau, polenta, bleu d'Auvergne, crème]
+  notes: [crémeux, doux, corsé]
   harmony: Le poireau doux équilibre le caractère salé du bleu dans la polenta crémeuse.
   tips: Servir dès la fin de la cuisson, avant que la polenta ne se raffermisse.
+source_format: gram-hybrid-v1
 ---
 
-[Cuire le poireau dans le bouillon]
+## Cuire le poireau dans le bouillon
+
+- [Cuire le poireau dans le bouillon] // cg:step=cuire-le-poireau-dans-le-bouillon
+
 - Verser l'@eau{1000 g} dans une #casserole{}.
-- Ajouter le @sel{au goût}.
-- Ajouter le @cube de bouillon de volaille{1}.
+
+- Ajouter le @sel{}.
+
+- Ajouter le @cube de bouillon de volaille{}.
+
 - Porter à frémissement.
-- Ajouter le @poireau{1, en rondelles de 0,5 cm}.
+
+- Ajouter le @poireau{}.
+
 - Cuire à feu moyen jusqu'à ce que le poireau soit tendre.
+
 - Prélever et réserver 3 c. à soupe de rondelles de poireau.
+
 - Transférer le bouillon et le poireau dans le #bol Thermomix{}.
 
-[Cuire la polenta]
+## Cuire la polenta
+
+- [Cuire la polenta] // cg:step=cuire-la-polenta
+
 - Installer le #fouet papillon{} dans le bol.
+
 - Ajouter la @polenta{220 g}.
+
 - Mélanger ~{30 s} à ^{90 C}, en sens inverse et vitesse 3.
+
 - Cuire ~{270 s} à ^{90 C}, en sens inverse et vitesse 2 jusqu'à ce que la polenta soit épaisse et crémeuse.
+
 - Retirer le fouet papillon.
 
-[Finir et servir]
-- Ajouter le @bleu d'Auvergne{100 g, en morceaux}.
+## Finir et servir
+
+- [Finir et servir] // cg:step=finir-et-servir
+
+- Ajouter le @bleu d'Auvergne{}.
+
 - Ajouter la @crème fraîche{100 g}.
+
 - Mélanger ~{20 s} à vitesse 3.
+
 - Servir aussitôt avec les poireaux réservés.
-- Ajouter le @poivre moulu{au goût}.
+
+- Ajouter le @poivre moulu{}.
+
 - Parsemer de quelques copeaux de bleu.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "cuire-le-poireau-dans-le-bouillon",
+      "ingredient": "sel",
+      "raw": "au goût"
+    },
+    {
+      "step": "cuire-le-poireau-dans-le-bouillon",
+      "ingredient": "cube de bouillon de volaille",
+      "raw": "1"
+    },
+    {
+      "step": "cuire-le-poireau-dans-le-bouillon",
+      "ingredient": "poireau",
+      "raw": "1, en rondelles de 0,5 cm"
+    },
+    {
+      "step": "finir-et-servir",
+      "ingredient": "bleu d'Auvergne",
+      "raw": "100 g, en morceaux"
+    },
+    {
+      "step": "finir-et-servir",
+      "ingredient": "poivre moulu",
+      "raw": "au goût"
+    }
+  ]
+}
+```

@@ -20,8 +20,8 @@ scaling:
 flavors:
   pairing: [myrtilles, citron, yaourt grec, graines de chia]
   notes: [crémeux, acidulé, fruité]
-  harmony: "Le yaourt grec donne une base dense et crémeuse, relevée par le citron et arrondie par les myrtilles."
-  tips: "Avec des myrtilles surgelées, les écraser dès qu'elles commencent à rendre leur jus pour hydrater régulièrement l'avoine."
+  harmony: Le yaourt grec donne une base dense et crémeuse, relevée par le citron et arrondie par les myrtilles.
+  tips: Avec des myrtilles surgelées, les écraser dès qu'elles commencent à rendre leur jus pour hydrater régulièrement l'avoine.
 conservation:
   fridge_days: 4
   freezable: false
@@ -35,31 +35,82 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/overnight-oats-myrtille-citron-chia.md
+source_format: gram-hybrid-v1
 ---
 
-## Overnight oats myrtille, citron & chia
+## Écraser les myrtilles
 
-[Écraser les myrtilles]
-- Verser les @myrtilles{80 g, fraîches ou surgelées} dans un #bocal hermétique{}.
+- [Écraser les myrtilles] // cg:step=ecraser-les-myrtilles
+
+- Verser les @myrtilles{} dans un #bocal hermétique{}.
+
 - Si elles sont surgelées, attendre qu'elles commencent à libérer leur jus.
+
 - Écraser grossièrement les myrtilles pour obtenir une pulpe encore un peu texturée.
 
-[Former la base crémeuse]
+## Former la base crémeuse
+
+- [Former la base crémeuse] // cg:step=former-la-base-cremeuse
+
 - Ajouter @yaourt grec{170 g}.
+
 - Ajouter @graines de chia{10 g}.
-- Ajouter @miel{5 g, facultatif}.
-- Ajouter @jus de citron{1 c. à café}.
-- Ajouter @citron{1/2 pièce, zeste finement râpé}.
+
+- Ajouter @miel{}.
+
+- Ajouter @jus de citron{}.
+
+- Ajouter @citron{}.
+
 - Mélanger jusqu'à ce que le yaourt soit uniformément parfumé et que le jus des myrtilles soit réparti.
 
-[Incorporer les flocons]
+## Incorporer les flocons
+
+- [Incorporer les flocons] // cg:step=incorporer-les-flocons
+
 - Ajouter les @flocons d'avoine{50 g}.
+
 - Mélanger jusqu'à disparition des zones sèches.
 
-[Laisser épaissir]
+## Laisser épaissir
+
+- [Laisser épaissir] // cg:step=laisser-epaissir
+
 - Fermer le bocal et réfrigérer ~{6 h}, jusqu'à ce que les flocons soient tendres et les graines de chia gonflées.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Mélanger une dernière fois et déguster froid ; la texture doit être crémeuse et épaisse mais encore facile à manger à la cuillère.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "ecraser-les-myrtilles",
+      "ingredient": "myrtilles",
+      "raw": "80 g, fraîches ou surgelées"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "miel",
+      "raw": "5 g, facultatif"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "jus de citron",
+      "raw": "1 c. à café"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "citron",
+      "raw": "1/2 pièce, zeste finement râpé"
+    }
+  ]
+}
+```

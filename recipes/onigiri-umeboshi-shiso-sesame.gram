@@ -6,15 +6,10 @@ portions: 6
 prep_time: 20 min
 total_time: 55 min
 spiciness: 0
-description: "Onigiri mazé au riz japonais tiède, umeboshi acidulé, shiso frais et sésame, sans assaisonnement vinaigré."
+description: Onigiri mazé au riz japonais tiède, umeboshi acidulé, shiso frais et sésame, sans assaisonnement vinaigré.
 nutrition_profile: vitality
 tags: [onigiri, riz, umeboshi, shiso, japonais]
-source: https://www.justonecookbook.com/plum-rice-ball/
-author: Namiko Hirasawa Chen
-required_equipment:
-  - Casserole avec couvercle
-  - Grand saladier ou plat
-  - Moule à onigiri ou film alimentaire
+required_equipment: [Casserole avec couvercle, Grand saladier ou plat, Moule à onigiri ou film alimentaire]
 scaling:
   enabled: false
   reason: La proportion de umeboshi salé et le façonnage sont calibrés pour six pièces.
@@ -28,25 +23,61 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-20"
+  generated_at: '2026-09-20'
   prompt_file: image-prompts/onigiri-umeboshi-shiso-sesame.md
+source_format: gram-hybrid-v1
+author: Namiko Hirasawa Chen
+source: https://www.justonecookbook.com/plum-rice-ball/
 ---
 
-[Cuire le riz]
+## Cuire le riz
+
+- [Cuire le riz] // cg:step=cuire-le-riz
+
 - Rincer le @riz à sushi{210 g} dans une #passoire fine{} jusqu'à ce que l'eau soit presque claire.
+
 - Laisser le riz s'égoutter ~{10 min}.
+
 - Mettre le riz dans une #casserole{} avec l'@eau{230 g}.
+
 - Couvrir et porter à ébullition.
+
 - Cuire à feu très doux ~{13 min} ; l'eau doit être absorbée.
+
 - Couper le feu et laisser reposer à couvert ~{10 min}.
 
-[Mélanger la garniture au riz]
+## Mélanger la garniture au riz
+
+- [Mélanger la garniture au riz] // cg:step=melanger-la-garniture-au-riz
+
 - Dénoyauter et hacher finement l'@umeboshi{60 g}.
-- Retirer les tiges des @shiso{8 feuilles} et les émincer finement.
+
+- Retirer les tiges des @shiso{} et les émincer finement.
+
 - Les mélanger avec l'umeboshi et les @graines de sésame{12 g}.
+
 - Incorporer ce mélange au riz encore chaud dans un #grand saladier{} avec un mouvement de coupe, sans écraser les grains.
 
-[Façonner les onigiri]
+## Façonner les onigiri
+
+- [Façonner les onigiri] // cg:step=faconner-les-onigiri
+
 - Laisser le riz tiédir jusqu'à pouvoir le manipuler sans se brûler ; ne pas ajouter de sel, l'umeboshi étant déjà salé.
+
 - Prélever environ 75 g de riz assaisonné, humidifier les mains et presser doucement pour former un triangle compact.
+
 - Répéter pour les 6 pièces et servir immédiatement ou à température ambiante.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "melanger-la-garniture-au-riz",
+      "ingredient": "shiso",
+      "raw": "8 feuilles"
+    }
+  ]
+}
+```

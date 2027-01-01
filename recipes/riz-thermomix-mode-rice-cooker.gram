@@ -6,19 +6,12 @@ portions: 4
 prep_time: 5 min
 total_time: 30 min
 spiciness: 0
-description: "Une cuisson automatisée au Thermomix pour un riz long blanc vapeur, tendre et régulier sans surveillance."
+description: Une cuisson automatisée au Thermomix pour un riz long blanc vapeur, tendre et régulier sans surveillance.
 nutrition_profile: balanced
 tags: [riz, thermomix, vapeur, accompagnement]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r917416
-author: Thermomix / Cookidoo
 appliances:
-  thermomix:
-  - TM5
-  - TM6
-  - TM7
-required_equipment:
-  - Thermomix compatible
-  - Panier cuisson
+  thermomix: [TM5, TM6, TM7]
+required_equipment: [Thermomix compatible, Panier cuisson]
 scaling:
   enabled: false
   reason: Le mode Rice Cooker adapte automatiquement la cuisson au poids chargé.
@@ -32,21 +25,47 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-thermomix-mode-rice-cooker.md
+source_format: gram-hybrid-v1
+author: Thermomix / Cookidoo
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r917416
 ---
 
-[Préparer la cuve]
+## Préparer la cuve
+
+- [Préparer la cuve] // cg:step=preparer-la-cuve
+
 - Verser l'@eau{910 g} dans le bol du #Thermomix{}.
+
 - Rincer le @riz-long-blanc{355 g} dans le #panier cuisson{} jusqu'à ce que l'eau soit presque claire.
 
-[Cuire en mode automatique]
+## Cuire en mode automatique
+
+- [Cuire en mode automatique] // cg:step=cuire-en-mode-automatique
+
 - Placer le panier dans le bol.
+
 - Fermer avec le couvercle, sans utiliser le gobelet doseur.
+
 - Lancer le **mode Rice Cooker**; laisser le Thermomix gérer la durée et la température.
 
-[Égoutter et servir]
+## Égoutter et servir
+
+- [Égoutter et servir] // cg:step=egoutter-et-servir
+
 - Retirer le panier avec la spatule.
+
 - Laisser égoutter quelques instants.
+
 - Égrainer le riz.
+
 - Servir dès qu'il est tendre et fumant.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

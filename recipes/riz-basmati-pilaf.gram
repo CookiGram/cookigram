@@ -6,14 +6,10 @@ portions: 4
 prep_time: 10 min
 total_time: 35 min
 spiciness: 0
-description: "Un riz basmati pilaf parfumé, nacré dans la matière grasse puis cuit doucement dans un bouillon aromatique."
+description: Un riz basmati pilaf parfumé, nacré dans la matière grasse puis cuit doucement dans un bouillon aromatique.
 nutrition_profile: balanced
 tags: [riz, basmati, pilaf, accompagnement]
-source: https://www.bbcgoodfood.com/recipes/easy-pilau-rice
-author: Barney Desmazery
-required_equipment:
-  - Casserole avec couvercle
-  - Passoire fine
+required_equipment: [Casserole avec couvercle, Passoire fine]
 scaling:
   enabled: true
   min: 2
@@ -29,30 +25,65 @@ image_credit:
 image_generation:
   provider: Google DeepMind Imagen
   model: imagen-3.0
-  generated_at: "2026-09-05"
+  generated_at: '2026-09-05'
   prompt_file: image-prompts/riz-basmati-pilaf.md
+source_format: gram-hybrid-v1
+author: Barney Desmazery
+source: https://www.bbcgoodfood.com/recipes/easy-pilau-rice
 ---
 
-[Préparer le riz]
+## Préparer le riz
+
+- [Préparer le riz] // cg:step=preparer-le-riz
+
 - Rincer le @riz basmati{300 g} dans une #passoire fine{}.
+
 - Égoutter soigneusement le riz.
+
 - Émincer l'@oignon{100 g}.
+
 - Mesurer le @bouillon-de-legumes{500 g} chaud.
 
-[Nacrer les aromates]
+## Nacrer les aromates
+
+- [Nacrer les aromates] // cg:step=nacrer-les-aromates
+
 - Chauffer l'@huile d'olive{15 g} dans la #casserole{}.
+
 - Faire revenir l'oignon ~{5 min}, jusqu'à ce qu'il soit translucide.
+
 - Ajouter le riz.
+
 - Ajouter le @cumin{2 g}.
+
 - Remuer ~{2 min}, jusqu'à ce que les grains soient brillants.
 
-[Cuire le pilaf]
+## Cuire le pilaf
+
+- [Cuire le pilaf] // cg:step=cuire-le-pilaf
+
 - Verser le bouillon.
+
 - Ajouter le @sel{3 g}.
+
 - Couvrir la casserole.
+
 - Porter à frémissement.
+
 - Baisser le feu.
+
 - Cuire à couvert ~{15 min}; le liquide doit être absorbé et le riz moelleux.
+
 - Couper le feu.
+
 - Laisser reposer ~{5 min}.
+
 - Égrainer à la fourchette.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": []
+}
+```

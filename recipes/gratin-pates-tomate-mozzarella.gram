@@ -6,14 +6,10 @@ portions: 4
 prep_time: 15 min
 total_time: 50 min
 spiciness: 0
-description: "Pâtes enrobées de tomate au basilic, mozzarella fondante et parmesan, gratinées au four pour un dîner familial."
+description: Pâtes enrobées de tomate au basilic, mozzarella fondante et parmesan, gratinées au four pour un dîner familial.
 nutrition_profile: balanced
 tags: [pâtes, four, gratin, tomate, mozzarella, parmesan, réconfort]
-source: https://www.bbcgoodfoodme.com/recipes/tomato-and-mozzarella-spaghetti-bake/
-author: Good Food
-required_equipment:
-  - Grande casserole
-  - Plat à gratin
+required_equipment: [Grande casserole, Plat à gratin]
 scaling:
   enabled: true
   min_portions: 2
@@ -23,12 +19,12 @@ scaling:
 flavors:
   pairing: [pâtes, tomate, mozzarella, parmesan]
   notes: [fondant, gratiné, acidulé, herbacé]
-  harmony: "La tomate vive et le basilic équilibrent la richesse de la mozzarella et du parmesan fondus."
-  tips: "Cuire les pâtes légèrement al dente afin qu'elles terminent leur cuisson dans la sauce au four."
+  harmony: La tomate vive et le basilic équilibrent la richesse de la mozzarella et du parmesan fondus.
+  tips: Cuire les pâtes légèrement al dente afin qu'elles terminent leur cuisson dans la sauce au four.
 conservation:
   fridge_days: 3
   freezable: true
-  reheat: "15 min au four à 170 C."
+  reheat: 15 min au four à 170 C.
 image: images/gratin-pates-tomate-mozzarella.webp
 image_credit:
   author: CookiGram
@@ -38,30 +34,88 @@ image_credit:
   modifications: Illustration sélectionnée et intégrée par un humain.
 image_generation:
   provider: OpenAI
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/gratin-pates-tomate-mozzarella.md
+source_format: gram-hybrid-v1
+author: Good Food
+source: https://www.bbcgoodfoodme.com/recipes/tomato-and-mozzarella-spaghetti-bake/
 ---
-[Préparer la sauce]
-- Préchauffer le #four{} à ^{200 C}.
-- Chauffer l'@huile d'olive{30 g} et faire revenir l'@ail{2 gousses, hachées} pendant ~{1 min}.
-- Ajouter les @tomates concassées{800 g}.
-- Ajouter le @sel{4 g}.
-- Ajouter le @poivre moulu{2 g}.
-- Laisser mijoter ~{10 min}.
-- Incorporer le @basilic frais{15 g, ciselé}.
 
-[Cuire les pâtes]
+## Préparer la sauce
+
+- [Préparer la sauce] // cg:step=preparer-la-sauce
+
+- Préchauffer le #four{} à ^{200 C}.
+
+- Chauffer l'@huile d'olive{30 g} et faire revenir l'@ail{} pendant ~{1 min}.
+
+- Ajouter les @tomates concassées{800 g}.
+
+- Ajouter le @sel{4 g}.
+
+- Ajouter le @poivre moulu{2 g}.
+
+- Laisser mijoter ~{10 min}.
+
+- Incorporer le @basilic frais{}.
+
+## Cuire les pâtes
+
+- [Cuire les pâtes] // cg:step=cuire-les-pates
+
 - Cuire les @penne{400 g} dans une #grande casserole{} d'eau salée jusqu'à 2 minutes avant le temps indiqué sur le paquet.
+
 - Égoutter les pâtes.
+
 - Les mélanger immédiatement avec la sauce tomate.
 
-[Monter le gratin]
+## Monter le gratin
+
+- [Monter le gratin] // cg:step=monter-le-gratin
+
 - Verser la moitié des pâtes dans un #plat à gratin{}.
-- Répartir la moitié de la @mozzarella{250 g, tranchée} et du @parmesan{50 g, râpé}.
+
+- Répartir la moitié de la @mozzarella{} et du @parmesan{}.
+
 - Ajouter le reste des pâtes.
+
 - Terminer avec les fromages restants.
 
-[Gratiner]
+## Gratiner
+
+- [Gratiner] // cg:step=gratiner
+
 - Enfourner ~{18 min} à ^{200 C}, jusqu'à ce que le fromage soit fondu et légèrement doré.
+
 - Laisser reposer ~{5 min}.
+
 - Servir.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-sauce",
+      "ingredient": "ail",
+      "raw": "2 gousses, hachées"
+    },
+    {
+      "step": "preparer-la-sauce",
+      "ingredient": "basilic frais",
+      "raw": "15 g, ciselé"
+    },
+    {
+      "step": "monter-le-gratin",
+      "ingredient": "mozzarella",
+      "raw": "250 g, tranchée"
+    },
+    {
+      "step": "monter-le-gratin",
+      "ingredient": "parmesan",
+      "raw": "50 g, râpé"
+    }
+  ]
+}
+```

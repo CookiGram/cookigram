@@ -6,11 +6,9 @@ portions: 1
 prep_time: 5 min
 total_time: 6 h 05 min
 spiciness: 0
-description: "Overnight oats crémeux au yaourt grec, pomme râpée et cannelle, épaissi doucement par les graines de chia."
+description: Overnight oats crémeux au yaourt grec, pomme râpée et cannelle, épaissi doucement par les graines de chia.
 nutrition_profile: vitality
 tags: [petit-déjeuner, sans cuisson, overnight oats, avoine, pomme, cannelle, chia]
-source: https://lecoupdegrace.ca/recette/gruau-overnight-a-la-pomme-et-a-la-cannelle/
-author: Le Coup de Grâce
 scaling:
   enabled: true
   min_portions: 1
@@ -20,8 +18,8 @@ scaling:
 flavors:
   pairing: [pomme, cannelle, yaourt grec, noix]
   notes: [crémeux, fruité, épicé doux, croquant]
-  harmony: "La pomme râpée apporte son jus au yaourt grec, tandis que la cannelle arrondit l'avoine et le chia épaissit l'ensemble."
-  tips: "Râper la pomme gros dans le bocal pour conserver des filaments et l'incorporer aussitôt au yaourt sans ajouter de lait."
+  harmony: La pomme râpée apporte son jus au yaourt grec, tandis que la cannelle arrondit l'avoine et le chia épaissit l'ensemble.
+  tips: Râper la pomme gros dans le bocal pour conserver des filaments et l'incorporer aussitôt au yaourt sans ajouter de lait.
 conservation:
   fridge_days: 3
   freezable: false
@@ -33,30 +31,87 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: built-in image_gen
-  generated_at: "2026-09-19"
+  generated_at: '2026-09-19'
   prompt_file: image-prompts/overnight-oats-pomme-cannelle-chia.md
+source_format: gram-hybrid-v1
+author: Le Coup de Grâce
+source: https://lecoupdegrace.ca/recette/gruau-overnight-a-la-pomme-et-a-la-cannelle/
 ---
 
-## Overnight oats pomme, cannelle & chia
+## Préparer la pomme
 
-[Préparer la pomme]
-- Râper gros la @pomme{110 g, avec la peau} directement dans un #bocal hermétique{} ; la pomme doit rester en filaments.
+- [Préparer la pomme] // cg:step=preparer-la-pomme
 
-[Ajouter les ingrédients secs]
+- Râper gros la @pomme{} directement dans un #bocal hermétique{} ; la pomme doit rester en filaments.
+
+## Ajouter les ingrédients secs
+
+- [Ajouter les ingrédients secs] // cg:step=ajouter-les-ingredients-secs
+
 - Ajouter @flocons d'avoine{50 g}.
+
 - Ajouter @graines de chia{10 g}.
-- Ajouter @cannelle{1/2 c. à café}.
-- Ajouter @sel{1 pincée}.
 
-[Former la base crémeuse]
-- Ajouter le @yaourt grec{170 g} et le @sirop d'érable{8 g, facultatif}.
+- Ajouter @cannelle{}.
 
-[Mélanger]
+- Ajouter @sel{}.
+
+## Former la base crémeuse
+
+- [Former la base crémeuse] // cg:step=former-la-base-cremeuse
+
+- Ajouter le @yaourt grec{170 g} et le @sirop d'érable{}.
+
+## Mélanger
+
+- [Mélanger] // cg:step=melanger
+
 - Remuer soigneusement jusqu'à répartir les graines de chia et ne laisser aucune zone sèche.
 
-[Laisser épaissir]
+## Laisser épaissir
+
+- [Laisser épaissir] // cg:step=laisser-epaissir
+
 - Fermer le bocal et réfrigérer au moins ~{6 h} ; la préparation doit être épaisse et l'avoine correctement hydratée.
 
-[Servir]
+## Servir
+
+- [Servir] // cg:step=servir
+
 - Mélanger une dernière fois.
-- Parsemer les @noix{10 g, concassées, facultatif} au moment de manger froid.
+
+- Parsemer les @noix{} au moment de manger froid.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "preparer-la-pomme",
+      "ingredient": "pomme",
+      "raw": "110 g, avec la peau"
+    },
+    {
+      "step": "ajouter-les-ingredients-secs",
+      "ingredient": "cannelle",
+      "raw": "1/2 c. à café"
+    },
+    {
+      "step": "ajouter-les-ingredients-secs",
+      "ingredient": "sel",
+      "raw": "1 pincée"
+    },
+    {
+      "step": "former-la-base-cremeuse",
+      "ingredient": "sirop d'érable",
+      "raw": "8 g, facultatif"
+    },
+    {
+      "step": "servir",
+      "ingredient": "noix",
+      "raw": "10 g, concassées, facultatif"
+    }
+  ]
+}
+```

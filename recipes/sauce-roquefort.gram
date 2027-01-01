@@ -8,8 +8,6 @@ total_time: 20 min
 description: Sauce crémeuse au roquefort et aux échalotes, prête au Thermomix.
 nutrition_profile: pleasure
 tags: [sauce, roquefort, thermomix, fromage, rapide]
-source: https://cookidoo.fr/recipes/recipe/fr-FR/r68682
-author: Vorwerk Home & Co. KmG
 appliances:
   thermomix: [TM31, TM5, TM6, TM7]
 scaling:
@@ -29,21 +27,63 @@ image_credit:
 image_generation:
   provider: OpenAI
   model: ChatGPT image generation
-  generated_at: "2026-09-03"
+  generated_at: '2026-09-03'
   prompt_file: image-prompts/sauce-roquefort.md
+source_format: gram-hybrid-v1
+author: Vorwerk Home & Co. KmG
+source: https://cookidoo.fr/recipes/recipe/fr-FR/r68682
 ---
 
-[Hacher les échalotes]
+## Hacher les échalotes
+
+- [Hacher les échalotes] // cg:step=hacher-les-echalotes
+
 - Mettre les @échalotes{40 g} dans le bol.
+
 - Hacher ~{5 s} à vitesse 5.
+
 - Racler les parois avec la #spatule{}.
 
-[Cuire la sauce]
+## Cuire la sauce
+
+- [Cuire la sauce] // cg:step=cuire-la-sauce
+
 - Ajouter le @beurre doux{50 g}.
+
 - Faire revenir ~{3 min} à ^{90 C}, vitesse 1, sans gobelet doseur.
-- Ajouter le @roquefort{160 g, en morceaux}.
+
+- Ajouter le @roquefort{}.
+
 - Ajouter la @crème fraîche épaisse{180 g}.
-- Ajouter le @poivre moulu{1 à 2 pincées}.
+
+- Ajouter le @poivre moulu{}.
+
 - Cuire ~{5 min} à ^{90 C}, vitesse 2.
-- Pour une sauce plus épaisse, ajouter la @fécule de maïs{1 c. à café, facultatif} et prolonger la cuisson ~{4 min} à ^{90 C}, vitesse 3.
+
+- Pour une sauce plus épaisse, ajouter la @fécule de maïs{} et prolonger la cuisson ~{4 min} à ^{90 C}, vitesse 3.
+
 - Servir chaud avec des pâtes ou une viande rouge.
+
+## CookiGram
+
+```json
+{
+  "raw_quantities": [
+    {
+      "step": "cuire-la-sauce",
+      "ingredient": "roquefort",
+      "raw": "160 g, en morceaux"
+    },
+    {
+      "step": "cuire-la-sauce",
+      "ingredient": "poivre moulu",
+      "raw": "1 à 2 pincées"
+    },
+    {
+      "step": "cuire-la-sauce",
+      "ingredient": "fécule de maïs",
+      "raw": "1 c. à café, facultatif"
+    }
+  ]
+}
+```
